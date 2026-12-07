@@ -66,10 +66,10 @@
     try {
       const link=new URL(url);
       if(page==='literacy'&&['https:','mailto:','tel:'].includes(link.protocol)&&actionSources.has(link.href))return true;
+      if(page==='thanks'&&['https:','mailto:','tel:'].includes(link.protocol)&&activitySources.has(link.href))return true;
       if(page==='petitions'&&link.href==='mailto:DAAction@brooklynda.org')return true;
       if(link.protocol!=='https:')return false;
       if(page==='media')return true;
-      if(page==='thanks'&&activitySources.has(link.href))return true;
       if(page==='petitions'&&petitionSources.has(link.href))return true;
       return ['gofundme.com','www.gofundme.com','gofund.me'].includes(link.hostname)||
         (['x.com','www.x.com','twitter.com','www.twitter.com'].includes(link.hostname)&&/^\/[^/]+\/status\/\d+(?:\/|$)/.test(link.pathname));
@@ -193,7 +193,7 @@
   });
 
   function render(data) {
-    if(page==='thanks')data.thanks.activities.items.flatMap(e=>e.links).forEach(l=>activitySources.add(new URL(l.url).href));
+    if(page==='thanks')data.thanks.activities.items.flatMap(e=>[...e.links,...(e.participation?.links||[])]).forEach(l=>activitySources.add(new URL(l.url).href));
     if(page==='petitions') {
       [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
     }
@@ -269,7 +269,8 @@
       const a=data.thanks.activities;
       const cities=[...new Map(a.items.map(e=>[e.city_id,e.city])).entries()];
       const elapsed=e=>e.status==='scheduled'&&e.date<new Intl.DateTimeFormat('en-CA',{timeZone:e.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-      const eventCard=e=>`<article class="local-event" data-event-id="${esc(e.id)}" data-event-city="${esc(e.city_id)}"><div class="event-city">${esc(e.city)}</div><h4>${esc(e.title)}</h4><div class="event-source-links" aria-label="活动原始链接">${e.links.map(l=>sourceLink(l.url,l.label,e.id)).join('')}</div><dl><div><dt>日期</dt><dd><time datetime="${esc(e.date)}">${esc(e.date.replaceAll('-','/'))}</time></dd></div><div><dt>时间</dt><dd>${esc(e.time_label)}</dd></div><div><dt>地点</dt><dd>${esc(e.location)}</dd></div><div><dt>组织</dt><dd>${esc(e.organizer)}</dd></div></dl><p class="local-event-detail">${esc(e.detail)}</p></article>`;
+      const participation=e=>e.participation?.links?.length?`<section class="event-participation" aria-label="${e.status==='completed'?'后续行动与联系':'参与与联系'}"><h5>${e.status==='completed'?'后续行动与联系':'参与与联系'}</h5><p>${esc(e.participation.note)}</p><ul>${e.participation.links.filter(l=>allowedSource(l.url)).map(l=>`<li><a class="${l.kind==='registration'?'event-register':''}" href="${esc(l.url)}" ${l.url.startsWith('https:')?'target="_blank" rel="noopener"':''} data-track="source_click" data-item-id="${esc(e.id)}" data-destination="activity-${esc(l.kind)}">${esc(l.label)}</a><small>${esc(l.scope)}</small></li>`).join('')}</ul></section>`:'';
+      const eventCard=e=>`<article class="local-event" data-event-id="${esc(e.id)}" data-event-city="${esc(e.city_id)}"><div class="event-city">${esc(e.city)}</div><h4>${esc(e.title)}</h4><div class="event-source-links" aria-label="活动原始链接">${e.links.map(l=>sourceLink(l.url,l.label,e.id)).join('')}</div><dl><div><dt>日期</dt><dd><time datetime="${esc(e.date)}">${esc(e.date.replaceAll('-','/'))}</time></dd></div><div><dt>时间</dt><dd>${esc(e.time_label)}</dd></div><div><dt>地点</dt><dd>${esc(e.location)}</dd></div><div><dt>组织</dt><dd>${esc(e.organizer)}</dd></div></dl><p class="local-event-detail">${esc(e.detail)}</p>${participation(e)}</article>`;
       const upcoming=a.items.filter(e=>e.status==='scheduled'&&!elapsed(e)).sort((x,y)=>x.date.localeCompare(y.date)||x.city.localeCompare(y.city));
       const pending=a.items.filter(elapsed).sort((x,y)=>y.date.localeCompare(x.date));
       const past=a.items.filter(e=>e.status==='completed').sort((x,y)=>y.date.localeCompare(x.date));

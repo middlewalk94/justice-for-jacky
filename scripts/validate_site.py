@@ -73,6 +73,15 @@ for activity in activities['items']:
     require(bool(activity.get('links')), aid + ': missing public activity source link')
     for link in activity['links']:
         require(urlparse(link['url']).scheme == 'https' and bool(link['label']), aid + ': invalid activity link')
+    participation = activity.get('participation', {})
+    if participation:
+        require(bool(participation.get('note')) and bool(participation.get('links')), aid + ': incomplete participation info')
+        for link in participation.get('links', []):
+            require(urlparse(link['url']).scheme in ('https', 'mailto', 'tel'), aid + ': invalid participation protocol')
+            require(link.get('kind') in ('registration', 'contact', 'community'), aid + ': invalid participation kind')
+            require(bool(link.get('label')) and bool(link.get('scope')) and bool(link.get('evidence_urls')), aid + ': unverified participation link')
+            timestamp(link.get('verified_at'), aid + ': participation link')
+            require(activity['status'] != 'completed' or link.get('kind') != 'registration', aid + ': ended event invites registration')
 sharing = post_ids - community
 ranked = data['recommended_post_ids']
 require(set(ranked) == sharing and len(ranked) == len(sharing), 'Sharing ranking missing/duplicate/community posts')
