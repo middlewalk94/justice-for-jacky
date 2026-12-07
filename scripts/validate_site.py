@@ -97,6 +97,41 @@ for petition in petitions:
     timestamp(petition['signatures_checked_at'], pid)
     require(petition['status'] in ('open', 'closed'), pid + ': invalid petition status')
 
+guide = data['literacy']
+contacts = {c['id']: c for c in guide['contacts']}
+contact_ids = unique(guide['contacts'], 'action contacts')
+action_ids = unique(guide['actions'], 'bilingual actions')
+items = [i for g in guide['groups'] + guide['other_groups'] for i in g['items']]
+unique(items, 'responsibility cards')
+referenced = set()
+for item in items + guide['district_guide']['items']:
+    ids = item.get('action_ids', []) + item.get('special_action_ids', [])
+    require(bool(ids) and set(ids) <= action_ids, 'Missing action template: ' + item['id'])
+    referenced.update(ids)
+require(referenced == action_ids, 'Unused action templates')
+used_contacts = set()
+for action in guide['actions']:
+    aid = action['id']
+    require(bool(action['contact_ids']) and set(action['contact_ids']) <= contact_ids, 'Missing action contact: ' + aid)
+    used_contacts.update(action['contact_ids'])
+    for lang in ('zh', 'en'):
+        template = action.get('templates', {}).get(lang, {})
+        require(bool(template.get('body')) and bool(template.get('subject')), 'Missing bilingual text: ' + aid)
+        for cid in action['contact_ids']:
+            c = contacts[cid]
+            if c.get('max_characters'):
+                require(len(template.get('body', '')) <= c['max_characters'], 'Template exceeds form limit: ' + aid + '/' + lang)
+            if c.get('max_words') and lang == 'en':
+                require(len(template.get('body', '').split()) <= c['max_words'], 'Template exceeds word limit: ' + aid)
+require(used_contacts == contact_ids, 'Unused action contacts')
+for contact in guide['contacts']:
+    cid = contact['id']
+    link = urlparse(contact['url'])
+    require(link.scheme in ('https', 'mailto', 'tel'), 'Invalid contact protocol: ' + cid)
+    require(bool(contact.get('scope')) and bool(contact.get('label')), 'Missing contact purpose: ' + cid)
+    require(bool(contact.get('evidence_urls')), 'Missing verified contact evidence: ' + cid)
+    timestamp(contact['verified_at'], cid)
+
 pages = {item['id'] for item in data['navigation']}
 require(pages == {'share', 'thanks', 'petitions', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
 require(data['navigation'][-1]['id'] == 'media', 'Media must be last tab')

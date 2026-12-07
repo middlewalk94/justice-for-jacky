@@ -49,7 +49,7 @@
     },
     {
       "id": "literacy",
-      "label": "权利与政府责任",
+      "label": "权利与责任",
       "href": "literacy.html"
     },
     {
@@ -7666,8 +7666,8 @@
     "uca": "https://x.com/ucasocial/status/2129036593025400891"
   },
   "literacy": {
-    "title": "了解你的权利，认识政府职责",
-    "subtitle": "了解与你相关的公共服务与保障，认识公共机构和民选官员的职责，知道遇到问题时向谁求助、可以提出哪些要求。",
+    "title": "了解你的权利，让责任方回应",
+    "subtitle": "从公共机构到媒体编辑部：了解谁应当做什么，找到联系渠道，用具体诉求推动答复与行动。",
     "verified_date": "2026-12-05",
     "groups": [
       {
@@ -7677,7 +7677,7 @@
           {
             "id": "city-government",
             "name": "市长办公室与市议会",
-            "people": "市长 Zohran Mamdani；市议长 Julie Menin。车站周边的第38、44区代表见上方。",
+            "people": "市长 Zohran Mamdani；市议长 Julie Menin。车站周边的第38、44区代表见本节末尾的选区代表。",
             "role": "市长领导行政并提出、执行预算；市议会立法、审议预算、监督部门。",
             "ask": "向市长追问安全与语言服务方案；向市议会要求监督听证与公开进度。12月9日19:00（纽约时间），庄文怡与市议长、NYPD、FDNY举办公共安全居民大会，可提出问题并追踪会后落实。",
             "limit": "市长和市议会不能替法院定罪判刑，也不能单方面修改州法规定的刑事责任年龄。",
@@ -7714,6 +7714,10 @@
                 "label": "12/7 公共安全居民大会邀请",
                 "url": "https://x.com/CMSusanZhuang/status/2130040994565369980"
               }
+            ],
+            "action_ids": [
+              "city-mayor",
+              "city-council"
             ]
           },
           {
@@ -7740,7 +7744,14 @@
                 "label": "法院说明：刑事案件各阶段",
                 "url": "https://www.nycourts.gov/help/criminal/basic-steps-criminal-case"
               }
-            ]
+            ],
+            "action_ids": [
+              "nypd-safety"
+            ],
+            "special_action_ids": [
+              "nypd-language-complaint"
+            ],
+            "special_action_label": "遇到具体语言服务问题：投诉与跟进"
           },
           {
             "id": "mta-governor",
@@ -7766,6 +7777,10 @@
                 "label": "MTA 安全报告：与 NYPD 及州长的分工",
                 "url": "https://www.mta.info/document/168406"
               }
+            ],
+            "action_ids": [
+              "mta-safety",
+              "state-governor"
             ]
           },
           {
@@ -7773,7 +7788,7 @@
             "name": "纽约州议会",
             "people": "车站涉及州参议会第22区、州众议会第48及51区；相关法案也可直接向主提案人及审议委员会追问。",
             "role": "州议员提出法案、开展听证；参众两院与州长依法共同制定或修改州法。",
-            "ask": "追问 A8042（Safe Subways Act）的审议、部门分工与预算；追踪 A10124 对仇恨犯罪定罪者 youthful offender 资格的修改提案。就 A6553C（9,000 Act），追问如何通过教育、住房、治疗等服务干预反复涉案者，并检验能否减少再次犯罪。也可追问 A4968 合理介入者保护提案的免责边界、重大过失等例外和公众培训。 同时追踪郑永佳、陈学理提出的A11222／S9938公共交通暴力犯罪量刑提案，要求说明适用范围、刑度依据与预防效果。",
+            "ask": "要求公开审议严重少年暴力、反复涉案干预、地铁安全及受害者保障方案，说明支持哪些法案、适用范围、预算和推进时间表。",
             "limit": "截至2026年12月7日，A8042、A10124、A6553C、A4968、A11222及S9938均在相应州议会委员会，尚未成法；不能据此推断本案程序、刑期或介入者免责规则已改变。",
             "sources": [
               {
@@ -7833,7 +7848,11 @@
                 "url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
               }
             ],
-            "verified_at": "2026-12-07T21:13:00.324963Z"
+            "verified_at": "2026-12-07T21:13:00.324963Z",
+            "action_ids": [
+              "state-lawmakers"
+            ],
+            "policy_detail": "追问 A8042（Safe Subways Act）的审议、部门分工与预算；追踪 A10124 对仇恨犯罪定罪者 youthful offender 资格的修改提案。就 A6553C（9,000 Act），追问如何通过教育、住房、治疗等服务干预反复涉案者，并检验能否减少再次犯罪。也可追问 A4968 合理介入者保护提案的免责边界、重大过失等例外和公众培训。 同时追踪郑永佳、陈学理提出的A11222／S9938公共交通暴力犯罪量刑提案，要求说明适用范围、刑度依据与预防效果。"
           },
           {
             "id": "comptroller",
@@ -7847,6 +7866,9 @@
                 "label": "官方职责",
                 "url": "https://comptroller.nyc.gov/about/duties-of-the-comptroller/"
               }
+            ],
+            "action_ids": [
+              "city-comptroller"
             ]
           },
           {
@@ -7865,6 +7887,9 @@
                 "label": "官方职责",
                 "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01204"
               }
+            ],
+            "action_ids": [
+              "public-advocate"
             ]
           }
         ]
@@ -7898,7 +7923,14 @@
                 "url": "https://x.com/BrooklynDA/status/2130035950168481881"
               }
             ],
-            "content_updated_at": "2026-12-07T21:23:34.275993Z"
+            "content_updated_at": "2026-12-07T21:23:34.275993Z",
+            "action_ids": [
+              "brooklyn-da-request"
+            ],
+            "special_action_ids": [
+              "da-family-resources"
+            ],
+            "special_action_label": "受害者及家属服务"
           },
           {
             "id": "law-department-family-court",
@@ -7932,6 +7964,9 @@
                 "label": "12/7 三案指控更新",
                 "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
               }
+            ],
+            "action_ids": [
+              "law-department-family-court-request"
             ]
           },
           {
@@ -7958,6 +7993,26 @@
                 "label": "纽约州法院：家庭法院裁判和公开规则",
                 "url": "https://www.nycourts.gov/courts/9th-judicial-district/9jd-family-court-frequently-asked-questions-faqs"
               }
+            ],
+            "action_ids": [
+              "courts-request"
+            ],
+            "special_action_ids": [
+              "court-language-access-request",
+              "court-language-complaint",
+              "judicial-conduct-request"
+            ],
+            "special_action_label": "语言服务与司法行为投诉：不同渠道"
+          },
+          {
+            "id": "victim-services",
+            "name": "纽约州受害者服务办公室（OVS）",
+            "people": "公共服务与法律程序",
+            "role": "评估合资格的犯罪损失赔偿，并通过受资助服务机构提供援助与转介。",
+            "ask": "查询中文服务、赔偿申请与心理支持转介，推动家属获得持续而非一次性的帮助。",
+            "limit": "具体申请由受害者、合资格家属或获授权人员办理；公众留言不能索取家属的私人申请进度。",
+            "action_ids": [
+              "victim-services-request"
             ]
           }
         ]
@@ -8015,7 +8070,29 @@
                 "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/"
               }
             ],
-            "verified_at": "2026-12-07T21:13:00.324963Z"
+            "verified_at": "2026-12-07T21:13:00.324963Z",
+            "action_ids": [
+              "federal-lawmakers-request"
+            ],
+            "special_action_ids": [
+              "federal-casework"
+            ],
+            "special_action_label": "家属或本人需要联邦个案协助"
+          },
+          {
+            "id": "doj-public-concern",
+            "name": "美国司法部：公共关切留言",
+            "people": "公共服务与法律程序",
+            "role": "接收公众意见并转交负责的司法部部门；联邦执法须有相应法律与证据基础。",
+            "ask": "要求说明联邦民权评估标准、合适的举报渠道及受害者支持资源。",
+            "limit": "这是公众政策关切模板，不等于报案或提交证据；一般留言表不接收正式诉讼文件或紧急事项。",
+            "action_ids": [
+              "doj-public-concern-request"
+            ],
+            "special_action_ids": [
+              "civil-rights-evidence-request"
+            ],
+            "special_action_label": "有具体民权或犯罪线索时"
           }
         ]
       }
@@ -8029,28 +8106,40 @@
           "level": "市议会 · 第38、44选区",
           "names": "Alexa Avilés（38）／Simcha Felder（44）",
           "relation": "D 线 Fort Hamilton Pkwy 站北端出入口在第38区，南端在第44区。两区都与车站周边安全相关。",
-          "ask": "协调车站与周边巡防、求助设施和市政服务；通过市议会监督警务投入、语言服务及整改进度。"
+          "ask": "协调车站与周边巡防、求助设施和市政服务；通过市议会监督警务投入、语言服务及整改进度。",
+          "action_ids": [
+            "station-council"
+          ]
         },
         {
           "id": "district-state-senate",
           "level": "州参议会 · 第22选区",
           "names": "Sam Sutton",
           "relation": "车站的四个出入口均在州参议会第22区。",
-          "ask": "推动州级地铁安全资金与 MTA 改进；参与少年司法、受害者保障等州法的审议和监督。"
+          "ask": "推动州级地铁安全资金与 MTA 改进；参与少年司法、受害者保障等州法的审议和监督。",
+          "action_ids": [
+            "station-senator"
+          ]
         },
         {
           "id": "district-state-assembly",
           "level": "州众议会 · 第48、51选区",
           "names": "Simcha Eichenstein（48）／Marcela Mitaynes（51）",
           "relation": "车站南端出入口在第48区，北端在第51区。两区都应纳入车站改进的协调范围。",
-          "ask": "追问 MTA 设施与服务，参与州预算、听证及严重少年暴力犯罪相关法律的审议。"
+          "ask": "追问 MTA 设施与服务，参与州预算、听证及严重少年暴力犯罪相关法律的审议。",
+          "action_ids": [
+            "station-assembly"
+          ]
         },
         {
           "id": "district-us-house",
           "level": "联邦众议院 · 纽约第10选区",
           "names": "Dan Goldman",
           "relation": "车站的四个出入口均在纽约第10选区。",
-          "ask": "推动联邦交通安全和受害者服务资金；为符合受理范围的居民向联邦机构查询个案。"
+          "ask": "推动联邦交通安全和受害者服务资金；为符合受理范围的居民向联邦机构查询个案。",
+          "action_ids": [
+            "station-federal"
+          ]
         }
       ],
       "other_districts": {
@@ -8538,7 +8627,1635 @@
         ],
         "scope_limit": "Public reporting only identifies Bensonhurst as residential community. No private address sought or residential district inferred. Some press describes station asCouncil43; current DCP boundaries and entrances support38/44, so43 retained for documented assistance rather than station geography."
       }
-    }
+    },
+    "action_instructions": "选好责任方，复制中文或英文正文，再打开对应联系渠道。邮件主题可单独复制；发送前替换方括号内容，只写你能够确认的情况。",
+    "contacts": [
+      {
+        "id": "mayor-form",
+        "label": "市长办公室｜官方留言",
+        "url": "https://www.nyc.gov/mayors-office/contact-the-mayor",
+        "type": "form",
+        "scope": "要求市府统筹安全方案、执行期限与进度；表单限500字符，填邮箱可收确认。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nyc.gov/mayors-office/contact-the-mayor"
+        ],
+        "evidence": "General messages or correspondence; message counter 0/500.",
+        "max_characters": 500
+      },
+      {
+        "id": "speaker-email",
+        "label": "市议长 Julie Menin｜立法办公室",
+        "url": "mailto:SpeakerMenin@council.nyc.gov",
+        "type": "email",
+        "scope": "要求市议会监督听证、预算审议及部门公开答复。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://council.nyc.gov/julie-menin/"
+        ],
+        "evidence": "Legislative Office: SpeakerMenin@council.nyc.gov.",
+        "value": "SpeakerMenin@council.nyc.gov"
+      },
+      {
+        "id": "council-finder",
+        "label": "查找自己的市议员",
+        "url": "https://council.nyc.gov/districts/",
+        "type": "directory",
+        "scope": "输入地址及所在区，找到自己的市议员和公开邮箱。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://council.nyc.gov/districts/"
+        ],
+        "evidence": "Confirm local Council Member by address and borough."
+      },
+      {
+        "id": "nypd-commissioner-form",
+        "label": "NYPD局长｜政策意见表单",
+        "url": "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page",
+        "type": "form",
+        "scope": "夜间巡防、家属通知及语言服务改进；限2000字符，非紧急渠道。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page"
+        ],
+        "evidence": "2000 characters; not monitored 24/7; contact details needed for reply.",
+        "max_characters": 2000
+      },
+      {
+        "id": "nypd-iab-email",
+        "label": "NYPD语言服务投诉｜IAB@NYPD.org",
+        "url": "mailto:IAB@NYPD.org",
+        "type": "email",
+        "scope": "针对具体语言服务被拒或不足的投诉；一般政策倡议用局长表单。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+          "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page"
+        ],
+        "evidence": "Language-access complaints go to IAB; Email IAB@NYPD.org.",
+        "value": "IAB@NYPD.org"
+      },
+      {
+        "id": "nypd-iab-phone",
+        "label": "NYPD语言服务投诉｜212-741-8401",
+        "url": "tel:+12127418401",
+        "type": "phone",
+        "scope": "IAB接收具体投诉，全天候受理。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+          "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page"
+        ],
+        "evidence": "IAB phone 212-741-8401; Command Center 24/7.",
+        "value": "212-741-8401"
+      },
+      {
+        "id": "nypd-general",
+        "label": "NYPD一般咨询｜646-610-5000",
+        "url": "tel:+16466105000",
+        "type": "phone",
+        "scope": "一般咨询；紧急危险拨911，非紧急市政服务可拨311。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page"
+        ],
+        "evidence": "NYPD General Inquiries: 646-610-5000.",
+        "value": "646-610-5000"
+      },
+      {
+        "id": "mta-feedback",
+        "label": "MTA｜官方反馈表单",
+        "url": "https://contact.mta.info/s/customer-feedback",
+        "type": "form",
+        "scope": "反映车站设施、求助设备和运营问题，要求转交负责部门。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.mta.info/contact-us",
+          "https://contact.mta.info/s/customer-feedback"
+        ],
+        "evidence": "Self-service tool for problems and suggestions routes to relevant department."
+      },
+      {
+        "id": "mta-phone",
+        "label": "MTA｜511",
+        "url": "tel:511",
+        "type": "phone",
+        "scope": "拨511后说MTA或Subways and Buses；NYPD警员并非MTA员工。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.mta.info/contact-us"
+        ],
+        "evidence": "For all MTA services dial 511; say MTA or service.",
+        "value": "511"
+      },
+      {
+        "id": "governor-form",
+        "label": "纽约州长｜官方留言",
+        "url": "https://www.governor.ny.gov/content/governor-contact-form",
+        "type": "form",
+        "scope": "州级预算、MTA治理、少年司法政策及跨部门安排。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/content/governor-contact-form"
+        ],
+        "evidence": "Send a Message; official contact form embeds forms.indigov.com."
+      },
+      {
+        "id": "governor-phone",
+        "label": "州长办公室｜518-474-8390",
+        "url": "tel:+15184748390",
+        "type": "phone",
+        "scope": "州长办公室公布的联系电话，办公时间9:00—17:00。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/content/governor-contact-form"
+        ],
+        "evidence": "Phone (518) 474-8390; office hours 9am to 5pm.",
+        "value": "518-474-8390"
+      },
+      {
+        "id": "senator-finder",
+        "label": "查找自己的州参议员",
+        "url": "https://www.nysenate.gov/find-my-senator",
+        "type": "directory",
+        "scope": "输入纽约州地址及邮编查找代表。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nysenate.gov/find-my-senator"
+        ],
+        "evidence": "Find My Senator uses street address and ZIP within New York."
+      },
+      {
+        "id": "assembly-finder",
+        "label": "查找自己的州众议员",
+        "url": "https://assembly.state.ny.us/mem/search/",
+        "type": "directory",
+        "scope": "输入地址查找州众议员并进入官方联系页面。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/search/"
+        ],
+        "evidence": "Member Search: Enter Address; Visit Assemblymember’s Page."
+      },
+      {
+        "id": "comptroller-audit",
+        "label": "市主计长｜建议审计或调查",
+        "url": "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/",
+        "type": "form",
+        "scope": "提出市府资金与服务绩效审计建议；建议正文限500词。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/"
+        ],
+        "evidence": "Suggest an Audit or Investigation; maximum 500 words.",
+        "max_words": 500
+      },
+      {
+        "id": "comptroller-phone",
+        "label": "市主计长服务热线｜212-669-3916",
+        "url": "tel:+12126693916",
+        "type": "phone",
+        "scope": "政府服务问题、建议审计及其他市政服务咨询。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://comptroller.nyc.gov/about/contact-our-office/"
+        ],
+        "evidence": "Help Hotline (212) 669-3916.",
+        "value": "212-669-3916"
+      },
+      {
+        "id": "public-advocate-form",
+        "label": "公益维护人｜求助表单",
+        "url": "https://advocate.nyc.gov/intake",
+        "type": "form",
+        "scope": "政府服务投诉和部门协调；可要求免费口译。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "evidence": "Government-related complaints and inquiries; Get Help intake form."
+      },
+      {
+        "id": "public-advocate-email",
+        "label": "公益维护人｜gethelp@advocate.nyc.gov",
+        "url": "mailto:gethelp@advocate.nyc.gov",
+        "type": "email",
+        "scope": "政府服务投诉、未回应问题及部门协调。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "evidence": "Additional ways: gethelp@advocate.nyc.gov.",
+        "value": "gethelp@advocate.nyc.gov"
+      },
+      {
+        "id": "public-advocate-phone",
+        "label": "公益维护人热线｜212-669-7250",
+        "url": "tel:+12126697250",
+        "type": "phone",
+        "scope": "咨询或跟进政府服务投诉。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "evidence": "Hotline (212) 669-7250.",
+        "value": "212-669-7250"
+      },
+      {
+        "id": "aviles-email",
+        "label": "Alexa Avilés｜市议会第38区",
+        "url": "mailto:District38@council.nyc.gov",
+        "type": "email",
+        "scope": "协调车站北端周边安全、市政服务及市议会监督。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://council.nyc.gov/district-38/"
+        ],
+        "evidence": "Official contact page lists District38@council.nyc.gov and 718-439-9012.",
+        "value": "District38@council.nyc.gov",
+        "phone": "718-439-9012",
+        "office_url": "https://council.nyc.gov/district-38/"
+      },
+      {
+        "id": "felder-email",
+        "label": "Simcha Felder｜市议会第44区",
+        "url": "mailto:AskSimcha@council.nyc.gov",
+        "type": "email",
+        "scope": "协调车站南端周边安全、市政服务及市议会监督。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://council.nyc.gov/district-44/"
+        ],
+        "evidence": "Official contact page lists AskSimcha@council.nyc.gov and 718-853-2704.",
+        "value": "AskSimcha@council.nyc.gov",
+        "phone": "718-853-2704",
+        "office_url": "https://council.nyc.gov/district-44/"
+      },
+      {
+        "id": "sutton-email",
+        "label": "Sam Sutton｜州参议会第22区",
+        "url": "mailto:sutton@nysenate.gov",
+        "type": "email",
+        "scope": "州法、州预算及MTA治理；车站相关州参议员。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://www.nysenate.gov/senators/sam-sutton/contact"
+        ],
+        "evidence": "Official contact page lists sutton@nysenate.gov and 718-253-2015.",
+        "value": "sutton@nysenate.gov",
+        "phone": "718-253-2015",
+        "office_url": "https://www.nysenate.gov/senators/sam-sutton/contact"
+      },
+      {
+        "id": "eichenstein-email",
+        "label": "Simcha Eichenstein｜州众议会第48区",
+        "url": "mailto:EichensteinS@nyassembly.gov",
+        "type": "email",
+        "scope": "州法、州预算及MTA治理；车站南端相关代表。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/Simcha-Eichenstein/contact/"
+        ],
+        "evidence": "Official contact page lists EichensteinS@nyassembly.gov and 718-853-9616.",
+        "value": "EichensteinS@nyassembly.gov",
+        "phone": "718-853-9616",
+        "office_url": "https://assembly.state.ny.us/mem/Simcha-Eichenstein/contact/"
+      },
+      {
+        "id": "mitaynes-email",
+        "label": "Marcela Mitaynes｜州众议会第51区",
+        "url": "mailto:mitaynesm@nyassembly.gov",
+        "type": "email",
+        "scope": "州法、州预算及MTA治理；车站北端相关代表。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/Marcela-Mitaynes/contact/"
+        ],
+        "evidence": "Official contact page lists mitaynesm@nyassembly.gov and 718-492-6334.",
+        "value": "mitaynesm@nyassembly.gov",
+        "phone": "718-492-6334",
+        "office_url": "https://assembly.state.ny.us/mem/Marcela-Mitaynes/contact/"
+      },
+      {
+        "id": "goldman-phone",
+        "label": "Dan Goldman布鲁克林办公室｜718-312-7575",
+        "url": "tel:+17183127575",
+        "type": "phone",
+        "scope": "政策意见或询问受理范围，可向布鲁克林办公室联系。",
+        "verified_at": "2026-12-07T22:07:32.293070Z",
+        "evidence_urls": [
+          "https://goldman.house.gov/services/help-federal-agency"
+        ],
+        "evidence": "Brooklyn District Office phone (718) 312-7575.",
+        "value": "718-312-7575"
+      },
+      {
+        "label": "邮件：DAAction@Brooklynda.org",
+        "url": "mailto:DAAction@Brooklynda.org",
+        "type": "email",
+        "scope": "刑事司法关切及线索，评估后转办",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.brooklynda.org/das-action-center/"
+        ],
+        "id": "brooklyn-da-contact-1",
+        "value": "DAAction@Brooklynda.org"
+      },
+      {
+        "label": "Action Center：718-250-2340",
+        "url": "tel:+17182502340",
+        "type": "phone",
+        "scope": "周一至周五 9:00–17:00（纽约时间）",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.brooklynda.org/das-action-center/"
+        ],
+        "id": "brooklyn-da-contact-2",
+        "value": "+17182502340"
+      },
+      {
+        "label": "家属援助：718-250-3820",
+        "url": "tel:+17182503820",
+        "type": "phone",
+        "scope": "受害者及家属服务，不用于重复投递公众意见",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.brooklynda.org/victim-services-unit/"
+        ],
+        "id": "brooklyn-da-contact-3",
+        "value": "+17182503820"
+      },
+      {
+        "label": "官方留言表单",
+        "url": "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page",
+        "type": "form",
+        "scope": "少年司法程序与部门工作关切",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page"
+        ],
+        "id": "law-department-family-court-contact-1"
+      },
+      {
+        "label": "Brooklyn 办公室：718-724-5300",
+        "url": "tel:+17187245300",
+        "type": "phone",
+        "scope": "Kings County 家庭法院公诉部门",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/familycourtdivision/contact/contact.page"
+        ],
+        "id": "law-department-family-court-contact-2",
+        "value": "+17187245300"
+      },
+      {
+        "label": "法院公众咨询入口",
+        "url": "https://www.nycourts.gov/about-us/contact-us",
+        "type": "page",
+        "scope": "一般程序与公开信息指引",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nycourts.gov/about-us/contact-us"
+        ],
+        "id": "courts-contact-1"
+      },
+      {
+        "label": "公众咨询：800-268-7869",
+        "url": "tel:+18002687869",
+        "type": "phone",
+        "scope": "可提供英语以外的口译帮助",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nycourts.gov/about-us/contact-us"
+        ],
+        "id": "courts-contact-2",
+        "value": "+18002687869"
+      },
+      {
+        "label": "语言服务咨询与投诉说明",
+        "url": "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros",
+        "type": "page",
+        "scope": "申请口译与查询处理流程",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros"
+        ],
+        "id": "court-language-access-contact-1"
+      },
+      {
+        "label": "语言服务：646-386-5670",
+        "url": "tel:+16463865670",
+        "type": "phone",
+        "scope": "法院语言服务咨询",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros"
+        ],
+        "id": "court-language-access-contact-2",
+        "value": "+16463865670"
+      },
+      {
+        "label": "口译投诉：interpretercomplaints@nycourts.gov",
+        "url": "mailto:interpretercomplaints@nycourts.gov",
+        "type": "email",
+        "scope": "仅适用于具体法院口译问题",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://ag.ny.gov/publications/language-access",
+          "https://webfiles.nycourts.gov/public/2025-12/complaintform-fillable.pdf"
+        ],
+        "id": "court-language-access-contact-3",
+        "value": "interpretercomplaints@nycourts.gov"
+      },
+      {
+        "label": "官方司法行为投诉表",
+        "url": "https://www.nyscjcforms.com/",
+        "type": "form",
+        "scope": "有具体事实的法官伦理投诉",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://cjc.ny.gov/faq.html",
+          "https://www.nyscjcforms.com/"
+        ],
+        "id": "judicial-conduct-contact-1"
+      },
+      {
+        "label": "权限与投诉说明",
+        "url": "https://cjc.ny.gov/faq.html",
+        "type": "page",
+        "scope": "区分伦理投诉与司法上诉",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://cjc.ny.gov/faq.html"
+        ],
+        "id": "judicial-conduct-contact-2"
+      },
+      {
+        "label": "OVS 官方咨询表",
+        "url": "https://ovs.ny.gov/form/contact-form",
+        "type": "form",
+        "scope": "咨询援助资格、申请流程和资源",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://ovs.ny.gov/form/contact-form"
+        ],
+        "id": "victim-services-contact-1"
+      },
+      {
+        "label": "OVS：800-247-8035",
+        "url": "tel:+18002478035",
+        "type": "phone",
+        "scope": "受害者援助与赔偿咨询",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://ovs.ny.gov/contact-us"
+        ],
+        "id": "victim-services-contact-2",
+        "value": "+18002478035"
+      },
+      {
+        "label": "寻找本地援助机构",
+        "url": "https://ovs.ny.concerncenter.com/",
+        "type": "resource",
+        "scope": "按需要寻找 OVS 资助的服务机构",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://ovs.ny.gov/contact-us"
+        ],
+        "id": "victim-services-contact-3"
+      },
+      {
+        "label": "按住址寻找众议员",
+        "url": "https://www.house.gov/representatives/find-your-representative",
+        "type": "lookup",
+        "scope": "联系自己的现任选区办公室",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.house.gov/representatives/find-your-representative"
+        ],
+        "id": "federal-lawmakers-contact-1"
+      },
+      {
+        "label": "Schumer：政策意见留言",
+        "url": "https://www.schumer.senate.gov/contact/message-chuck",
+        "type": "form",
+        "scope": "纽约州联邦参议员政策意见",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.schumer.senate.gov/contact/message-chuck"
+        ],
+        "id": "federal-lawmakers-contact-2"
+      },
+      {
+        "label": "Gillibrand：政策意见留言",
+        "url": "https://www.gillibrand.senate.gov/contact/email-me/",
+        "type": "form",
+        "scope": "纽约州联邦参议员政策意见",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.gillibrand.senate.gov/contact/email-me/"
+        ],
+        "id": "federal-lawmakers-contact-3"
+      },
+      {
+        "label": "Schumer：联邦机构个案协助",
+        "url": "https://www.schumer.senate.gov/services",
+        "type": "casework",
+        "scope": "受理范围内的签证等个案查询",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.schumer.senate.gov/services"
+        ],
+        "id": "federal-lawmakers-contact-4"
+      },
+      {
+        "label": "Gillibrand：联邦机构个案协助",
+        "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+        "type": "casework",
+        "scope": "纽约居民的联邦机构事项",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/"
+        ],
+        "id": "federal-lawmakers-contact-5"
+      },
+      {
+        "label": "司法部公众留言表",
+        "url": "https://www.justice.gov/doj/webform/your-message-department-justice",
+        "type": "form",
+        "scope": "公众政策意见与部门转办",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.justice.gov/contact-us",
+          "https://www.justice.gov/doj/webform/your-message-department-justice"
+        ],
+        "id": "doj-public-concern-contact-1"
+      },
+      {
+        "label": "DOJ 民权报告表",
+        "url": "https://civilrights.justice.gov/report/",
+        "type": "report",
+        "scope": "具体涉嫌民权侵害信息",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://civilrights.justice.gov/",
+          "https://civilrights.justice.gov/report/"
+        ],
+        "id": "civil-rights-evidence-contact-1"
+      },
+      {
+        "label": "FBI 犯罪线索入口",
+        "url": "https://tips.fbi.gov/",
+        "type": "report",
+        "scope": "涉嫌仇恨犯罪等犯罪线索",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.justice.gov/hatecrimes/report-a-hate-crime"
+        ],
+        "id": "civil-rights-evidence-contact-2"
+      },
+      {
+        "label": "FBI：800-225-5324",
+        "url": "tel:+18002255324",
+        "type": "phone",
+        "scope": "犯罪线索",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://www.justice.gov/hatecrimes/report-a-hate-crime"
+        ],
+        "id": "civil-rights-evidence-contact-3",
+        "value": "+18002255324"
+      },
+      {
+        "label": "公益法律诊所安排",
+        "url": "https://probono.aabany.org/",
+        "type": "resource",
+        "scope": "查看免费诊所及社区法律资源",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://probono.aabany.org/"
+        ],
+        "id": "aabany-legal-support-contact-1"
+      },
+      {
+        "label": "邮箱：probono@aabany.org",
+        "url": "mailto:probono@aabany.org",
+        "type": "email",
+        "scope": "咨询、社区合作或志愿服务",
+        "verified_at": "2026-12-07T22:07:55.093043+00:00",
+        "evidence_urls": [
+          "https://probono.aabany.org/",
+          "https://probono.aabany.org/what-we-do"
+        ],
+        "id": "aabany-legal-support-contact-2",
+        "value": "probono@aabany.org"
+      },
+      {
+        "id": "cnn-editorial",
+        "label": "打开编辑反馈表单",
+        "type": "form",
+        "url": "https://help.cnn.com/Feedback",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://help.cnn.com/Feedback"
+        ],
+        "scope": "选择 Editorial Feedback，再选相关节目或新闻类别；附原文链接和发布日期。",
+        "value": ""
+      },
+      {
+        "id": "abc-feedback",
+        "label": "打开 ABC News 反馈表单",
+        "type": "form",
+        "url": "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments"
+        ],
+        "scope": "选择 ABCNews.com comments 或对应节目，再选 Complaint／Comment；正文限 500 字符。",
+        "value": "",
+        "max_characters": 500
+      },
+      {
+        "id": "abc-newstip",
+        "label": "news.tips@abc.com",
+        "type": "email",
+        "url": "mailto:news.tips@abc.com",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://abcnews.com/US/tip-share-abc-news/story?id=61304290"
+        ],
+        "address": "news.tips@abc.com",
+        "scope": "用于新的事实、采访线索或调查建议；一般报道意见请优先使用反馈表单。",
+        "value": "news.tips@abc.com"
+      },
+      {
+        "id": "abc7-correction",
+        "label": "打开更正／错字报告",
+        "type": "form",
+        "url": "https://abc7ny.com/extras/reporttypo/",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://abc7ny.com/post/contact-eyewitness-news-story-tips/1509867/",
+          "https://abc7ny.com/extras/reporttypo/"
+        ],
+        "scope": "对应 ABC7NY 文章中的 Report a correction or typo；填写具体文章链接。",
+        "value": ""
+      },
+      {
+        "id": "abc7-newstip",
+        "label": "提交后续报道线索",
+        "type": "form",
+        "url": "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/"
+        ],
+        "scope": "用于新的新闻事实、线索或采访建议。",
+        "value": ""
+      },
+      {
+        "id": "nyt-corrections",
+        "label": "corrections@nytimes.com",
+        "type": "email",
+        "url": "mailto:corrections@nytimes.com",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor"
+        ],
+        "address": "corrections@nytimes.com",
+        "scope": "报告新闻文章中具体、可核对的事实错误；附原文与证据。",
+        "value": "corrections@nytimes.com"
+      },
+      {
+        "id": "nyt-editorial",
+        "label": "editorial@nytimes.com",
+        "type": "email",
+        "url": "mailto:editorial@nytimes.com",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor",
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014809107-New-York-Times-Opinion-Guest-Essays"
+        ],
+        "address": "editorial@nytimes.com",
+        "scope": "联系评论版编辑，反映评论文章或编辑立场的具体问题。",
+        "value": "editorial@nytimes.com"
+      },
+      {
+        "id": "msnow-editorial",
+        "label": "msnowinfo@ms.now",
+        "type": "email",
+        "url": "mailto:msnowinfo@ms.now",
+        "verified_at": "2026-12-07T22:08:20.556094+00:00",
+        "evidence_urls": [
+          "https://www.ms.now/msnbc-info/contact-us-n1301857",
+          "https://msnow.zendesk.com/hc/en-us/articles/43347980101659-How-do-I-contact-MS-NOW"
+        ],
+        "address": "msnowinfo@ms.now",
+        "scope": "官方编辑反馈、意见及错误报告邮箱；注明节目、播出日期和时间。",
+        "value": "msnowinfo@ms.now"
+      }
+    ],
+    "actions": [
+      {
+        "id": "city-mayor",
+        "title": "要求市府给出防止悲剧重演的执行方案",
+        "recipient": "市长办公室",
+        "contact_ids": [
+          "mayor-form"
+        ],
+        "ask": "请市长公布跨部门负责人、夜间巡防与语言服务方案、预算和完成期限。",
+        "boundary": "市长统筹行政与预算，不能决定个案罪名或判刑。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后：请公布有期限的安全行动方案",
+            "body": "梁杰才遇害后，哀悼必须转化为行动。请公布NYPD与MTA夜间安全协作、及时通知家属及语言服务改进方案，明确负责部门、预算、完成期限与公开进度。亚裔、华人、移民及夜班劳动者的安全不能被忽视。请书面说明已采取的措施和下一次进度发布日期，让每个人都能安全回家。",
+            "character_count": 127,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: a dated safety action plan",
+            "body": "After Jacky Liang’s killing, condolences must lead to action. Please publish a plan for NYPD–MTA night-time safety coordination, prompt family notification and language access, with responsible offices, funding, deadlines and progress updates. Asian, Chinese, immigrant and late-shift workers deserve equal protection. Please reply in writing with actions taken and the date of the next public update.",
+            "character_count": 401,
+            "word_count": 56
+          }
+        },
+        "format_note": "市长表单限500字符；中英文分别复制，主题可省略。"
+      },
+      {
+        "id": "city-council",
+        "title": "要求公开听证，追踪预算与承诺落实",
+        "recipient": "市议长与相关市议员",
+        "contact_ids": [
+          "speaker-email",
+          "council-finder"
+        ],
+        "ask": "要求监督听证、逐项预算与整改进度；明确哪些部门何时答复。",
+        "boundary": "市议会可立法、审议预算和监督市部门；少年刑责年龄由州法规定。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后：请举行安全与语言服务监督听证",
+            "body": "我请求市议会就梁杰才遇害后暴露的夜间地铁安全、受害者家属通知及语言服务问题举行公开监督听证。请要求NYPD和相关市部门提交实施方案、负责人员、预算、完成期限及可衡量结果，并邀请MTA说明协作安排。请说明市议会将如何追踪承诺兑现，何时公布下一次进度。亚裔、华人、移民及夜班劳动者不应继续承受可预防的风险。请给予书面答复。",
+            "character_count": 159,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Request Council oversight after Jacky Liang’s killing",
+            "body": "I ask the Council to hold a public oversight hearing on late-night subway safety, victim-family notification and language access following Jacky Liang’s killing. Require NYPD and relevant city agencies to identify responsible officials, funding, deadlines and measurable results, and invite MTA to explain coordination. Please explain how the Council will track implementation and publish its next progress update. Asian, Chinese, immigrant and late-shift workers should not face preventable risks. Please provide a written response.",
+            "character_count": 533,
+            "word_count": 74
+          }
+        }
+      },
+      {
+        "id": "nypd-safety",
+        "title": "追问巡防、响应与语言服务落实",
+        "recipient": "NYPD局长办公室",
+        "contact_ids": [
+          "nypd-commissioner-form",
+          "nypd-general"
+        ],
+        "ask": "要求公开可披露的响应流程、夜间安全改进及家属通知和口译标准。",
+        "boundary": "一般政策要求使用局长表单；该表单不处理即时危险，也不是全天候监控。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后：请明确NYPD安全与语言服务整改",
+            "body": "请NYPD说明梁杰才案后如何改善夜间地铁巡防、紧急响应、家属及时通知与专业口译。请在不影响调查及隐私的前提下，解释相关流程是否执行到位，并公布整改负责人、完成期限和衡量效果的方法。亚裔、华人及英语有限的受害者应得到平等保护和及时协助。请书面说明已采取的行动、仍待完成的事项，以及公众可以在哪里查看后续进度。",
+            "character_count": 153,
+            "word_count": null
+          },
+          "en": {
+            "subject": "NYPD safety and language-access follow-up: Jacky Liang",
+            "body": "Please explain how NYPD is improving late-night subway patrols, emergency response, prompt family notification and professional interpretation after Jacky Liang’s killing. Without compromising investigations or privacy, explain whether relevant procedures were followed and identify corrective actions, responsible officials, deadlines and outcome measures. Asian and Chinese communities and victims with limited English proficiency deserve equal protection and timely assistance. Please provide a written account of actions taken, outstanding work and where the public can find future progress updates.",
+            "character_count": 603,
+            "word_count": 77
+          }
+        }
+      },
+      {
+        "id": "nypd-language-complaint",
+        "title": "具体语言服务问题：提交事实并要求调查答复",
+        "recipient": "NYPD内部事务局（IAB）",
+        "contact_ids": [
+          "nypd-iab-email",
+          "nypd-iab-phone"
+        ],
+        "ask": "填入实际发生的语言服务问题，要求登记编号、处理人与后续答复。",
+        "boundary": "只填写自己能够说明来源的实际情况；一般政策倡议使用NYPD局长表单。",
+        "templates": {
+          "zh": {
+            "subject": "语言服务投诉：[日期／地点]",
+            "body": "我希望反映以下NYPD语言服务问题。日期及地点：[填写]；所需语言：[填写]；我与事件的关系及信息来源：[填写]；曾提出的口译请求及收到的答复：[填写]；造成的具体影响：[填写]。请登记此投诉，提供参考编号与负责联络人，说明调查程序、预计答复时间及需要补充的材料。请以[语言]提供后续沟通，并书面告知可以披露的处理结果和改进措施。",
+            "character_count": 165,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Language-access complaint: [date / location]",
+            "body": "I wish to report an NYPD language-access concern. Date and location: [insert]. Language needed: [insert]. My connection to the incident and source of information: [insert]. Interpretation requested and response received: [insert]. Specific impact: [insert]. Please register this complaint, provide a reference number and contact person, and explain the review process, expected response date and any further information needed. Please communicate with me in [language] and provide a written account of any disclosable findings and corrective action.",
+            "character_count": 549,
+            "word_count": 76
+          }
+        }
+      },
+      {
+        "id": "mta-safety",
+        "title": "要求MTA把设施与夜间安全承诺变成进度表",
+        "recipient": "MTA运营及设施部门",
+        "contact_ids": [
+          "mta-feedback",
+          "mta-phone"
+        ],
+        "ask": "要求评估案发车站的求助设备、照明、摄像设备、人员响应及NYPD协作。",
+        "boundary": "MTA管运营和设施；纽约市地铁警务主要由NYPD负责。",
+        "templates": {
+          "zh": {
+            "subject": "Fort Hamilton Pkwy D线站：请公布安全改进计划",
+            "body": "梁杰才遇害后，请MTA说明如何改善D线Fort Hamilton Pkwy站及类似站点的夜间安全。请评估求助设备、照明、摄像设备维护、工作人员响应及与NYPD的协作，列明发现的问题、负责部门、预算、完成期限和公开进度渠道。请将此意见交给有执行权限的部门，并给予书面答复。安全回家应是所有乘客的基本保障，尤其不能忽视夜班劳动者、亚裔及移民乘客。",
+            "character_count": 171,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Safety action plan for Fort Hamilton Pkwy, D line",
+            "body": "After Jacky Liang’s killing, please explain how MTA will improve late-night safety at the D-line Fort Hamilton Pkwy station and comparable locations. Assess Help Points, lighting, camera maintenance, staff response and coordination with NYPD. Identify findings, responsible departments, funding, deadlines and a public progress channel. Please route this request to the department with implementation authority and respond in writing. Safe rides home must be a basic protection for all riders, including late-shift workers, Asian communities and immigrants.",
+            "character_count": 557,
+            "word_count": 77
+          }
+        }
+      },
+      {
+        "id": "state-governor",
+        "title": "要求州长提出安全与严重少年暴力的具体政策",
+        "recipient": "纽约州长办公室",
+        "contact_ids": [
+          "governor-form",
+          "governor-phone"
+        ],
+        "ask": "要求州级资金、MTA协调和严重少年暴力政策审查，公布时间表与依据。",
+        "boundary": "州长可提出政策预算并签署或否决法案；不能代替法院裁判。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后：请明确州政府行动、责任人与期限",
+            "body": "梁杰才遇害后，请州长办公室公布支持夜间公共交通安全及受害者服务的具体资金、负责部门与执行期限。请与州议会公开审查严重少年暴力案件的问责、反复涉案干预及防止再犯机制，说明拟支持哪些改革、证据依据和审议时间表。请向公众报告MTA与NYPD协作进度，并说明如何保障亚裔、华人、移民和夜班劳动者的安全。请给予书面答复及下一次公开更新日期。",
+            "character_count": 165,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: state action, accountability and deadlines",
+            "body": "Please publish the state funding, responsible agencies and deadlines for late-night transit safety and victim services following Jacky Liang’s killing. Work with the Legislature to publicly review accountability for serious youth violence, intervention after repeated offenses and prevention of reoffending. Explain which reforms you support, the evidence behind them and the review timetable. Please report on MTA–NYPD coordination and protection for Asian, Chinese, immigrant and late-shift workers. I request a written response and a date for the next public progress update.",
+            "character_count": 578,
+            "word_count": 81
+          }
+        }
+      },
+      {
+        "id": "state-lawmakers",
+        "title": "要求州议员公开审议，说明支持什么改革",
+        "recipient": "纽约州参众两院议员",
+        "contact_ids": [
+          "senator-finder",
+          "assembly-finder",
+          "sutton-email",
+          "eichenstein-email",
+          "mitaynes-email"
+        ],
+        "ask": "要求听证、法案立场、预算及预防效果评估，追踪哪些提案真正推进。",
+        "boundary": "提案不等于生效法律；州议员不能指示法院对某个被告判处特定刑罚。",
+        "templates": {
+          "zh": {
+            "subject": "严重少年暴力与地铁安全：请公开改革立场和时间表",
+            "body": "请说明您将如何推动严重少年暴力案件的问责、预防与反复涉案干预，以及公共交通安全和受害者保障。请支持公开听证，说明您支持的法案、适用范围、证据依据、预算与审议时间表；对未支持的方案，也请解释原因。梁杰才案后的承诺应有可检验的进展，而非停留在表态。请书面答复贵办公室的负责人、下一步行动及下一次公开更新日期。",
+            "character_count": 152,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Youth violence and transit safety: position and timetable",
+            "body": "Please explain your plan for accountability, prevention and intervention in serious youth-violence cases, alongside transit safety and victim support. Support public hearings and identify the legislation you favor, its scope, evidence, budget and review timetable; explain any alternatives you reject. Commitments after Jacky Liang’s killing need measurable follow-through. Please reply in writing with the responsible staff member, your next action and the date of your next public update.",
+            "character_count": 490,
+            "word_count": 68
+          }
+        }
+      },
+      {
+        "id": "city-comptroller",
+        "title": "要求审计安全投入和语言服务是否有效",
+        "recipient": "纽约市主计长办公室",
+        "contact_ids": [
+          "comptroller-audit",
+          "comptroller-phone"
+        ],
+        "ask": "建议审计市府地铁警务与语言服务的资金、绩效及整改跟踪。",
+        "boundary": "市主计长监督市府资金与项目绩效；不能直接部署警力或决定MTA州级政策。",
+        "templates": {
+          "zh": {
+            "subject": "审计建议：地铁安全与语言服务投入是否产生效果",
+            "body": "我建议对市府地铁安全及受害者语言服务相关支出开展绩效审计。请审查NYPD夜间地铁警务、口译服务、家属通知及相关市府项目是否有明确目标、人员配置、合同履约和结果指标，核实安全承诺是否落实。请说明是否纳入审计计划、由谁负责、预计何时公布结果，以及如何跟踪整改。梁杰才案后的公共投入应能证明正在减少风险、改善服务。请给予书面答复。",
+            "character_count": 162,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Audit suggestion: subway safety and language-access spending",
+            "body": "I suggest a performance audit of city spending on subway safety and victim language access. Examine whether NYPD late-night subway policing, interpretation, family-notification procedures and related city programs have clear goals, staffing, contract performance and outcome measures. Test whether public commitments are being implemented. Please explain whether this will enter the audit plan, who is responsible, when findings could be published and how corrective actions will be tracked. Public spending after Jacky Liang’s killing should demonstrate reduced risk and better services. Please respond in writing.",
+            "character_count": 615,
+            "word_count": 85
+          }
+        }
+      },
+      {
+        "id": "public-advocate",
+        "title": "要求追踪部门答复，让服务投诉有结果",
+        "recipient": "纽约市公益维护人办公室",
+        "contact_ids": [
+          "public-advocate-form",
+          "public-advocate-email",
+          "public-advocate-phone"
+        ],
+        "ask": "请其协调市部门、追踪回应及语言服务整改，提供联系人和进度。",
+        "boundary": "用于市政服务监督与协调；不能保证调查结果或代替检方、法院。",
+        "templates": {
+          "zh": {
+            "subject": "请跟进梁杰才案后的家属通知与语言服务整改",
+            "body": "请贵办公室监督市政府在梁杰才案后改善家属及时通知、语言服务和公共交通求助机制的承诺。请向相关市部门索取可公开的行动清单、负责人员及完成期限，协调未获答复的问题，并定期公布进度。请说明公众如何提交具体服务问题、获得语言协助并追踪处理结果。我请求书面答复负责联络人、下一步行动和预计更新时间；如需补充资料，请明确告知。",
+            "character_count": 157,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Follow-up on family notification and language-access reform",
+            "body": "Please monitor city commitments to improve prompt family notification, language access and transit help procedures after Jacky Liang’s killing. Request disclosable action plans, responsible officials and deadlines from relevant city agencies, coordinate unanswered concerns and publish progress. Explain how people can submit specific service problems, obtain interpretation and track outcomes. Please respond in writing with a contact person, next steps and an expected update date, and specify any additional information needed.",
+            "character_count": 530,
+            "word_count": 71
+          }
+        }
+      },
+      {
+        "id": "station-council",
+        "title": "请车站相关市议员协调现场安全改进",
+        "recipient": "Alexa Avilés与Simcha Felder",
+        "contact_ids": [
+          "aviles-email",
+          "felder-email"
+        ],
+        "ask": "要求协调D线Fort Hamilton Pkwy站出入口及周边安全，并追踪市部门整改。",
+        "boundary": "车站相关代表不等于自己的居住选区代表；个人服务仍按实际居住地址受理。",
+        "templates": {
+          "zh": {
+            "subject": "Fort Hamilton Pkwy站：请协调安全检查与公开整改",
+            "body": "D线Fort Hamilton Pkwy站出入口及周边安全需要持续跟进。请贵办公室协调NYPD、MTA和相关市部门评估夜间巡防、照明、求助设备与响应流程，公开问题清单、负责部门、预算和完成期限。请说明将如何通过市议会监督听证及预算审议追踪落实，何时向公众报告结果。梁杰才案之后，需要可以检验的行动。请给予书面答复及明确联络人。",
+            "character_count": 163,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Fort Hamilton Pkwy station: coordinated safety follow-through",
+            "body": "Please coordinate with NYPD, MTA and relevant city agencies to assess late-night patrols, lighting, Help Points and response procedures at the D-line Fort Hamilton Pkwy station entrances and surrounding streets. Publish findings, responsible departments, funding and deadlines. Explain how Council oversight and budget review will track implementation and when the public will receive results. Jacky Liang’s killing calls for measurable action. Please respond in writing and identify a contact person.",
+            "character_count": 501,
+            "word_count": 70
+          }
+        }
+      },
+      {
+        "id": "brooklyn-da-request",
+        "title": "要求依法追责，明确案件与家属支持进展",
+        "contact_ids": [
+          "brooklyn-da-contact-1",
+          "brooklyn-da-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：要求依法追责、公开进展与家属支持",
+            "body": "我关注梁杰才（Jacky Jie Cai Liang）遭致命袭击一案。请依据全部证据依法追究责任，持续审查是否存在仇恨动机，并在法律允许范围内清楚说明指控、关键程序和判断依据。请指定家属联络人员，确保及时的中文沟通、庭期通知和受害者援助。公众需要看到具体行动，而不只是慰问。请告知可持续查询案件公开进展的官方渠道，以及负责回应社区关切的部门。",
+            "character_count": 171,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: accountability, public updates and family support",
+            "body": "I am writing as a concerned member of the public about the fatal attack on Jacky Jie Cai Liang. Please pursue full accountability based on all available evidence, continue examining any possible bias motive, and explain charging decisions and key procedural developments to the extent legally permitted. Please ensure the family has a designated contact, timely Chinese-language communication, hearing notices and victim-support referrals. Public concern needs a concrete response, not condolences alone. Please identify the official channel for public case updates and the office responsible for responding to community concerns.",
+            "character_count": 630,
+            "word_count": 90
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "law-department-family-court-request",
+        "title": "追问少年司法程序和防止再犯的措施",
+        "contact_ids": [
+          "law-department-family-court-contact-1",
+          "law-department-family-court-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：少年司法追责与家属沟通",
+            "body": "我关注梁杰才案涉及的家庭法院程序。严重暴力必须得到与证据和法律相符的追责，也必须有切实措施防止再次伤人。请在依法可公开的范围内说明指控调整、羁押申请及后续程序，并解释贵部门如何评估公共安全风险、监督干预措施成效。请为家属提供稳定的案件联络、中文沟通与受害者支持。请告知公众获取后续进展的渠道，并说明哪些问题由贵部门负责、哪些须由法院依法决定。",
+            "character_count": 171,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: juvenile accountability and family communication",
+            "body": "I am following the Family Court proceedings connected with Jacky Liang’s death. Serious violence requires accountability supported by evidence and law, together with measures that reduce the risk of further harm. Please explain charging changes, detention requests and the next procedural steps to the extent disclosure is permitted. Please also explain how your office evaluates public-safety risks and the effectiveness of interventions. The family should receive a consistent case contact, Chinese-language communication and victim support. Please identify the public update channel and clarify which decisions belong to your office and which belong to the court.",
+            "character_count": 666,
+            "word_count": 95
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "courts-request",
+        "title": "查询公开庭期、旁听与程序信息",
+        "contact_ids": [
+          "courts-contact-1",
+          "courts-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "查询梁杰才案依法可公开的程序信息",
+            "body": "我是一名关注梁杰才（Jacky Jie Cai Liang）案的公众，希望通过正确渠道了解依法可公开的程序信息。请告知公开庭期、法院通知及旁听安排应在何处查询；如需申请可公开的记录，也请提供程序、费用及语言协助信息。若相关信息受保密限制，请说明适用的公开规则及可以获得的替代信息。我只请求程序指引，不向承办法官提交私人意见，也不请求披露家属或未成年人的非公开资料。",
+            "character_count": 182,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Request for publicly available court information: Jacky Liang",
+            "body": "I am a member of the public seeking the proper channels for publicly available information about proceedings connected with Jacky Jie Cai Liang. Please direct me to official hearing notices, any available public calendar and attendance rules. If public records may be requested, please explain the process, fees and available language assistance. Where confidentiality limits access, please identify the applicable access rules and any information that can be provided. This is a request for procedural guidance, not a private submission to the presiding judge or a request for nonpublic information about the family or minors.",
+            "character_count": 627,
+            "word_count": 95
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "court-language-access-request",
+        "title": "询问中文口译和程序协助",
+        "contact_ids": [
+          "court-language-access-contact-1",
+          "court-language-access-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "请说明受害者家庭的中文法院语言协助",
+            "body": "梁杰才案令我关注英语能力有限的受害者家庭如何获得有效的法院语言协助。请说明当事人、证人和家属分别如何申请中文口译或程序协助，是否需要提前预约，以及何时能确认安排。如果口译没有及时提供或出现质量问题，应向谁反映、需要提交哪些资料、如何跟进处理？请提供可供社区分享的中文说明及稳定的咨询渠道，让语言障碍不再阻碍人们理解和参与依法适用的司法程序。",
+            "character_count": 170,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Chinese-language access for families navigating court proceedings",
+            "body": "Jacky Liang’s case has raised my concern about language access for families with limited English proficiency. Please explain how parties, witnesses and family members can request Chinese interpretation or procedural assistance, including any advance arrangements and confirmation process. If interpretation is delayed, unavailable or inaccurate, who should receive the concern, what information is needed and how can the person follow up? Please provide clear Chinese-language guidance and a reliable contact that community members can share. Language barriers should not prevent people from understanding and participating in proceedings to the extent the law provides.",
+            "character_count": 670,
+            "word_count": 93
+          }
+        },
+        "format_note": "法院口译服务与警局、医院的翻译服务分属不同机构；有具体投诉时补充日期、法院和事实。"
+      },
+      {
+        "id": "judicial-conduct-request",
+        "title": "具体司法行为问题：提出有依据的投诉",
+        "contact_ids": [
+          "judicial-conduct-contact-1",
+          "judicial-conduct-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "请求审查具体司法言行：[法官姓名／日期]",
+            "body": "我作为关注者，请求审查以下可能涉及司法伦理的具体行为，而非仅因不赞同裁判提出投诉。法官及法院：[姓名、法院]。日期与场合：[日期、庭审或其他场合]。需要审查的具体言行：[准确引文或事实描述]。可核实来源：[官方记录、录音时间点或完整材料链接]。我的信息来源及与事件关系：[据实说明是否亲历]。请依法评估这些事实是否涉及偏见、利益冲突或其他伦理问题；我理解本程序不能改判或直接更换承办法官。",
+            "character_count": 194,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Request to review specific judicial conduct: [judge / date]",
+            "body": "I request review of specific conduct that may raise a judicial-ethics concern, rather than a complaint based only on disagreement with a ruling. Judge and court: [name and court]. Date and setting: [details]. Conduct at issue: [accurate quotation or factual description]. Verifiable source: [official record, recording timestamp or full-source link]. My connection and basis of knowledge: [state accurately whether you witnessed it]. Please assess whether these facts indicate bias, a conflict of interest or other misconduct. I understand that this process cannot reverse a ruling or directly transfer a case to another judge.",
+            "character_count": 627,
+            "word_count": 93
+          }
+        },
+        "format_note": "委员会不能改判、命令重新审判或替案件更换法官。以下为填事实后使用的投诉框架，不能只填不满的裁判结果。"
+      },
+      {
+        "id": "victim-services-request",
+        "title": "查询赔偿申请与中文援助资源",
+        "contact_ids": [
+          "victim-services-contact-1",
+          "victim-services-contact-2",
+          "victim-services-contact-3"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "请提供犯罪受害者家庭可用的中文援助指引",
+            "body": "我关注梁杰才案及类似严重暴力案件中家属的长期需要。请提供可公开分享的中文指引，说明合资格家庭如何申请犯罪损失赔偿、丧葬或失去经济支持等相关援助，以及需要哪些材料、通常如何跟进。也请提供可协助申请和转介心理支持的本地机构。公众募款不能代替应有的公共服务。请说明语言协助及紧急困难的咨询渠道。我只查询服务政策与资源，不请求任何家属的私人申请或健康资料。",
+            "character_count": 174,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Accessible support for families affected by violent crime",
+            "body": "I am concerned about the continuing needs of families affected by serious violence, including the public concerns raised by Jacky Liang’s death. Please share Chinese-language guidance explaining how eligible families can seek compensation for crime-related expenses, funeral costs or loss of support, what documentation is needed and how applications are followed up. Please also identify local providers that can help with applications and counseling referrals. Public fundraising should not replace accessible public services. Please explain available language assistance and urgent-help contacts. I am requesting general service information, not any family’s private claim or health records.",
+            "character_count": 694,
+            "word_count": 95
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "federal-lawmakers-request",
+        "title": "要求联邦支持、预算与监督行动",
+        "contact_ids": [
+          "federal-lawmakers-contact-1",
+          "federal-lawmakers-contact-2",
+          "federal-lawmakers-contact-3"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案之后：请说明联邦层面的具体行动",
+            "body": "我关注梁杰才遭致命袭击后，华人、亚裔和夜班乘客面临的安全问题。请说明贵办公室将推动哪些具体联邦行动，包括公共交通安全资金、可获得的受害者服务，以及对可能存在的民权问题依法监督。请公布负责部门、可检验的目标和后续进展，而不止于慰问。对于有需要且符合受理范围的家属，请提供经授权的联邦机构协助和清楚的语言支持。请回复贵办公室目前采取和准备采取的措施。",
+            "character_count": 173,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Concrete federal action following Jacky Liang’s death",
+            "body": "I am concerned about the safety of Chinese and Asian communities and people traveling home after late shifts following Jacky Liang’s death. Please explain the concrete federal measures your office will pursue, including transit-safety funding, accessible victim services and appropriate oversight of potential civil-rights concerns. Please identify responsible agencies, measurable goals and follow-up milestones, rather than condolences alone. Where families need assistance and meet your office’s requirements, please offer authorized federal-agency casework and clear language support. Please respond with the actions your office has taken and the next steps it intends to pursue.",
+            "character_count": 683,
+            "word_count": 93
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "doj-public-concern-request",
+        "title": "就联邦民权审查与受害者支持提出关切",
+        "contact_ids": [
+          "doj-public-concern-contact-1"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：请求依法评估民权关切并说明联邦渠道",
+            "body": "我作为关注公众，请司法部重视梁杰才遭致命袭击引发的华人、亚裔安全与民权关切。请将本留言转交适当部门，说明在何种证据与法律条件下可开展联邦审查，以及掌握相关线索的人应通过什么渠道提交。也请提供受害者支持及语言协助资源。我支持全面、独立、以证据为基础的调查，不把公众猜测当作已证实的仇恨动机。请说明可公开的回应与后续联络方式。",
+            "character_count": 161,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: federal civil-rights review and public guidance",
+            "body": "I am writing as a concerned member of the public about the Chinese and Asian community’s safety and civil-rights concerns following the fatal attack on Jacky Liang. Please forward this message to the appropriate component and explain the evidentiary and legal conditions for any federal review, as well as the proper channels for people who possess relevant information. Please also identify victim-support and language-access resources. I support a thorough, independent, evidence-based investigation and do not present public speculation as proof of a bias motive. Please provide any available public response and an appropriate follow-up contact.",
+            "character_count": 649,
+            "word_count": 95
+          }
+        },
+        "format_note": ""
+      },
+      {
+        "id": "civil-rights-evidence-request",
+        "title": "向民权或执法部门提供具体线索",
+        "contact_ids": [
+          "civil-rights-evidence-contact-1",
+          "civil-rights-evidence-contact-2",
+          "civil-rights-evidence-contact-3"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "涉嫌民权侵害线索：[事件／日期]",
+            "body": "我提交以下可能涉及民权侵害的具体信息，请由有权限的部门评估。事件、日期与地点：[填写]。具体行为及可能涉及偏见的事实：[准确说明，不填推测]。证据或完整来源：[链接、文件、记录时间点]。我的信息来源：[亲历／转述／公开材料，并说明]。是否已向其他机构报告：[机构、日期、编号，若有]。请告知是否需要补充材料或转交其他渠道。我不代表受害者或家属，也不请求公开其私人资料。",
+            "character_count": 184,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Information about a possible civil-rights violation: [event / date]",
+            "body": "I am submitting specific information about a possible civil-rights violation for assessment by the appropriate authority. Event, date and location: [details]. Conduct and facts that may indicate bias or discrimination: [describe accurately, separating facts from speculation]. Evidence or complete sources: [links, documents or recording timestamps]. My basis of knowledge: [firsthand observation, secondhand information or public materials]. Prior reports, if any: [agency, date and reference number]. Please advise whether additional information or referral is needed. I am not acting for the victim or family and am not requesting disclosure of their private information.",
+            "character_count": 674,
+            "word_count": 92
+          }
+        },
+        "format_note": "仅在能填写具体事实时使用。注明亲历、转述或公开材料，不冒充当事人；紧急危险联系 911。"
+      },
+      {
+        "id": "aabany-legal-support-request",
+        "title": "咨询公益法律服务与社区协作",
+        "contact_ids": [
+          "aabany-legal-support-contact-1",
+          "aabany-legal-support-contact-2"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "咨询公益法律与中文社区资源",
+            "body": "梁杰才案使我希望更了解华人、亚裔社区能够获得的法律支持。我想咨询贵会近期免费法律诊所的安排、是否可提供普通话或粤语协助，以及受害者家庭一般可以通过什么渠道了解权益并获得适当转介。请告知预约方式、服务范围及需要提前准备的一般材料。如果有适合公众参与的法律教育、语言协助或志愿服务，也请提供报名信息。此信为一般资源咨询，我不代表梁杰才家属，也不提供他们的私人资料。",
+            "character_count": 180,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Inquiry about pro bono legal and Chinese-language community resources",
+            "body": "Jacky Liang’s case has prompted me to learn more about legal support available to Chinese and Asian communities. Please share the schedule and access arrangements for your free legal clinics, whether Mandarin or Cantonese assistance is available, and how families affected by violence can obtain general rights information and appropriate referrals. Please explain any appointment requirements, service limits and materials people should prepare. I would also welcome information about suitable public legal-education or volunteer opportunities. This is a general resource inquiry; I am not representing the Liang family or providing their private information.",
+            "character_count": 660,
+            "word_count": 93
+          }
+        },
+        "format_note": "社区法律咨询不替代检方或法院，也不等于已经建立代理关系；预约及服务范围由机构确认。"
+      },
+      {
+        "id": "federal-casework",
+        "title": "有联邦机构个案需要：先询问受理及授权程序",
+        "contact_ids": [
+          "federal-lawmakers-contact-4",
+          "federal-lawmakers-contact-5"
+        ],
+        "format_note": "具体个案由本人或获授权代表提交；请按真实住址和关系填写，不索取家属私人资料。",
+        "templates": {
+          "zh": {
+            "subject": "咨询联邦机构个案协助的受理与授权程序",
+            "body": "我想了解贵办公室处理联邦机构事项的受理范围。请说明涉及家属签证、入境或其他联邦程序时，谁可以申请协助、是否有居住选区要求、需要哪些授权和材料，以及能否提供中文沟通。请提供负责部门、正式申请步骤和一般跟进方式。我目前仅查询程序，不代任何家属提交申请或请求披露私人个案资料。",
+            "character_count": 135,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Question about eligibility and authorization for federal casework",
+            "body": "Please explain your office’s eligibility and authorization requirements for assistance with federal agencies. For family visa, entry or other federal matters, who may request help, what residency requirements apply, and what consent and documents are needed? Please identify the responsible office, application steps, available Chinese-language assistance and the usual follow-up process. I am asking about procedures only, not submitting an application for any family or requesting private case information.",
+            "character_count": 508,
+            "word_count": 69
+          }
+        }
+      },
+      {
+        "id": "media-cnn-request",
+        "title": "要求审查具体报道，并答复处理结果",
+        "contact_ids": [
+          "cnn-editorial"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：要求 CNN 审查报道并回应具体问题",
+            "body": "CNN 编辑部：\n\n请审查贵机构关于梁杰才（Jacky Liang）遇害案的报道／节目：[链接、发布日期及原句]。我质疑的具体问题是：[问题]；依据是：[可靠来源]。\n\n请清楚交代受害者遭遇、被指控的施暴行为，以及各涉案者的案发年龄、现行指控和司法程序；不要用含混表述淡化致命暴力，也不要把尚待裁决的指控写成定论。请同时核对标题、视频说明与社交平台版本是否一致。\n\n请更正查实的错误、补充重要遗漏，并公开说明修改或维持原表述的理由。请持续追踪庭审、家属支持及官员承诺的落实，而非止于一次报道。请告知审查结果与后续安排。\n\n[姓名]",
+            "character_count": 265,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: request for CNN editorial review and follow-up",
+            "body": "Dear CNN editors,\n\nPlease review your Jacky Liang coverage: [link, date and exact wording]. My concern is [specific issue], supported by [reliable source]. Please clearly distinguish the victim’s experience, alleged violence, each defendant’s age at the incident, current charges and court process. Avoid language that minimizes fatal violence or presents unresolved allegations as findings.\n\nCorrect verified errors, address material omissions, and explain any correction or decision to retain the wording. Please also follow the court proceedings, family assistance and delivery of officials’ subway-safety commitments. The public needs sustained, evidence-based reporting and a clear response to this request.\n\n[Name]",
+            "word_count": 98,
+            "character_count": 720
+          }
+        },
+        "format_note": "填入原文链接、具体问题和依据，再使用对应编辑部渠道。"
+      },
+      {
+        "id": "media-abc-news-request",
+        "title": "要求审查具体报道，并答复处理结果",
+        "contact_ids": [
+          "abc-feedback"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：报道审查与后续跟进",
+            "body": "请审查 ABC News 关于梁杰才（Jacky Liang）的报道：[链接]。我质疑[具体表述]，依据是[来源]。请清楚交代受害者遭遇、被指控的施暴行为、案发年龄与当前指控。请更正查实的错误，或说明维持原表述的编辑理由，并持续追踪庭审、家属支持及地铁安全承诺的落实。",
+            "character_count": 134,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: editorial review and follow-up",
+            "body": "Please review ABC News coverage of Jacky Liang: [link]. I question [wording] because [source]. Clearly identify the victim, alleged conduct, ages and current charges. Correct errors or explain the editorial decision. Please follow the court proceedings, family support and promised subway-safety action.",
+            "word_count": 42,
+            "character_count": 303
+          }
+        },
+        "format_note": "ABC News 表单限 500 字符。此处使用短版；替换链接与原句后请检查长度。"
+      },
+      {
+        "id": "media-abc7ny-request",
+        "title": "要求审查具体报道，并答复处理结果",
+        "contact_ids": [
+          "abc7-correction"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：要求 ABC7NY / WABC-TV 审查报道并回应具体问题",
+            "body": "ABC7NY / WABC-TV 编辑部：\n\n请审查贵机构关于梁杰才（Jacky Liang）遇害案的报道／节目：[链接、发布日期及原句]。我质疑的具体问题是：[问题]；依据是：[可靠来源]。\n\n请清楚交代受害者遭遇、被指控的施暴行为，以及各涉案者的案发年龄、现行指控和司法程序；不要用含混表述淡化致命暴力，也不要把尚待裁决的指控写成定论。请核对标题、画面字幕与庭审后续报道是否同步更新。\n\n请更正查实的错误、补充重要遗漏，并公开说明修改或维持原表述的理由。请持续追踪庭审、家属支持及官员承诺的落实，而非止于一次报道。请告知审查结果与后续安排。\n\n[姓名]",
+            "character_count": 278,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: request for ABC7NY / WABC-TV editorial review and follow-up",
+            "body": "Dear ABC7NY / WABC-TV editors,\n\nPlease review your Jacky Liang coverage: [link, date and exact wording]. My concern is [specific issue], supported by [reliable source]. Please clearly distinguish the victim’s experience, alleged violence, each defendant’s age at the incident, current charges and court process. Avoid language that minimizes fatal violence or presents unresolved allegations as findings.\n\nCorrect verified errors, address material omissions, and explain any correction or decision to retain the wording. Please also follow the court proceedings, family assistance and delivery of officials’ subway-safety commitments. The public needs sustained, evidence-based reporting and a clear response to this request.\n\n[Name]",
+            "word_count": 100,
+            "character_count": 733
+          }
+        },
+        "format_note": "填入原文链接、具体问题和依据，再使用对应编辑部渠道。"
+      },
+      {
+        "id": "media-nyt-request",
+        "title": "要求审查具体报道，并答复处理结果",
+        "contact_ids": [
+          "nyt-corrections"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：要求 The New York Times 审查报道并回应具体问题",
+            "body": "The New York Times 编辑部：\n\n请审查贵机构关于梁杰才（Jacky Liang）遇害案的报道／节目：[链接、发布日期及原句]。我质疑的具体问题是：[问题]；依据是：[可靠来源]。\n\n请清楚交代受害者遭遇、被指控的施暴行为，以及各涉案者的案发年龄、现行指控和司法程序；不要用含混表述淡化致命暴力，也不要把尚待裁决的指控写成定论。请区分新闻报道、专栏观点及各方主张，并明确哪些内容已经由证据确认。\n\n请更正查实的错误、补充重要遗漏，并公开说明修改或维持原表述的理由。请持续追踪庭审、家属支持及官员承诺的落实，而非止于一次报道。请告知审查结果与后续安排。\n\n[姓名]",
+            "character_count": 289,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: request for The New York Times editorial review and follow-up",
+            "body": "Dear The New York Times editors,\n\nPlease review your Jacky Liang coverage: [link, date and exact wording]. My concern is [specific issue], supported by [reliable source]. Please clearly distinguish the victim’s experience, alleged violence, each defendant’s age at the incident, current charges and court process. Avoid language that minimizes fatal violence or presents unresolved allegations as findings.\n\nCorrect verified errors, address material omissions, and explain any correction or decision to retain the wording. Please also follow the court proceedings, family assistance and delivery of officials’ subway-safety commitments. The public needs sustained, evidence-based reporting and a clear response to this request.\n\n[Name]",
+            "word_count": 101,
+            "character_count": 735
+          }
+        },
+        "format_note": "填入原文链接、具体问题和依据，再使用对应编辑部渠道。"
+      },
+      {
+        "id": "media-ms-now-request",
+        "title": "要求审查具体报道，并答复处理结果",
+        "contact_ids": [
+          "msnow-editorial"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：要求 MS NOW 审查报道并回应具体问题",
+            "body": "MS NOW 编辑部：\n\n请审查贵机构关于梁杰才（Jacky Liang）遇害案的报道／节目：[链接、发布日期及原句]。我质疑的具体问题是：[问题]；依据是：[可靠来源]。\n\n请清楚交代受害者遭遇、被指控的施暴行为，以及各涉案者的案发年龄、现行指控和司法程序；不要用含混表述淡化致命暴力，也不要把尚待裁决的指控写成定论。请说明相关报道的跟进安排，并让受害者家属与社区的具体安全诉求得到充分呈现。\n\n请更正查实的错误、补充重要遗漏，并公开说明修改或维持原表述的理由。请持续追踪庭审、家属支持及官员承诺的落实，而非止于一次报道。请告知审查结果与后续安排。\n\n[姓名]",
+            "character_count": 281,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang: request for MS NOW editorial review and follow-up",
+            "body": "Dear MS NOW editors,\n\nPlease review your Jacky Liang coverage: [link, date and exact wording]. My concern is [specific issue], supported by [reliable source]. Please clearly distinguish the victim’s experience, alleged violence, each defendant’s age at the incident, current charges and court process. Avoid language that minimizes fatal violence or presents unresolved allegations as findings.\n\nCorrect verified errors, address material omissions, and explain any correction or decision to retain the wording. Please also follow the court proceedings, family assistance and delivery of officials’ subway-safety commitments. The public needs sustained, evidence-based reporting and a clear response to this request.\n\n[Name]",
+            "word_count": 99,
+            "character_count": 723
+          }
+        },
+        "format_note": "填入原文链接、具体问题和依据，再使用对应编辑部渠道。"
+      },
+      {
+        "id": "station-senator",
+        "title": "请车站相关州议员说明改革立场与推进时间表",
+        "recipient": "纽约州参众两院议员",
+        "contact_ids": [
+          "sutton-email"
+        ],
+        "ask": "要求听证、法案立场、预算及预防效果评估，追踪哪些提案真正推进。",
+        "boundary": "提案不等于生效法律；州议员不能指示法院对某个被告判处特定刑罚。",
+        "templates": {
+          "zh": {
+            "subject": "严重少年暴力与地铁安全：请公开改革立场和时间表",
+            "body": "请说明您将如何推动严重少年暴力案件的问责、预防与反复涉案干预，以及公共交通安全和受害者保障。请支持公开听证，说明您支持的法案、适用范围、证据依据、预算与审议时间表；对未支持的方案，也请解释原因。梁杰才案后的承诺应有可检验的进展，而非停留在表态。请书面答复贵办公室的负责人、下一步行动及下一次公开更新日期。",
+            "character_count": 152,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Youth violence and transit safety: position and timetable",
+            "body": "Please explain your plan for accountability, prevention and intervention in serious youth-violence cases, alongside transit safety and victim support. Support public hearings and identify the legislation you favor, its scope, evidence, budget and review timetable; explain any alternatives you reject. Commitments after Jacky Liang’s killing need measurable follow-through. Please reply in writing with the responsible staff member, your next action and the date of your next public update.",
+            "character_count": 490,
+            "word_count": 68
+          }
+        }
+      },
+      {
+        "id": "station-assembly",
+        "title": "请车站相关州议员说明改革立场与推进时间表",
+        "recipient": "纽约州参众两院议员",
+        "contact_ids": [
+          "eichenstein-email",
+          "mitaynes-email"
+        ],
+        "ask": "要求听证、法案立场、预算及预防效果评估，追踪哪些提案真正推进。",
+        "boundary": "提案不等于生效法律；州议员不能指示法院对某个被告判处特定刑罚。",
+        "templates": {
+          "zh": {
+            "subject": "严重少年暴力与地铁安全：请公开改革立场和时间表",
+            "body": "请说明您将如何推动严重少年暴力案件的问责、预防与反复涉案干预，以及公共交通安全和受害者保障。请支持公开听证，说明您支持的法案、适用范围、证据依据、预算与审议时间表；对未支持的方案，也请解释原因。梁杰才案后的承诺应有可检验的进展，而非停留在表态。请书面答复贵办公室的负责人、下一步行动及下一次公开更新日期。",
+            "character_count": 152,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Youth violence and transit safety: position and timetable",
+            "body": "Please explain your plan for accountability, prevention and intervention in serious youth-violence cases, alongside transit safety and victim support. Support public hearings and identify the legislation you favor, its scope, evidence, budget and review timetable; explain any alternatives you reject. Commitments after Jacky Liang’s killing need measurable follow-through. Please reply in writing with the responsible staff member, your next action and the date of your next public update.",
+            "character_count": 490,
+            "word_count": 68
+          }
+        }
+      },
+      {
+        "id": "station-federal",
+        "title": "向车站所在联邦选区办公室提出政策要求",
+        "contact_ids": [
+          "goldman-phone"
+        ],
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案之后：请说明联邦层面的具体行动",
+            "body": "我关注梁杰才遭致命袭击后，华人、亚裔和夜班乘客面临的安全问题。请说明贵办公室将推动哪些具体联邦行动，包括公共交通安全资金、可获得的受害者服务，以及对可能存在的民权问题依法监督。请公布负责部门、可检验的目标和后续进展，而不止于慰问。对于有需要且符合受理范围的家属，请提供经授权的联邦机构协助和清楚的语言支持。请回复贵办公室目前采取和准备采取的措施。",
+            "character_count": 173,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Concrete federal action following Jacky Liang’s death",
+            "body": "I am concerned about the safety of Chinese and Asian communities and people traveling home after late shifts following Jacky Liang’s death. Please explain the concrete federal measures your office will pursue, including transit-safety funding, accessible victim services and appropriate oversight of potential civil-rights concerns. Please identify responsible agencies, measurable goals and follow-up milestones, rather than condolences alone. Where families need assistance and meet your office’s requirements, please offer authorized federal-agency casework and clear language support. Please respond with the actions your office has taken and the next steps it intends to pursue.",
+            "character_count": 683,
+            "word_count": 93
+          }
+        },
+        "format_note": "可将文案作为致电要点，并询问办公室接收书面政策意见的渠道。"
+      },
+      {
+        "id": "media-abc-news-tip",
+        "title": "提供后续报道线索",
+        "contact_ids": [
+          "abc-newstip"
+        ],
+        "format_note": "有新的事实、文件或采访线索时使用；填清信息来源和能够核实的部分。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后续报道线索：[具体主题]",
+            "body": "ABC News 编辑部：\n\n我希望提供关于梁杰才案后续的报道线索：[具体主题或新进展]。事件发生于[日期、地点]，可核对的材料是[原始文件、公开链接或记录]；我的信息来源是[亲历／公开资料／经授权的相关人]。已能确认的事实是[事实]，仍需核实的是[问题]。\n\n请考虑采访相关责任机构，追踪司法程序、家属保障或地铁安全承诺是否落实。可联系的采访对象是[经本人同意的公开联系渠道]。如需补充材料，请告知。\n\n[姓名及自愿提供的回复方式]",
+            "character_count": 217,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang follow-up tip: [specific topic]",
+            "body": "Dear ABC News newsroom,\n\nI would like to share a follow-up lead: [specific development]. It concerns [date and place]. Supporting material is available at [original documents or public links]. My source is [firsthand knowledge, public records, or an authorized source]. Confirmed facts are [facts]; questions still requiring verification are [questions].\n\nPlease consider reporting on the responsible agencies and whether court procedures, family support or subway-safety commitments are being followed through. A possible interview source is [public contact shared with permission]. Please let me know if further material would help.\n\n[Name and optional reply contact]",
+            "character_count": 669,
+            "word_count": 94
+          }
+        }
+      },
+      {
+        "id": "media-abc7ny-tip",
+        "title": "提供后续报道线索",
+        "contact_ids": [
+          "abc7-newstip"
+        ],
+        "format_note": "有新的事实、文件或采访线索时使用；填清信息来源和能够核实的部分。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案后续报道线索：[具体主题]",
+            "body": "ABC7NY / WABC-TV 编辑部：\n\n我希望提供关于梁杰才案后续的报道线索：[具体主题或新进展]。事件发生于[日期、地点]，可核对的材料是[原始文件、公开链接或记录]；我的信息来源是[亲历／公开资料／经授权的相关人]。已能确认的事实是[事实]，仍需核实的是[问题]。\n\n请考虑采访相关责任机构，追踪司法程序、家属保障或地铁安全承诺是否落实。可联系的采访对象是[经本人同意的公开联系渠道]。如需补充材料，请告知。\n\n[姓名及自愿提供的回复方式]",
+            "character_count": 225,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Jacky Liang follow-up tip: [specific topic]",
+            "body": "Dear ABC7NY / WABC-TV newsroom,\n\nI would like to share a follow-up lead: [specific development]. It concerns [date and place]. Supporting material is available at [original documents or public links]. My source is [firsthand knowledge, public records, or an authorized source]. Confirmed facts are [facts]; questions still requiring verification are [questions].\n\nPlease consider reporting on the responsible agencies and whether court procedures, family support or subway-safety commitments are being followed through. A possible interview source is [public contact shared with permission]. Please let me know if further material would help.\n\n[Name and optional reply contact]",
+            "character_count": 677,
+            "word_count": 95
+          }
+        }
+      },
+      {
+        "id": "nyt-opinion",
+        "title": "对评论框架提出异议，要求解释和讨论空间",
+        "contact_ids": [
+          "nyt-editorial"
+        ],
+        "format_note": "适用于评论文章或编辑立场；事实错误仍请使用更正邮箱。",
+        "templates": {
+          "zh": {
+            "subject": "梁杰才案：就评论[标题]提出具体意见",
+            "body": "《纽约时报》评论版编辑：\n\n我希望就[评论标题、作者、日期及链接]提出意见。文中[准确原句]的论证或框架，忽略了[具体事实、群体经验或政策后果]；我的依据是[可核实的来源]。这关系到亚裔、华人和夜班劳动者的安全，以及严重暴力后的公共责任。\n\n请说明这一框架的编辑考量，并为受害者家庭、相关社区和有不同观点的专家提供充分讨论空间。请持续追踪具体政策与承诺是否落实。若同时存在事实错误，也请转交更正编辑处理。\n\n[姓名]",
+            "character_count": 208,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Response to the Opinion piece [title] on Jacky Liang",
+            "body": "Dear Opinion editors,\n\nI am responding to [title, author, date and link]. The argument or framing in [exact wording] overlooks [specific facts, community experiences or policy consequences], supported by [verifiable source]. These concerns affect the safety of Asian and Chinese communities and late-shift workers, and public accountability after serious violence.\n\nPlease explain the editorial reasoning and provide meaningful space for the family, affected communities and experts with different perspectives. Please also examine whether policy commitments are implemented. If there is a factual error, please refer it to the corrections desk.\n\n[Name]",
+            "character_count": 653,
+            "word_count": 91
+          }
+        }
+      },
+      {
+        "id": "court-language-complaint",
+        "title": "具体法院口译问题：要求登记与答复",
+        "contact_ids": [
+          "court-language-access-contact-3"
+        ],
+        "format_note": "用于实际发生的法院语言服务问题；填写具体事实及信息来源。",
+        "templates": {
+          "zh": {
+            "subject": "法院口译服务投诉：[法院／日期]",
+            "body": "我希望反映以下法院口译服务问题：法院及日期[填写]；所需语言[填写]；我与事件的关系及信息来源[填写]；提出的口译请求、收到的答复及相关人员[填写]；实际问题及影响[填写]；可提供的记录[填写]。\n\n请登记投诉并提供参考编号、负责人员与预计答复时间。请告知需补充哪些材料，说明能够公开的调查结果及改进措施，并以[语言]提供后续沟通。",
+            "character_count": 166,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Court interpretation complaint: [court / date]",
+            "body": "I wish to report a court interpretation concern. Court and date: [insert]. Language needed: [insert]. My connection and source of information: [insert]. Interpretation requested, response received and relevant personnel: [insert]. Specific problem and impact: [insert]. Available supporting records: [insert].\n\nPlease register this complaint and provide a reference number, responsible contact and expected response date. Let me know what further information is needed. Please explain any disclosable findings and corrective measures, and communicate with me in [language].",
+            "character_count": 573,
+            "word_count": 76
+          }
+        }
+      },
+      {
+        "id": "da-family-resources",
+        "title": "查询受害者及家属可获得的服务",
+        "contact_ids": [
+          "brooklyn-da-contact-3"
+        ],
+        "format_note": "可用于咨询服务或致电要点；个人案件资料须由本人或获授权人员提供。",
+        "templates": {
+          "zh": {
+            "subject": "查询受害者家属援助服务及申请方式",
+            "body": "我想了解贵办公室向严重暴力案件受害者及家属提供的服务。请说明如何获得中文联络、庭期说明、赔偿申请协助、心理支持和其他转介，需要哪些资格、授权与材料，以及如何联系负责人员。我现在只查询服务及申请步骤，不请求任何家属的私人案件或健康资料。请告知正式申请渠道和通常的跟进方式。",
+            "character_count": 135,
+            "word_count": null
+          },
+          "en": {
+            "subject": "Question about victim-family services and how to request help",
+            "body": "Please explain the services available to victims of serious violence and their families, including Chinese-language communication, hearing information, compensation application assistance, counseling and referrals. What eligibility, consent and documents are required, and how can someone reach the responsible staff? I am asking about services and application steps only, not requesting any family’s private case or health information. Please identify the official request channel and usual follow-up process.",
+            "character_count": 510,
+            "word_count": 67
+          }
+        }
+      }
+    ],
+    "other_groups": [
+      {
+        "id": "editorial-responsibility",
+        "title": "媒体编辑部：准确报道与持续追踪",
+        "items": [
+          {
+            "id": "media-cnn",
+            "name": "CNN",
+            "people": "全国新闻媒体 · 编辑反馈",
+            "role": "核查新闻事实、清楚区分事实与观点，并处理具体更正请求。",
+            "ask": "要求审查具体标题、正文、视频及社交帖措辞；错误应更正，争议应说明编辑依据。",
+            "limit": "指出具体原句和可靠依据。事实错误要求更正；对报道框架或评论立场的异议，要求编辑解释。新闻线索渠道用于提供新事实。",
+            "limit_label": "如何让诉求更具体",
+            "action_ids": [
+              "media-cnn-request"
+            ]
+          },
+          {
+            "id": "media-abc-news",
+            "name": "ABC News",
+            "people": "全国新闻编辑部 · 与纽约 ABC7NY 分开",
+            "role": "核查新闻事实、清楚区分事实与观点，并处理具体更正请求。",
+            "ask": "针对 ABC News 本身的原文或节目提出具体问题，要求更正、解释措辞并持续跟进。",
+            "limit": "指出具体原句和可靠依据。事实错误要求更正；对报道框架或评论立场的异议，要求编辑解释。新闻线索渠道用于提供新事实。",
+            "limit_label": "如何让诉求更具体",
+            "action_ids": [
+              "media-abc-news-request"
+            ],
+            "special_action_ids": [
+              "media-abc-news-tip"
+            ],
+            "special_action_label": "有新事实或采访线索：提供给新闻编辑部"
+          },
+          {
+            "id": "media-abc7ny",
+            "name": "ABC7NY / WABC-TV",
+            "people": "纽约地方电视台 · 与全国 ABC News 分开",
+            "role": "核查新闻事实、清楚区分事实与观点，并处理具体更正请求。",
+            "ask": "针对纽约地方报道核对事实、年龄及指控更新，继续追踪庭审、地铁安全和官员履责。",
+            "limit": "指出具体原句和可靠依据。事实错误要求更正；对报道框架或评论立场的异议，要求编辑解释。新闻线索渠道用于提供新事实。",
+            "limit_label": "如何让诉求更具体",
+            "action_ids": [
+              "media-abc7ny-request"
+            ],
+            "special_action_ids": [
+              "media-abc7ny-tip"
+            ],
+            "special_action_label": "有新事实或采访线索：提供给新闻编辑部"
+          },
+          {
+            "id": "media-nyt",
+            "name": "The New York Times",
+            "people": "报纸与数字新闻媒体 · 新闻更正及评论版编辑",
+            "role": "核查新闻事实、清楚区分事实与观点，并处理具体更正请求。",
+            "ask": "事实错误向更正编辑提出；对评论框架的异议交评论版，清楚区分新闻事实与作者观点。",
+            "limit": "指出具体原句和可靠依据。事实错误要求更正；对报道框架或评论立场的异议，要求编辑解释。新闻线索渠道用于提供新事实。",
+            "limit_label": "如何让诉求更具体",
+            "action_ids": [
+              "media-nyt-request"
+            ],
+            "special_action_ids": [
+              "nyt-opinion"
+            ],
+            "special_action_label": "针对评论立场：联系评论版编辑"
+          },
+          {
+            "id": "media-ms-now",
+            "name": "MS NOW",
+            "people": "电视与数字新闻媒体 · 编辑反馈",
+            "role": "核查新闻事实、清楚区分事实与观点，并处理具体更正请求。",
+            "ask": "要求回应具体节目、标题或报道取舍，并安排对司法进展、家属处境及安全承诺的持续追踪。",
+            "limit": "指出具体原句和可靠依据。事实错误要求更正；对报道框架或评论立场的异议，要求编辑解释。新闻线索渠道用于提供新事实。",
+            "limit_label": "如何让诉求更具体",
+            "action_ids": [
+              "media-ms-now-request"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "community-services",
+        "title": "其他相关机构：法律资源与社区协助",
+        "items": [
+          {
+            "id": "aabany-legal-support",
+            "name": "AABANY：公益法律咨询与社区转介",
+            "people": "非政府专业协会 · 公益法律服务",
+            "role": "纽约亚裔律师协会的公益法律诊所提供一般法律咨询及转介，面向有需要的社区成员。",
+            "ask": "查询免费诊所、中文协助和合适的法律转介；也可询问如何参与法律与语言服务志愿工作。",
+            "limit": "社区法律咨询不替代检方或法院，也不等于已经建立代理关系；预约及服务范围由机构确认。",
+            "action_ids": [
+              "aabany-legal-support-request"
+            ]
+          }
+        ]
+      }
+    ],
+    "actions_verified_at": "2026-12-07T22:08:20.556094+00:00",
+    "actions_evidence_note": "Contact channels and purpose checked against official pages; no forms submitted."
   },
   "share_sections": [
     {

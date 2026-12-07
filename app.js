@@ -44,6 +44,7 @@
       }
       if(!id||id==='posts')setShareFilter?.('all');
     }
+    if(page==='literacy'&&id&&document.getElementById(id)?.tagName==='DETAILS')document.getElementById(id).open=true;
     if(id&&(scroll||typeof alias==='string'))document.getElementById(id)?.scrollIntoView({behavior:'instant'});
     return false;
   }
@@ -51,10 +52,14 @@
   window.addEventListener('hashchange',()=>followHash());
   const sharePosts = new Map();
   const petitionSources = new Set();
+  const actionSources = new Set();
+  const actionTemplates = new Map();
+  const actionContacts = new Map();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const allowedSource = url => {
     try {
       const link=new URL(url);
+      if(page==='literacy'&&['https:','mailto:','tel:'].includes(link.protocol)&&actionSources.has(link.href))return true;
       if(page==='petitions'&&link.href==='mailto:DAAction@brooklynda.org')return true;
       if(link.protocol!=='https:')return false;
       if(page==='media')return true;
@@ -90,6 +95,28 @@
     button.focus({preventScroll:true});
     status.textContent=copied?`已复制${button.dataset.language==='zh'?'中文':'英文'}感谢文案。`:'未能自动复制，请长按或选中文字复制。';
     if(copied)track('copy_thanks',{language:button.dataset.language});
+  }
+
+  async function copyAction(button) {
+    const language=button.dataset.language, part=button.dataset.part||'body';
+    const contact=button.dataset.copyContact&&actionContacts.get(button.dataset.copyContact);
+    const text=contact?.value||actionTemplates.get(button.dataset.copyAction)?.templates[language]?.[part];
+    if(!text)return;
+    const status=button.closest('.action-block').querySelector('.copy-status');
+    button.disabled=true;
+    status.textContent='';
+    let copied=false;
+    try {await navigator.clipboard.writeText(text);copied=true;}
+    catch {
+      const field=document.createElement('textarea');
+      field.value=text;field.readOnly=true;field.className='sr-only';
+      document.body.append(field);field.select();
+      try {copied=document.execCommand('copy');} catch {}
+      field.remove();
+    }
+    button.disabled=false;button.focus({preventScroll:true});
+    status.textContent=copied?(contact?'已复制联系方式。':`已复制${language==='zh'?'中文':'英文'}${part==='subject'?'主题':'正文'}。`):'未能自动复制，请展开模板，长按或选中文字复制。';
+    if(copied)track(contact?'copy_contact':'copy_action',{item_id:button.dataset.copyContact||button.dataset.copyAction,language:language||'',part:contact?'contact':part});
   }
 
   let widgetPromise;
@@ -144,6 +171,8 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
+    const actionButton=event.target.closest('[data-copy-action],[data-copy-contact]');
+    if(actionButton){copyAction(actionButton);return;}
     const copyButton=event.target.closest('[data-copy-thanks]');
     if(copyButton){copyThanks(copyButton);return;}
     const filterButton=event.target.closest('[data-post-filter]');
@@ -159,6 +188,10 @@
   function render(data) {
     if(page==='petitions') {
       [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
+    }
+    if(page==='literacy') {
+      data.literacy.contacts.forEach(c=>{actionContacts.set(c.id,c);actionSources.add(new URL(c.url).href);});
+      data.literacy.actions.forEach(a=>actionTemplates.set(a.id,a));
     }
     data.posts.forEach(p=>sharePosts.set(p.id,p));
     const supporters=new Map(data.thanks.supporters.map(s=>[s.id,s]));
@@ -268,15 +301,29 @@
         </article>`;
       };
       const contacts=p.contacts?.length?`<section class="petition-contacts" aria-labelledby="petition-contact-title"><div class="section-intro"><h3 id="petition-contact-title">${esc(p.contact_title)}</h3>${p.contact_subtitle?`<p>${esc(p.contact_subtitle)}</p>`:''}</div><div class="contact-grid">${p.contacts.map(c=>`<article class="contact-card"><h4>${esc(c.name)}</h4><p>${esc(c.detail)}</p><div class="source-row">${sourceLink(c.url,c.label,c.id)}</div></article>`).join('')}</div></section>`:'';
-      return intro(p.title,p.subtitle)+`<section id="petitions"><div class="post-filters" role="group" aria-label="按诉求筛选联署">${filters}</div><div class="post-tools"><p class="post-count" id="petition-count" role="status" aria-live="polite" aria-atomic="true"></p></div><div class="card-grid petition-grid" id="petition-list" aria-describedby="petition-count">${petitions.map(petitionCard).join('')}</div></section>`+contacts;
+      return intro(p.title,p.subtitle)+`<section id="petitions"><div class="post-filters" role="group" aria-label="按诉求筛选联署">${filters}</div><div class="post-tools"><p class="post-count" id="petition-count" role="status" aria-live="polite" aria-atomic="true"></p></div><div class="card-grid petition-grid" id="petition-list" aria-describedby="petition-count">${petitions.map(petitionCard).join('')}</div></section>`+contacts+`<p class="contact-guide-link"><a href="literacy.html">更多联系渠道与可复制的中英文参考文案 →</a></p>`;
     }
 
     function literacyPage() {
       const l=data.literacy,m=data.milestones_context,d=l.district_guide;
-      const districts=d?.items?.length?`<section class="district-guide" aria-labelledby="district-guide-title"><div class="district-guide-intro"><h3 id="district-guide-title">${esc(d.title)}</h3>${d.intro?`<p>${esc(d.intro)}</p>`:''}</div><div class="district-grid">${d.items.map(i=>`<article class="district-card" id="${esc(i.id)}"><span class="district-level">${esc(i.level)}</span><h4>${esc(Array.isArray(i.names)?i.names.join(' · '):i.names)}</h4><p class="district-relation">${esc(i.relation)}</p><p class="district-ask"><strong>可以要求</strong>${esc(i.ask)}</p></article>`).join('')}</div>${d.other_districts?`<details class="context-details"><summary>${esc(d.other_districts.title)}</summary><div><p>${esc(d.other_districts.detail)}</p></div></details>`:''}${d.note?`<p class="district-note">${esc(d.note)}</p>`:''}${d.as_of?`<p class="district-as-of">${esc(d.as_of)}</p>`:''}</section>`:'';
-      const routes=[['案件与指控进展','检方 · 市法律局 · 法院','brooklyn-da'],['巡防、监控、及时通知','NYPD · MTA · 市府','nypd'],['改变少年司法制度','州议会 · 州长','state-legislature'],['家属赴美与联邦协助','国会议员办公室','federal-lawmakers']];
-      return intro(l.title,l.subtitle)+`<nav class="literacy-directory" aria-label="按问题寻找责任方">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${ask}</strong><span>${who}</span></a>`).join('')}</nav>`+districts+l.groups.map(g=>`<section class="literacy-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="literacy-grid">${g.items.map(i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>负责什么</dt><dd>${esc(i.role)}</dd></div><div><dt>具体追问</dt><dd>${esc(i.ask)}</dd></div></dl><details class="context-details"><summary>职责边界</summary><div><p>${esc(i.limit)}</p>${sources(i.sources)}</div></details></article>`).join('')}</div></section>`).join('')+`<section class="milestones-section" id="milestones">${intro('附录：继续跟进的政府行动','把公开表态变成能够核对的进展。')}<aside class="note-box official-note"><h3>已公开提出的诉求</h3><p>${esc(m.public_demands)}</p><p class="boundary-note">${esc(m.boundary_note)}</p></aside><div class="milestone-list">${data.milestones.map(x=>`<article class="milestone"><header><h3>${esc(x.title)}</h3><p class="owner">${esc(x.owner)}</p></header><div><p class="label">具体要求</p><p>${esc(x.ask)}</p></div><div><p class="label">怎样知道有进展</p><p>${esc(x.proof)}</p><div class="source-row">${sourceLink(x.source_url,'依据',x.id)}${(x.additional_sources||[]).filter(s=>s.url!==x.source_url).map(s=>sourceLink(s.url,s.label)).join('')}</div></div></article>`).join('')}</div></section>`;
+      const contactLine=id=>{
+        const c=actionContacts.get(id);if(!c)return '';
+        return `<li><div class="contact-entry">${sourceLink(c.url,c.label,c.id)}${c.value?`<button class="copy-contact" type="button" data-copy-contact="${esc(c.id)}" aria-label="复制${esc(c.label)}">${c.type==='email'?'复制邮箱':'复制电话'}</button>`:''}</div><p>${esc(c.scope)}</p></li>`;
+      };
+      let actionNumber=0;
+      const actionBlock=id=>{
+        const a=actionTemplates.get(id);if(!a)return '';
+        const key=esc(a.id)+'-'+(++actionNumber);
+        return `<section class="action-block" id="action-${key}" aria-labelledby="action-title-${key}"><h5 id="action-title-${key}">${esc(a.title)}</h5><ul class="action-contacts">${a.contact_ids.map(contactLine).join('')}</ul>${a.format_note?`<p class="action-hint">${esc(a.format_note)}</p>`:''}<div class="action-copy-buttons">${[['zh','复制中文正文'],['en','Copy English']].map(([lang,label])=>`<button type="button" class="copy-action" data-copy-action="${esc(a.id)}" data-language="${lang}" aria-label="${esc(a.title)}：${label}">${label}</button>`).join('')}</div><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p><details class="template-preview"><summary>查看中英文模板</summary>${[['zh','中文'],['en','English']].map(([lang,label])=>`<div class="template-language" lang="${lang==='zh'?'zh-Hans':'en'}"><h6>${label}</h6><div class="template-subject"><p><span>邮件主题</span>${esc(a.templates[lang].subject)}</p><button type="button" class="copy-subject" data-copy-action="${esc(a.id)}" data-language="${lang}" data-part="subject" aria-label="${esc(a.title)}：复制${lang==='zh'?'中文':'英文'}主题">复制主题</button></div><p class="template-body">${esc(a.templates[lang].body)}</p></div>`).join('')}</details></section>`;
+      };
+      const itemCard=i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>${esc(i.role_label||'负责什么')}</dt><dd>${esc(i.role)}</dd></div><div><dt>可以要求</dt><dd>${esc(i.ask)}</dd></div></dl>${(i.action_ids||[]).map(actionBlock).join('')}${i.special_action_ids?.length?`<details class="context-details specialized-actions"><summary>${esc(i.special_action_label||'具体服务问题与投诉')}</summary><div>${i.special_action_ids.map(actionBlock).join('')}</div></details>`:''}<details class="context-details"><summary>${esc(i.limit_label||'职责边界')}</summary><div><p>${esc(i.limit)}</p>${i.policy_detail?`<p>${esc(i.policy_detail)}</p>`:''}${sources(i.sources)}</div></details></article>`;
+      const groups=items=>items.map(g=>`<section class="literacy-group"><div class="group-title"><h3>${esc(g.title)}</h3></div><div class="literacy-grid">${g.items.map(itemCard).join('')}</div></section>`).join('');
+      const districts=d?.items?.length?`<details class="context-details district-details" id="station-representatives"><summary>${esc(d.title)}：联系对应代表</summary><div class="district-guide"><p class="district-note">${esc(d.intro)}</p><div class="district-grid">${d.items.map(i=>`<article class="district-card" id="${esc(i.id)}"><span class="district-level">${esc(i.level)}</span><h4>${esc(Array.isArray(i.names)?i.names.join(' · '):i.names)}</h4><p class="district-relation">${esc(i.relation)}</p><p class="district-ask"><strong>可以要求</strong>${esc(i.ask)}</p>${(i.action_ids||[]).map(actionBlock).join('')}</article>`).join('')}</div>${d.other_districts?`<p class="district-note"><strong>${esc(d.other_districts.title)}</strong> ${esc(d.other_districts.detail)}</p>`:''}<p class="district-note">${esc(d.note)}</p><p class="district-as-of">${esc(d.as_of)}</p></div></details>`:'';
+      const routes=[['政府回应与安全计划','市府 · NYPD · MTA','city-government'],['司法与家属保障','检方 · 法院 · 援助机构','brooklyn-da'],['立法与选区代表','州议会 · 国会议员','state-legislature'],['报道更正与持续追踪','媒体编辑部','media-responsibility']];
+      const appendix=`<details class="context-details action-appendix" id="milestones"><summary>附录：继续跟进的政府行动</summary><div><aside class="note-box official-note"><h3>已公开提出的诉求</h3><p>${esc(m.public_demands)}</p><p class="boundary-note">${esc(m.boundary_note)}</p></aside><div class="milestone-list">${data.milestones.map(x=>`<article class="milestone"><header><h3>${esc(x.title)}</h3><p class="owner">${esc(x.owner)}</p></header><div><p class="label">具体要求</p><p>${esc(x.ask)}</p></div><div><p class="label">怎样知道有进展</p><p>${esc(x.proof)}</p><div class="source-row">${sourceLink(x.source_url,'依据',x.id)}${(x.additional_sources||[]).filter(s=>s.url!==x.source_url).map(s=>sourceLink(s.url,s.label)).join('')}</div></div></article>`).join('')}</div></div></details>`;
+      return intro(l.title,l.subtitle)+`<nav class="action-parts" aria-label="两类责任方"><a href="#public-responsibility" data-track="section_click" data-item-id="public-responsibility"><span>01</span><strong>公共机构与民选官员</strong><small>理解职责 · 提出要求 · 跟进落实</small></a><a href="#media-responsibility" data-track="section_click" data-item-id="media-responsibility"><span>02</span><strong>媒体与其他相关机构</strong><small>要求更正 · 持续报道 · 寻求协助</small></a></nav><p class="action-instructions">${esc(l.action_instructions)}</p><nav class="literacy-directory" aria-label="按诉求寻找责任方">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${ask}</strong><span>${who}</span></a>`).join('')}</nav><section class="responsibility-part" id="public-responsibility"><header class="responsibility-heading"><span>01</span><div><h2>公共机构与民选官员</h2><p>了解他们应当做什么，通过对应渠道要求明确答复和落实进度。</p></div></header>${groups(l.groups)}${districts}</section><section class="responsibility-part" id="media-responsibility"><header class="responsibility-heading"><span>02</span><div><h2>媒体与其他相关机构</h2><p>向具体编辑部追问报道，向相关服务机构寻求协助。</p></div></header>${groups(l.other_groups)}</section>`+appendix;
     }
+
     function mediaPage() {
       const coverage=data.media_coverage,m=data.context_notes.media,c=m.procedure_correction;
       const correction=`<details class="context-details media-context"><summary>CNN 程序表述：一项可核对的更正要求</summary><div><p>${esc(c.detail)}</p><p>${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p></div></details>`;

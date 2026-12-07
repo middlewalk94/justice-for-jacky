@@ -797,97 +797,116 @@
       "note": "新增4事件，更新3既有程序/活动节点与1筹款快照。庭期冲突待法院或检方新通知；未获签证签发、抵美、葬礼新确认。"
     },
     "literacy": {
-      "status": "partial",
-      "checked_at": "2026-12-07T21:54:11.094513Z",
-      "added_ids": [],
+      "status": "checked",
+      "checked_at": "2026-12-07T22:15:48.001526Z",
+      "added_ids": [
+        "city-mayor",
+        "city-council",
+        "nypd-safety",
+        "nypd-language-complaint",
+        "mta-safety",
+        "state-governor",
+        "state-lawmakers",
+        "city-comptroller",
+        "public-advocate",
+        "station-council",
+        "brooklyn-da-request",
+        "law-department-family-court-request",
+        "courts-request",
+        "court-language-access-request",
+        "judicial-conduct-request",
+        "victim-services-request",
+        "federal-lawmakers-request",
+        "doj-public-concern-request",
+        "civil-rights-evidence-request",
+        "aabany-legal-support-request",
+        "federal-casework",
+        "media-cnn-request",
+        "media-abc-news-request",
+        "media-abc7ny-request",
+        "media-nyt-request",
+        "media-ms-now-request",
+        "station-senator",
+        "station-assembly",
+        "station-federal",
+        "media-abc-news-tip",
+        "media-abc7ny-tip",
+        "nyt-opinion",
+        "court-language-complaint",
+        "da-family-resources"
+      ],
       "updated_ids": [
         "city-government",
+        "nypd",
+        "mta-governor",
         "state-legislature",
-        "law-department-family-court",
+        "comptroller",
+        "public-advocate",
         "brooklyn-da",
-        "milestone-01"
+        "law-department-family-court",
+        "courts",
+        "victim-services",
+        "federal-lawmakers",
+        "doj-public-concern"
       ],
       "checked_urls": [
-        "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
-        "https://lamag.com/crimeinla/who-will-answer-for-the-death-of-jacky-liang/",
-        "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
-        "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
-        "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-        "https://www.aol.com/articles/chef-jacky-liang-killed-blunt-023829000.html",
-        "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
-        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
-        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
-        "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
-        "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
-        "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
-        "https://www.cbsnews.com/news/fatal-subway-attack-highlights-surge-nyc-felony-assaults/",
-        "https://www.timesofisrael.com/liveblog_entry/us-jewish-groups-back-asian-community-after-killing-of-chinese-immigrant-in-nyc-subway-attack/",
-        "https://www.abc.net.au/news/2026-12-07/new-york-chinese-immigrant-chef-dies-beating-subway/107470700",
-        "https://apnews.com/article/938481103c649846969bd1b281ade301",
-        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881660",
-        "https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736",
-        "https://www.news.cn/world/20261207/d1ceadc2f7ae41b6ad2a38d5d4ad3222/c.html",
-        "https://www.jpost.com/international/article-917345",
-        "https://elpais.com/us/migracion/2026-12-07/justicia-para-liang-jie-cai-conmocion-por-el-asesinato-a-golpes-de-un-inmigrante-chino-en-el-metro-de-nueva-york.html",
-        "https://www.ktvu.com/video/fmc-gk2q6yekjlgis0tr",
-        "https://www.worldjournal.com/wj/story/121382/9923243",
-        "https://www.worldjournal.com/wj/story/121382/9922791",
-        "https://www.worldjournal.com/wj/story/121470/9922759",
-        "https://www.worldjournal.com/wj/amp/story/121469/9922694",
-        "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
-        "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
-        "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
-        "https://www.worldjournal.com/wj/story/121470/9922750",
-        "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
-        "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
-        "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
-        "https://newyork.news12.com/adult-crime-adult-time-new-yorkers-pack-cadman-plaza-park-demanding-accountability-for-teens-responsible-for-brutal-thanksgiving-eve-subway-slaying",
-        "https://world.people.com.cn/n1/2026/1206/c1002-40846542.html",
-        "https://hiphopenquirer.com/story/jacky-liang-brooklyn-subway-homicide",
-        "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
-        "https://www.amny.com/news/gofundme-slain-chinese-chef-nearly-reaches-goal/",
-        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
-        "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/",
-        "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
-        "https://www.foxnews.com/media/joe-sweeney-calls-out-media-coverage-chinese-immigrant-brooklyn-chef-assaulted-teens",
-        "https://www.newsweek.com/nyc-subway-murders-more-than-double-in-zohran-mamdanis-first-year-12798563",
-        "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
-        "https://www.aaja.org/2026/12/06/aaja-urges-newsrooms-to-continue-with-responsible-sustained-coverage-of-the-beating-death-of-new-yorks-jacky-jie-cai-liang/",
-        "https://www.foxnews.com/media/abc-news-draws-backlash-reporting-chinese-chef-succumbed-injuries-after-subway-beating",
-        "https://nypost.com/2026/12/04/opinion/left-politicians-dont-care-about-the-immigrant-beaten-to-death-by-teenagers/",
-        "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html",
-        "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/",
-        "https://www.nysenate.gov/legislation/bills/2025/A8042",
-        "https://www.nysenate.gov/legislation/bills/2025/A10124",
-        "https://comptroller.nyc.gov/about/duties-of-the-comptroller/",
-        "https://www.advocate.nyc.gov/about/the-office",
-        "https://portal.311.nyc.gov/article/?kanumber=KA-01204",
-        "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
-        "https://www.nysenate.gov/legislation/bills/2025/A4968",
-        "https://www.nysenate.gov/legislation/bills/2025/A11222",
-        "https://www.nysenate.gov/legislation/bills/2025/S9938",
-        "https://www.brooklynda.org/",
-        "https://www.brooklynda.org/press-releases/",
-        "https://www.nyc.gov/site/law/news/news.page",
-        "https://www.nyc.gov/mayors-office/news",
-        "https://abcnews.com/International/wireStory/fatal-new-york-subway-beating-sparks-protest-china-138717437",
-        "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
-        "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
-        "https://asamnews.com/2026/12/07/black-asian-unity-jacky-liang-murder-visas-mamdani-trump/",
-        "https://abc7news.com/videoClip/20128562/",
-        "https://www.zaobao.com.sg/news/china/story20261207-10118933",
-        "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html",
-        "https://www.audacy.com/kcbsradio/news/national/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301",
-        "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
-        "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
-        "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
-        "https://blog.aabany.org/2026/12/07/napaba-mourns-the-killing-of-liang-jie-cai-and-calls-for-justice/",
-        "https://api.fxtwitter.com/status/2130018364474945808",
-        "https://api.fxtwitter.com/status/2130017046326829157",
-        "https://api.fxtwitter.com/status/2129964233806725499",
-        "https://api.fxtwitter.com/status/2129949595954229544"
+        "https://www.nyc.gov/mayors-office/contact-the-mayor",
+        "https://council.nyc.gov/julie-menin/",
+        "https://council.nyc.gov/districts/",
+        "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page",
+        "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+        "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page",
+        "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page",
+        "https://www.mta.info/contact-us",
+        "https://contact.mta.info/s/customer-feedback",
+        "https://www.governor.ny.gov/content/governor-contact-form",
+        "https://www.nysenate.gov/find-my-senator",
+        "https://assembly.state.ny.us/mem/search/",
+        "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/",
+        "https://comptroller.nyc.gov/about/contact-our-office/",
+        "https://advocate.nyc.gov/intake",
+        "https://council.nyc.gov/district-38/",
+        "https://council.nyc.gov/district-44/",
+        "https://www.nysenate.gov/senators/sam-sutton/contact",
+        "https://assembly.state.ny.us/mem/Simcha-Eichenstein/contact/",
+        "https://assembly.state.ny.us/mem/Marcela-Mitaynes/contact/",
+        "https://goldman.house.gov/services/help-federal-agency",
+        "https://www.brooklynda.org/das-action-center/",
+        "https://www.brooklynda.org/victim-services-unit/",
+        "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page",
+        "https://www.nyc.gov/site/familycourtdivision/contact/contact.page",
+        "https://www.nycourts.gov/about-us/contact-us",
+        "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros",
+        "https://ag.ny.gov/publications/language-access",
+        "https://webfiles.nycourts.gov/public/2025-12/complaintform-fillable.pdf",
+        "https://cjc.ny.gov/faq.html",
+        "https://www.nyscjcforms.com/",
+        "https://ovs.ny.gov/form/contact-form",
+        "https://ovs.ny.gov/contact-us",
+        "https://www.house.gov/representatives/find-your-representative",
+        "https://www.schumer.senate.gov/contact/message-chuck",
+        "https://www.gillibrand.senate.gov/contact/email-me/",
+        "https://www.schumer.senate.gov/services",
+        "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+        "https://www.justice.gov/contact-us",
+        "https://www.justice.gov/doj/webform/your-message-department-justice",
+        "https://civilrights.justice.gov/",
+        "https://civilrights.justice.gov/report/",
+        "https://www.justice.gov/hatecrimes/report-a-hate-crime",
+        "https://probono.aabany.org/",
+        "https://probono.aabany.org/what-we-do",
+        "https://help.cnn.com/Feedback",
+        "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments",
+        "https://abcnews.com/US/tip-share-abc-news/story?id=61304290",
+        "https://abc7ny.com/post/contact-eyewitness-news-story-tips/1509867/",
+        "https://abc7ny.com/extras/reporttypo/",
+        "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/",
+        "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor",
+        "https://help.nytimes.com/115003870867-Reader-Submissions/115014809107-New-York-Times-Opinion-Guest-Essays",
+        "https://www.ms.now/msnbc-info/contact-us-n1301857",
+        "https://msnow.zendesk.com/hc/en-us/articles/43347980101659-How-do-I-contact-MS-NOW"
       ],
-      "note": "更新4职责卡与司法里程碑。核查9官方政策来源；保留提案/法律区别、家庭法院公诉与裁判职责。不是重新核查全部地理选区。"
+      "note": "用户请求扩充行动指南：核实58个联系渠道，提供34组中英主题和正文；分开公共机构与媒体/服务机构。核查范围为联系用途与模板适配，不重新核查既有案情、法案或选区界。MTA反馈表为官方链接的动态表单；Goldman普通联系页未取得，使用已核实办公电话。"
     },
     "petitions": {
       "status": "partial",
@@ -13210,7 +13229,600 @@
           "note": "Public search page returned HTTP200, but no results were server-rendered; not treated as a verified empty search."
         }
       ]
-    }
+    },
+    "action_guide_contacts": [
+      {
+        "id": "mayor-form",
+        "url": "https://www.nyc.gov/mayors-office/contact-the-mayor",
+        "evidence_urls": [
+          "https://www.nyc.gov/mayors-office/contact-the-mayor"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "要求市府统筹安全方案、执行期限与进度；表单限500字符，填邮箱可收确认。"
+      },
+      {
+        "id": "speaker-email",
+        "url": "mailto:SpeakerMenin@council.nyc.gov",
+        "evidence_urls": [
+          "https://council.nyc.gov/julie-menin/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "要求市议会监督听证、预算审议及部门公开答复。"
+      },
+      {
+        "id": "council-finder",
+        "url": "https://council.nyc.gov/districts/",
+        "evidence_urls": [
+          "https://council.nyc.gov/districts/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "输入地址及所在区，找到自己的市议员和公开邮箱。"
+      },
+      {
+        "id": "nypd-commissioner-form",
+        "url": "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "夜间巡防、家属通知及语言服务改进；限2000字符，非紧急渠道。"
+      },
+      {
+        "id": "nypd-iab-email",
+        "url": "mailto:IAB@NYPD.org",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+          "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "针对具体语言服务被拒或不足的投诉；一般政策倡议用局长表单。"
+      },
+      {
+        "id": "nypd-iab-phone",
+        "url": "tel:+12127418401",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+          "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "IAB接收具体投诉，全天候受理。"
+      },
+      {
+        "id": "nypd-general",
+        "url": "tel:+16466105000",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "一般咨询；紧急危险拨911，非紧急市政服务可拨311。"
+      },
+      {
+        "id": "mta-feedback",
+        "url": "https://contact.mta.info/s/customer-feedback",
+        "evidence_urls": [
+          "https://www.mta.info/contact-us",
+          "https://contact.mta.info/s/customer-feedback"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "反映车站设施、求助设备和运营问题，要求转交负责部门。"
+      },
+      {
+        "id": "mta-phone",
+        "url": "tel:511",
+        "evidence_urls": [
+          "https://www.mta.info/contact-us"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "拨511后说MTA或Subways and Buses；NYPD警员并非MTA员工。"
+      },
+      {
+        "id": "governor-form",
+        "url": "https://www.governor.ny.gov/content/governor-contact-form",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/content/governor-contact-form"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "州级预算、MTA治理、少年司法政策及跨部门安排。"
+      },
+      {
+        "id": "governor-phone",
+        "url": "tel:+15184748390",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/content/governor-contact-form"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "州长办公室公布的联系电话，办公时间9:00—17:00。"
+      },
+      {
+        "id": "senator-finder",
+        "url": "https://www.nysenate.gov/find-my-senator",
+        "evidence_urls": [
+          "https://www.nysenate.gov/find-my-senator"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "输入纽约州地址及邮编查找代表。"
+      },
+      {
+        "id": "assembly-finder",
+        "url": "https://assembly.state.ny.us/mem/search/",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/search/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "输入地址查找州众议员并进入官方联系页面。"
+      },
+      {
+        "id": "comptroller-audit",
+        "url": "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/",
+        "evidence_urls": [
+          "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "提出市府资金与服务绩效审计建议；建议正文限500词。"
+      },
+      {
+        "id": "comptroller-phone",
+        "url": "tel:+12126693916",
+        "evidence_urls": [
+          "https://comptroller.nyc.gov/about/contact-our-office/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "政府服务问题、建议审计及其他市政服务咨询。"
+      },
+      {
+        "id": "public-advocate-form",
+        "url": "https://advocate.nyc.gov/intake",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "政府服务投诉和部门协调；可要求免费口译。"
+      },
+      {
+        "id": "public-advocate-email",
+        "url": "mailto:gethelp@advocate.nyc.gov",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "政府服务投诉、未回应问题及部门协调。"
+      },
+      {
+        "id": "public-advocate-phone",
+        "url": "tel:+12126697250",
+        "evidence_urls": [
+          "https://advocate.nyc.gov/intake"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "咨询或跟进政府服务投诉。"
+      },
+      {
+        "id": "aviles-email",
+        "url": "mailto:District38@council.nyc.gov",
+        "evidence_urls": [
+          "https://council.nyc.gov/district-38/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "协调车站北端周边安全、市政服务及市议会监督。"
+      },
+      {
+        "id": "felder-email",
+        "url": "mailto:AskSimcha@council.nyc.gov",
+        "evidence_urls": [
+          "https://council.nyc.gov/district-44/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "协调车站南端周边安全、市政服务及市议会监督。"
+      },
+      {
+        "id": "sutton-email",
+        "url": "mailto:sutton@nysenate.gov",
+        "evidence_urls": [
+          "https://www.nysenate.gov/senators/sam-sutton/contact"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "州法、州预算及MTA治理；车站相关州参议员。"
+      },
+      {
+        "id": "eichenstein-email",
+        "url": "mailto:EichensteinS@nyassembly.gov",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/Simcha-Eichenstein/contact/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "州法、州预算及MTA治理；车站南端相关代表。"
+      },
+      {
+        "id": "mitaynes-email",
+        "url": "mailto:mitaynesm@nyassembly.gov",
+        "evidence_urls": [
+          "https://assembly.state.ny.us/mem/Marcela-Mitaynes/contact/"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "州法、州预算及MTA治理；车站北端相关代表。"
+      },
+      {
+        "id": "goldman-phone",
+        "url": "tel:+17183127575",
+        "evidence_urls": [
+          "https://goldman.house.gov/services/help-federal-agency"
+        ],
+        "checked_at": "2026-12-07T22:07:32.293070Z",
+        "status": "checked",
+        "scope": "政策意见或询问受理范围，可向布鲁克林办公室联系。"
+      },
+      {
+        "id": "brooklyn-da-contact-1",
+        "url": "mailto:DAAction@Brooklynda.org",
+        "evidence_urls": [
+          "https://www.brooklynda.org/das-action-center/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "刑事司法关切及线索，评估后转办"
+      },
+      {
+        "id": "brooklyn-da-contact-2",
+        "url": "tel:+17182502340",
+        "evidence_urls": [
+          "https://www.brooklynda.org/das-action-center/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "周一至周五 9:00–17:00（纽约时间）"
+      },
+      {
+        "id": "brooklyn-da-contact-3",
+        "url": "tel:+17182503820",
+        "evidence_urls": [
+          "https://www.brooklynda.org/victim-services-unit/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "受害者及家属服务，不用于重复投递公众意见"
+      },
+      {
+        "id": "law-department-family-court-contact-1",
+        "url": "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "少年司法程序与部门工作关切"
+      },
+      {
+        "id": "law-department-family-court-contact-2",
+        "url": "tel:+17187245300",
+        "evidence_urls": [
+          "https://www.nyc.gov/site/familycourtdivision/contact/contact.page"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "Kings County 家庭法院公诉部门"
+      },
+      {
+        "id": "courts-contact-1",
+        "url": "https://www.nycourts.gov/about-us/contact-us",
+        "evidence_urls": [
+          "https://www.nycourts.gov/about-us/contact-us"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "一般程序与公开信息指引"
+      },
+      {
+        "id": "courts-contact-2",
+        "url": "tel:+18002687869",
+        "evidence_urls": [
+          "https://www.nycourts.gov/about-us/contact-us"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "可提供英语以外的口译帮助"
+      },
+      {
+        "id": "court-language-access-contact-1",
+        "url": "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros",
+        "evidence_urls": [
+          "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "申请口译与查询处理流程"
+      },
+      {
+        "id": "court-language-access-contact-2",
+        "url": "tel:+16463865670",
+        "evidence_urls": [
+          "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "法院语言服务咨询"
+      },
+      {
+        "id": "court-language-access-contact-3",
+        "url": "mailto:interpretercomplaints@nycourts.gov",
+        "evidence_urls": [
+          "https://ag.ny.gov/publications/language-access",
+          "https://webfiles.nycourts.gov/public/2025-12/complaintform-fillable.pdf"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "仅适用于具体法院口译问题"
+      },
+      {
+        "id": "judicial-conduct-contact-1",
+        "url": "https://www.nyscjcforms.com/",
+        "evidence_urls": [
+          "https://cjc.ny.gov/faq.html",
+          "https://www.nyscjcforms.com/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "有具体事实的法官伦理投诉"
+      },
+      {
+        "id": "judicial-conduct-contact-2",
+        "url": "https://cjc.ny.gov/faq.html",
+        "evidence_urls": [
+          "https://cjc.ny.gov/faq.html"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "区分伦理投诉与司法上诉"
+      },
+      {
+        "id": "victim-services-contact-1",
+        "url": "https://ovs.ny.gov/form/contact-form",
+        "evidence_urls": [
+          "https://ovs.ny.gov/form/contact-form"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "咨询援助资格、申请流程和资源"
+      },
+      {
+        "id": "victim-services-contact-2",
+        "url": "tel:+18002478035",
+        "evidence_urls": [
+          "https://ovs.ny.gov/contact-us"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "受害者援助与赔偿咨询"
+      },
+      {
+        "id": "victim-services-contact-3",
+        "url": "https://ovs.ny.concerncenter.com/",
+        "evidence_urls": [
+          "https://ovs.ny.gov/contact-us"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "按需要寻找 OVS 资助的服务机构"
+      },
+      {
+        "id": "federal-lawmakers-contact-1",
+        "url": "https://www.house.gov/representatives/find-your-representative",
+        "evidence_urls": [
+          "https://www.house.gov/representatives/find-your-representative"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "联系自己的现任选区办公室"
+      },
+      {
+        "id": "federal-lawmakers-contact-2",
+        "url": "https://www.schumer.senate.gov/contact/message-chuck",
+        "evidence_urls": [
+          "https://www.schumer.senate.gov/contact/message-chuck"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "纽约州联邦参议员政策意见"
+      },
+      {
+        "id": "federal-lawmakers-contact-3",
+        "url": "https://www.gillibrand.senate.gov/contact/email-me/",
+        "evidence_urls": [
+          "https://www.gillibrand.senate.gov/contact/email-me/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "纽约州联邦参议员政策意见"
+      },
+      {
+        "id": "federal-lawmakers-contact-4",
+        "url": "https://www.schumer.senate.gov/services",
+        "evidence_urls": [
+          "https://www.schumer.senate.gov/services"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "受理范围内的签证等个案查询"
+      },
+      {
+        "id": "federal-lawmakers-contact-5",
+        "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+        "evidence_urls": [
+          "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "纽约居民的联邦机构事项"
+      },
+      {
+        "id": "doj-public-concern-contact-1",
+        "url": "https://www.justice.gov/doj/webform/your-message-department-justice",
+        "evidence_urls": [
+          "https://www.justice.gov/contact-us",
+          "https://www.justice.gov/doj/webform/your-message-department-justice"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "公众政策意见与部门转办"
+      },
+      {
+        "id": "civil-rights-evidence-contact-1",
+        "url": "https://civilrights.justice.gov/report/",
+        "evidence_urls": [
+          "https://civilrights.justice.gov/",
+          "https://civilrights.justice.gov/report/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "具体涉嫌民权侵害信息"
+      },
+      {
+        "id": "civil-rights-evidence-contact-2",
+        "url": "https://tips.fbi.gov/",
+        "evidence_urls": [
+          "https://www.justice.gov/hatecrimes/report-a-hate-crime"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "涉嫌仇恨犯罪等犯罪线索"
+      },
+      {
+        "id": "civil-rights-evidence-contact-3",
+        "url": "tel:+18002255324",
+        "evidence_urls": [
+          "https://www.justice.gov/hatecrimes/report-a-hate-crime"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "犯罪线索"
+      },
+      {
+        "id": "aabany-legal-support-contact-1",
+        "url": "https://probono.aabany.org/",
+        "evidence_urls": [
+          "https://probono.aabany.org/"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "查看免费诊所及社区法律资源"
+      },
+      {
+        "id": "aabany-legal-support-contact-2",
+        "url": "mailto:probono@aabany.org",
+        "evidence_urls": [
+          "https://probono.aabany.org/",
+          "https://probono.aabany.org/what-we-do"
+        ],
+        "checked_at": "2026-12-07T22:07:55.093043+00:00",
+        "status": "checked",
+        "scope": "咨询、社区合作或志愿服务"
+      },
+      {
+        "id": "cnn-editorial",
+        "url": "https://help.cnn.com/Feedback",
+        "evidence_urls": [
+          "https://help.cnn.com/Feedback"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "选择 Editorial Feedback，再选相关节目或新闻类别；附原文链接和发布日期。"
+      },
+      {
+        "id": "abc-feedback",
+        "url": "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments",
+        "evidence_urls": [
+          "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "选择 ABCNews.com comments 或对应节目，再选 Complaint／Comment；正文限 500 字符。"
+      },
+      {
+        "id": "abc-newstip",
+        "url": "mailto:news.tips@abc.com",
+        "evidence_urls": [
+          "https://abcnews.com/US/tip-share-abc-news/story?id=61304290"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "用于新的事实、采访线索或调查建议；一般报道意见请优先使用反馈表单。"
+      },
+      {
+        "id": "abc7-correction",
+        "url": "https://abc7ny.com/extras/reporttypo/",
+        "evidence_urls": [
+          "https://abc7ny.com/post/contact-eyewitness-news-story-tips/1509867/",
+          "https://abc7ny.com/extras/reporttypo/"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "对应 ABC7NY 文章中的 Report a correction or typo；填写具体文章链接。"
+      },
+      {
+        "id": "abc7-newstip",
+        "url": "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/",
+        "evidence_urls": [
+          "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "用于新的新闻事实、线索或采访建议。"
+      },
+      {
+        "id": "nyt-corrections",
+        "url": "mailto:corrections@nytimes.com",
+        "evidence_urls": [
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "报告新闻文章中具体、可核对的事实错误；附原文与证据。"
+      },
+      {
+        "id": "nyt-editorial",
+        "url": "mailto:editorial@nytimes.com",
+        "evidence_urls": [
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor",
+          "https://help.nytimes.com/115003870867-Reader-Submissions/115014809107-New-York-Times-Opinion-Guest-Essays"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "联系评论版编辑，反映评论文章或编辑立场的具体问题。"
+      },
+      {
+        "id": "msnow-editorial",
+        "url": "mailto:msnowinfo@ms.now",
+        "evidence_urls": [
+          "https://www.ms.now/msnbc-info/contact-us-n1301857",
+          "https://msnow.zendesk.com/hc/en-us/articles/43347980101659-How-do-I-contact-MS-NOW"
+        ],
+        "checked_at": "2026-12-07T22:08:20.556094+00:00",
+        "status": "checked",
+        "scope": "官方编辑反馈、意见及错误报告邮箱；注明节目、播出日期和时间。"
+      }
+    ]
   },
   "pending_claims": [
     {
@@ -102820,6 +103432,134 @@
         "GoFundMe旧X主帖404，保留计数和原观察时间。",
         "部分媒体原页、官方列表或探索账号访问受限，见逐源记录。"
       ]
+    },
+    {
+      "run_type": "user_requested_action_guide",
+      "started_at": "2026-12-07T22:03:28Z",
+      "completed_at": "2026-12-07T22:15:48.001526Z",
+      "scope_tabs": [
+        "literacy"
+      ],
+      "tabs": {
+        "literacy": {
+          "status": "checked",
+          "checked_at": "2026-12-07T22:15:48.001526Z",
+          "added_ids": [
+            "city-mayor",
+            "city-council",
+            "nypd-safety",
+            "nypd-language-complaint",
+            "mta-safety",
+            "state-governor",
+            "state-lawmakers",
+            "city-comptroller",
+            "public-advocate",
+            "station-council",
+            "brooklyn-da-request",
+            "law-department-family-court-request",
+            "courts-request",
+            "court-language-access-request",
+            "judicial-conduct-request",
+            "victim-services-request",
+            "federal-lawmakers-request",
+            "doj-public-concern-request",
+            "civil-rights-evidence-request",
+            "aabany-legal-support-request",
+            "federal-casework",
+            "media-cnn-request",
+            "media-abc-news-request",
+            "media-abc7ny-request",
+            "media-nyt-request",
+            "media-ms-now-request",
+            "station-senator",
+            "station-assembly",
+            "station-federal",
+            "media-abc-news-tip",
+            "media-abc7ny-tip",
+            "nyt-opinion",
+            "court-language-complaint",
+            "da-family-resources"
+          ],
+          "updated_ids": [
+            "city-government",
+            "nypd",
+            "mta-governor",
+            "state-legislature",
+            "comptroller",
+            "public-advocate",
+            "brooklyn-da",
+            "law-department-family-court",
+            "courts",
+            "victim-services",
+            "federal-lawmakers",
+            "doj-public-concern"
+          ],
+          "checked_urls": [
+            "https://www.nyc.gov/mayors-office/contact-the-mayor",
+            "https://council.nyc.gov/julie-menin/",
+            "https://council.nyc.gov/districts/",
+            "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page",
+            "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+            "https://www.nyc.gov/site/nypd/bureaus/investigative/internal-affairs.page",
+            "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page",
+            "https://www.mta.info/contact-us",
+            "https://contact.mta.info/s/customer-feedback",
+            "https://www.governor.ny.gov/content/governor-contact-form",
+            "https://www.nysenate.gov/find-my-senator",
+            "https://assembly.state.ny.us/mem/search/",
+            "https://comptroller.nyc.gov/services/for-the-public/audit/suggest-an-audit/",
+            "https://comptroller.nyc.gov/about/contact-our-office/",
+            "https://advocate.nyc.gov/intake",
+            "https://council.nyc.gov/district-38/",
+            "https://council.nyc.gov/district-44/",
+            "https://www.nysenate.gov/senators/sam-sutton/contact",
+            "https://assembly.state.ny.us/mem/Simcha-Eichenstein/contact/",
+            "https://assembly.state.ny.us/mem/Marcela-Mitaynes/contact/",
+            "https://goldman.house.gov/services/help-federal-agency",
+            "https://www.brooklynda.org/das-action-center/",
+            "https://www.brooklynda.org/victim-services-unit/",
+            "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page",
+            "https://www.nyc.gov/site/familycourtdivision/contact/contact.page",
+            "https://www.nycourts.gov/about-us/contact-us",
+            "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros",
+            "https://ag.ny.gov/publications/language-access",
+            "https://webfiles.nycourts.gov/public/2025-12/complaintform-fillable.pdf",
+            "https://cjc.ny.gov/faq.html",
+            "https://www.nyscjcforms.com/",
+            "https://ovs.ny.gov/form/contact-form",
+            "https://ovs.ny.gov/contact-us",
+            "https://www.house.gov/representatives/find-your-representative",
+            "https://www.schumer.senate.gov/contact/message-chuck",
+            "https://www.gillibrand.senate.gov/contact/email-me/",
+            "https://www.schumer.senate.gov/services",
+            "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+            "https://www.justice.gov/contact-us",
+            "https://www.justice.gov/doj/webform/your-message-department-justice",
+            "https://civilrights.justice.gov/",
+            "https://civilrights.justice.gov/report/",
+            "https://www.justice.gov/hatecrimes/report-a-hate-crime",
+            "https://probono.aabany.org/",
+            "https://probono.aabany.org/what-we-do",
+            "https://help.cnn.com/Feedback",
+            "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments",
+            "https://abcnews.com/US/tip-share-abc-news/story?id=61304290",
+            "https://abc7ny.com/post/contact-eyewitness-news-story-tips/1509867/",
+            "https://abc7ny.com/extras/reporttypo/",
+            "https://abc7ny.com/post/submit-news-tip-eyewitness/2599968/",
+            "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor",
+            "https://help.nytimes.com/115003870867-Reader-Submissions/115014809107-New-York-Times-Opinion-Guest-Essays",
+            "https://www.ms.now/msnbc-info/contact-us-n1301857",
+            "https://msnow.zendesk.com/hc/en-us/articles/43347980101659-How-do-I-contact-MS-NOW"
+          ],
+          "note": "用户请求扩充行动指南：核实58个联系渠道，提供34组中英主题和正文；分开公共机构与媒体/服务机构。核查范围为联系用途与模板适配，不重新核查既有案情、法案或选区界。MTA反馈表为官方链接的动态表单；Goldman普通联系页未取得，使用已核实办公电话。"
+        }
+      },
+      "status": "checked",
+      "note": "Two responsibility sections, verified contacts, 34 bilingual template sets. Existing pages and historical content preserved; no messages or forms submitted.",
+      "limitations": [
+        "Goldman一般联系页读取失败；仅展示已核实办公电话。",
+        "动态表单以官方入口与公开说明核实，未填写、提交或测试个人信息。"
+      ]
     }
   ],
   "retired_tabs": {
@@ -102908,7 +103648,8 @@
     "stop_at": "2026-12-16T06:32:37Z",
     "last_petitions_check_at": "2026-12-07T21:48:11.620943Z",
     "last_literacy_check_at": "2026-12-07T21:51:48.679050Z",
-    "last_credible_posts_check_at": "2026-12-07T21:23:34.275993Z"
+    "last_credible_posts_check_at": "2026-12-07T21:23:34.275993Z",
+    "last_action_guide_update_at": "2026-12-07T22:15:48.001526Z"
   },
   "editorial_changes": [
     {
@@ -102937,6 +103678,47 @@
         "2129418610687050187"
       ],
       "note": "Add社会反思pill; moveLinkLaurencardoutofawareness; preservealloriginalpostandcrediblefollowuplinks."
+    },
+    {
+      "at": "2026-12-07T22:15:48.001526Z",
+      "type": "user_requested_action_guide",
+      "updated_record_ids": [
+        "city-mayor",
+        "city-council",
+        "nypd-safety",
+        "nypd-language-complaint",
+        "mta-safety",
+        "state-governor",
+        "state-lawmakers",
+        "city-comptroller",
+        "public-advocate",
+        "station-council",
+        "brooklyn-da-request",
+        "law-department-family-court-request",
+        "courts-request",
+        "court-language-access-request",
+        "judicial-conduct-request",
+        "victim-services-request",
+        "federal-lawmakers-request",
+        "doj-public-concern-request",
+        "civil-rights-evidence-request",
+        "aabany-legal-support-request",
+        "federal-casework",
+        "media-cnn-request",
+        "media-abc-news-request",
+        "media-abc7ny-request",
+        "media-nyt-request",
+        "media-ms-now-request",
+        "station-senator",
+        "station-assembly",
+        "station-federal",
+        "media-abc-news-tip",
+        "media-abc7ny-tip",
+        "nyt-opinion",
+        "court-language-complaint",
+        "da-family-resources"
+      ],
+      "note": "授权权利与责任页展示政府/媒体/服务机构联系方式与中英复制模板。其他页面原外链限制保留。联署页增加站内指南入口；导航保持六页。"
     }
   ]
 }
