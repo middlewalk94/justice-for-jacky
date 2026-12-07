@@ -95398,6 +95398,17 @@
         "da-family-resources"
       ],
       "note": "授权权利与责任页展示政府/媒体/服务机构联系方式与中英复制模板。其他页面原外链限制保留。联署页增加站内指南入口；导航保持六页。"
+    },
+    {
+      "at": "2026-12-07T23:36:25.292243Z",
+      "type": "user_requested_public_safety_label",
+      "updated_record_ids": [
+        "share-filter-safety",
+        "post-category-safety",
+        "petition-category-safety",
+        "share-section-safety"
+      ],
+      "note": "Rename safety pill and matching category labels to 公共安全; broaden category intro to transit and neighborhood safety, violence prevention and emergency assistance. Preserve original post details and existing sorting; no new source verification implied."
     }
   ]
 }
