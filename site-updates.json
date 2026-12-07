@@ -844,40 +844,48 @@
       "note": "新增500万美元筹款、Malliotakis正式致信、家庭法院听证与据ABC报道的指控升级3节点。12/4与12/5司法历史保留并连接新节点，CAIPA参与旧游行证据内部补充。听证结果、联邦立案及签证实际签发/抵美尚未核实。"
     },
     "literacy": {
-      "status": "partial",
-      "checked_at": "2026-12-07T18:55:27.890197Z",
-      "added_ids": [],
+      "status": "checked",
+      "checked_at": "2026-12-07T21:13:00.324963Z",
+      "added_ids": [
+        "district-city-council",
+        "district-state-senate",
+        "district-state-assembly",
+        "district-us-house"
+      ],
       "updated_ids": [
-        "brooklyn-da",
-        "milestone-01",
-        "milestone-04"
+        "city-government",
+        "state-legislature",
+        "federal-lawmakers"
       ],
       "checked_urls": [
+        "https://council.nyc.gov/district-38/",
+        "https://council.nyc.gov/district-44/",
+        "https://www.nysenate.gov/senators/sam-sutton/about",
+        "https://assembly.state.ny.us/mem/Simcha-Eichenstein/",
+        "https://www.assembly.state.ny.us/mem/Marcela-Mitaynes",
+        "https://www.house.gov/representatives",
+        "https://goldman.house.gov/services/help-federal-agency",
+        "https://www.senate.gov/states/NY/intro.htm",
+        "https://www.schumer.senate.gov/services",
+        "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+        "https://www.nysenate.gov/senators/john-c-liu/about",
+        "https://www.assembly.state.ny.us/mem/Jenifer-Rajkumar",
+        "https://meng.house.gov/about-0",
+        "https://jeffries.house.gov/about/",
+        "https://council.nyc.gov/district-43/",
+        "https://data.ny.gov/resource/39hk-dx4f.json?gtfs_stop_id=B13",
+        "https://data.ny.gov/resource/i9wp-a4ja.json?gtfs_stop_id=B13",
+        "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/nyccwi_metadata.pdf",
+        "https://data.cityofnewyork.us/api/views/mkqi-d8x3.json",
+        "https://data.cityofnewyork.us/api/views/afns-vxeu.json",
+        "https://data.cityofnewyork.us/api/views/5yfv-9hkp.json",
+        "https://data.cityofnewyork.us/api/views/j3u5-usz2.json",
         "https://www.nysenate.gov/legislation/bills/2025/A8042",
         "https://www.nysenate.gov/legislation/bills/2025/A10124",
         "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
-        "https://legislation.nysenate.gov/pdf/bills/2025/A6553C",
-        "https://www.nysenate.gov/legislation/bills/2025/A4968",
-        "https://www.nysenate.gov/legislation/bills/2025/A11222",
-        "https://www.nyc.gov/site/familycourtdivision/about/about.page",
-        "https://council.nyc.gov/district-32/",
-        "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
-        "https://x.com/RepNicole/status/2129975463137493174",
-        "https://api.fxtwitter.com/RepNicole/status/2129975463137493174",
-        "https://x.com/JoannAriola32/status/2129987366484050156",
-        "https://api.fxtwitter.com/JoannAriola32/status/2129987366484050156",
-        "https://x.com/AAAJ_AAJC/status/2129989492127813909",
-        "https://api.fxtwitter.com/AAAJ_AAJC/status/2129989492127813909",
-        "https://x.com/RepJudyChu/status/2129985459820564740",
-        "https://api.fxtwitter.com/RepJudyChu/status/2129985459820564740",
-        "https://x.com/nycpa/status/2129974507142365630",
-        "https://api.fxtwitter.com/nycpa/status/2129974507142365630",
-        "https://x.com/NYDailyNews/status/2129997071604170812",
-        "https://api.fxtwitter.com/NYDailyNews/status/2129997071604170812",
-        "https://x.com/NYPostOpinion/status/2129995992829170064",
-        "https://api.fxtwitter.com/NYPostOpinion/status/2129995992829170064"
+        "https://www.nysenate.gov/legislation/bills/2025/A4968"
       ],
-      "note": "更新DA追问事项和司法、联邦支持2个里程碑。六法案无已核实状态变化；实际职责和官网读取范围逐项记录，未给全部10机构刷新核实时间。"
+      "note": "用户请求的选区专项核查：MTA站点及4入口与DCP26C边界20项空间查询，核对现任名录；补4层地域代表及2位全州联邦参议员，明确跨区协助和提案关系。复核4项既有法案状态。非全页机构职责刷新，不更新其他5页及帖子计数。"
     },
     "media": {
       "status": "partial",
@@ -88391,6 +88399,204 @@
           "resolution": "Escalated public-source read succeeded"
         }
       ]
+    },
+    {
+      "run_type": "user_requested_district_audit",
+      "started_at": "2026-12-07T21:00:00Z",
+      "completed_at": "2026-12-07T21:13:00.324963Z",
+      "scope_tabs": [
+        "literacy"
+      ],
+      "tabs": {
+        "literacy": {
+          "status": "checked",
+          "checked_at": "2026-12-07T21:13:00.324963Z",
+          "added_ids": [
+            "district-city-council",
+            "district-state-senate",
+            "district-state-assembly",
+            "district-us-house"
+          ],
+          "updated_ids": [
+            "city-government",
+            "state-legislature",
+            "federal-lawmakers"
+          ],
+          "checked_urls": [
+            "https://council.nyc.gov/district-38/",
+            "https://council.nyc.gov/district-44/",
+            "https://www.nysenate.gov/senators/sam-sutton/about",
+            "https://assembly.state.ny.us/mem/Simcha-Eichenstein/",
+            "https://www.assembly.state.ny.us/mem/Marcela-Mitaynes",
+            "https://www.house.gov/representatives",
+            "https://goldman.house.gov/services/help-federal-agency",
+            "https://www.senate.gov/states/NY/intro.htm",
+            "https://www.schumer.senate.gov/services",
+            "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+            "https://www.nysenate.gov/senators/john-c-liu/about",
+            "https://www.assembly.state.ny.us/mem/Jenifer-Rajkumar",
+            "https://meng.house.gov/about-0",
+            "https://jeffries.house.gov/about/",
+            "https://council.nyc.gov/district-43/",
+            "https://data.ny.gov/resource/39hk-dx4f.json?gtfs_stop_id=B13",
+            "https://data.ny.gov/resource/i9wp-a4ja.json?gtfs_stop_id=B13",
+            "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/nyccwi_metadata.pdf",
+            "https://data.cityofnewyork.us/api/views/mkqi-d8x3.json",
+            "https://data.cityofnewyork.us/api/views/afns-vxeu.json",
+            "https://data.cityofnewyork.us/api/views/5yfv-9hkp.json",
+            "https://data.cityofnewyork.us/api/views/j3u5-usz2.json",
+            "https://www.nysenate.gov/legislation/bills/2025/A8042",
+            "https://www.nysenate.gov/legislation/bills/2025/A10124",
+            "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
+            "https://www.nysenate.gov/legislation/bills/2025/A4968"
+          ],
+          "note": "用户请求的选区专项核查：MTA站点及4入口与DCP26C边界20项空间查询，核对现任名录；补4层地域代表及2位全州联邦参议员，明确跨区协助和提案关系。复核4项既有法案状态。非全页机构职责刷新，不更新其他5页及帖子计数。"
+        }
+      },
+      "status": "checked",
+      "source_checks": [
+        {
+          "url": "https://council.nyc.gov/district-38/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://council.nyc.gov/district-44/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/senators/sam-sutton/about",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://assembly.state.ny.us/mem/Simcha-Eichenstein/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.assembly.state.ny.us/mem/Marcela-Mitaynes",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.house.gov/representatives",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://goldman.house.gov/services/help-federal-agency",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.senate.gov/states/NY/intro.htm",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.schumer.senate.gov/services",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/senators/john-c-liu/about",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.assembly.state.ny.us/mem/Jenifer-Rajkumar",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://meng.house.gov/about-0",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://jeffries.house.gov/about/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://council.nyc.gov/district-43/",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.ny.gov/resource/39hk-dx4f.json?gtfs_stop_id=B13",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.ny.gov/resource/i9wp-a4ja.json?gtfs_stop_id=B13",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/nyccwi_metadata.pdf",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.cityofnewyork.us/api/views/mkqi-d8x3.json",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.cityofnewyork.us/api/views/afns-vxeu.json",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.cityofnewyork.us/api/views/5yfv-9hkp.json",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://data.cityofnewyork.us/api/views/j3u5-usz2.json",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A8042",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A10124",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A4968",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:13:00.324963Z"
+        }
+      ],
+      "limitations": [
+        "Geographic scope is the D-line station and entrances, not a private residential address or the exact attack point.",
+        "Other five tabs, X counts and unrelated agency-role checks retain previous timestamps."
+      ],
+      "resolved_access_failures": [
+        {
+          "source": "NYC DCP intersection APIs",
+          "failure": "Some initial HTTP503 responses",
+          "resolution": "Retried; all20 intersections returned district values. Initial errors preserved with successful results in internal evidence."
+        }
+      ]
     }
   ],
   "retired_tabs": {
@@ -88477,7 +88683,8 @@
     "status": "partial",
     "coverage": "101旧帖取得100条计数：99变化、1不变；GoFundMe旧主帖失败保留原值。新增5条X帖、3篇报道、3时间线节点，并更新后续事项。逐源访问及覆盖限制已记录。",
     "stop_at": "2026-12-16T06:32:37Z",
-    "last_petitions_check_at": "2026-12-07T20:48:59.461239Z"
+    "last_petitions_check_at": "2026-12-07T20:48:59.461239Z",
+    "last_literacy_check_at": "2026-12-07T21:13:00.324963Z"
   },
   "editorial_changes": [
     {

@@ -5233,7 +5233,7 @@
           {
             "id": "city-government",
             "name": "市长办公室与市议会",
-            "people": "市长 Zohran Mamdani；议长 Julie Menin；第43选区议员庄文怡。",
+            "people": "市长 Zohran Mamdani；市议长 Julie Menin。车站周边的第38、44区代表见上方。",
             "role": "市长领导行政并提出、执行预算；市议会立法、审议预算、监督部门。",
             "ask": "向市长追问安全与语言服务方案；向市议会要求监督听证、预算审查与公开进度。",
             "limit": "市长和市议会不能替法院定罪判刑，也不能单方面修改州法规定的刑事责任年龄。",
@@ -5257,6 +5257,14 @@
               {
                 "label": "市议会的立法与听证程序",
                 "url": "https://council.nyc.gov/legislation/"
+              },
+              {
+                "label": "市议会第38区：Alexa Avilés",
+                "url": "https://council.nyc.gov/district-38/"
+              },
+              {
+                "label": "市议会第44区：Simcha Felder",
+                "url": "https://council.nyc.gov/district-44/"
               }
             ]
           },
@@ -5315,10 +5323,10 @@
           {
             "id": "state-legislature",
             "name": "纽约州议会",
-            "people": "州参议员刘醇逸（第16选区）；州众议员 Jenifer Rajkumar（第38选区）。",
+            "people": "车站涉及州参议会第22区、州众议会第48及51区；相关法案也可直接向主提案人及审议委员会追问。",
             "role": "州议员提出法案、开展听证；参众两院与州长依法共同制定或修改州法。",
             "ask": "追问 A8042（Safe Subways Act）的审议、部门分工与预算；追踪 A10124 对仇恨犯罪定罪者 youthful offender 资格的修改提案。就 A6553C（9,000 Act），追问如何通过教育、住房、治疗等服务干预反复涉案者，并检验能否减少再次犯罪。也可追问 A4968 合理介入者保护提案的免责边界、重大过失等例外和公众培训。",
-            "limit": "A8042、A10124、A6553C、A4968 均仍在州众议院委员会审议，尚未成为法律；不能据此推断本案已改变程序、刑期或介入者已获得普遍免责。",
+            "limit": "截至 2026 年 12 月 7 日，A8042、A10124、A6553C、A4968 均在州众议院委员会，尚未成法；不能据此推断本案程序、刑期或介入者免责规则已改变。",
             "sources": [
               {
                 "label": "John C. Liu 官方参议员页",
@@ -5355,9 +5363,21 @@
               {
                 "label": "A4968 合理介入者保护提案：官方状态与全文",
                 "url": "https://www.nysenate.gov/legislation/bills/2025/A4968"
+              },
+              {
+                "label": "州参议会第22区：Sam Sutton",
+                "url": "https://www.nysenate.gov/senators/sam-sutton/about"
+              },
+              {
+                "label": "州众议会第48区：Simcha Eichenstein",
+                "url": "https://assembly.state.ny.us/mem/Simcha-Eichenstein/"
+              },
+              {
+                "label": "州众议会第51区：Marcela Mitaynes",
+                "url": "https://www.assembly.state.ny.us/mem/Marcela-Mitaynes"
               }
             ],
-            "verified_at": "2026-12-07T03:43:59.784171Z"
+            "verified_at": "2026-12-07T21:13:00.324963Z"
           },
           {
             "id": "comptroller",
@@ -5480,9 +5500,9 @@
           {
             "id": "federal-lawmakers",
             "name": "联邦国会议员办公室",
-            "people": "联邦众议员孟昭文（第6选区）、Hakeem Jeffries（第8选区）。",
-            "role": "参与联邦立法，并可获授权后替选民向联邦机构查询个案。",
-            "ask": "追问家属赴美协助进度、联邦机构回复，以及防仇恨和暴力预防政策支持。",
+            "people": "联邦参议员 Chuck Schumer、Kirsten Gillibrand 服务全纽约州；车站所在联邦第10区的众议员为 Dan Goldman。",
+            "role": "参与联邦立法与预算；议员办公室在受理范围内，经授权后可向联邦机构查询签证等个案。",
+            "ask": "纽约居民可向两位联邦参议员或自己的选区众议员申请联邦机构协助；追问家属赴美办理进展、受害者援助及交通安全资金。",
             "limit": "议员办公室可以协助但不能保证签证获批，也不能指挥州法院定罪、决定州案刑罚或代替执法机构认定仇恨犯罪。",
             "sources": [
               {
@@ -5504,12 +5524,552 @@
               {
                 "label": "美国众议院：议员与联邦立法职责",
                 "url": "https://www.house.gov/the-house-explained"
+              },
+              {
+                "label": "美国众议院现任名录",
+                "url": "https://www.house.gov/representatives"
+              },
+              {
+                "label": "Dan Goldman 第10选区个案协助",
+                "url": "https://goldman.house.gov/services/help-federal-agency"
+              },
+              {
+                "label": "纽约州两位联邦参议员",
+                "url": "https://www.senate.gov/states/NY/intro.htm"
+              },
+              {
+                "label": "Schumer：联邦机构个案协助",
+                "url": "https://www.schumer.senate.gov/services"
+              },
+              {
+                "label": "Gillibrand：联邦机构个案协助",
+                "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/"
               }
-            ]
+            ],
+            "verified_at": "2026-12-07T21:13:00.324963Z"
           }
         ]
       }
-    ]
+    ],
+    "district_guide": {
+      "title": "与案发车站相关的选区代表",
+      "intro": "车站安全找所在地代表协调，警务和运营找 NYPD、MTA 落实；修改州法找州议会与州长。跨区议员的声援和提案另行说明。",
+      "items": [
+        {
+          "id": "district-city-council",
+          "level": "市议会 · 第38、44选区",
+          "names": "Alexa Avilés（38）／Simcha Felder（44）",
+          "relation": "D 线 Fort Hamilton Pkwy 站北端出入口在第38区，南端在第44区。两区都与车站周边安全相关。",
+          "ask": "协调车站与周边巡防、求助设施和市政服务；通过市议会监督警务投入、语言服务及整改进度。"
+        },
+        {
+          "id": "district-state-senate",
+          "level": "州参议会 · 第22选区",
+          "names": "Sam Sutton",
+          "relation": "车站的四个出入口均在州参议会第22区。",
+          "ask": "推动州级地铁安全资金与 MTA 改进；参与少年司法、受害者保障等州法的审议和监督。"
+        },
+        {
+          "id": "district-state-assembly",
+          "level": "州众议会 · 第48、51选区",
+          "names": "Simcha Eichenstein（48）／Marcela Mitaynes（51）",
+          "relation": "车站南端出入口在第48区，北端在第51区。两区都应纳入车站改进的协调范围。",
+          "ask": "追问 MTA 设施与服务，参与州预算、听证及严重少年暴力犯罪相关法律的审议。"
+        },
+        {
+          "id": "district-us-house",
+          "level": "联邦众议院 · 纽约第10选区",
+          "names": "Dan Goldman",
+          "relation": "车站的四个出入口均在纽约第10选区。",
+          "ask": "推动联邦交通安全和受害者服务资金；为符合受理范围的居民向联邦机构查询个案。"
+        }
+      ],
+      "other_districts": {
+        "title": "庄文怡、刘醇逸、孟昭文等，为什么也与本案有关？",
+        "detail": "庄文怡（市议会第43区）参与组织声援及家属协助；刘醇逸（州参议会第16区，Queens）可参与州法审议；Jenifer Rajkumar（州众议会第38区，Queens）提出 A8042 地铁安全法案；孟昭文（联邦第6区，Queens）参与声援及联邦政策；Hakeem Jeffries（联邦第8区）已公开表示协助家属签证。他们按实际行动或政策职责列入，不替代车站所在地代表。"
+      },
+      "note": "选区依据 MTA 车站及出入口坐标与纽约市规划局现行区界。个人服务请按自己的居住选区联系办公室；车站选区不等于受害者或家属的居住选区。",
+      "as_of": "现任代表截至 2026 年 12 月 7 日。",
+      "verified_at": "2026-12-07T21:13:00.324963Z",
+      "sources": [
+        {
+          "label": "市议会第38区：Alexa Avilés",
+          "url": "https://council.nyc.gov/district-38/"
+        },
+        {
+          "label": "市议会第44区：Simcha Felder",
+          "url": "https://council.nyc.gov/district-44/"
+        },
+        {
+          "label": "州参议会第22区：Sam Sutton",
+          "url": "https://www.nysenate.gov/senators/sam-sutton/about"
+        },
+        {
+          "label": "州众议会第48区：Simcha Eichenstein",
+          "url": "https://assembly.state.ny.us/mem/Simcha-Eichenstein/"
+        },
+        {
+          "label": "州众议会第51区：Marcela Mitaynes",
+          "url": "https://www.assembly.state.ny.us/mem/Marcela-Mitaynes"
+        },
+        {
+          "label": "美国众议院现任名录",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "label": "Dan Goldman 第10选区个案协助",
+          "url": "https://goldman.house.gov/services/help-federal-agency"
+        },
+        {
+          "label": "纽约州两位联邦参议员",
+          "url": "https://www.senate.gov/states/NY/intro.htm"
+        },
+        {
+          "label": "Schumer：联邦机构个案协助",
+          "url": "https://www.schumer.senate.gov/services"
+        },
+        {
+          "label": "Gillibrand：联邦机构个案协助",
+          "url": "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/"
+        },
+        {
+          "label": "John Liu：东北 Queens 第16选区",
+          "url": "https://www.nysenate.gov/senators/john-c-liu/about"
+        },
+        {
+          "label": "Jenifer Rajkumar 第38选区",
+          "url": "https://www.assembly.state.ny.us/mem/Jenifer-Rajkumar"
+        },
+        {
+          "label": "Grace Meng：Queens 第6选区",
+          "url": "https://meng.house.gov/about-0"
+        },
+        {
+          "label": "Hakeem Jeffries：第8选区",
+          "url": "https://jeffries.house.gov/about/"
+        },
+        {
+          "label": "Susan Zhuang：第43选区",
+          "url": "https://council.nyc.gov/district-43/"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.ny.gov/resource/39hk-dx4f.json?gtfs_stop_id=B13"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.ny.gov/resource/i9wp-a4ja.json?gtfs_stop_id=B13"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/bytes/nyccwi_metadata.pdf"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.cityofnewyork.us/api/views/mkqi-d8x3.json"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.cityofnewyork.us/api/views/afns-vxeu.json"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.cityofnewyork.us/api/views/5yfv-9hkp.json"
+        },
+        {
+          "label": "官方地理数据与区界版本",
+          "url": "https://data.cityofnewyork.us/api/views/j3u5-usz2.json"
+        }
+      ],
+      "evidence": {
+        "method": "MTA B13 / station60 (D train), station reference and4entrances intersected with official NYC DCP26C layers. All20 point/layer intersections succeeded. Public guidance describes station/entrances, not precise attack location or private residence.",
+        "boundary_version": "26C; City Council metadata adopts post2023-election redistricted boundaries from release22C1. Officeholders checked separately for Dec7,2026; members-elect not substituted.",
+        "point_intersections": [
+          {
+            "point": {
+              "label": "station_reference",
+              "lon": -73.994304,
+              "lat": 40.640914
+            },
+            "kind": "council",
+            "url": "https://data.cityofnewyork.us/resource/mkqi-d8x3.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994304+40.640914%29%27%29&%24select=coun_dist",
+            "result": [
+              {
+                "coun_dist": "38"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "station_reference",
+              "lon": -73.994304,
+              "lat": 40.640914
+            },
+            "kind": "senate",
+            "url": "https://data.cityofnewyork.us/resource/afns-vxeu.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994304+40.640914%29%27%29&%24select=st_sen_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "st_sen_dist": "22"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "station_reference",
+              "lon": -73.994304,
+              "lat": 40.640914
+            },
+            "kind": "assembly",
+            "url": "https://data.cityofnewyork.us/resource/5yfv-9hkp.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994304+40.640914%29%27%29&%24select=assembly_district",
+            "result": [
+              {
+                "assembly_district": "51"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "station_reference",
+              "lon": -73.994304,
+              "lat": 40.640914
+            },
+            "kind": "congress",
+            "url": "https://data.cityofnewyork.us/resource/j3u5-usz2.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994304+40.640914%29%27%29&%24select=cong_dist",
+            "result": [
+              {
+                "cong_dist": "10"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_1",
+              "lon": -73.994423,
+              "lat": 40.640185
+            },
+            "kind": "council",
+            "url": "https://data.cityofnewyork.us/resource/mkqi-d8x3.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994423+40.640185%29%27%29&%24select=coun_dist",
+            "result": [
+              {
+                "coun_dist": "44"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_1",
+              "lon": -73.994423,
+              "lat": 40.640185
+            },
+            "kind": "senate",
+            "url": "https://data.cityofnewyork.us/resource/afns-vxeu.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994423+40.640185%29%27%29&%24select=st_sen_dist",
+            "result": [
+              {
+                "st_sen_dist": "22"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_1",
+              "lon": -73.994423,
+              "lat": 40.640185
+            },
+            "kind": "assembly",
+            "url": "https://data.cityofnewyork.us/resource/5yfv-9hkp.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994423+40.640185%29%27%29&%24select=assembly_district",
+            "result": [
+              {
+                "assembly_district": "48"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_1",
+              "lon": -73.994423,
+              "lat": 40.640185
+            },
+            "kind": "congress",
+            "url": "https://data.cityofnewyork.us/resource/j3u5-usz2.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994423+40.640185%29%27%29&%24select=cong_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "cong_dist": "10"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_2",
+              "lon": -73.994411,
+              "lat": 40.64136
+            },
+            "kind": "council",
+            "url": "https://data.cityofnewyork.us/resource/mkqi-d8x3.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994411+40.64136%29%27%29&%24select=coun_dist",
+            "result": [
+              {
+                "coun_dist": "38"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_2",
+              "lon": -73.994411,
+              "lat": 40.64136
+            },
+            "kind": "senate",
+            "url": "https://data.cityofnewyork.us/resource/afns-vxeu.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994411+40.64136%29%27%29&%24select=st_sen_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "st_sen_dist": "22"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_2",
+              "lon": -73.994411,
+              "lat": 40.64136
+            },
+            "kind": "assembly",
+            "url": "https://data.cityofnewyork.us/resource/5yfv-9hkp.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994411+40.64136%29%27%29&%24select=assembly_district",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "assembly_district": "51"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_2",
+              "lon": -73.994411,
+              "lat": 40.64136
+            },
+            "kind": "congress",
+            "url": "https://data.cityofnewyork.us/resource/j3u5-usz2.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994411+40.64136%29%27%29&%24select=cong_dist",
+            "result": [
+              {
+                "cong_dist": "10"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_3",
+              "lon": -73.99422,
+              "lat": 40.64018
+            },
+            "kind": "council",
+            "url": "https://data.cityofnewyork.us/resource/mkqi-d8x3.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.99422+40.64018%29%27%29&%24select=coun_dist",
+            "result": [
+              {
+                "coun_dist": "44"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_3",
+              "lon": -73.99422,
+              "lat": 40.64018
+            },
+            "kind": "senate",
+            "url": "https://data.cityofnewyork.us/resource/afns-vxeu.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.99422+40.64018%29%27%29&%24select=st_sen_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "st_sen_dist": "22"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_3",
+              "lon": -73.99422,
+              "lat": 40.64018
+            },
+            "kind": "assembly",
+            "url": "https://data.cityofnewyork.us/resource/5yfv-9hkp.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.99422+40.64018%29%27%29&%24select=assembly_district",
+            "result": [
+              {
+                "assembly_district": "48"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_3",
+              "lon": -73.99422,
+              "lat": 40.64018
+            },
+            "kind": "congress",
+            "url": "https://data.cityofnewyork.us/resource/j3u5-usz2.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.99422+40.64018%29%27%29&%24select=cong_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "cong_dist": "10"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_4",
+              "lon": -73.994196,
+              "lat": 40.6413647
+            },
+            "kind": "council",
+            "url": "https://data.cityofnewyork.us/resource/mkqi-d8x3.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994196+40.6413647%29%27%29&%24select=coun_dist",
+            "result": [
+              {
+                "coun_dist": "38"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_4",
+              "lon": -73.994196,
+              "lat": 40.6413647
+            },
+            "kind": "senate",
+            "url": "https://data.cityofnewyork.us/resource/afns-vxeu.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994196+40.6413647%29%27%29&%24select=st_sen_dist",
+            "result": [
+              {
+                "st_sen_dist": "22"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_4",
+              "lon": -73.994196,
+              "lat": 40.6413647
+            },
+            "kind": "assembly",
+            "url": "https://data.cityofnewyork.us/resource/5yfv-9hkp.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994196+40.6413647%29%27%29&%24select=assembly_district",
+            "result": [
+              {
+                "assembly_district": "51"
+              }
+            ]
+          },
+          {
+            "point": {
+              "label": "entrance_4",
+              "lon": -73.994196,
+              "lat": 40.6413647
+            },
+            "kind": "congress",
+            "url": "https://data.cityofnewyork.us/resource/j3u5-usz2.json?%24where=intersects%28the_geom%2C+%27POINT+%28-73.994196+40.6413647%29%27%29&%24select=cong_dist",
+            "error": "HTTP Error 503: Service Unavailable",
+            "result": [
+              {
+                "cong_dist": "10"
+              }
+            ]
+          }
+        ],
+        "station_entrances": [
+          {
+            "division": "BMT",
+            "line": "West End",
+            "borough": "B",
+            "stop_name": "Fort Hamilton Pkwy",
+            "complex_id": "60",
+            "constituent_station_name": "Fort Hamilton Pkwy",
+            "station_id": "60",
+            "gtfs_stop_id": "B13",
+            "daytime_routes": "D",
+            "entrance_type": "Stair",
+            "entry_allowed": "YES",
+            "exit_allowed": "YES",
+            "entrance_latitude": "40.640185",
+            "entrance_longitude": "-73.994423",
+            "entrance_georeference": {
+              "type": "Point",
+              "coordinates": [
+                -73.994423,
+                40.640185
+              ]
+            }
+          },
+          {
+            "division": "BMT",
+            "line": "West End",
+            "borough": "B",
+            "stop_name": "Fort Hamilton Pkwy",
+            "complex_id": "60",
+            "constituent_station_name": "Fort Hamilton Pkwy",
+            "station_id": "60",
+            "gtfs_stop_id": "B13",
+            "daytime_routes": "D",
+            "entrance_type": "Stair",
+            "entry_allowed": "YES",
+            "exit_allowed": "YES",
+            "entrance_latitude": "40.64136",
+            "entrance_longitude": "-73.994411",
+            "entrance_georeference": {
+              "type": "Point",
+              "coordinates": [
+                -73.994411,
+                40.64136
+              ]
+            }
+          },
+          {
+            "division": "BMT",
+            "line": "West End",
+            "borough": "B",
+            "stop_name": "Fort Hamilton Pkwy",
+            "complex_id": "60",
+            "constituent_station_name": "Fort Hamilton Pkwy",
+            "station_id": "60",
+            "gtfs_stop_id": "B13",
+            "daytime_routes": "D",
+            "entrance_type": "Stair",
+            "entry_allowed": "YES",
+            "exit_allowed": "YES",
+            "entrance_latitude": "40.64018",
+            "entrance_longitude": "-73.99422",
+            "entrance_georeference": {
+              "type": "Point",
+              "coordinates": [
+                -73.99422,
+                40.64018
+              ]
+            }
+          },
+          {
+            "division": "BMT",
+            "line": "West End",
+            "borough": "B",
+            "stop_name": "Fort Hamilton Pkwy",
+            "complex_id": "60",
+            "constituent_station_name": "Fort Hamilton Pkwy",
+            "station_id": "60",
+            "gtfs_stop_id": "B13",
+            "daytime_routes": "D",
+            "entrance_type": "Stair",
+            "entry_allowed": "YES",
+            "exit_allowed": "YES",
+            "entrance_latitude": "40.6413647",
+            "entrance_longitude": "-73.994196",
+            "entrance_georeference": {
+              "type": "Point",
+              "coordinates": [
+                -73.994196,
+                40.6413647
+              ]
+            }
+          }
+        ],
+        "scope_limit": "Public reporting only identifies Bensonhurst as residential community. No private address sought or residential district inferred. Some press describes station asCouncil43; current DCP boundaries and entrances support38/44, so43 retained for documented assistance rather than station geography."
+      }
+    }
   },
   "share_sections": [
     {
