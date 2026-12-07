@@ -4,6 +4,8 @@
 
 ## 调度与范围
 
+发布目标为 `middlewalk94/civic-communications-lab`，网站为 `https://middlewalk94.github.io/civic-communications-lab/`。旧站 `jessiejingxugao.github.io/civic-communications-lab/` 仅保留兼容跳转；常规内容更新只推送至新组织仓库。每次发布前核对 `origin`，避免把旧站跳转覆盖成内容副本。
+
 - 使用当前 Codex 会话中已有的原生定时自动化，每 3 小时检查一次。维护既有自动化，不另建重复任务。
 - 自动更新截止于 **2026-12-15 22:32 PT（2026-12-16 06:32 UTC）**。每轮开始检查当前时间；到期后停止自动检索与发布并报告到期，不自行延长任务。
 - 这是本机 Codex 工作流，不是 GitHub Actions、服务器定时任务或浏览器里的计时器。电脑与 Codex 应用需要保持运行；不能把计划时间当作成功抓取时间。

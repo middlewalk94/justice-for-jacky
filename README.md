@@ -22,7 +22,7 @@ A Chinese-language guide to the Jacky Liang case, organized by public demands, g
 
 ## Site
 
-[Open the website](https://JessieJingxuGao.github.io/civic-communications-lab/)
+[Open the website](https://middlewalk94.github.io/civic-communications-lab/)
 
 Buildless HTML, CSS, and JavaScript, hosted with GitHub Pages. The page does not require a server, database, package install, or build step.
 
@@ -135,3 +135,5 @@ The **2026-12-07 07:46 PT** pass obtained 94 of 95 existing X metrics; 93 change
 The **2026-12-07 10:43 PT** pass obtained 100 of 101 existing X snapshots; 99 changed, one was unchanged, and the failed old GoFundMe post retained its prior count and timestamp. Five verified X posts, three reports, and three timeline events were added. Follow-ups cover Family Court proceedings and attributed charge-update reports, Malliotakis’s federal-review letter, and the fundraiser exceeding $5 million. Historical judicial entries remain intact; hearing outcomes, formal updated charging records, federal action and actual visa issuance remain tracked separately. Per-source coverage and limitations are in `site-updates.json`.
 
 The community page is titled **联合跨社群力量**. **联署支持** (`petitions.html`) groups public petitions by demand, with organizer, recipient, observed signatures and direct links. Signature totals are snapshots, not real-time counters; they are separate from X views. Other non-media pages retain the X/GoFundMe-only external-link policy.
+
+The publishing repository is `middlewalk94/civic-communications-lab`. The former personal-account website is retained as a redirect to the matching page, preserving query strings and hash links. New content updates publish only to the organization repository.
