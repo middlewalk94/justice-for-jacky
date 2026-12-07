@@ -55,6 +55,7 @@
   const actionSources = new Set();
   const actionTemplates = new Map();
   const actionContacts = new Map();
+  const activitySources = new Set();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const allowedSource = url => {
     try {
@@ -63,6 +64,7 @@
       if(page==='petitions'&&link.href==='mailto:DAAction@brooklynda.org')return true;
       if(link.protocol!=='https:')return false;
       if(page==='media')return true;
+      if(page==='thanks'&&activitySources.has(link.href))return true;
       if(page==='petitions'&&petitionSources.has(link.href))return true;
       return ['gofundme.com','www.gofundme.com','gofund.me'].includes(link.hostname)||
         (['x.com','www.x.com','twitter.com','www.twitter.com'].includes(link.hostname)&&/^\/[^/]+\/status\/\d+(?:\/|$)/.test(link.pathname));
@@ -186,6 +188,7 @@
   });
 
   function render(data) {
+    if(page==='thanks')data.thanks.activities.items.flatMap(e=>e.links).forEach(l=>activitySources.add(new URL(l.url).href));
     if(page==='petitions') {
       [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
     }
@@ -257,6 +260,19 @@
       return `<section>${opening}<div id="posts"><div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div></div></section>`;
     }
 
+    function activitiesSection() {
+      const a=data.thanks.activities;
+      const cities=[...new Map(a.items.map(e=>[e.city_id,e.city])).entries()];
+      const elapsed=e=>e.status==='scheduled'&&e.date<new Intl.DateTimeFormat('en-CA',{timeZone:e.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+      const eventCard=e=>`<article class="local-event" data-event-id="${esc(e.id)}" data-event-city="${esc(e.city_id)}"><div class="event-city">${esc(e.city)}</div><h4>${esc(e.title)}</h4><dl><div><dt>日期</dt><dd><time datetime="${esc(e.date)}">${esc(e.date.replaceAll('-','/'))}</time></dd></div><div><dt>时间</dt><dd>${esc(e.time_label)}</dd></div><div><dt>地点</dt><dd>${esc(e.location)}</dd></div><div><dt>组织</dt><dd>${esc(e.organizer)}</dd></div></dl><p class="local-event-detail">${esc(e.detail)}</p>${sources(e.links)}</article>`;
+      const upcoming=a.items.filter(e=>e.status==='scheduled'&&!elapsed(e)).sort((x,y)=>x.date.localeCompare(y.date)||x.city.localeCompare(y.city));
+      const pending=a.items.filter(elapsed).sort((x,y)=>y.date.localeCompare(x.date));
+      const past=a.items.filter(e=>e.status==='completed').sort((x,y)=>y.date.localeCompare(x.date));
+      const cancelled=a.items.filter(e=>e.status==='cancelled').sort((x,y)=>y.date.localeCompare(x.date));
+      const group=(id,title,items)=>`<section class="local-event-group" id="${id}"><h3>${title}</h3><div class="local-event-grid">${items.map(eventCard).join('')}</div><p class="event-empty" hidden>这个城市暂无已确认的${id==='upcoming-rallies'?'新活动公告':'活动记录'}。</p></section>`;
+      return `<section class="local-actions" id="local-actions" aria-labelledby="local-actions-title"><header class="progress-heading"><h3 id="local-actions-title">${esc(a.title)}</h3><p>${esc(a.intro)}</p><time datetime="${esc(a.checked_at)}">${esc(a.as_of)}</time></header><div class="post-filters" role="group" aria-label="按城市筛选活动"><button class="post-filter" type="button" data-city-filter="all" aria-pressed="true">全部城市</button>${cities.map(([id,city])=>`<button class="post-filter" type="button" data-city-filter="${esc(id)}" aria-pressed="false">${esc(city.split(' · ')[0])}</button>`).join('')}</div><p class="post-count" id="activity-count" role="status" aria-live="polite"></p>${group('upcoming-rallies','即将举行',upcoming)}${pending.length?group('pending-rallies','公告日期已过 · 后续待确认',pending):''}${cancelled.length?group('cancelled-rallies','已取消',cancelled):''}<details class="context-details" id="past-rallies"><summary>已举行活动 · ${past.length} 场</summary><div>${group('completed-rallies','过往活动',past)}</div></details><p class="local-event-other">另有公共安全居民大会：<a href="timeline.html#next-townhall">查看案件进展与下一步 →</a></p></section>`;
+    }
+
     function thanksPage() {
       const thanks=data.thanks;
       const filters=[{id:'all',title:'全部支持'},...communityGroups].map(g=>`<button type="button" class="post-filter" data-community-filter="${esc(g.id)}" aria-pressed="${g.id==='all'}" aria-controls="supporter-list">${esc(g.title)}</button>`).join('');
@@ -267,7 +283,7 @@
       const posts=recommendedSupporters.filter(id=>supporters.get(id).post_id);
       const records=recommendedSupporters.filter(id=>!supporters.get(id).post_id);
       const wording=`<section class="thanks-wording" aria-labelledby="thanks-wording-title"><h3 id="thanks-wording-title">感谢参考文案</h3><div class="thanks-wording-grid">${[['zh','中文','zh-Hans'],['en','English','en']].map(([id,label,lang])=>`<div class="thanks-wording-card"><div class="thanks-wording-heading"><h4 lang="${lang}">${label}</h4><button type="button" class="copy-thanks" data-copy-thanks="thanks-wording-${id}" data-language="${id}">复制${id==='zh'?'中文':'英文'}</button></div><p id="thanks-wording-${id}" lang="${lang}">${esc(thanks.thank_you_wording[id])}</p></div>`).join('')}</div><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p></section>`;
-      return intro(thanks.title,thanks.subtitle)+wording+`<section id="community-posts"><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
+      return intro(thanks.title,thanks.subtitle)+`<nav class="community-jumps" aria-label="本页内容"><a href="#local-actions">各地游行与集会</a><a href="#community-posts">转发跨社群声援</a><a href="#thanks-wording-title">感谢参考文案</a></nav>`+activitiesSection()+wording+`<section id="community-posts"><h3 class="community-posts-title">请转发跨社群支持</h3><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
     }
 
     function timelinePage() {
@@ -364,6 +380,17 @@
       setShareFilter('all');
     }
     if(page==='thanks') {
+      const selectCity=city=>{
+        let visible=0;
+        document.querySelectorAll('[data-event-id]').forEach(el=>{el.hidden=city!=='all'&&el.dataset.eventCity!==city;if(!el.hidden)visible++;});
+        document.querySelectorAll('[data-city-filter]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.cityFilter===city)));
+        document.querySelectorAll('.local-event-group').forEach(group=>{group.querySelector('.event-empty').hidden=!!group.querySelector('[data-event-id]:not([hidden])');});
+        const pastCount=document.querySelectorAll('#past-rallies [data-event-id]:not([hidden])').length;
+        document.querySelector('#past-rallies>summary').textContent=`已举行活动 · ${pastCount} 场`;
+        document.getElementById('activity-count').textContent=`${visible} 场活动 · 先看即将举行，过往记录可展开查看`;
+      };
+      document.querySelectorAll('[data-city-filter]').forEach(button=>button.addEventListener('click',()=>{selectCity(button.dataset.cityFilter);track('filter_click',{filter_id:'activity-city-'+button.dataset.cityFilter});}));
+      selectCity('all');
       setCommunityFilter=(filter,{updateHash=false,trackEvent=false}={})=>{
         const group=communityGroups.find(g=>g.id===filter);
         if(filter!=='all'&&!group)return;

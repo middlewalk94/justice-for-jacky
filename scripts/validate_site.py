@@ -5,6 +5,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'site-data.json').read_text())
@@ -54,6 +55,23 @@ for group in data['thanks']['groups']:
     require(set(group['supporter_ids']) <= supporter_ids, 'Unknown supporter in ' + group['id'])
     grouped.update(group['supporter_ids'])
 require(grouped == supporter_ids, 'Ungrouped supporter')
+activities = data['thanks']['activities']
+timestamp(activities['checked_at'], 'local activities')
+unique(activities['items'], 'local activities')
+for activity in activities['items']:
+    aid = activity['id']
+    require(activity.get('status') in ('scheduled', 'completed', 'cancelled'), aid + ': invalid activity status')
+    for field in ('city_id', 'city', 'time_label', 'location', 'organizer', 'title', 'evidence_urls'):
+        require(bool(activity.get(field)), aid + ': missing ' + field)
+    timestamp(activity.get('checked_at'), aid)
+    try:
+        local_day = datetime.now(ZoneInfo(activity['timezone'])).date()
+        activity_day = datetime.strptime(activity['date'], '%Y-%m-%d').date()
+        require(activity['status'] != 'completed' or activity_day <= local_day, aid + ': future activity marked completed')
+    except (KeyError, ValueError, ZoneInfoNotFoundError):
+        errors.append(aid + ': invalid local activity date/timezone')
+    for link in activity['links']:
+        require(urlparse(link['url']).scheme == 'https' and bool(link['label']), aid + ': invalid activity link')
 sharing = post_ids - community
 ranked = data['recommended_post_ids']
 require(set(ranked) == sharing and len(ranked) == len(sharing), 'Sharing ranking missing/duplicate/community posts')

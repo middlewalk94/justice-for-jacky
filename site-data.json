@@ -7800,7 +7800,207 @@
       "RepJayapal",
       "SenDuckworth",
       "Hebro_Steele"
-    ]
+    ],
+    "activities": {
+      "title": "各地游行与集会",
+      "intro": "查找当地声援活动：游行、守夜与纪念集会。日期和时间均按活动所在地时区列出；出发前请查看主办方最新公告。",
+      "checked_at": "2026-12-07T22:54:17.662970Z",
+      "as_of": "截至 2026/12/07 14:54 PST（美西）",
+      "items": [
+        {
+          "id": "boston-vigil-20261212",
+          "city_id": "boston",
+          "city": "波士顿 · Massachusetts",
+          "date": "2026-12-12",
+          "time_label": "16:00–17:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "烛光悼念会",
+          "location": "Boston Chinatown Lion Gateway（波士顿中国城牌楼）",
+          "organizer": "波士顿同源会；海报另列 Chinese American Heritage Foundation",
+          "detail": "共同悼念梁杰才，为社区安全发声。时间地点见主办海报，刊于 12/7 Boston Orange 报道。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://www.bostonorange.com/2026/12/blog-post_07.html",
+              "label": "活动海报与说明 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.bostonorange.com/2026/12/blog-post_07.html",
+            "https://www.cacaboston.org/us/history/"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "bellevue-rally-20261212",
+          "city_id": "bellevue",
+          "city": "贝尔维尤 · Washington",
+          "date": "2026-12-12",
+          "time_label": "11:00–12:00 PST（美西）",
+          "timezone": "America/Los_Angeles",
+          "title": "和平纪念集会",
+          "location": "Bellevue Downtown Park（贝尔维尤市中心公园）",
+          "organizer": "United Hub（友和）与 UCAWA（美国华人联盟华州分会）等",
+          "detail": "西雅图中文电台 12/7 公布的纪念集会，呼吁正义与公共安全。报道未列公园内具体集合点。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+              "label": "活动时间与地点 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "montclair-vigil-20261215",
+          "city_id": "montclair",
+          "city": "蒙特克莱尔 · New Jersey",
+          "date": "2026-12-15",
+          "time_label": "时间以报名确认为准（美东）",
+          "timezone": "America/New_York",
+          "title": "守夜与旁观者介入培训",
+          "location": "Montclair, New Jersey；具体地址报名后提供",
+          "organizer": "AAPI New Jersey",
+          "detail": "悼念梁杰才，并学习在他人遭遇骚扰时如何介入。活动页与日历列出的时刻不一致，请以报名确认信息为准。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+              "label": "主办方活动页 ↗"
+            },
+            {
+              "url": "https://www.mobilize.us/mobilize/event/1084396/",
+              "label": "报名与地点 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://aapinewjersey.org/events-cal/category/advocacy/list/",
+            "https://www.protestusa.com/events/245913"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "monterey-march-20261206",
+          "city_id": "monterey-park",
+          "city": "蒙特利公园 · California",
+          "date": "2026-12-06",
+          "time_label": "16:00 PST（美西）",
+          "timezone": "America/Los_Angeles",
+          "title": "社区街头游行",
+          "location": "丁胖子广场集合；Garvey Ave / Garfield Ave 周边",
+          "organizer": "当地社区民众自发组织",
+          "detail": "郑存柱的现场记录指出，这场街头游行由民众自发参与，与同日下午的悼念会是两场活动。",
+          "status": "completed",
+          "links": [
+            {
+              "url": "https://x.com/cunzhuzheng/status/2129824498539237778",
+              "label": "现场原帖 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://x.com/cunzhuzheng/status/2129824498539237778"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "monterey-memorial-20261206",
+          "city_id": "monterey-park",
+          "city": "蒙特利公园 · California",
+          "date": "2026-12-06",
+          "time_label": "13:30 PST（美西）",
+          "timezone": "America/Los_Angeles",
+          "title": "社区悼念会",
+          "location": "300 S. Garfield Ave., Monterey Park",
+          "organizer": "多家华人机构（现场记录未逐一列名）",
+          "detail": "当地华人机构举行悼念会，随后另有民众自发游行。",
+          "status": "completed",
+          "links": [
+            {
+              "url": "https://x.com/cunzhuzheng/status/2129824498539237778",
+              "label": "现场原帖 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://x.com/cunzhuzheng/status/2129824498539237778"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "sf-vigil-20261205",
+          "city_id": "san-francisco",
+          "city": "旧金山 · California",
+          "date": "2026-12-05",
+          "time_label": "17:00 PST（美西）",
+          "timezone": "America/Los_Angeles",
+          "title": "市政厅烛光守夜",
+          "location": "San Francisco City Hall，Polk Street 一侧、面向广场的台阶",
+          "organizer": "Julia Quon 等社区组织者；Save Cantonese CCSF 发布公告",
+          "detail": "社区在市政厅前悼念梁杰才，呼吁正义与更安全的公共空间。",
+          "status": "completed",
+          "links": [
+            {
+              "url": "https://x.com/bett_yu/status/2129627840480158167",
+              "label": "现场报道原帖 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://bsky.app/profile/alfredtwu.com/post/3n3vu47pdes25",
+            "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
+            "https://x.com/bett_yu/status/2129627840480158167"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "nyc-march-20261205",
+          "city_id": "new-york",
+          "city": "纽约 · New York",
+          "date": "2026-12-05",
+          "time_label": "公告安排：13:00 集合，13:30 出发 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "布鲁克林大桥游行",
+          "location": "Cadman Plaza → Brooklyn Bridge → Manhattan City Hall / City Hall Park",
+          "organizer": "市议员 Susan Zhuang 与社区组织",
+          "detail": "民众跨越布鲁克林大桥，向市政厅进发，为梁杰才发声。",
+          "status": "completed",
+          "links": [
+            {
+              "url": "https://x.com/ycinnewyork/status/2129297460233408865",
+              "label": "现场原帖 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.pixnoy.com/profile/cmsusanzhuang/",
+            "https://c-r-n.com/News/2/65245.html",
+            "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
+            "https://x.com/ycinnewyork/status/2129297460233408865"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        },
+        {
+          "id": "chicago-rally-20261205",
+          "city_id": "chicago",
+          "city": "芝加哥 · Illinois",
+          "date": "2026-12-05",
+          "time_label": "12:00 CST（美中）",
+          "timezone": "America/Chicago",
+          "title": "中国城声援集会",
+          "location": "中国城牌楼前，2189 S. Wentworth Ave., Chicago",
+          "organizer": "郑金光 Dr. Kim Tee 等当地组织者；响应 UCA 全国声援倡议",
+          "detail": "当地社区在中国城集会，梁杰才的亲属参加。时间与地址见《芝加哥时报》现场采访。",
+          "status": "completed",
+          "links": [],
+          "evidence_urls": [
+            "https://chicagochinesetimes.com/2026/12/05/华人怒吼：我们只想平安回家！纽约华裔厨师梁杰/",
+            "https://www.azchinesenews1.com/static/content/XW/2026-12-05/1579002274642173952.html"
+          ],
+          "checked_at": "2026-12-07T22:54:17.662970Z"
+        }
+      ]
+    }
   },
   "context_notes": {
     "jurisdiction": "市长 / NYPD：巡防、响应和翻译。\n州长 / MTA：设施、运营与安全投入。\n州议会：未成年人严重暴力的法律改革。",
