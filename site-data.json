@@ -8,7 +8,7 @@
     "as_of_date": "2026-12-07",
     "metrics_checked": "2026-12-07 10:44 PT 起，各帖标注实际观察时间",
     "metrics_note": "浏览量截至各帖所标时间，非实时数字。",
-    "post_count": 106,
+    "post_count": 115,
     "timeline_event_count": 46,
     "milestone_count": 7,
     "layout": {
@@ -18,11 +18,11 @@
       "page_count": 6
     },
     "title_en": "The march is over. The work is not.",
-    "x_links_updated": "2026-12-07 10:55 PT",
+    "x_links_updated": "2026-12-07 13:23 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "recorded_views_descending_by_default_with_optional_editorial_recommendation",
-    "share_post_count": 61,
-    "community_post_count": 45,
+    "share_post_count": 69,
+    "community_post_count": 46,
     "latest_content_check_at": "2026-12-07T18:55:27.890197Z",
     "petition_count": 7
   },
@@ -86,7 +86,11 @@
         "2129538848086426018",
         "2129785122526519305",
         "2129975463137493174",
-        "2129987366484050156"
+        "2129987366484050156",
+        "2129694327370883512",
+        "2129774219688812555",
+        "2129497557080449366",
+        "2129178466863997276"
       ]
     },
     {
@@ -107,7 +111,10 @@
         "2129468201343885798",
         "2129775431620411446",
         "2129975463137493174",
-        "2129989492127813909"
+        "2129989492127813909",
+        "2129694327370883512",
+        "2128904153137094901",
+        "2130035950168481881"
       ]
     },
     {
@@ -123,7 +130,9 @@
         "2129085983190819178",
         "2129418610687050187",
         "2129733456267809202",
-        "2129748860616519988"
+        "2129748860616519988",
+        "2129347838047924438",
+        "2129396595510673485"
       ]
     },
     {
@@ -136,7 +145,9 @@
         "2129054632655945997",
         "2129271006510633071",
         "2129312561426473235",
-        "2129798910314954896"
+        "2129798910314954896",
+        "2129774219688812555",
+        "2128904153137094901"
       ]
     },
     {
@@ -157,7 +168,10 @@
         "2129672433955401968",
         "2129538848086426018",
         "2129785122526519305",
-        "2129987366484050156"
+        "2129987366484050156",
+        "2129694327370883512",
+        "2129497557080449366",
+        "2129178466863997276"
       ]
     },
     {
@@ -376,14 +390,14 @@
       "name": "Susan Zhuang",
       "role": "纽约市议员",
       "ask": "要求增加警力，改善地铁与语言服务。",
-      "views": "58,670",
+      "views": "58,749",
       "handle": "CMSusanZhuang",
       "id": "2128961118282346500",
       "new": false,
       "title": "完整调查、地铁巡逻、家属翻译：三项要求要兑现",
       "detail": "庄文怡要求完整调查偏见动机、增加地铁巡逻，并保障移民家属获得语言服务。12/6 晚，她感谢 Jeffries 与 Schumer 办公室协助梁家，继续追问更安全的地铁与实际问责。",
-      "x_views_display": "58,670",
-      "metrics_checked": "2026-12-07 10:44 PT",
+      "x_views_display": "58,749",
+      "metrics_checked": "2026-12-07 13:16 PT",
       "new_this_revision": false,
       "url": "https://x.com/CMSusanZhuang/status/2128961118282346500",
       "profile": "https://x.com/CMSusanZhuang",
@@ -393,8 +407,8 @@
       ],
       "target": "纽约市政府／NYPD／调查机关",
       "published_at": "2026-12-04T21:14:19Z",
-      "views_snapshot": 58670,
-      "metrics_checked_at": "2026-12-07T18:44:11.700431Z",
+      "views_snapshot": 58749,
+      "metrics_checked_at": "2026-12-07T21:16:40.572269Z",
       "additional_sources": [
         {
           "label": "12/6：完整调查、巡逻与家属翻译三项诉求",
@@ -406,6 +420,13 @@
           "published_at": "2026-12-07T04:09:45Z",
           "views_snapshot": 29908,
           "metrics_checked_at": "2026-12-07T06:49:40.562192Z"
+        },
+        {
+          "label": "12/6：彻查仇恨动机、增加巡逻、追究责任",
+          "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+          "published_at": "2026-12-06T21:47:50Z",
+          "views_snapshot": 12681,
+          "metrics_checked_at": "2026-12-07T21:17:08.835166Z"
         }
       ],
       "verified_at": "2026-12-06T21:41:36.726515Z",
@@ -954,8 +975,8 @@
         {
           "url": "https://x.com/JeniferRajkumar/status/2129797114678923350",
           "published_at": "2026-12-07T04:36:16Z",
-          "views_snapshot": 1127,
-          "metrics_checked_at": "2026-12-07T06:49:44.270718Z",
+          "views_snapshot": 2255,
+          "metrics_checked_at": "2026-12-07T21:19:24.253987Z",
           "label": "12/6 晚：同情不是策略，要求加警与早期干预"
         },
         {
@@ -1843,17 +1864,20 @@
         "awareness"
       ],
       "url": "https://x.com/itslinklauren/status/2129418610687050187",
-      "views": "1,013,849",
-      "x_views_display": "1,013,849",
-      "views_snapshot": 1013849,
-      "metrics_checked": "2026-12-07 10:44 PT",
-      "metrics_checked_at": "2026-12-07T18:44:13.503011Z",
+      "views": "1,022,869",
+      "x_views_display": "1,022,869",
+      "views_snapshot": 1022869,
+      "metrics_checked": "2026-12-07 13:18 PT",
+      "metrics_checked_at": "2026-12-07T21:18:27.363692Z",
       "verified_at": "2026-12-06T15:34:01.594809Z",
       "published_at": "2026-12-06T03:32:14Z",
       "additional_sources": [
         {
           "label": "Bill Ackman 推荐原帖",
-          "url": "https://x.com/BillAckman/status/2129567587650719851"
+          "url": "https://x.com/BillAckman/status/2129567587650719851",
+          "views_snapshot": 581096,
+          "metrics_checked_at": "2026-12-07T21:18:27.363692Z",
+          "published_at": "2026-12-06T13:24:13Z"
         }
       ]
     },
@@ -3246,7 +3270,16 @@
         "https://pbs.twimg.com/media/HY8xZN5XQAAcEAD.jpg?name=orig"
       ],
       "source_verified_at": "2026-12-07T18:44:40.586630Z",
-      "destination": "share"
+      "destination": "share",
+      "additional_sources": [
+        {
+          "label": "本人后续：要求 DOJ／FBI 审查联邦仇恨犯罪及公共交通暴力罪",
+          "url": "https://x.com/RepNicole/status/2130041110638571667",
+          "published_at": "2026-12-07T20:45:49Z",
+          "views_snapshot": 1210,
+          "metrics_checked_at": "2026-12-07T21:19:24.236398Z"
+        }
+      ]
     },
     {
       "category": "州级政策｜地铁安全",
@@ -3343,6 +3376,316 @@
       ],
       "source_verified_at": "2026-12-07T18:48:20Z",
       "destination": "thanks"
+    },
+    {
+      "id": "2129694327370883512",
+      "handle": "CMSusanZhuang",
+      "name": "Susan Zhuang 庄文怡",
+      "role": "纽约市议员 · 第43选区 · 官方账号",
+      "title": "游行后不能停：彻查仇恨动机、增加巡逻、追究责任",
+      "detail": "庄文怡在 FOX 5 采访片段配文中列出三项要求：完整调查是否存在仇恨犯罪动机、增加地铁巡逻、严肃追究犯罪责任。她强调，为 Jacky 做的工作还没有结束。",
+      "ask": "游行后不能停：彻查仇恨动机、增加巡逻、追究责任",
+      "target": "调查机关／NYPD／纽约市政府",
+      "category_id": "government",
+      "category_ids": [
+        "government",
+        "justice",
+        "safety"
+      ],
+      "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+      "profile": "https://x.com/CMSusanZhuang",
+      "published_at": "2026-12-06T21:47:50Z",
+      "posted_date": "2026-12-06",
+      "views_snapshot": 12681,
+      "views": "12,681",
+      "x_views_display": "12,681",
+      "metrics_checked_at": "2026-12-07T21:17:08.835166Z",
+      "metrics_checked": "2026-12-07 13:17 PT",
+      "source_verified_at": "2026-12-07T21:17:08.835166Z",
+      "verified_at": "2026-12-07T21:17:08.835166Z",
+      "identity_url": "https://council.nyc.gov/district-43/",
+      "evidence_urls": [
+        "https://x.com/CMSusanZhuang/status/2129694327370883512",
+        "https://council.nyc.gov/district-43/"
+      ],
+      "action_type": "advocacy",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129347838047924438",
+      "handle": "CMSusanZhuang",
+      "name": "Susan Zhuang 庄文怡",
+      "role": "纽约市议员 · 第43选区 · 官方账号",
+      "title": "不再沉默，不再容忍暴力",
+      "detail": "庄文怡发布声援视频，以“不再沉默、不再容忍暴力”呼吁为 Jacky 争取公道。这条帖适合扩大声量，让事件在游行之后继续受到关注。",
+      "ask": "不再沉默，不再容忍暴力",
+      "target": "公众关注与反暴力声援",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ],
+      "url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
+      "profile": "https://x.com/CMSusanZhuang",
+      "published_at": "2026-12-05T22:51:00Z",
+      "posted_date": "2026-12-05",
+      "views_snapshot": 25867,
+      "views": "25,867",
+      "x_views_display": "25,867",
+      "metrics_checked_at": "2026-12-07T21:17:08.831245Z",
+      "metrics_checked": "2026-12-07 13:17 PT",
+      "source_verified_at": "2026-12-07T21:17:08.831245Z",
+      "verified_at": "2026-12-07T21:17:08.831245Z",
+      "identity_url": "https://council.nyc.gov/district-43/",
+      "evidence_urls": [
+        "https://x.com/CMSusanZhuang/status/2129347838047924438",
+        "https://council.nyc.gov/district-43/"
+      ],
+      "action_type": "awareness",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129774219688812555",
+      "handle": "NYCMayor",
+      "name": "Zohran Mamdani",
+      "role": "纽约市长 · 官方账号",
+      "title": "家属赴美：市长称特朗普已同意签证请求",
+      "detail": "市长表示，他致电特朗普，请求协助梁杰才家属及儿子赴美，并称总统已同意。下一步应跟进签证实际签发、家属团聚与持续援助；这条帖记录的是市长公布的协调进展。",
+      "ask": "家属赴美：市长称特朗普已同意签证请求",
+      "target": "市长办公室／联邦签证办理部门",
+      "category_id": "family",
+      "category_ids": [
+        "family",
+        "government"
+      ],
+      "url": "https://x.com/NYCMayor/status/2129774219688812555",
+      "profile": "https://x.com/NYCMayor",
+      "published_at": "2026-12-07T03:05:17Z",
+      "posted_date": "2026-12-07",
+      "views_snapshot": 15613088,
+      "views": "15,613,088",
+      "x_views_display": "15,613,088",
+      "metrics_checked_at": "2026-12-07T21:17:37.486162Z",
+      "metrics_checked": "2026-12-07 13:17 PT",
+      "source_verified_at": "2026-12-07T21:17:37.486162Z",
+      "verified_at": "2026-12-07T21:17:37.486162Z",
+      "identity_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01226",
+      "evidence_urls": [
+        "https://x.com/NYCMayor/status/2129774219688812555",
+        "https://portal.311.nyc.gov/article/?kanumber=KA-01226"
+      ],
+      "action_type": "announced_action",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2128904153137094901",
+      "handle": "SenSchumer",
+      "name": "Chuck Schumer",
+      "role": "纽约州联邦参议员 · 官方账号",
+      "title": "Schumer：协助家属签证，追究全部袭击者责任",
+      "detail": "12月4日，梁杰才仍在抢救期间，Schumer 表示办公室正加紧协调家属签证，并承诺推动迅速、公正的司法追责。这条早期原帖记录了联邦办公室的公开承诺，可继续追问落实进度。",
+      "ask": "Schumer：协助家属签证，追究全部袭击者责任",
+      "target": "联邦签证协助／司法追责",
+      "category_id": "family",
+      "category_ids": [
+        "family",
+        "justice"
+      ],
+      "url": "https://x.com/SenSchumer/status/2128904153137094901",
+      "profile": "https://x.com/SenSchumer",
+      "published_at": "2026-12-04T17:27:57Z",
+      "posted_date": "2026-12-04",
+      "views_snapshot": 1500007,
+      "views": "1,500,007",
+      "x_views_display": "1,500,007",
+      "metrics_checked_at": "2026-12-07T21:17:37.483375Z",
+      "metrics_checked": "2026-12-07 13:17 PT",
+      "source_verified_at": "2026-12-07T21:17:37.483375Z",
+      "verified_at": "2026-12-07T21:17:37.483375Z",
+      "identity_url": "https://www.schumer.senate.gov/services",
+      "evidence_urls": [
+        "https://x.com/SenSchumer/status/2128904153137094901",
+        "https://www.schumer.senate.gov/services"
+      ],
+      "action_type": "commitment",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129497557080449366",
+      "handle": "pitdesi",
+      "name": "Sheel Mohnot",
+      "role": "BTV 联合创始人、普通合伙人 · 投资人",
+      "title": "“本可避免”：反复涉案之后，干预为什么没能奏效？",
+      "detail": "Mohnot 引用两名涉案者此前多次被捕的报道，认为梁杰才的死亡本可避免。他把关注点放在反复涉案后的干预与暴力预防，推动追问既有制度为何未能阻止再次伤人。",
+      "ask": "“本可避免”：反复涉案之后，干预为什么没能奏效？",
+      "target": "重复暴力干预与公共安全政策",
+      "category_id": "government",
+      "category_ids": [
+        "government",
+        "safety"
+      ],
+      "url": "https://x.com/pitdesi/status/2129497557080449366",
+      "profile": "https://x.com/pitdesi",
+      "published_at": "2026-12-06T08:45:56Z",
+      "posted_date": "2026-12-06",
+      "views_snapshot": 289886,
+      "views": "289,886",
+      "x_views_display": "289,886",
+      "metrics_checked_at": "2026-12-07T21:18:27.347246Z",
+      "metrics_checked": "2026-12-07 13:18 PT",
+      "source_verified_at": "2026-12-07T21:18:27.347246Z",
+      "verified_at": "2026-12-07T21:18:27.347246Z",
+      "identity_url": "https://btv.vc/",
+      "evidence_urls": [
+        "https://x.com/pitdesi/status/2129497557080449366",
+        "https://btv.vc/"
+      ],
+      "action_type": "commentary",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129396595510673485",
+      "handle": "CBSNews",
+      "name": "CBS News",
+      "role": "美国 CBS 新闻 · 媒体官方账号",
+      "title": "让更多人了解：数千人游行，法医认定死亡为他杀",
+      "detail": "CBS 报道数千人跨越布鲁克林大桥为 Jacky 要求公正，并引述法医结论：死亡性质为他杀，死因为头部钝力损伤的并发症。适合向刚了解事件的人转发案情与游行报道。",
+      "ask": "让更多人了解：数千人游行，法医认定死亡为他杀",
+      "target": "公众知情与持续关注",
+      "category_id": "awareness",
+      "category_ids": [
+        "awareness"
+      ],
+      "url": "https://x.com/CBSNews/status/2129396595510673485",
+      "profile": "https://x.com/CBSNews",
+      "published_at": "2026-12-06T02:04:45Z",
+      "posted_date": "2026-12-06",
+      "views_snapshot": 62719,
+      "views": "62,719",
+      "x_views_display": "62,719",
+      "metrics_checked_at": "2026-12-07T21:18:27.340712Z",
+      "metrics_checked": "2026-12-07 13:18 PT",
+      "source_verified_at": "2026-12-07T21:18:27.340712Z",
+      "verified_at": "2026-12-07T21:18:27.340712Z",
+      "identity_url": "https://www.cbsnews.com/",
+      "evidence_urls": [
+        "https://x.com/CBSNews/status/2129396595510673485",
+        "https://www.cbsnews.com/"
+      ],
+      "action_type": "reporting",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129178466863997276",
+      "handle": "annaschecter",
+      "name": "Anna Schecter",
+      "role": "CBS 犯罪与公共安全部门高级协调制片人",
+      "title": "治安数字不能只讲下降的部分",
+      "detail": "Schecter 以梁案追问市府的治安叙事：抢劫、他杀等报案数下降，不能掩盖重罪袭击与强奸报案增加。她要求公众看到不同犯罪类别的变化，而非只接受一个总体“更安全”的印象。",
+      "ask": "治安数字不能只讲下降的部分",
+      "target": "市政府治安信息与公共安全政策",
+      "category_id": "government",
+      "category_ids": [
+        "government",
+        "safety"
+      ],
+      "url": "https://x.com/annaschecter/status/2129178466863997276",
+      "profile": "https://x.com/annaschecter",
+      "published_at": "2026-12-05T11:37:59Z",
+      "posted_date": "2026-12-05",
+      "views_snapshot": 18556,
+      "views": "18,556",
+      "x_views_display": "18,556",
+      "metrics_checked_at": "2026-12-07T21:18:27.357082Z",
+      "metrics_checked": "2026-12-07 13:18 PT",
+      "source_verified_at": "2026-12-07T21:18:27.357082Z",
+      "verified_at": "2026-12-07T21:18:27.357082Z",
+      "identity_url": "https://www.cbsnews.com/team/anna-schecter/",
+      "evidence_urls": [
+        "https://x.com/annaschecter/status/2129178466863997276",
+        "https://www.cbsnews.com/team/anna-schecter/"
+      ],
+      "action_type": "reporting",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2129998640026406956",
+      "handle": "EdforBoston",
+      "name": "Ed Flynn",
+      "role": "波士顿市议员 · 第2选区",
+      "title": "从纽约到波士顿：要求设立反亚裔暴力委员会",
+      "detail": "Flynn 提及梁杰才遇害及波士顿亚裔居民遭袭，公开表示已致信市长和警察局长，要求设立反亚裔暴力委员会。声援落实到另一座城市的制度行动诉求，值得转发并跟进回应。",
+      "ask": "从纽约到波士顿：要求设立反亚裔暴力委员会",
+      "target": "波士顿市长／警察局长",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ],
+      "url": "https://x.com/EdforBoston/status/2129998640026406956",
+      "profile": "https://x.com/EdforBoston",
+      "published_at": "2026-12-07T17:57:03Z",
+      "posted_date": "2026-12-07",
+      "views_snapshot": 1490,
+      "views": "1,490",
+      "x_views_display": "1,490",
+      "metrics_checked_at": "2026-12-07T21:19:24.253616Z",
+      "metrics_checked": "2026-12-07 13:19 PT",
+      "source_verified_at": "2026-12-07T21:19:24.253616Z",
+      "verified_at": "2026-12-07T21:19:24.253616Z",
+      "identity_url": "https://www.boston.gov/departments/city-council/edward-m-flynn",
+      "evidence_urls": [
+        "https://x.com/EdforBoston/status/2129998640026406956",
+        "https://www.boston.gov/departments/city-council/edward-m-flynn"
+      ],
+      "action_type": "formal_request",
+      "destination": "thanks",
+      "new": true,
+      "new_this_revision": true
+    },
+    {
+      "id": "2130035950168481881",
+      "handle": "BrooklynDA",
+      "name": "Eric Gonzalez",
+      "role": "布鲁克林地区检察官 · 办公室官方账号",
+      "title": "检方公布梁案谋杀罪起诉后的记者会发言",
+      "detail": "布鲁克林检方发布梁案谋杀罪起诉后的记者会发言，提供直接来自检察官的回应。继续跟进正式指控、庭审安排及家属沟通；起诉仍须经过后续司法审理。",
+      "ask": "跟进正式指控与后续庭审",
+      "target": "布鲁克林检察官办公室",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ],
+      "url": "https://x.com/BrooklynDA/status/2130035950168481881",
+      "published_at": "2026-12-07T20:25:00Z",
+      "published_at_precision": "minute",
+      "views_snapshot": 396,
+      "views": "396",
+      "x_views_display": "396",
+      "metrics_checked": "2026-12-07 13:20 PT",
+      "metrics_checked_at": "2026-12-07T21:20:56.368030Z",
+      "source_verified_at": "2026-12-07T21:20:56.368030Z",
+      "identity_url": "https://www.brooklynda.org/",
+      "evidence_urls": [
+        "https://x.com/BrooklynDA/status/2130035950168481881",
+        "https://www.teapaw.org/BrooklynDA/status/2130035950168481881"
+      ],
+      "action_type": "announced_action",
+      "destination": "share",
+      "new": true,
+      "new_this_revision": true
     }
   ],
   "headline_demands": [
@@ -3499,16 +3842,17 @@
             "sort_date": "2026-12-07",
             "heading": "12/7 · 家庭法院开庭，指控升级进入新阶段",
             "title": "家庭法院开庭，指控升级进入新阶段",
-            "detail": "两名较年轻涉案者进入家庭法院听证，MTA 主席 Lieber 到场。市法务部门表示拟将现年13岁涉案者的指控升级为谋杀；ABC7 报道，检方称17岁被告的指控也已升级。",
-            "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "detail": "两名较年轻涉案者进入家庭法院听证，MTA 主席 Lieber 到场。市法律局正将现年13岁、案发时12岁的涉案者的指控升级为谋杀；ABC7 报道17岁被告的指控已升级为谋杀。检方当天公开发布谋杀罪起诉后的记者会发言。",
+            "source_url": "https://x.com/BrooklynDA/status/2130035950168481881",
             "evidence_urls": [
               "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
               "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
-              "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/"
+              "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+              "https://x.com/BrooklynDA/status/2130035950168481881"
             ],
             "status": "hearing_held_and_reported_charge_updates",
-            "source_verified_at": "2026-12-07T18:44:56.309948Z",
-            "evidence_note": "CBS正文为听证进行中，ABC记录Lieber已到场；没有判决或结案结果。17岁升级明确为ABC7引述检方，当前DA官方公开列表仍仅12/4旧文，尚未取得新的正式起诉书。13岁仍是预计/正在升级，不能写已完成正式谋杀指控。媒体文章在非媒体tab不显示链接；暂无新的实际进展精确X帖，勿用上午preview代替。"
+            "source_verified_at": "2026-12-07T21:23:34.275993Z",
+            "evidence_note": "DA Dec7 original confirms murderindictment, without caption-level details on defendants. ABC7 separately identifies17yo upgraded and13yo still beingupgraded. No assertionallthree chargedmurder orconvicted; fullnewindictment notobtained."
           }
         ]
       },
@@ -4274,8 +4618,8 @@
           {
             "url": "https://x.com/JeniferRajkumar/status/2129797114678923350",
             "published_at": "2026-12-07T04:36:16Z",
-            "views_snapshot": 1127,
-            "metrics_checked_at": "2026-12-07T06:49:44.270718Z",
+            "views_snapshot": 2255,
+            "metrics_checked_at": "2026-12-07T21:19:24.253987Z",
             "label": "12/6 晚：同情不是策略，要求加警与早期干预"
           },
           {
@@ -4989,6 +5333,18 @@
         "identity_url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
         "identity_basis": "Official congressional statement and account identify member of Congress. Public/representatives group; no ethnic identity inferred.",
         "statement_date": "2026-12-07"
+      },
+      {
+        "id": "EdforBoston",
+        "post_id": "2129998640026406956",
+        "name": "Ed Flynn",
+        "role": "波士顿市议员 · 第2选区",
+        "summary": "Flynn 提及梁杰才遇害及波士顿亚裔居民遭袭，公开表示已致信市长和警察局长，要求设立反亚裔暴力委员会。声援落实到另一座城市的制度行动诉求，值得转发并跟进回应。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/EdforBoston/status/2129998640026406956",
+        "identity_url": "https://www.boston.gov/departments/city-council/edward-m-flynn",
+        "identity_basis": "Boston official city-council biography verifies District2office; post explicitly requestsAntiAsianViolenceCommission. Publicrepresentatives category, noethnicity inferred.",
+        "statement_date": "2026-12-07"
       }
     ],
     "groups": [
@@ -5066,7 +5422,8 @@
           "vivilinsv",
           "nycpa",
           "patrickbetdavid",
-          "RepJudyChu"
+          "RepJudyChu",
+          "EdforBoston"
         ]
       }
     ],
@@ -5094,6 +5451,7 @@
       "MarkTreyger718",
       "bradlander",
       "jenifer-rajkumar",
+      "EdforBoston",
       "RepGraceMeng",
       "passengers-united",
       "isaiahrmartin",
@@ -5420,7 +5778,7 @@
           {
             "id": "brooklyn-da",
             "name": "布鲁克林地区检察官办公室",
-            "people": "地区检察官 Eric Gonzalez；办公室已就本案17岁被告发布声明。",
+            "people": "地区检察官 Eric Gonzalez；12月7日公开发布梁案谋杀罪起诉后的记者会发言。",
             "role": "评估证据、提出指控并公诉；本案重罪指控由检方向大陪审团提交。",
             "ask": "追问已公布的指控调整、起诉文件、仇恨动机调查与家属联络安排。",
             "limit": "检方提出的指控不等于定罪，大陪审团决定是否提出起诉书，最终裁判与刑罚由司法程序决定。",
@@ -5436,8 +5794,13 @@
               {
                 "label": "纽约州法院：审判与量刑",
                 "url": "https://www.nycourts.gov/help/criminal/basic-steps-criminal-case"
+              },
+              {
+                "label": "12/7 检方：谋杀罪起诉后的记者会发言",
+                "url": "https://x.com/BrooklynDA/status/2130035950168481881"
               }
-            ]
+            ],
+            "content_updated_at": "2026-12-07T21:23:34.275993Z"
           },
           {
             "id": "law-department-family-court",
@@ -6131,6 +6494,14 @@
     "2129027948925555128",
     "2129332401805357186",
     "2129361078824095909",
+    "2129694327370883512",
+    "2130035950168481881",
+    "2129774219688812555",
+    "2128904153137094901",
+    "2129497557080449366",
+    "2129178466863997276",
+    "2129396595510673485",
+    "2129347838047924438",
     "2129314237268758779",
     "2129129611997155797",
     "2129349926530499016",
