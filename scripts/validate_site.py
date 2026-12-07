@@ -91,6 +91,11 @@ for category in data['post_categories']:
     require(set(ids) <= sharing and len(ids) == len(set(ids)), 'Invalid category: ' + category['id'])
     classified.update(ids)
 require(classified == sharing, 'Sharing posts without a demand category')
+for post in data['posts']:
+    if post['id'] in sharing:
+        membership = {c['id'] for c in data['post_categories'] if post['id'] in c['post_ids']}
+        require(set(post.get('category_ids', [])) == membership, post['id'] + ': category metadata differs from filters')
+        require(post.get('category_id') in membership, post['id'] + ': primary category missing from filters')
 require(data['meta']['post_count'] == len(post_ids), 'Wrong total post count')
 require(data['meta']['share_post_count'] == len(sharing), 'Wrong sharing count')
 require(data['meta']['community_post_count'] == len(community), 'Wrong community count')

@@ -71,9 +71,7 @@
         "2129314237268758779",
         "2129332401805357186",
         "2129582885828997211",
-        "2129566859699601450",
         "2128989045384724558",
-        "2129195968771785166",
         "2129468201343885798",
         "2129299771253010511",
         "2129638014225645579",
@@ -87,28 +85,27 @@
         "2129785122526519305",
         "2129975463137493174",
         "2129987366484050156",
-        "2129694327370883512",
-        "2129774219688812555",
-        "2129497557080449366",
         "2129178466863997276",
-        "2130040994565369980",
-        "2130019064797913343",
-        "2130048522221215792"
+        "2130048522221215792",
+        "2129205649670295770",
+        "2129000158985658532",
+        "2129361078824095909",
+        "2128199753993478343",
+        "2129332359329649136",
+        "2129233915202490390"
       ]
     },
     {
       "id": "justice",
-      "label": "调查与司法",
+      "label": "司法追责",
       "post_ids": [
         "2129353905259913518",
         "2129000158985658532",
         "2129041772709810541",
         "2129205649670295770",
-        "2128871263351296134",
         "2129027948925555128",
         "2129404794133491809",
         "2129361078824095909",
-        "2129085983190819178",
         "2129566859699601450",
         "2128989045384724558",
         "2129468201343885798",
@@ -116,11 +113,17 @@
         "2129975463137493174",
         "2129989492127813909",
         "2129694327370883512",
-        "2128904153137094901",
         "2130035950168481881",
         "2129966708995809563",
         "2130019064797913343",
-        "2130048522221215792"
+        "2130048522221215792",
+        "2129003446439211404",
+        "2129672433955401968",
+        "2129337814592758239",
+        "2129987366484050156",
+        "2129014631012114730",
+        "2129297460233408865",
+        "2128199753993478343"
       ]
     },
     {
@@ -132,10 +135,7 @@
         "2129088964481196152",
         "2129322419466752213",
         "2129474777060700373",
-        "2129271006510633071",
-        "2129085983190819178",
         "2129733456267809202",
-        "2129748860616519988",
         "2129347838047924438",
         "2129396595510673485"
       ]
@@ -152,7 +152,8 @@
         "2129312561426473235",
         "2129798910314954896",
         "2129774219688812555",
-        "2128904153137094901"
+        "2128904153137094901",
+        "2129672433955401968"
       ]
     },
     {
@@ -177,7 +178,8 @@
         "2129694327370883512",
         "2129497557080449366",
         "2129178466863997276",
-        "2130040994565369980"
+        "2130040994565369980",
+        "2128958397215076633"
       ]
     },
     {
@@ -200,7 +202,10 @@
       "label": "社会反思",
       "post_ids": [
         "2129418610687050187",
-        "2129682112370336193"
+        "2129682112370336193",
+        "2128871263351296134",
+        "2129085983190819178",
+        "2129748860616519988"
       ]
     }
   ],
@@ -613,7 +618,8 @@
       "profile": "https://x.com/RepTimmons",
       "category_id": "justice",
       "category_ids": [
-        "justice"
+        "justice",
+        "government"
       ],
       "target": "左派政策制定者／涉案施暴者",
       "published_at": "2026-12-04T23:49:27Z",
@@ -645,7 +651,8 @@
       "profile": "https://x.com/RepJeffries",
       "category_id": "family",
       "category_ids": [
-        "family"
+        "family",
+        "justice"
       ],
       "target": "家属援助／警方与检方",
       "published_at": "2026-12-05T00:46:57Z",
@@ -680,7 +687,8 @@
       "profile": "https://x.com/ycinnewyork",
       "category_id": "awareness",
       "category_ids": [
-        "awareness"
+        "awareness",
+        "justice"
       ],
       "target": "公众与声援者",
       "published_at": "2026-12-05T19:30:49Z",
@@ -715,7 +723,8 @@
       "profile": "https://x.com/taaforg",
       "category_id": "family",
       "category_ids": [
-        "family"
+        "family",
+        "safety"
       ],
       "target": "家属援助",
       "published_at": "2026-12-04T21:03:30Z",
@@ -811,7 +820,8 @@
       "profile": "https://x.com/SamAntar",
       "category_id": "justice",
       "category_ids": [
-        "justice"
+        "justice",
+        "government"
       ],
       "target": "纽约市长（修法立场）",
       "published_at": "2026-12-05T13:26:00Z",
@@ -844,7 +854,8 @@
       "profile": "https://x.com/NYPostOpinion",
       "category_id": "government",
       "category_ids": [
-        "government"
+        "government",
+        "justice"
       ],
       "target": "纽约民选官员",
       "published_at": "2026-12-05T00:02:31Z",
@@ -939,9 +950,9 @@
       "new_this_revision": true,
       "url": "https://x.com/mattvanswol/status/2128871263351296134",
       "profile": "https://x.com/mattvanswol",
-      "category_id": "justice",
+      "category_id": "reflection",
       "category_ids": [
-        "justice"
+        "reflection"
       ],
       "target": "涉案者家长",
       "published_at": "2026-12-04T15:17:16Z",
@@ -1090,7 +1101,9 @@
       "metrics_checked": "2026-12-07 13:45 PT",
       "category_id": "safety",
       "category_ids": [
-        "safety"
+        "safety",
+        "justice",
+        "government"
       ],
       "target": "纽约市政府／警方／交通部门",
       "published_at": "2026-12-02T18:48:56Z",
@@ -1121,7 +1134,8 @@
       "metrics_checked": "2026-12-07 13:45 PT",
       "category_id": "safety",
       "category_ids": [
-        "safety"
+        "safety",
+        "government"
       ],
       "target": "纽约市议会／市政府／NYPD",
       "published_at": "2026-12-05T21:49:30Z",
@@ -1876,7 +1890,8 @@
       "detail": "Rajkumar把公共安全称为公民权利，要求以预防结果检验政府，结合有效警务、及早干预与实际问责，让夜班劳动者和每个家庭都能安全回家。",
       "category_id": "safety",
       "category_ids": [
-        "safety"
+        "safety",
+        "government"
       ],
       "views_snapshot": 1199,
       "views": "1,199",
@@ -1909,8 +1924,9 @@
       "target": "纽约州长 Kathy Hochul／州级少年司法制度",
       "published_at": "2026-12-05T23:43:37Z",
       "detail": "Timmons转引州长Hochul的致哀帖，批评她支持的少年司法政策，质问为何两名涉案者进入家庭法院，并要求州长承担制度改革责任。",
-      "category_id": "justice",
+      "category_id": "government",
       "category_ids": [
+        "government",
         "justice"
       ],
       "views_snapshot": 110202,
@@ -2012,14 +2028,13 @@
       "handle": "realArtEdwards",
       "name": "Art Edwards",
       "role": "公共议题评论者",
-      "title": "要求国家层面支持家属，市长必须正视致命暴力",
-      "detail": "Edwards 此前呼吁白宫接见家属并追授荣誉公民称号。12/6 晚回应市长签证说明时，他批评仅用“brutal assault”不足以呈现梁被踩踏致死的严重性，要求说出受害者全名，并让家属同时得到团聚协助与司法公正。",
-      "target": "白宫／市长办公室",
+      "title": "呼吁白宫接见家属，并追授荣誉公民称号",
+      "detail": "Edwards 在原帖呼吁总统和白宫接见梁杰才家属，并追授荣誉公民称号，让这位希望努力工作、成为美国公民的父亲得到国家层面的纪念与支持。",
+      "target": "白宫／家属支持",
       "url": "https://x.com/realArtEdwards/status/2129271006510633071",
       "category_id": "family",
       "category_ids": [
-        "family",
-        "awareness"
+        "family"
       ],
       "views": "133,193",
       "x_views_display": "133,193",
@@ -2103,10 +2118,9 @@
       "detail": "Sarah Guo 悼念这位辛勤工作后回家的移民父亲，并直指社会责任：若不断替孩子的残酷暴力开脱，就不能指望成年后的暴力自行消失。呼吁正视严重少年暴力及其后果。",
       "target": "严重少年暴力的社会纵容与责任",
       "url": "https://x.com/saranormous/status/2129085983190819178",
-      "category_id": "justice",
+      "category_id": "reflection",
       "category_ids": [
-        "justice",
-        "awareness"
+        "reflection"
       ],
       "views": "218,534",
       "x_views_display": "218,534",
@@ -2633,13 +2647,12 @@
       "handle": "MichaelRapaport",
       "name": "Michael Rapaport",
       "role": "演员、播客主持人",
-      "title": "要求重罚致命暴力，并点名纽约政界",
-      "detail": "Rapaport 主张对严重暴力判处“30年至终身监禁”，强调施暴者必须承担责任；他同时点名批评市长、州长及多位联邦议员。这条帖子表达的是重罚与政治问责诉求。",
-      "target": "严重暴力犯罪责任与纽约民选官员",
+      "title": "要求重判严重暴力：30年至终身监禁",
+      "detail": "Rapaport 主张对严重暴力判处“30年至终身监禁”，强调施暴者必须承担责任。",
+      "target": "严重暴力犯罪的处罚",
       "category_id": "justice",
       "category_ids": [
-        "justice",
-        "government"
+        "justice"
       ],
       "url": "https://x.com/MichaelRapaport/status/2129566859699601450",
       "views": "29,712",
@@ -2741,13 +2754,12 @@
       "handle": "annaschecter",
       "name": "Anna Schecter",
       "role": "CBS News 犯罪与公共安全记者 Anna Schecter",
-      "title": "地铁安全：多次被捕之后，干预在哪里？",
-      "detail": "CBS News 记者 Schecter 引述 NYPD 官员：今年因地铁重大犯罪被捕的815人中，513人此前至少被捕三次，其中293人在今年内就已被捕至少三次。这组被捕记录为追问警方、检方与州议会如何干预高风险行为、避免再次伤人提供了具体依据。",
-      "target": "NYPD、检方与州议会",
+      "title": "地铁重大犯罪被捕者中，多次被捕者占六成以上",
+      "detail": "CBS News 记者 Schecter 引述 NYPD 官员：今年因地铁重大犯罪被捕的815人中，513人此前至少被捕三次，其中293人在今年内已被捕至少三次。报道聚焦重复涉案与公共安全风险。",
+      "target": "地铁重大犯罪与重复涉案",
       "category_id": "safety",
       "category_ids": [
-        "safety",
-        "government"
+        "safety"
       ],
       "url": "https://x.com/annaschecter/status/2129195968771785166",
       "views": "1,050,279",
@@ -3707,7 +3719,9 @@
       "category_id": "government",
       "category_ids": [
         "government",
-        "safety"
+        "justice",
+        "safety",
+        "family"
       ],
       "destination": "share",
       "url": "https://x.com/cunzhuzheng/status/2129672433955401968",
@@ -4096,9 +4110,9 @@
       "detail": "张大军认为，梁案可能被各方当作政治符号。他主张华人围绕个人与社群的实际权益、尊严和地位判断各方支持，避免被任何阵营利用或消费。",
       "target": "公共舆论与各方政治表态",
       "ask": "作者主张以实际权益判断政治支持。",
-      "category_id": "awareness",
+      "category_id": "reflection",
       "category_ids": [
-        "awareness"
+        "reflection"
       ],
       "destination": "share",
       "views": "1,206",
@@ -4133,7 +4147,8 @@
       "ask": "让哀悼与团结声明附带具体政策改变。",
       "category_id": "government",
       "category_ids": [
-        "government"
+        "government",
+        "justice"
       ],
       "destination": "share",
       "views": "7,219",
@@ -4496,6 +4511,7 @@
       "category_id": "government",
       "category_ids": [
         "government",
+        "justice",
         "safety"
       ],
       "target": "纽约州长与州议会",
@@ -4612,9 +4628,8 @@
       "detail": "庄文怡在 FOX 5 采访片段配文中列出三项要求：完整调查是否存在仇恨犯罪动机、增加地铁巡逻、严肃追究犯罪责任。她强调，为 Jacky 做的工作还没有结束。",
       "ask": "游行后不能停：彻查仇恨动机、增加巡逻、追究责任",
       "target": "调查机关／NYPD／纽约市政府",
-      "category_id": "government",
+      "category_id": "justice",
       "category_ids": [
-        "government",
         "justice",
         "safety"
       ],
@@ -4704,8 +4719,7 @@
       "target": "市长办公室／联邦签证办理部门",
       "category_id": "family",
       "category_ids": [
-        "family",
-        "government"
+        "family"
       ],
       "url": "https://x.com/NYCMayor/status/2129774219688812555",
       "profile": "https://x.com/NYCMayor",
@@ -4746,11 +4760,10 @@
       "title": "Schumer：协助家属签证，追究全部袭击者责任",
       "detail": "12月4日，梁杰才仍在抢救期间，Schumer 表示办公室正加紧协调家属签证，并承诺推动迅速、公正的司法追责。这条早期原帖记录了联邦办公室的公开承诺，可继续追问落实进度。",
       "ask": "Schumer：协助家属签证，追究全部袭击者责任",
-      "target": "联邦签证协助／司法追责",
+      "target": "家属赴美签证协助",
       "category_id": "family",
       "category_ids": [
-        "family",
-        "justice"
+        "family"
       ],
       "url": "https://x.com/SenSchumer/status/2128904153137094901",
       "profile": "https://x.com/SenSchumer",
@@ -4788,13 +4801,12 @@
       "handle": "pitdesi",
       "name": "Sheel Mohnot",
       "role": "BTV 联合创始人、普通合伙人 · 投资人",
-      "title": "“本可避免”：反复涉案之后，干预为什么没能奏效？",
-      "detail": "Mohnot 引用两名涉案者此前多次被捕的报道，认为梁杰才的死亡本可避免。他把关注点放在反复涉案后的干预与暴力预防，推动追问既有制度为何未能阻止再次伤人。",
-      "ask": "“本可避免”：反复涉案之后，干预为什么没能奏效？",
-      "target": "重复暴力干预与公共安全政策",
-      "category_id": "government",
+      "title": "“本可避免”：两名涉案者被报道曾多次被捕",
+      "detail": "Mohnot 引用报道，称两名涉案者此前合计被捕约15次，感叹梁杰才之死“本可避免”。这条评论聚焦重复涉案后的暴力预防。",
+      "ask": "“本可避免”：两名涉案者被报道曾多次被捕",
+      "target": "重复涉案与暴力预防",
+      "category_id": "safety",
       "category_ids": [
-        "government",
         "safety"
       ],
       "url": "https://x.com/pitdesi/status/2129497557080449366",
@@ -5012,9 +5024,8 @@
       "detail": "庄文怡邀请居民向她、市议长 Julie Menin、NYPD 与 FDNY 提交问题。公共安全居民大会定于12月9日19:00（纽约时间），地点为 Brooklyn 的6023 Fort Hamilton Parkway，提供粤语、普通话及西语翻译；可通过原帖海报报名，追问措施与会后落实。",
       "ask": "把安全问题带到12月9日公开问答会",
       "target": "市议会／NYPD／FDNY",
-      "category_id": "government",
+      "category_id": "safety",
       "category_ids": [
-        "government",
         "safety"
       ],
       "url": "https://x.com/CMSusanZhuang/status/2130040994565369980",
@@ -5064,13 +5075,12 @@
       "name": "ABC7 New York",
       "role": "WABC-TV · 纽约本地新闻媒体",
       "title": "MTA负责人到庭：严重暴力不能轻轻放过",
-      "detail": "ABC7 报道，MTA 主席兼首席执行官 Janno Lieber 已与最年轻涉案者案件的检控团队会面，表示公众无法接受严重暴力只受到轻微处罚。原帖记录交通机构负责人到庭表达的立场，可继续追问司法进展与乘客安全措施。",
+      "detail": "ABC7 报道，MTA 主席兼首席执行官 Janno Lieber 已与最年轻涉案者案件的检控团队会面，表示公众无法接受严重暴力只受到轻微处罚。原帖记录了他对案件处罚的立场。",
       "ask": "MTA负责人到庭：严重暴力不能轻轻放过",
-      "target": "少年司法／MTA公共安全责任",
+      "target": "少年司法与严重暴力犯罪的处罚",
       "category_id": "justice",
       "category_ids": [
-        "justice",
-        "government"
+        "justice"
       ],
       "url": "https://x.com/ABC7NY/status/2130019064797913343",
       "profile": "https://x.com/ABC7NY",
@@ -10952,7 +10962,7 @@
       "id": "government",
       "title": "承诺不能止于致哀",
       "subtitle": "回应迟缓、选择性关注与承诺兑现",
-      "description": "追问市长与各级官员：何时回应、把谁放在优先位置，承诺之后做了什么。",
+      "description": "追问官员回应、政策责任、资源投入与承诺兑现，要求公开具体行动和执行结果。",
       "category_ids": [
         "government"
       ]
@@ -10960,8 +10970,8 @@
     {
       "id": "justice",
       "title": "严重暴力必须追责",
-      "subtitle": "完整调查、成人审理诉求与家长责任",
-      "description": "从完整调查到少年司法改革，选择你认同的具体主张。",
+      "subtitle": "完整调查、起诉审判、处罚与少年司法改革",
+      "description": "跟进调查、指控和庭审，讨论量刑、少年司法及严重暴力案件的法律责任。",
       "category_ids": [
         "justice"
       ]

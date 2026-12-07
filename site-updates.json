@@ -95409,6 +95409,347 @@
         "share-section-safety"
       ],
       "note": "Rename safety pill and matching category labels to 公共安全; broaden category intro to transit and neighborhood safety, violence prevention and emergency assistance. Preserve original post details and existing sorting; no new source verification implied."
+    },
+    {
+      "at": "2026-12-07T23:43:24.698231Z",
+      "type": "user_requested_post_category_audit",
+      "reviewed_share_post_count": 75,
+      "updated_record_ids": [
+        "2129195968771785166",
+        "2129694327370883512",
+        "2129774219688812555",
+        "2129497557080449366",
+        "2130040994565369980",
+        "2130019064797913343",
+        "2129566859699601450",
+        "2129003446439211404",
+        "2129672433955401968",
+        "2129337814592758239",
+        "2129987366484050156",
+        "2128871263351296134",
+        "2129085983190819178",
+        "2128904153137094901",
+        "2129205649670295770",
+        "2129000158985658532",
+        "2129361078824095909",
+        "2129014631012114730",
+        "2129297460233408865",
+        "2128958397215076633",
+        "2128199753993478343",
+        "2129332359329649136",
+        "2129233915202490390",
+        "2129271006510633071",
+        "2129748860616519988"
+      ],
+      "classification_changes": [
+        {
+          "id": "2129195968771785166",
+          "url": "https://x.com/annaschecter/status/2129195968771785166",
+          "before": [
+            "safety",
+            "government"
+          ],
+          "after": [
+            "safety"
+          ],
+          "reason": "原帖报道再犯统计，未提出具体政府问责诉求。"
+        },
+        {
+          "id": "2129694327370883512",
+          "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+          "before": [
+            "government",
+            "justice",
+            "safety"
+          ],
+          "after": [
+            "justice",
+            "safety"
+          ],
+          "reason": "三项主张是仇恨犯罪调查、增加巡逻和严肃追责，归司法与公共安全。"
+        },
+        {
+          "id": "2129774219688812555",
+          "url": "https://x.com/NYCMayor/status/2129774219688812555",
+          "before": [
+            "family",
+            "government"
+          ],
+          "after": [
+            "family"
+          ],
+          "reason": "公布家属签证协调进展，官员身份不构成政府问责标签。"
+        },
+        {
+          "id": "2129497557080449366",
+          "url": "https://x.com/pitdesi/status/2129497557080449366",
+          "before": [
+            "government",
+            "safety"
+          ],
+          "after": [
+            "safety"
+          ],
+          "reason": "以过往被捕记录评论悲剧本可避免，未点明政府责任或具体司法要求。"
+        },
+        {
+          "id": "2130040994565369980",
+          "url": "https://x.com/CMSusanZhuang/status/2130040994565369980",
+          "before": [
+            "government",
+            "safety"
+          ],
+          "after": [
+            "safety"
+          ],
+          "reason": "公共安全居民问答会邀请，不能把编辑建议的会后追问视为原帖诉求。"
+        },
+        {
+          "id": "2130019064797913343",
+          "url": "https://x.com/ABC7NY/status/2130019064797913343",
+          "before": [
+            "justice",
+            "government"
+          ],
+          "after": [
+            "justice"
+          ],
+          "reason": "报道 Lieber 要求严肃处罚，未讨论 MTA 自身履责。"
+        },
+        {
+          "id": "2129566859699601450",
+          "url": "https://x.com/MichaelRapaport/status/2129566859699601450",
+          "before": [
+            "justice",
+            "government"
+          ],
+          "after": [
+            "justice"
+          ],
+          "reason": "明确要求重判；列出政客姓名未交代具体失职或政策事项。"
+        },
+        {
+          "id": "2129003446439211404",
+          "url": "https://x.com/NYPostOpinion/status/2129003446439211404",
+          "before": [
+            "government"
+          ],
+          "after": [
+            "government",
+            "justice"
+          ],
+          "reason": "原帖所链专栏兼有官员选择性回应及保释、法官、少年处罚制度评论。"
+        },
+        {
+          "id": "2129672433955401968",
+          "url": "https://x.com/cunzhuzheng/status/2129672433955401968",
+          "before": [
+            "government",
+            "safety"
+          ],
+          "after": [
+            "government",
+            "justice",
+            "safety",
+            "family"
+          ],
+          "reason": "公开信明确列出联邦调查、司法协助、安全投入与家属签证要求。"
+        },
+        {
+          "id": "2129337814592758239",
+          "url": "https://x.com/danielgolliher/status/2129337814592758239",
+          "before": [
+            "government"
+          ],
+          "after": [
+            "government",
+            "justice"
+          ],
+          "reason": "明确批评政府保护职责失守，并讨论刑事程序、长期羁押和再犯处置。"
+        },
+        {
+          "id": "2129987366484050156",
+          "url": "https://x.com/JoannAriola32/status/2129987366484050156",
+          "before": [
+            "government",
+            "safety"
+          ],
+          "after": [
+            "government",
+            "justice",
+            "safety"
+          ],
+          "reason": "明确要求州政府修改保释及再犯处置政策。"
+        },
+        {
+          "id": "2128871263351296134",
+          "url": "https://x.com/mattvanswol/status/2128871263351296134",
+          "before": [
+            "justice"
+          ],
+          "after": [
+            "reflection"
+          ],
+          "reason": "批评家长开脱和受害者归责，未要求调查、起诉、审判或具体刑罚。"
+        },
+        {
+          "id": "2129085983190819178",
+          "url": "https://x.com/saranormous/status/2129085983190819178",
+          "before": [
+            "justice",
+            "awareness"
+          ],
+          "after": [
+            "reflection"
+          ],
+          "reason": "评论社会纵容少年暴力的后果，而非提出具体司法要求。"
+        },
+        {
+          "id": "2128904153137094901",
+          "url": "https://x.com/SenSchumer/status/2128904153137094901",
+          "before": [
+            "family",
+            "justice"
+          ],
+          "after": [
+            "family"
+          ],
+          "reason": "具体行动是协调签证；一般性 justice/accountability 表态不单独构成司法诉求。"
+        },
+        {
+          "id": "2129205649670295770",
+          "url": "https://x.com/SamAntar/status/2129205649670295770",
+          "before": [
+            "justice"
+          ],
+          "after": [
+            "justice",
+            "government"
+          ],
+          "reason": "向市长追问是否支持成人起诉裁量，兼有司法制度与官员立场责任。"
+        },
+        {
+          "id": "2129000158985658532",
+          "url": "https://x.com/RepTimmons/status/2129000158985658532",
+          "before": [
+            "justice"
+          ],
+          "after": [
+            "justice",
+            "government"
+          ],
+          "reason": "批评少年刑罚过轻，并明确归责于左派刑事政策。"
+        },
+        {
+          "id": "2129361078824095909",
+          "url": "https://x.com/RepTimmons/status/2129361078824095909",
+          "before": [
+            "justice"
+          ],
+          "after": [
+            "government",
+            "justice"
+          ],
+          "reason": "直接质问州长所支持政策和家庭法院处理后果。"
+        },
+        {
+          "id": "2129014631012114730",
+          "url": "https://x.com/RepJeffries/status/2129014631012114730",
+          "before": [
+            "family"
+          ],
+          "after": [
+            "family",
+            "justice"
+          ],
+          "reason": "签证协助之外，明确要求按潜在仇恨犯罪调查。"
+        },
+        {
+          "id": "2129297460233408865",
+          "url": "https://x.com/ycinnewyork/status/2129297460233408865",
+          "before": [
+            "awareness"
+          ],
+          "after": [
+            "awareness",
+            "justice"
+          ],
+          "reason": "游行记录明确包含 LockThemUp 的惩罚诉求。"
+        },
+        {
+          "id": "2128958397215076633",
+          "url": "https://x.com/taaforg/status/2128958397215076633",
+          "before": [
+            "family"
+          ],
+          "after": [
+            "family",
+            "safety"
+          ],
+          "reason": "公益法律援助之外，提出与政府合作改善公共交通安全。"
+        },
+        {
+          "id": "2128199753993478343",
+          "url": "https://x.com/taaforg/status/2128199753993478343",
+          "before": [
+            "safety"
+          ],
+          "after": [
+            "safety",
+            "justice",
+            "government"
+          ],
+          "reason": "明确要求 NYPD 完整调查、即时语言服务和州、市、MTA 安全投入。"
+        },
+        {
+          "id": "2129332359329649136",
+          "url": "https://x.com/SpeakerMenin/status/2129332359329649136",
+          "before": [
+            "safety"
+          ],
+          "after": [
+            "safety",
+            "government"
+          ],
+          "reason": "要求增加 NYPD 资源及预防投入，构成可检验的公共资源承诺。"
+        },
+        {
+          "id": "2129233915202490390",
+          "url": "https://x.com/JeniferRajkumar/status/2129233915202490390",
+          "before": [
+            "safety"
+          ],
+          "after": [
+            "safety",
+            "government"
+          ],
+          "reason": "明确要求按预防犯罪成效评价政府履责。"
+        },
+        {
+          "id": "2129271006510633071",
+          "url": "https://x.com/realArtEdwards/status/2129271006510633071",
+          "before": [
+            "family",
+            "awareness"
+          ],
+          "after": [
+            "family"
+          ],
+          "reason": "原帖主要要求白宫接见家属及荣誉公民表彰；不以独立后续帖的市长批评反推原帖分类。"
+        },
+        {
+          "id": "2129748860616519988",
+          "url": "https://x.com/ZhangDajun/status/2129748860616519988",
+          "before": [
+            "awareness"
+          ],
+          "after": [
+            "reflection"
+          ],
+          "reason": "讨论华人权益与党派利用，属于社会反思而非单纯扩大声量。"
+        }
+      ],
+      "note": "Review original text, attached statements and directly linked source material; distinguish government accountability from judicial demands, safety, family support and social reflection. Preserve all posts, source/metric timestamps and view-first ranking. Susan Zhuang early statement image unavailable in this review; existing safety-only category retained. No full-site freshness claim."
     }
   ]
 }
