@@ -4,7 +4,7 @@
 
 ## 调度与范围
 
-发布目标为 `middlewalk94/civic-communications-lab`，网站为 `https://middlewalk94.github.io/civic-communications-lab/`。旧站 `jessiejingxugao.github.io/civic-communications-lab/` 仅保留兼容跳转；常规内容更新只推送至新组织仓库。每次发布前核对 `origin`，避免把旧站跳转覆盖成内容副本。
+发布目标为 `middlewalk94/ccl`，网站为 `https://middlewalk94.github.io/ccl/`。旧站 `jessiejingxugao.github.io/civic-communications-lab/` 与 `middlewalk94.github.io/civic-communications-lab/` 仅保留兼容跳转；常规内容更新只推送至新组织仓库。每次发布前核对 `origin`，避免把旧站跳转覆盖成内容副本。组织根站仓库 `middlewalk94/middlewalk94.github.io` 只负责旧路径跳转，不在其中更新内容。`README.md` 已按用户要求清空并另存 Google Doc，后续更新保持为空。
 
 - 使用当前 Codex 会话中已有的原生定时自动化，每 3 小时检查一次。维护既有自动化，不另建重复任务。
 - 自动更新截止于 **2026-12-15 22:32 PT（2026-12-16 06:32 UTC）**。每轮开始检查当前时间；到期后停止自动检索与发布并报告到期，不自行延长任务。
