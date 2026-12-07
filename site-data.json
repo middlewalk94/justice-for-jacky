@@ -44,7 +44,7 @@
     },
     {
       "id": "timeline",
-      "label": "回顾时间线",
+      "label": "案件进展与下一步",
       "href": "timeline.html"
     },
     {
@@ -5447,9 +5447,9 @@
     }
   ],
   "timeline": {
-    "title": "案发经过与事后问责",
+    "title": "案件进展与下一步",
     "as_of_date": "2026-12-07",
-    "context": "按日期回看遇袭、抢救、司法进展、公共回应与各地声援。17岁被告已获谋杀罪起诉；另两名涉案者在家庭法院处理，继续跟进指控、羁押安排与后续庭期。",
+    "context": "先看下一节点，再看三案进度与仍需推动的诉求。已经发生的进展保留在下方，持续跟进审理、公共安全与承诺兑现。",
     "groups": [
       {
         "id": "victim",
@@ -5564,8 +5564,8 @@
             "id": "justice-04",
             "heading": "12/14 · 原定庭期",
             "date_label": "12/14",
-            "title": "检方早前公布的原定庭期",
-            "detail": "检方12月4日公告的原定庭期为12月14日。谋杀罪起诉后的传讯与审理安排，仍需跟进法院及检方最新通知。",
+            "title": "目前公布的下一次出庭：12月14日",
+            "detail": "17岁被告谋杀罪起诉后的下一次出庭，目前公布为12月14日。检方12月4日公告及12月7日CNN、ABC7、CBS报道均指向该日；以法院最新通知为准。",
             "source_key": "da",
             "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
             "sort_date": "2026-12-14",
@@ -5581,8 +5581,16 @@
                 "sort_date": "2026-12-14"
               }
             ],
-            "status": "previously_announced_future_date_followup_needed",
-            "evidence_note": "ABCNewsDec7saysDec17arraignment;CNN/ABC7/CBSsaynextMonday/Dec14. KeeporiginalofficialDec4dateasasourcedhistoricalannouncement,do notreplacewithunconfirmed17."
+            "status": "scheduled_next_appearance",
+            "evidence_note": "ABCNewsDec7saysDec17arraignment;CNN/ABC7/CBSsaynextMonday/Dec14. KeeporiginalofficialDec4dateasasourcedhistoricalannouncement,do notreplacewithunconfirmed17.",
+            "planned_event": true,
+            "evidence_urls": [
+              "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+              "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+              "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+              "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/"
+            ],
+            "source_verified_at": "2026-12-07T22:28:00Z"
           },
           {
             "id": "justice-family-court-20261207",
@@ -5590,14 +5598,14 @@
             "sort_date": "2026-12-07",
             "heading": "12/7 · 家庭法院调整指控与羁押安排",
             "title": "家庭法院调整指控与羁押安排",
-            "detail": "据 CNN、ABC7，13岁男孩（案发时12岁）被控二级谋杀与误杀；15岁女孩指控减为企图伤害、盗用服务和恐吓。法官拒绝把男孩转入严密监管设施，也拒绝让女孩由母亲带回。 MTA主席 Lieber 到庭要求追责。",
+            "detail": "13岁男孩（案发时12岁）被控二级谋杀与误杀；15岁女孩指控减为企图伤害、盗用服务和恐吓。Raymi Ramseur-Usher法官拒绝把男孩转入更严密监管设施，也拒绝让女孩由母亲带回。当天处理指控与羁押，两案尚未审结。",
             "source_url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
             "evidence_urls": [
               "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
               "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
             ],
             "status": "charges_updated_and_detention_requests_ruled_on",
-            "source_verified_at": "2026-12-07T21:45:46.838880Z",
+            "source_verified_at": "2026-12-07T22:28:00Z",
             "evidence_note": "CNN specifies13yo2countsseconddegree murder1manslaughter,15yo thirddegree menacing. ABC7 provides judgeRaymiRamseurUsher anddeniedsecuretransfer/releasetomother. Nojudgmentofguilt;fullcourtfileunavailable.",
             "history": [
               {
@@ -5617,6 +5625,28 @@
                 "status": "hearing_held_and_reported_charge_updates",
                 "source_verified_at": "2026-12-07T21:23:34.275993Z",
                 "evidence_note": "DA Dec7 original confirms murderindictment, without caption-level details on defendants. ABC7 separately identifies17yo upgraded and13yo still beingupgraded. No assertionallthree chargedmurder orconvicted; fullnewindictment notobtained."
+              },
+              {
+                "id": "justice-family-court-20261207",
+                "date_label": "12/7",
+                "sort_date": "2026-12-07",
+                "heading": "12/7 · 家庭法院调整指控与羁押安排",
+                "title": "家庭法院调整指控与羁押安排",
+                "detail": "据 CNN、ABC7，13岁男孩（案发时12岁）被控二级谋杀与误杀；15岁女孩指控减为企图伤害、盗用服务和恐吓。法官拒绝把男孩转入严密监管设施，也拒绝让女孩由母亲带回。 MTA主席 Lieber 到庭要求追责。",
+                "source_url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+                "evidence_urls": [
+                  "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+                  "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+                ],
+                "status": "charges_updated_and_detention_requests_ruled_on",
+                "source_verified_at": "2026-12-07T21:45:46.838880Z",
+                "evidence_note": "CNN specifies13yo2countsseconddegree murder1manslaughter,15yo thirddegree menacing. ABC7 provides judgeRaymiRamseurUsher anddeniedsecuretransfer/releasetomother. Nojudgmentofguilt;fullcourtfileunavailable.",
+                "additional_sources": [
+                  {
+                    "label": "Lieber到庭表态",
+                    "url": "https://x.com/ABC7NY/status/2130019064797913343"
+                  }
+                ]
               }
             ],
             "additional_sources": [
@@ -6303,7 +6333,196 @@
           }
         ]
       }
-    ]
+    ],
+    "follow_up": {
+      "checked_at": "2026-12-07T22:28:00Z",
+      "as_of": "司法进展截至 2026年12月7日 17:28（纽约时间）",
+      "summary": "12月7日家庭法院处理的是指控与羁押安排，尚未公布最终责任认定或处置结果。开过庭，不等于案件审结。",
+      "process_note": "家庭法院先处理指控与羁押；若不认罪，再通过事实认定听证审理证据，成立后进入处置阶段。报道中的“18个月”涉及初始安置上限，并非本案已作出的判决；是否延长须符合相应法律条件。",
+      "evidence_urls": [
+        "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+        "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+        "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+        "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+        "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+        "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+        "https://cjc.ny.gov/FAQ.html"
+      ],
+      "next_events": [
+        {
+          "id": "next-townhall",
+          "date_label": "12月9日 · 19:00",
+          "scheduled_date": "2026-12-09",
+          "status": "scheduled",
+          "title": "公共安全居民大会",
+          "detail": "庄文怡办公室邀请 NYPD、FDNY 及市议长 Julie Menin 参与；地点为 6023 Fort Hamilton Parkway，提供中文等语言服务。",
+          "watch_for": "提出夜间巡防、紧急求助与语言服务问题，要求给出责任人、执行时间和后续答复。",
+          "links": [
+            {
+              "url": "https://x.com/CMSusanZhuang/status/2130040994565369980",
+              "label": "查看活动与报名原帖"
+            },
+            {
+              "href": "literacy.html#city-government",
+              "label": "准备向政府提出的问题"
+            }
+          ],
+          "source_verified_at": "2026-12-07T21:47:04.120052Z",
+          "related_event_id": "official-townhall-announcement-20261201"
+        },
+        {
+          "id": "next-criminal-court",
+          "date_label": "12月14日 · 目前公布庭期",
+          "scheduled_date": "2026-12-14",
+          "status": "scheduled",
+          "title": "17岁被告：谋杀起诉后的下一次出庭",
+          "detail": "检方早前公告与12月7日 CNN、ABC7、CBS 报道指向12月14日。关注新指控传讯及案件继续审理的安排。",
+          "watch_for": "是否留在刑事法院、羁押决定及下一庭期；起诉并不等于定罪。",
+          "links": [
+            {
+              "href": "media.html#cbs-family-court-dec7",
+              "label": "查看庭期报道"
+            },
+            {
+              "href": "literacy.html#courts",
+              "label": "查询公开庭期与旁听"
+            }
+          ],
+          "source_verified_at": "2026-12-07T22:28:00Z",
+          "related_event_id": "justice-04",
+          "evidence_urls": [
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/"
+          ],
+          "evidence_note": "ABC News Dec7 version says Dec17; no new official rescheduling notice verified. Official Dec4 plus current CNN/ABC7/CBS support Dec14. Recheck before event."
+        }
+      ],
+      "cases": [
+        {
+          "id": "case-17",
+          "title": "17岁被告",
+          "status_label": "已提出谋杀起诉",
+          "current": "12月7日，大陪审团提出谋杀、误杀与伤害等指控。",
+          "next_step": "目前公布12月14日再次出庭；跟进新指控传讯、案件是否留在刑事法院及后续审理。",
+          "links": [
+            {
+              "href": "literacy.html#brooklyn-da",
+              "label": "向布鲁克林检方追问"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+          ]
+        },
+        {
+          "id": "case-13",
+          "title": "13岁男孩（案发12岁）",
+          "status_label": "家庭法院 · 未审结",
+          "current": "12月7日被控二级谋杀与误杀，否认指控；法官拒绝将其转入更严密的监管设施。",
+          "next_step": "下一庭期待确认。紧盯事实认定、羁押复核与最终处置，不能把“18个月”当作已判结果。",
+          "links": [
+            {
+              "href": "literacy.html#law-department-family-court",
+              "label": "向市法律局追问"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        },
+        {
+          "id": "case-15",
+          "title": "15岁女孩",
+          "status_label": "家庭法院 · 指控调整",
+          "current": "12月7日指控减为企图伤害、盗用服务及恐吓；法官拒绝让其由母亲带回。",
+          "next_step": "下一庭期待确认。要求说明调整指控的证据与理由，跟进剩余指控、羁押安排及处置结果。",
+          "links": [
+            {
+              "href": "literacy.html#law-department-family-court",
+              "label": "向市法律局追问"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+          ]
+        }
+      ],
+      "demands": [
+        {
+          "id": "demand-charges",
+          "status_label": "阶段进展 → 转向审理",
+          "title": "“升级谋杀指控”已有进展，追责还没完成",
+          "detail": "17岁被告已获谋杀起诉，较年幼男孩也面临谋杀指控。继续要求公布三案进度、解释指控变化与调查结论，不再把“尚未升级”作为当前事实。",
+          "links": [
+            {
+              "href": "petitions.html#justice-for-liang",
+              "label": "司法问责联署"
+            },
+            {
+              "href": "petitions.html#change-491650712",
+              "label": "调查与安全综合诉求"
+            }
+          ]
+        },
+        {
+          "id": "demand-judge",
+          "status_label": "程序诉求 → 确认责任对象",
+          "title": "更换 Walker 的联署，并非家庭法院两案",
+          "detail": "该联署针对 Walker 所负责的刑事程序；12月7日家庭法院听证由 Raymi Ramseur-Usher 主持。下一步看承办法官分派及审查回应。纪律调查与更换法官、改变裁定也须分开。",
+          "links": [
+            {
+              "href": "petitions.html#change-491653365",
+              "label": "审查与依法改派联署"
+            },
+            {
+              "href": "literacy.html#courts",
+              "label": "了解司法行为投诉"
+            }
+          ]
+        },
+        {
+          "id": "demand-policy",
+          "status_label": "持续推动 → 要具体方案",
+          "title": "制度改革与公共安全，不因一次听证结束",
+          "detail": "严重少年暴力的法律规则、反亚裔偏见调查、夜间巡防及家属语言服务，仍需明确回应。下一步看正式提案、听证、执行期限与落实结果。",
+          "links": [
+            {
+              "href": "petitions.html#change-491652336",
+              "label": "少年司法与预防联署"
+            },
+            {
+              "href": "literacy.html#state-legislature",
+              "label": "联系州议会"
+            }
+          ]
+        },
+        {
+          "id": "demand-after-ruling",
+          "status_label": "若以后审结 → 调整行动",
+          "title": "判后继续跟进执行，及时更新联署",
+          "detail": "一旦作出最终裁定，先看裁定理由与可适用的后续法律程序，再跟进安置、监管执行及家属保障。要求“提出指控”或“更换本次审理法官”可能已过适用阶段；制度改革与公共安全仍可继续推动。",
+          "links": [
+            {
+              "href": "petitions.html",
+              "label": "查看各联署当前适用情况"
+            },
+            {
+              "href": "literacy.html",
+              "label": "选择对应的联系渠道"
+            }
+          ]
+        }
+      ]
+    }
   },
   "milestones": [
     {
@@ -11487,6 +11706,17 @@
           "text": "发起人于12月6日宣布，已向州长、市长、州议员、市议员及布鲁克林检方寄送联署与诉求信，要求正式回应。",
           "url": "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans/u/35753571",
           "published_at": "2026-12-07T00:27:55.000Z"
+        },
+        "relevance": {
+          "label": "持续推动｜调查与政策回应",
+          "detail": "已有谋杀指控不等于全部诉求完成。继续跟进偏见调查、少年司法检讨、语言服务、公共听证与安全措施。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
         }
       },
       {
@@ -11521,7 +11751,18 @@
             "count": 23217,
             "observed_at": "2026-12-07T21:45:30.287014Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "程序诉求｜跟进法官分派",
+          "detail": "针对 Craig Walker 所负责刑事程序的审查与依法改派请求。12月7日家庭法院由另一位法官主持；那场听证结束不代表此联署失效。下一步看承办法官及法院行政部门回应。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        }
       },
       {
         "id": "change-491652336",
@@ -11556,7 +11797,18 @@
             "count": 445,
             "observed_at": "2026-12-07T21:45:30.489435Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "长期改革｜仍可推动",
+          "detail": "涉及少年司法、暴力预防、巡逻与资源投入。下一步看州长和州议会是否提出听证、法案或预算安排，不因一次庭审结束而完成。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        }
       },
       {
         "id": "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
@@ -11589,7 +11841,19 @@
             "count": 320,
             "observed_at": "2026-12-07T21:45:30.415110Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "纪律问责｜不替代案件程序",
+          "detail": "要求调查法官行为。司法行为委员会不能改变本案裁定或替当事人更换承办法官；纪律投诉与案件中的程序请求须分别处理。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://cjc.ny.gov/FAQ.html"
+          ]
+        }
       },
       {
         "id": "justice-for-liang",
@@ -11624,7 +11888,18 @@
             "count": 153,
             "observed_at": "2026-12-07T21:45:30.495396Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "已有起诉进展｜继续跟踪",
+          "detail": "17岁被告已获谋杀起诉，两名较年轻涉案者仍在家庭法院程序中。现在重点是各人的具体指控、审理结果与处置。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/justice-for-liang",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        }
       },
       {
         "id": "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
@@ -11657,7 +11932,18 @@
             "count": 122,
             "observed_at": "2026-12-07T21:45:30.574745Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "立法倡议｜仍可推动",
+          "detail": "要求修改严重暴力犯罪的年龄规则。下一步看正式提案、听证及委员会行动；请愿并不是已生效法律，也不会自动改变本案适用规则。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        }
       },
       {
         "id": "urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
@@ -11691,7 +11977,18 @@
             "count": 123,
             "observed_at": "2026-12-07T21:45:30.608214Z"
           }
-        ]
+        ],
+        "relevance": {
+          "label": "原文有误｜不宜照抄",
+          "detail": "原文把涉案者写成“12岁和13岁”，并把“最多18个月”写成确定结论。可呼吁依法评估联邦介入条件，但不能据此称案件已判决、DOJ已介入或可直接改判。",
+          "reviewed_at": "2026-12-07T22:30:30.687448Z",
+          "evidence_urls": [
+            "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ]
+        }
       }
     ],
     "contact_title": "向责任部门表达诉求",

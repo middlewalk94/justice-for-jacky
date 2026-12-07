@@ -700,101 +700,25 @@
     },
     "timeline": {
       "status": "partial",
-      "checked_at": "2026-12-07T21:54:11.094513Z",
-      "added_ids": [
-        "justice-murder-indictment-20261207",
-        "org-napaba-language-access-20261206",
-        "org-aabany-courtwatch-announcement-20261207",
-        "org-black-asian-joint-statement-20261207"
-      ],
+      "checked_at": "2026-12-07T22:32:47.210334Z",
+      "added_ids": [],
       "updated_ids": [
         "justice-family-court-20261207",
         "justice-04",
-        "official-townhall-announcement-20261201",
-        "support-fundraiser-5m-20261207"
+        "timeline-follow-up"
       ],
       "checked_urls": [
-        "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
-        "https://lamag.com/crimeinla/who-will-answer-for-the-death-of-jacky-liang/",
-        "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
         "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
         "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-        "https://www.aol.com/articles/chef-jacky-liang-killed-blunt-023829000.html",
-        "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
-        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
-        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
-        "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
-        "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
-        "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
-        "https://www.cbsnews.com/news/fatal-subway-attack-highlights-surge-nyc-felony-assaults/",
-        "https://www.timesofisrael.com/liveblog_entry/us-jewish-groups-back-asian-community-after-killing-of-chinese-immigrant-in-nyc-subway-attack/",
-        "https://www.abc.net.au/news/2026-12-07/new-york-chinese-immigrant-chef-dies-beating-subway/107470700",
-        "https://apnews.com/article/938481103c649846969bd1b281ade301",
-        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881660",
-        "https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736",
-        "https://www.news.cn/world/20261207/d1ceadc2f7ae41b6ad2a38d5d4ad3222/c.html",
-        "https://www.jpost.com/international/article-917345",
-        "https://elpais.com/us/migracion/2026-12-07/justicia-para-liang-jie-cai-conmocion-por-el-asesinato-a-golpes-de-un-inmigrante-chino-en-el-metro-de-nueva-york.html",
-        "https://www.ktvu.com/video/fmc-gk2q6yekjlgis0tr",
-        "https://www.worldjournal.com/wj/story/121382/9923243",
-        "https://www.worldjournal.com/wj/story/121382/9922791",
-        "https://www.worldjournal.com/wj/story/121470/9922759",
-        "https://www.worldjournal.com/wj/amp/story/121469/9922694",
-        "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
-        "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
-        "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
-        "https://www.worldjournal.com/wj/story/121470/9922750",
-        "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
-        "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
-        "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
-        "https://newyork.news12.com/adult-crime-adult-time-new-yorkers-pack-cadman-plaza-park-demanding-accountability-for-teens-responsible-for-brutal-thanksgiving-eve-subway-slaying",
-        "https://world.people.com.cn/n1/2026/1206/c1002-40846542.html",
-        "https://hiphopenquirer.com/story/jacky-liang-brooklyn-subway-homicide",
-        "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
-        "https://www.amny.com/news/gofundme-slain-chinese-chef-nearly-reaches-goal/",
-        "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
-        "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/",
-        "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
-        "https://www.foxnews.com/media/joe-sweeney-calls-out-media-coverage-chinese-immigrant-brooklyn-chef-assaulted-teens",
-        "https://www.newsweek.com/nyc-subway-murders-more-than-double-in-zohran-mamdanis-first-year-12798563",
-        "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
-        "https://www.aaja.org/2026/12/06/aaja-urges-newsrooms-to-continue-with-responsible-sustained-coverage-of-the-beating-death-of-new-yorks-jacky-jie-cai-liang/",
-        "https://www.foxnews.com/media/abc-news-draws-backlash-reporting-chinese-chef-succumbed-injuries-after-subway-beating",
-        "https://nypost.com/2026/12/04/opinion/left-politicians-dont-care-about-the-immigrant-beaten-to-death-by-teenagers/",
-        "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html",
-        "https://southasianherald.com/jenifer-rajkumar-urges-round-the-clock-subway-safety-after-chefs-death/",
-        "https://www.nysenate.gov/legislation/bills/2025/A8042",
-        "https://www.nysenate.gov/legislation/bills/2025/A10124",
-        "https://comptroller.nyc.gov/about/duties-of-the-comptroller/",
-        "https://www.advocate.nyc.gov/about/the-office",
-        "https://portal.311.nyc.gov/article/?kanumber=KA-01204",
-        "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
-        "https://www.nysenate.gov/legislation/bills/2025/A4968",
-        "https://www.nysenate.gov/legislation/bills/2025/A11222",
-        "https://www.nysenate.gov/legislation/bills/2025/S9938",
-        "https://www.brooklynda.org/",
-        "https://www.brooklynda.org/press-releases/",
-        "https://www.nyc.gov/site/law/news/news.page",
-        "https://www.nyc.gov/mayors-office/news",
-        "https://abcnews.com/International/wireStory/fatal-new-york-subway-beating-sparks-protest-china-138717437",
-        "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
-        "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
-        "https://asamnews.com/2026/12/07/black-asian-unity-jacky-liang-murder-visas-mamdani-trump/",
-        "https://abc7news.com/videoClip/20128562/",
-        "https://www.zaobao.com.sg/news/china/story20261207-10118933",
-        "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html",
-        "https://www.audacy.com/kcbsradio/news/national/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301",
-        "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
-        "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
-        "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
-        "https://blog.aabany.org/2026/12/07/napaba-mourns-the-killing-of-liang-jie-cai-and-calls-for-justice/",
-        "https://api.fxtwitter.com/status/2130018364474945808",
-        "https://api.fxtwitter.com/status/2130017046326829157",
-        "https://api.fxtwitter.com/status/2129964233806725499",
-        "https://api.fxtwitter.com/status/2129949595954229544",
-        "https://gofund.me/af64698d4"
+        "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+        "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+        "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+        "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+        "https://cjc.ny.gov/FAQ.html"
       ],
-      "note": "新增4事件，更新3既有程序/活动节点与1筹款快照。庭期冲突待法院或检方新通知；未获签证签发、抵美、葬礼新确认。"
+      "note": "用户请求重构为后续进展：新增2个已公布节点、3案状态、4组诉求适用说明；未来庭期移出已发生历史，历史倒序。核实12/7为指控/羁押听证，未审结。两案后续日期待确认；12/14获官方旧公告及CNN/ABC7/CBS支持，ABC News12/17差异尚无法院新通知解释。其他历史事件与计数沿用原观察时间。"
     },
     "literacy": {
       "status": "checked",
@@ -910,7 +834,7 @@
     },
     "petitions": {
       "status": "partial",
-      "checked_at": "2026-12-07T21:54:11.094513Z",
+      "checked_at": "2026-12-07T22:32:47.210334Z",
       "added_ids": [],
       "updated_ids": [
         "change-491650712",
@@ -928,9 +852,11 @@
         "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
         "https://www.change.org/p/justice-for-liang",
         "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
-        "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+        "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+        "https://cjc.ny.gov/FAQ.html",
+        "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
       ],
-      "note": "7份请愿原页全部取得人数及开放状态。外部索引16组查询未发现新增可核实请愿；Change.org站内搜索未呈现结果，不能推论没有其他请愿。"
+      "note": "逐项核对7份请愿诉求适用性，独立于开放状态显示阶段说明；未改变签名人数及其时间。部分发起人更新详情/模块无法读取，缓存计数不覆盖较新历史快照。"
     },
     "media": {
       "status": "partial",
@@ -103560,6 +103486,86 @@
         "Goldman一般联系页读取失败；仅展示已核实办公电话。",
         "动态表单以官方入口与公开说明核实，未填写、提交或测试个人信息。"
       ]
+    },
+    {
+      "run_type": "user_requested_case_progress",
+      "attempted_at": "2026-12-07T22:24:00Z",
+      "completed_at": "2026-12-07T22:32:47.210334Z",
+      "status": "partial",
+      "scope_tabs": [
+        "timeline",
+        "petitions"
+      ],
+      "tabs": {
+        "timeline": {
+          "status": "partial",
+          "checked_at": "2026-12-07T22:32:47.210334Z",
+          "added_ids": [],
+          "updated_ids": [
+            "justice-family-court-20261207",
+            "justice-04",
+            "timeline-follow-up"
+          ],
+          "checked_urls": [
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+            "https://cjc.ny.gov/FAQ.html"
+          ],
+          "note": "用户请求重构为后续进展：新增2个已公布节点、3案状态、4组诉求适用说明；未来庭期移出已发生历史，历史倒序。核实12/7为指控/羁押听证，未审结。两案后续日期待确认；12/14获官方旧公告及CNN/ABC7/CBS支持，ABC News12/17差异尚无法院新通知解释。其他历史事件与计数沿用原观察时间。"
+        },
+        "petitions": {
+          "status": "partial",
+          "checked_at": "2026-12-07T22:32:47.210334Z",
+          "added_ids": [],
+          "updated_ids": [
+            "change-491650712",
+            "change-491653365",
+            "change-491652336",
+            "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "justice-for-liang",
+            "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+          ],
+          "checked_urls": [
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+            "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+            "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+            "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "https://www.change.org/p/justice-for-liang",
+            "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+            "https://cjc.ny.gov/FAQ.html",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ],
+          "note": "逐项核对7份请愿诉求适用性，独立于开放状态显示阶段说明；未改变签名人数及其时间。部分发起人更新详情/模块无法读取，缓存计数不覆盖较新历史快照。"
+        }
+      },
+      "note": "无新增历史事件或联署。重构下一节点与3案程序；7份联署新增当前适用性，保持其他四页事实核查时间。",
+      "source_checks": {
+        "court_reporting": {
+          "urls": [
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+            "https://cjc.ny.gov/FAQ.html"
+          ],
+          "result": "Direct current reporting and official process/placement law verified; no final Family Court disposition or next date confirmed."
+        },
+        "petition_updates": {
+          "result": "Seven original petition demands inspected. Some organizer update modules unavailable; counts and original metrics timestamps retained."
+        }
+      }
     }
   ],
   "retired_tabs": {
@@ -103649,7 +103655,8 @@
     "last_petitions_check_at": "2026-12-07T21:48:11.620943Z",
     "last_literacy_check_at": "2026-12-07T21:51:48.679050Z",
     "last_credible_posts_check_at": "2026-12-07T21:23:34.275993Z",
-    "last_action_guide_update_at": "2026-12-07T22:15:48.001526Z"
+    "last_action_guide_update_at": "2026-12-07T22:15:48.001526Z",
+    "last_case_progress_update_at": "2026-12-07T22:32:47.210334Z"
   },
   "editorial_changes": [
     {

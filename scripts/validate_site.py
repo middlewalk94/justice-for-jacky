@@ -73,6 +73,21 @@ for event in events:
         datetime.strptime(event['sort_date'], '%Y-%m-%d')
     except (KeyError, ValueError, TypeError):
         errors.append('Timeline needs ISO sort_date: ' + event['id'])
+progress = data['timeline']['follow_up']
+timestamp(progress['checked_at'], 'case progress')
+event_ids = {e['id'] for e in events}
+unique(progress['next_events'] + progress['cases'] + progress['demands'], 'case progress')
+for item in progress['next_events']:
+    require(item.get('related_event_id') in event_ids, 'Next event missing history reference: ' + item['id'])
+    try:
+        datetime.strptime(item['scheduled_date'], '%Y-%m-%d')
+    except (KeyError, ValueError, TypeError):
+        errors.append('Next event needs scheduled date: ' + item['id'])
+for event in events:
+    if event['sort_date'] > data['timeline']['as_of_date']:
+        require(event.get('planned_event') is True, 'Future event shown as completed: ' + event['id'])
+    if event.get('follow_up_event_id'):
+        require(event['follow_up_event_id'] in event_ids, 'Missing follow-up event: ' + event['id'])
 articles = [article for group in data['media_coverage']['groups'] for article in group['articles']]
 unique(articles, 'media')
 require(len({a['url'] for a in articles}) == len(articles), 'Duplicate media article URL')
@@ -96,6 +111,9 @@ for petition in petitions:
     require(count is None or (type(count) is int and count >= 0), pid + ': invalid signature count')
     timestamp(petition['signatures_checked_at'], pid)
     require(petition['status'] in ('open', 'closed'), pid + ': invalid petition status')
+    relevance = petition.get('relevance', {})
+    require(bool(relevance.get('label')) and bool(relevance.get('detail')) and bool(relevance.get('evidence_urls')), pid + ': missing current demand relevance')
+    timestamp(relevance.get('reviewed_at'), pid + ': relevance')
 
 guide = data['literacy']
 contacts = {c['id']: c for c in guide['contacts']}
