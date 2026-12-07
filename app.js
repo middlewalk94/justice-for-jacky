@@ -12,6 +12,7 @@
     {id:'media',label:'媒体责任'},
     {id:'safety',label:'地铁安全'},
     {id:'family',label:'家属支持'},
+    {id:'reflection',label:'社会反思'},
     {id:'awareness',label:'扩大声量'}
   ];
   let setShareFilter,setCommunityFilter,setPetitionFilter;
