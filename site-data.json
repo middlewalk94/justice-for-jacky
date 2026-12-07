@@ -7804,8 +7804,8 @@
     "activities": {
       "title": "各地游行与集会",
       "intro": "查找当地声援活动：游行、守夜与纪念集会。日期和时间均按活动所在地时区列出；出发前请查看主办方最新公告。",
-      "checked_at": "2026-12-07T23:19:30.749885Z",
-      "as_of": "活动信息更新至 2026/12/07 15:19 PST（美西）",
+      "checked_at": "2026-12-07T23:31:19.865478Z",
+      "as_of": "活动信息更新至 2026/12/07 15:31 PST（美西）",
       "items": [
         {
           "id": "boston-vigil-20261212",
@@ -7930,6 +7930,80 @@
               }
             ]
           }
+        },
+        {
+          "id": "silicon-valley-vigil-20261212",
+          "city_id": "silicon-valley",
+          "city": "硅谷（旧金山湾区） · California",
+          "date": "2026-12-12",
+          "time_label": "待公布（美西时间）",
+          "timezone": "America/Los_Angeles",
+          "title": "12/12 硅谷悼念活动",
+          "location": "Silicon Valley（硅谷）；具体集合地点待公布",
+          "organizer": "Yunqian Phillip Qi、Chyanne Chen、Wen Yuan、Minna Xu（Luma 所列主办人）",
+          "detail": "响应 UCA 及各地华人社团发起的 12/12 悼念行动，纪念梁杰才，呼吁正义、问责与公共安全。欢迎所有人参加，如方便可自带蜡烛。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://luma.com/Liang1212SV",
+              "label": "Luma 活动公告 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://luma.com/Liang1212SV"
+          ],
+          "checked_at": "2026-12-07T23:30:38.688001Z",
+          "schedule_evidence": {
+            "source_url": "https://luma.com/Liang1212SV",
+            "checked_at": "2026-12-07T23:30:38.688001Z",
+            "confirmed_date": "2026-12-12",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced",
+            "note": "Bilingual event description explicitly says time and location are to be updated. Luma date widget lists 10:30–15:30 PST; this is not presented as confirmed. Silicon Valley regional map coordinates are not a meeting point."
+          },
+          "participation": {
+            "note": "免费报名已开放。时间与地点待主办方公布；如有疑问，可在 Luma 页面点击「Contact the Host」。",
+            "links": [
+              {
+                "url": "https://luma.com/Liang1212SV",
+                "label": "前往 Luma 报名 / 联系主办方 ↗",
+                "kind": "registration",
+                "scope": "本场活动的 Register 报名及 Contact the Host 联系入口",
+                "evidence_urls": [
+                  "https://luma.com/Liang1212SV"
+                ],
+                "verified_at": "2026-12-07T23:30:38.688001Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brooklyn-vigil-20261212",
+          "city_id": "new-york",
+          "city": "纽约 · New York",
+          "date": "2026-12-12",
+          "time_label": "16:00–17:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "布鲁克林社区烛光守夜",
+          "location": "44th Street 与 Fort Hamilton Parkway 交口，Brooklyn",
+          "organizer": "社区守夜活动（海报未列具名主办方）",
+          "detail": "邀请社区点燃蜡烛纪念梁杰才，与家属一同悼念、表达支持。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://queenoftheclick.com/wp-content/uploads/2026/12/image-51.png",
+              "label": "活动海报 · 时间与地点 ↗"
+            },
+            {
+              "url": "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai",
+              "label": "活动背景与公告 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://queenoftheclick.com/wp-content/uploads/2026/12/image-51.png",
+            "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai"
+          ],
+          "checked_at": "2026-12-07T23:31:19.865478Z"
         },
         {
           "id": "montclair-vigil-20261215",
