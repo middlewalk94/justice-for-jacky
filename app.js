@@ -25,6 +25,11 @@
     }
     const alias=page==='share'&&legacyAnchors[hash];
     const id=typeof alias==='string'?alias:hash;
+    if(page==='thanks'&&['past-rallies','completed-rallies'].includes(id)) {
+      const past=document.getElementById('past-rallies');
+      if(past){past.open=true;past.scrollIntoView({behavior:'instant'});}
+      return false;
+    }
     if(page==='thanks'&&id.startsWith('community-')) {
       setCommunityFilter?.(['community-posts','community-asian'].includes(id)?'all':id.slice(10));
       if(scroll)document.getElementById('community-posts')?.scrollIntoView({behavior:'instant'});
@@ -264,13 +269,13 @@
       const a=data.thanks.activities;
       const cities=[...new Map(a.items.map(e=>[e.city_id,e.city])).entries()];
       const elapsed=e=>e.status==='scheduled'&&e.date<new Intl.DateTimeFormat('en-CA',{timeZone:e.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-      const eventCard=e=>`<article class="local-event" data-event-id="${esc(e.id)}" data-event-city="${esc(e.city_id)}"><div class="event-city">${esc(e.city)}</div><h4>${esc(e.title)}</h4><dl><div><dt>日期</dt><dd><time datetime="${esc(e.date)}">${esc(e.date.replaceAll('-','/'))}</time></dd></div><div><dt>时间</dt><dd>${esc(e.time_label)}</dd></div><div><dt>地点</dt><dd>${esc(e.location)}</dd></div><div><dt>组织</dt><dd>${esc(e.organizer)}</dd></div></dl><p class="local-event-detail">${esc(e.detail)}</p>${sources(e.links)}</article>`;
+      const eventCard=e=>`<article class="local-event" data-event-id="${esc(e.id)}" data-event-city="${esc(e.city_id)}"><div class="event-city">${esc(e.city)}</div><h4>${esc(e.title)}</h4><div class="event-source-links" aria-label="活动原始链接">${e.links.map(l=>sourceLink(l.url,l.label,e.id)).join('')}</div><dl><div><dt>日期</dt><dd><time datetime="${esc(e.date)}">${esc(e.date.replaceAll('-','/'))}</time></dd></div><div><dt>时间</dt><dd>${esc(e.time_label)}</dd></div><div><dt>地点</dt><dd>${esc(e.location)}</dd></div><div><dt>组织</dt><dd>${esc(e.organizer)}</dd></div></dl><p class="local-event-detail">${esc(e.detail)}</p></article>`;
       const upcoming=a.items.filter(e=>e.status==='scheduled'&&!elapsed(e)).sort((x,y)=>x.date.localeCompare(y.date)||x.city.localeCompare(y.city));
       const pending=a.items.filter(elapsed).sort((x,y)=>y.date.localeCompare(x.date));
       const past=a.items.filter(e=>e.status==='completed').sort((x,y)=>y.date.localeCompare(x.date));
       const cancelled=a.items.filter(e=>e.status==='cancelled').sort((x,y)=>y.date.localeCompare(x.date));
       const group=(id,title,items)=>`<section class="local-event-group" id="${id}"><h3>${title}</h3><div class="local-event-grid">${items.map(eventCard).join('')}</div><p class="event-empty" hidden>这个城市暂无已确认的${id==='upcoming-rallies'?'新活动公告':'活动记录'}。</p></section>`;
-      return `<section class="local-actions" id="local-actions" aria-labelledby="local-actions-title"><header class="progress-heading"><h3 id="local-actions-title">${esc(a.title)}</h3><p>${esc(a.intro)}</p><time datetime="${esc(a.checked_at)}">${esc(a.as_of)}</time></header><div class="post-filters" role="group" aria-label="按城市筛选活动"><button class="post-filter" type="button" data-city-filter="all" aria-pressed="true">全部城市</button>${cities.map(([id,city])=>`<button class="post-filter" type="button" data-city-filter="${esc(id)}" aria-pressed="false">${esc(city.split(' · ')[0])}</button>`).join('')}</div><p class="post-count" id="activity-count" role="status" aria-live="polite"></p>${group('upcoming-rallies','即将举行',upcoming)}${pending.length?group('pending-rallies','公告日期已过 · 后续待确认',pending):''}${cancelled.length?group('cancelled-rallies','已取消',cancelled):''}<details class="context-details" id="past-rallies"><summary>已举行活动 · ${past.length} 场</summary><div>${group('completed-rallies','过往活动',past)}</div></details><p class="local-event-other">另有公共安全居民大会：<a href="timeline.html#next-townhall">查看案件进展与下一步 →</a></p></section>`;
+      return `<section class="local-actions" id="local-actions" aria-labelledby="local-actions-title"><header class="progress-heading"><h3 id="local-actions-title">${esc(a.title)}</h3><p>${esc(a.intro)}</p><time datetime="${esc(a.checked_at)}">${esc(a.as_of)}</time></header><nav class="activity-status-links" aria-label="活动进度"><a href="#upcoming-rallies">即将举行 · 活动公告与报名 →</a><a href="#past-rallies">已举行 · 现场原帖与报道 →</a></nav><div class="post-filters" role="group" aria-label="按城市筛选活动"><button class="post-filter" type="button" data-city-filter="all" aria-pressed="true">全部城市</button>${cities.map(([id,city])=>`<button class="post-filter" type="button" data-city-filter="${esc(id)}" aria-pressed="false">${esc(city.split(' · ')[0])}</button>`).join('')}</div><p class="post-count" id="activity-count" role="status" aria-live="polite"></p>${group('upcoming-rallies','即将举行',upcoming)}${pending.length?group('pending-rallies','公告日期已过 · 后续待确认',pending):''}${cancelled.length?group('cancelled-rallies','已取消',cancelled):''}<details class="context-details" id="past-rallies"><summary>已举行活动 · ${past.length} 场</summary><div>${group('completed-rallies','过往活动',past)}</div></details><p class="local-event-other">另有公共安全居民大会：<a href="timeline.html#next-townhall">查看案件进展与下一步 →</a></p></section>`;
     }
 
     function thanksPage() {

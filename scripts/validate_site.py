@@ -70,6 +70,7 @@ for activity in activities['items']:
         require(activity['status'] != 'completed' or activity_day <= local_day, aid + ': future activity marked completed')
     except (KeyError, ValueError, ZoneInfoNotFoundError):
         errors.append(aid + ': invalid local activity date/timezone')
+    require(bool(activity.get('links')), aid + ': missing public activity source link')
     for link in activity['links']:
         require(urlparse(link['url']).scheme == 'https' and bool(link['label']), aid + ': invalid activity link')
 sharing = post_ids - community
