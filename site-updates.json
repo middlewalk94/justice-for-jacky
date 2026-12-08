@@ -96045,6 +96045,16 @@
         "shared-header"
       ],
       "note": "Replaced shared hero actions with local rallies, petitions and X public-discourse support in that order. Removed duplicate local-event link beside photo, retained small GoFundMe link beneath photo. Updated all six interface languages; no source records or freshness timestamps changed."
+    },
+    {
+      "at": "2026-12-08T04:50:08.282318Z",
+      "type": "user_requested_green_gold_theme",
+      "updated_record_ids": [
+        "shared-theme",
+        "toolkit-theme",
+        "shared-header"
+      ],
+      "note": "Restored deep teal/green interface with warm cream surfaces, sage panels and gold emphasis. Hero actions use gold, cream and outlined treatments; links and selected navigation use evergreen. Preserved layout, all six languages, source data and printable assets. No source freshness timestamps changed."
     }
   ]
 }
