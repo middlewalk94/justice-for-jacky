@@ -293,11 +293,11 @@
     "ja": "主要メディアの報道 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
     "vi": "Tin tức từ báo chí chính thống | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
   },
-  "本网站使用 Google Analytics 统计访问量。": {
-    "en": "This site uses Google Analytics to count visits.",
-    "zh-Hant": "本網站使用 Google Analytics 統計造訪量。",
-    "ko": "이 사이트는 Google Analytics로 방문 수를 집계합니다.",
-    "ja": "このサイトは Google Analytics でアクセス数を集計します。",
-    "vi": "Trang web dùng Google Analytics để thống kê lượt truy cập."
+  "本网站使用 Google Analytics 统计页面访问及导航、联署、原帖和 GoFundMe 链接点击。": {
+    "en": "This site uses Google Analytics to measure page views and clicks on navigation, petitions, posts and GoFundMe links.",
+    "zh-Hant": "本網站使用 Google Analytics 統計頁面瀏覽及導覽、聯署、原帖和 GoFundMe 連結點擊。",
+    "ko": "이 사이트는 Google Analytics로 페이지 조회수와 메뉴, 청원, 원문 게시물 및 GoFundMe 링크 클릭 수를 집계합니다.",
+    "ja": "このサイトは Google Analytics でページ閲覧数と、ナビゲーション・署名・原投稿・GoFundMe リンクのクリック数を集計します。",
+    "vi": "Trang web dùng Google Analytics để thống kê lượt xem trang và lượt nhấp vào mục điều hướng, kiến nghị, bài đăng gốc và liên kết GoFundMe."
   }
 }

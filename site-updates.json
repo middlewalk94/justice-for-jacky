@@ -97095,6 +97095,16 @@
         "shared-analytics-notice"
       ],
       "note": "Connected user-provided G-8L6TRGJHPW across all six pages. Existing manual page_view only and inert custom interaction hooks retained. Local previews and redirect aliases excluded. GA Admin remains signed out; Enhanced measurement off state and server receipt require account confirmation. Visitor notice states the analytics purpose without claiming unverified remote settings. No source freshness timestamps changed."
+    },
+    {
+      "at": "2026-12-08T05:53:02.267171Z",
+      "type": "expand_ga4_requested_click_measurement",
+      "updated_record_ids": [
+        "analytics",
+        "petition-links",
+        "shared-analytics-notice"
+      ],
+      "note": "Expanded user-authorized GA4 scope to page views/standard landing reports, main and community tabs, canonical petition entry CTAs, actual X status links and GoFundMe links. Single analytics dispatcher keeps legacy copy/filter/sort/preview hooks inert; clicks do not indicate completed signatures or donations. Same-page language/hash changes do not send extra site-owned page_view events. GA backend reports, custom definitions and Enhanced measurement setting remain unverified without login. No source freshness timestamps changed."
     }
   ],
   "run_archives": [
