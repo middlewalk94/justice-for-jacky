@@ -21,7 +21,7 @@
   document.head.append(script);
   const note=document.getElementById('analytics-note');
   if(note){
-    const message='本网站使用 Google Analytics 统计访问量，不记录按钮或导航点击。';
+    const message='本网站使用 Google Analytics 统计访问量。';
     note.setAttribute('data-i18n',message);
     note.textContent=window.CivicI18n?.t(message)||message;
     note.hidden=false;

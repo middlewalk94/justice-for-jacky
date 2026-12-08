@@ -97086,6 +97086,15 @@
       "at": "2026-12-08T05:27:47.591690Z",
       "type": "english_language_dropdown_cover_on_chinese",
       "note": "Chinese interfaces show English on the closed language selector cover while retaining the actual Chinese selected value and all six native menu choices. Other locales and language persistence unchanged."
+    },
+    {
+      "at": "2026-12-08T05:47:07.455794Z",
+      "type": "connect_user_ga4_measurement_id",
+      "updated_record_ids": [
+        "analytics",
+        "shared-analytics-notice"
+      ],
+      "note": "Connected user-provided G-8L6TRGJHPW across all six pages. Existing manual page_view only and inert custom interaction hooks retained. Local previews and redirect aliases excluded. GA Admin remains signed out; Enhanced measurement off state and server receipt require account confirmation. Visitor notice states the analytics purpose without claiming unverified remote settings. No source freshness timestamps changed."
     }
   ],
   "run_archives": [

@@ -1,3 +1,2 @@
-// Add this site's own GA4 Measurement ID to enable analytics.
-// Do not reuse the David Tsang site's property.
-window.CIVIC_ANALYTICS = Object.freeze({ measurementId: '' });
+// This site's GA4 web stream. Keep Enhanced measurement disabled in GA Admin.
+window.CIVIC_ANALYTICS = Object.freeze({ measurementId: 'G-8L6TRGJHPW' });
