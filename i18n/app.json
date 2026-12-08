@@ -1,0 +1,2298 @@
+{
+  "全部": {
+    "en": "All",
+    "zh-Hant": "全部",
+    "ko": "전체",
+    "ja": "すべて",
+    "vi": "Tất cả"
+  },
+  "政府问责": {
+    "en": "Government accountability",
+    "zh-Hant": "政府問責",
+    "ko": "정부 책임",
+    "ja": "行政の説明責任",
+    "vi": "Trách nhiệm của chính quyền"
+  },
+  "司法追责": {
+    "en": "Justice and accountability",
+    "zh-Hant": "司法追責",
+    "ko": "사법적 책임 추궁",
+    "ja": "司法上の責任追及",
+    "vi": "Truy cứu trách nhiệm pháp lý"
+  },
+  "媒体责任": {
+    "en": "Media accountability",
+    "zh-Hant": "媒體責任",
+    "ko": "언론의 책임",
+    "ja": "メディアの責任",
+    "vi": "Trách nhiệm của truyền thông"
+  },
+  "公共安全": {
+    "en": "Public safety",
+    "zh-Hant": "公共安全",
+    "ko": "공공 안전",
+    "ja": "公共の安全",
+    "vi": "An toàn công cộng"
+  },
+  "家属支持": {
+    "en": "Family support",
+    "zh-Hant": "家屬支持",
+    "ko": "유가족 지원",
+    "ja": "遺族支援",
+    "vi": "Hỗ trợ gia đình"
+  },
+  "社会反思": {
+    "en": "Public debate",
+    "zh-Hant": "社會反思",
+    "ko": "사회적 성찰",
+    "ja": "社会的な議論",
+    "vi": "Thảo luận xã hội"
+  },
+  "扩大声量": {
+    "en": "Raise awareness",
+    "zh-Hant": "擴大聲量",
+    "ko": "관심 확산",
+    "ja": "関心を広げる",
+    "vi": "Lan tỏa sự quan tâm"
+  },
+  "排序": {
+    "en": "Sort",
+    "zh-Hant": "排序",
+    "ko": "정렬",
+    "ja": "並べ替え",
+    "vi": "Sắp xếp"
+  },
+  "帖子排序": {
+    "en": "Sort posts",
+    "zh-Hant": "貼文排序",
+    "ko": "게시물 정렬",
+    "ja": "投稿の並べ替え",
+    "vi": "Sắp xếp bài đăng"
+  },
+  "默认排序": {
+    "en": "Default order",
+    "zh-Hant": "預設排序",
+    "ko": "기본순",
+    "ja": "標準順",
+    "vi": "Thứ tự mặc định"
+  },
+  "浏览量优先": {
+    "en": "Most views",
+    "zh-Hant": "瀏覽量優先",
+    "ko": "조회수순",
+    "ja": "閲覧数順",
+    "vi": "Lượt xem cao nhất"
+  },
+  "综合推荐": {
+    "en": "Recommended",
+    "zh-Hant": "綜合推薦",
+    "ko": "추천순",
+    "ja": "おすすめ順",
+    "vi": "Đề xuất"
+  },
+  "帖子诉求": {
+    "en": "Post topics",
+    "zh-Hant": "貼文訴求",
+    "ko": "게시물 요구 사항",
+    "ja": "投稿の主題",
+    "vi": "Chủ đề bài đăng"
+  },
+  "支持社群": {
+    "en": "Supporting communities",
+    "zh-Hant": "支持社群",
+    "ko": "지지 커뮤니티",
+    "ja": "支援するコミュニティ",
+    "vi": "Cộng đồng ủng hộ"
+  },
+  "其他诉求": {
+    "en": "Other demands",
+    "zh-Hant": "其他訴求",
+    "ko": "기타 요구",
+    "ja": "その他の要望",
+    "vi": "Yêu cầu khác"
+  },
+  "涉及": {
+    "en": "Concerning",
+    "zh-Hant": "涉及",
+    "ko": "관련 대상",
+    "ja": "対象",
+    "vi": "Liên quan"
+  },
+  "截至 {time}": {
+    "en": "As of {time}",
+    "zh-Hant": "截至 {time}",
+    "ko": "{time} 기준",
+    "ja": "{time} 時点",
+    "vi": "Tính đến {time}"
+  },
+  "约 {count} 浏览": {
+    "en": "About {count} views",
+    "zh-Hant": "約 {count} 瀏覽",
+    "ko": "조회수 약 {count}회",
+    "ja": "約 {count} 回閲覧",
+    "vi": "Khoảng {count} lượt xem"
+  },
+  "查看原帖 ↗": {
+    "en": "View original post ↗",
+    "zh-Hant": "查看原貼 ↗",
+    "ko": "원문 보기 ↗",
+    "ja": "元の投稿を見る ↗",
+    "vi": "Xem bài đăng gốc ↗"
+  },
+  "预览原帖": {
+    "en": "Preview original post",
+    "zh-Hant": "預覽原貼",
+    "ko": "원문 미리보기",
+    "ja": "元の投稿をプレビュー",
+    "vi": "Xem trước bài đăng gốc"
+  },
+  "重新载入预览": {
+    "en": "Reload preview",
+    "zh-Hant": "重新載入預覽",
+    "ko": "미리보기 다시 불러오기",
+    "ja": "プレビューを再読み込み",
+    "vi": "Tải lại bản xem trước"
+  },
+  "正在载入 X 原帖…": {
+    "en": "Loading the X post…",
+    "zh-Hant": "正在載入 X 原貼…",
+    "ko": "X 게시물을 불러오는 중…",
+    "ja": "Xの投稿を読み込み中…",
+    "vi": "Đang tải bài đăng X…"
+  },
+  "预览暂时未能加载，仍可点击「查看原帖」前往 X。": {
+    "en": "Preview unavailable. Select “View original post” to open it on X.",
+    "zh-Hant": "預覽暫時未能載入，仍可點擊「查看原貼」前往 X。",
+    "ko": "미리보기를 불러올 수 없습니다. ‘원문 보기’를 눌러 X에서 확인하세요.",
+    "ja": "プレビューを読み込めません。「元の投稿を見る」からXで確認できます。",
+    "vi": "Không tải được bản xem trước. Chọn “Xem bài đăng gốc” để mở trên X."
+  },
+  "按诉求筛选帖子": {
+    "en": "Filter posts by topic",
+    "zh-Hant": "按訴求篩選貼文",
+    "ko": "요구 사항별 게시물 필터",
+    "ja": "主題で投稿を絞り込む",
+    "vi": "Lọc bài đăng theo chủ đề"
+  },
+  "显示全部 {count} 条帖子": {
+    "en": "Showing all {count} posts",
+    "zh-Hant": "顯示全部 {count} 條貼文",
+    "ko": "게시물 {count}개 모두 표시",
+    "ja": "全 {count} 件の投稿を表示",
+    "vi": "Hiển thị tất cả {count} bài đăng"
+  },
+  "全部 {count} 条": {
+    "en": "All {count} posts",
+    "zh-Hant": "全部 {count} 條",
+    "ko": "전체 {count}개",
+    "ja": "全 {count} 件",
+    "vi": "Tất cả {count} bài"
+  },
+  "{category} · {count} 条": {
+    "en": "{category} · {count} posts",
+    "zh-Hant": "{category} · {count} 條",
+    "ko": "{category} · {count}개",
+    "ja": "{category} · {count} 件",
+    "vi": "{category} · {count} bài"
+  },
+  "{category} · {count} 条原帖 · {order}": {
+    "en": "{category} · {count} original posts · {order}",
+    "zh-Hant": "{category} · {count} 條原貼 · {order}",
+    "ko": "{category} · 원문 {count}개 · {order}",
+    "ja": "{category} · 元の投稿 {count} 件 · {order}",
+    "vi": "{category} · {count} bài đăng gốc · {order}"
+  },
+  "{category} · {count} 项 · 签名人数优先": {
+    "en": "{category} · {count} petitions · Most signatures first",
+    "zh-Hant": "{category} · {count} 項 · 簽名人數優先",
+    "ko": "{category} · 청원 {count}건 · 서명 수순",
+    "ja": "{category} · {count} 件 · 署名数順",
+    "vi": "{category} · {count} kiến nghị · Nhiều chữ ký nhất trước"
+  },
+  "中文": {
+    "en": "Chinese",
+    "zh-Hant": "中文",
+    "ko": "중국어",
+    "ja": "中国語",
+    "vi": "Tiếng Trung"
+  },
+  "英文": {
+    "en": "English",
+    "zh-Hant": "英文",
+    "ko": "영어",
+    "ja": "英語",
+    "vi": "Tiếng Anh"
+  },
+  "English": {
+    "en": "English",
+    "zh-Hant": "English",
+    "ko": "영어",
+    "ja": "英語",
+    "vi": "Tiếng Anh"
+  },
+  "主题": {
+    "en": "subject",
+    "zh-Hant": "主題",
+    "ko": "제목",
+    "ja": "件名",
+    "vi": "tiêu đề"
+  },
+  "正文": {
+    "en": "message",
+    "zh-Hant": "正文",
+    "ko": "본문",
+    "ja": "本文",
+    "vi": "nội dung"
+  },
+  "复制中文": {
+    "en": "Copy Chinese",
+    "zh-Hant": "複製中文",
+    "ko": "중국어 복사",
+    "ja": "中国語をコピー",
+    "vi": "Sao chép tiếng Trung"
+  },
+  "复制英文": {
+    "en": "Copy English",
+    "zh-Hant": "複製英文",
+    "ko": "영어 복사",
+    "ja": "英語をコピー",
+    "vi": "Sao chép tiếng Anh"
+  },
+  "复制中文正文": {
+    "en": "Copy Chinese message",
+    "zh-Hant": "複製中文正文",
+    "ko": "중국어 본문 복사",
+    "ja": "中国語の本文をコピー",
+    "vi": "Sao chép nội dung tiếng Trung"
+  },
+  "Copy English": {
+    "en": "Copy English message",
+    "zh-Hant": "複製英文正文",
+    "ko": "영어 본문 복사",
+    "ja": "英語の本文をコピー",
+    "vi": "Sao chép nội dung tiếng Anh"
+  },
+  "复制中文主题": {
+    "en": "Copy Chinese subject",
+    "zh-Hant": "複製中文主題",
+    "ko": "중국어 제목 복사",
+    "ja": "中国語の件名をコピー",
+    "vi": "Sao chép tiêu đề tiếng Trung"
+  },
+  "复制英文主题": {
+    "en": "Copy English subject",
+    "zh-Hant": "複製英文主題",
+    "ko": "영어 제목 복사",
+    "ja": "英語の件名をコピー",
+    "vi": "Sao chép tiêu đề tiếng Anh"
+  },
+  "已复制中文感谢文案。": {
+    "en": "Chinese thank-you message copied.",
+    "zh-Hant": "已複製中文感謝文案。",
+    "ko": "중국어 감사 메시지를 복사했습니다.",
+    "ja": "中国語のお礼文をコピーしました。",
+    "vi": "Đã sao chép lời cảm ơn tiếng Trung."
+  },
+  "已复制英文感谢文案。": {
+    "en": "English thank-you message copied.",
+    "zh-Hant": "已複製英文感謝文案。",
+    "ko": "영어 감사 메시지를 복사했습니다.",
+    "ja": "英語のお礼文をコピーしました。",
+    "vi": "Đã sao chép lời cảm ơn tiếng Anh."
+  },
+  "已复制{language}{part}。": {
+    "en": "Copied the {language} {part}.",
+    "zh-Hant": "已複製{language}{part}。",
+    "ko": "{language} {part}을(를) 복사했습니다.",
+    "ja": "{language}の{part}をコピーしました。",
+    "vi": "Đã sao chép {part} bằng {language}."
+  },
+  "已复制联系方式。": {
+    "en": "Contact details copied.",
+    "zh-Hant": "已複製聯絡方式。",
+    "ko": "연락처를 복사했습니다.",
+    "ja": "連絡先をコピーしました。",
+    "vi": "Đã sao chép thông tin liên hệ."
+  },
+  "未能自动复制，请长按或选中文字复制。": {
+    "en": "Could not copy automatically. Press and hold, or select the text to copy it.",
+    "zh-Hant": "未能自動複製，請長按或選取文字複製。",
+    "ko": "자동 복사에 실패했습니다. 길게 누르거나 텍스트를 선택하여 복사하세요.",
+    "ja": "自動コピーできませんでした。長押しするか、文字を選択してコピーしてください。",
+    "vi": "Không thể tự động sao chép. Nhấn giữ hoặc chọn văn bản để sao chép."
+  },
+  "未能自动复制，请展开模板，长按或选中文字复制。": {
+    "en": "Could not copy automatically. Open the template, then press and hold or select its text to copy.",
+    "zh-Hant": "未能自動複製，請展開範本，長按或選取文字複製。",
+    "ko": "자동 복사에 실패했습니다. 예시문을 펼친 뒤 길게 누르거나 텍스트를 선택하여 복사하세요.",
+    "ja": "自動コピーできませんでした。テンプレートを開き、長押しするか文字を選択してコピーしてください。",
+    "vi": "Không thể tự động sao chép. Mở mẫu, rồi nhấn giữ hoặc chọn văn bản để sao chép."
+  },
+  "复制{label}": {
+    "en": "Copy {label}",
+    "zh-Hant": "複製{label}",
+    "ko": "{label} 복사",
+    "ja": "{label}をコピー",
+    "vi": "Sao chép {label}"
+  },
+  "复制邮箱": {
+    "en": "Copy email",
+    "zh-Hant": "複製郵箱",
+    "ko": "이메일 복사",
+    "ja": "メールアドレスをコピー",
+    "vi": "Sao chép email"
+  },
+  "复制电话": {
+    "en": "Copy phone",
+    "zh-Hant": "複製電話",
+    "ko": "전화번호 복사",
+    "ja": "電話番号をコピー",
+    "vi": "Sao chép số điện thoại"
+  },
+  "复制主题": {
+    "en": "Copy subject",
+    "zh-Hant": "複製主題",
+    "ko": "제목 복사",
+    "ja": "件名をコピー",
+    "vi": "Sao chép tiêu đề"
+  },
+  "查看中英文模板": {
+    "en": "View Chinese and English templates",
+    "zh-Hant": "查看中英文範本",
+    "ko": "중국어·영어 예시문 보기",
+    "ja": "中国語・英語のテンプレートを見る",
+    "vi": "Xem mẫu tiếng Trung và tiếng Anh"
+  },
+  "邮件主题": {
+    "en": "Email subject",
+    "zh-Hant": "郵件主題",
+    "ko": "이메일 제목",
+    "ja": "メールの件名",
+    "vi": "Tiêu đề email"
+  },
+  "内容暂时无法载入，请刷新页面重试。": {
+    "en": "Content could not be loaded. Refresh the page to try again.",
+    "zh-Hant": "內容暫時無法載入，請重新整理頁面重試。",
+    "ko": "콘텐츠를 불러올 수 없습니다. 페이지를 새로고침해 주세요.",
+    "ja": "コンテンツを読み込めません。ページを再読み込みしてください。",
+    "vi": "Không tải được nội dung. Vui lòng tải lại trang."
+  },
+  "参与本地筹备与志愿协助：": {
+    "en": "Help organize locally or volunteer: ",
+    "zh-Hant": "參與本地籌備與志願協助：",
+    "ko": "지역 행사 준비 및 자원봉사 참여: ",
+    "ja": "地域の準備・ボランティアに参加：",
+    "vi": "Tham gia chuẩn bị và tình nguyện tại địa phương: "
+  },
+  "查看全国城市协调表 ↗": {
+    "en": "View the nationwide city coordination sheet ↗",
+    "zh-Hant": "查看全國城市協調表 ↗",
+    "ko": "전국 도시별 협력표 보기 ↗",
+    "ja": "全国の都市別調整表を見る ↗",
+    "vi": "Xem bảng điều phối các thành phố ↗"
+  },
+  "后续行动与联系": {
+    "en": "Follow-up actions and contacts",
+    "zh-Hant": "後續行動與聯絡",
+    "ko": "후속 활동 및 연락처",
+    "ja": "今後の活動・連絡先",
+    "vi": "Hành động tiếp theo và liên hệ"
+  },
+  "参与与联系": {
+    "en": "Participate and get in touch",
+    "zh-Hant": "參與與聯絡",
+    "ko": "참여 및 연락처",
+    "ja": "参加・連絡先",
+    "vi": "Tham gia và liên hệ"
+  },
+  "活动海报": {
+    "en": "Event posters",
+    "zh-Hant": "活動海報",
+    "ko": "행사 포스터",
+    "ja": "イベントのポスター",
+    "vi": "Áp phích sự kiện"
+  },
+  "活动海报 · 点击查看原图": {
+    "en": "Event posters · Open full-size images",
+    "zh-Hant": "活動海報 · 點擊查看原圖",
+    "ko": "행사 포스터 · 원본 이미지 보기",
+    "ja": "イベントのポスター · 原寸画像を見る",
+    "vi": "Áp phích sự kiện · Mở ảnh gốc"
+  },
+  "{city} {date} {title}海报：{label}": {
+    "en": "{city} {date} {title} poster: {label}",
+    "zh-Hant": "{city} {date} {title}海報：{label}",
+    "ko": "{city} {date} {title} 포스터: {label}",
+    "ja": "{city} {date} {title}のポスター：{label}",
+    "vi": "Áp phích {title}, {city}, {date}: {label}"
+  },
+  "下载海报 ↓": {
+    "en": "Download poster ↓",
+    "zh-Hant": "下載海報 ↓",
+    "ko": "포스터 다운로드 ↓",
+    "ja": "ポスターをダウンロード ↓",
+    "vi": "Tải áp phích ↓"
+  },
+  "预计": {
+    "en": "Expected",
+    "zh-Hant": "預計",
+    "ko": "예정",
+    "ja": "予定",
+    "vi": "Dự kiến"
+  },
+  "组织中": {
+    "en": "Being organized",
+    "zh-Hant": "組織中",
+    "ko": "준비 중",
+    "ja": "準備中",
+    "vi": "Đang tổ chức"
+  },
+  "活动原始链接": {
+    "en": "Original event links",
+    "zh-Hant": "活動原始連結",
+    "ko": "행사 원본 링크",
+    "ja": "イベントの原情報へのリンク",
+    "vi": "Liên kết gốc của sự kiện"
+  },
+  "日期": {
+    "en": "Date",
+    "zh-Hant": "日期",
+    "ko": "날짜",
+    "ja": "日付",
+    "vi": "Ngày"
+  },
+  "时间": {
+    "en": "Time",
+    "zh-Hant": "時間",
+    "ko": "시간",
+    "ja": "時刻",
+    "vi": "Giờ"
+  },
+  "地点": {
+    "en": "Location",
+    "zh-Hant": "地點",
+    "ko": "장소",
+    "ja": "場所",
+    "vi": "Địa điểm"
+  },
+  "组织": {
+    "en": "Organizers",
+    "zh-Hant": "組織",
+    "ko": "주최",
+    "ja": "主催",
+    "vi": "Ban tổ chức"
+  },
+  "组织中 · 预计 {date}": {
+    "en": "Being organized · Expected {date}",
+    "zh-Hant": "組織中 · 預計 {date}",
+    "ko": "준비 중 · {date} 예정",
+    "ja": "準備中 · {date} 予定",
+    "vi": "Đang tổ chức · Dự kiến {date}"
+  },
+  "这个城市暂无{type}。": {
+    "en": "No {type} are currently listed for this city.",
+    "zh-Hant": "這個城市暫無{type}。",
+    "ko": "현재 이 도시에 대한 {type}이(가) 없습니다.",
+    "ja": "この都市の{type}は現在掲載されていません。",
+    "vi": "Chưa có {type} được liệt kê cho thành phố này."
+  },
+  "新活动公告": {
+    "en": "new event announcements",
+    "zh-Hant": "新活動公告",
+    "ko": "새 행사 공지",
+    "ja": "新しいイベントの告知",
+    "vi": "thông báo sự kiện mới"
+  },
+  "已收录的筹备信息": {
+    "en": "organizing updates",
+    "zh-Hant": "已收錄的籌備資訊",
+    "ko": "준비 정보",
+    "ja": "準備情報",
+    "vi": "thông tin chuẩn bị"
+  },
+  "待确认的活动后续": {
+    "en": "pending event follow-ups",
+    "zh-Hant": "待確認的活動後續",
+    "ko": "확인 대기 중인 후속 소식",
+    "ja": "確認待ちの開催後の情報",
+    "vi": "thông tin sau sự kiện chờ xác nhận"
+  },
+  "已取消的活动记录": {
+    "en": "cancelled event records",
+    "zh-Hant": "已取消的活動紀錄",
+    "ko": "취소된 행사 기록",
+    "ja": "中止されたイベントの記録",
+    "vi": "hồ sơ sự kiện đã hủy"
+  },
+  "已收录的过往活动": {
+    "en": "past events",
+    "zh-Hant": "已收錄的過往活動",
+    "ko": "지난 행사",
+    "ja": "過去のイベント",
+    "vi": "sự kiện đã diễn ra"
+  },
+  "活动进度": {
+    "en": "Event status",
+    "zh-Hant": "活動進度",
+    "ko": "행사 진행 상황",
+    "ja": "イベントの状況",
+    "vi": "Tình trạng sự kiện"
+  },
+  "即将举行 · 活动公告与报名 →": {
+    "en": "Upcoming · Announcements and registration →",
+    "zh-Hant": "即將舉行 · 活動公告與報名 →",
+    "ko": "개최 예정 · 공지 및 신청 →",
+    "ja": "開催予定 · 告知・申込み →",
+    "vi": "Sắp diễn ra · Thông báo và đăng ký →"
+  },
+  "组织中 · 参与筹备 →": {
+    "en": "Being organized · Help prepare →",
+    "zh-Hant": "組織中 · 參與籌備 →",
+    "ko": "준비 중 · 준비에 참여 →",
+    "ja": "準備中 · 運営に参加 →",
+    "vi": "Đang tổ chức · Tham gia chuẩn bị →"
+  },
+  "已举行 · 现场原帖与报道 →": {
+    "en": "Past events · Posts and coverage →",
+    "zh-Hant": "已舉行 · 現場原貼與報導 →",
+    "ko": "지난 행사 · 현장 게시물 및 보도 →",
+    "ja": "開催済み · 現地の投稿・報道 →",
+    "vi": "Đã diễn ra · Bài đăng và đưa tin →"
+  },
+  "按城市筛选活动": {
+    "en": "Filter events by city",
+    "zh-Hant": "按城市篩選活動",
+    "ko": "도시별 행사 필터",
+    "ja": "都市でイベントを絞り込む",
+    "vi": "Lọc sự kiện theo thành phố"
+  },
+  "全部城市": {
+    "en": "All cities",
+    "zh-Hant": "全部城市",
+    "ko": "모든 도시",
+    "ja": "すべての都市",
+    "vi": "Tất cả thành phố"
+  },
+  "即将举行": {
+    "en": "Upcoming",
+    "zh-Hant": "即將舉行",
+    "ko": "개최 예정",
+    "ja": "開催予定",
+    "vi": "Sắp diễn ra"
+  },
+  "公告日期已过 · 后续待确认": {
+    "en": "Announced date passed · Follow-up pending",
+    "zh-Hant": "公告日期已過 · 後續待確認",
+    "ko": "공지 날짜 경과 · 후속 확인 대기",
+    "ja": "告知日程は経過 · 続報を確認中",
+    "vi": "Ngày công bố đã qua · Chờ xác nhận tiếp theo"
+  },
+  "已取消": {
+    "en": "Cancelled",
+    "zh-Hant": "已取消",
+    "ko": "취소됨",
+    "ja": "中止",
+    "vi": "Đã hủy"
+  },
+  "过往活动": {
+    "en": "Past events",
+    "zh-Hant": "過往活動",
+    "ko": "지난 행사",
+    "ja": "過去のイベント",
+    "vi": "Sự kiện đã diễn ra"
+  },
+  "已举行活动 · {count} 场": {
+    "en": "Past events · {count}",
+    "zh-Hant": "已舉行活動 · {count} 場",
+    "ko": "지난 행사 · {count}건",
+    "ja": "開催済みのイベント · {count} 件",
+    "vi": "Sự kiện đã diễn ra · {count}"
+  },
+  "{scheduled} 场已公告 · {planning} 项组织中 · {completed} 场已举行": {
+    "en": "{scheduled} announced · {planning} being organized · {completed} completed",
+    "zh-Hant": "{scheduled} 場已公告 · {planning} 項組織中 · {completed} 場已舉行",
+    "ko": "공지 {scheduled}건 · 준비 중 {planning}건 · 개최 완료 {completed}건",
+    "ja": "告知済み {scheduled} 件 · 準備中 {planning} 件 · 開催済み {completed} 件",
+    "vi": "{scheduled} đã công bố · {planning} đang tổ chức · {completed} đã diễn ra"
+  },
+  "{count} 场已取消": {
+    "en": "{count} cancelled",
+    "zh-Hant": "{count} 場已取消",
+    "ko": "{count}건 취소",
+    "ja": "{count} 件中止",
+    "vi": "{count} đã hủy"
+  },
+  "另有公共安全居民大会：": {
+    "en": "Also: a public safety town hall. ",
+    "zh-Hant": "另有公共安全居民大會：",
+    "ko": "공공 안전 주민 간담회도 있습니다: ",
+    "ja": "公共の安全に関する住民集会もあります：",
+    "vi": "Ngoài ra có cuộc họp cư dân về an toàn công cộng: "
+  },
+  "查看大会时间、地点与报名 →": {
+    "en": "View town hall details and registration →",
+    "zh-Hant": "查看大會時間、地點與報名 →",
+    "ko": "간담회 시간·장소 및 신청 보기 →",
+    "ja": "集会の日時・場所・申込みを見る →",
+    "vi": "Xem thời gian, địa điểm và đăng ký cuộc họp →"
+  },
+  "全部支持": {
+    "en": "All support",
+    "zh-Hant": "全部支持",
+    "ko": "전체 지지",
+    "ja": "すべての支援",
+    "vi": "Tất cả sự ủng hộ"
+  },
+  "向支持者表达感谢": {
+    "en": "Thank our supporters",
+    "zh-Hant": "向支持者表達感謝",
+    "ko": "지지자에게 감사 전하기",
+    "ja": "支援者に感謝を伝える",
+    "vi": "Gửi lời cảm ơn đến người ủng hộ"
+  },
+  "社群与行动内容": {
+    "en": "Community and action sections",
+    "zh-Hant": "社群與行動內容",
+    "ko": "커뮤니티 및 행동 메뉴",
+    "ja": "コミュニティ・行動のメニュー",
+    "vi": "Các mục cộng đồng và hành động"
+  },
+  "本地活动": {
+    "en": "Local events",
+    "zh-Hant": "本地活動",
+    "ko": "지역 행사",
+    "ja": "地域のイベント",
+    "vi": "Sự kiện địa phương"
+  },
+  "时间地点 · 报名与志愿协助": {
+    "en": "When and where · Sign up or volunteer",
+    "zh-Hant": "時間地點 · 報名與志願協助",
+    "ko": "일시·장소 · 신청 및 자원봉사",
+    "ja": "日時・場所 · 申込み・ボランティア",
+    "vi": "Thời gian, địa điểm · Đăng ký và tình nguyện"
+  },
+  "游行工具包": {
+    "en": "Rally toolkit",
+    "zh-Hant": "遊行工具包",
+    "ko": "집회 도구 모음",
+    "ja": "集会ツールキット",
+    "vi": "Bộ công cụ tuần hành"
+  },
+  "现场标语 · 照片与打印素材": {
+    "en": "Signs · Photos and print materials",
+    "zh-Hant": "現場標語 · 照片與列印素材",
+    "ko": "현장 구호 · 사진 및 인쇄 자료",
+    "ja": "プラカード · 写真・印刷素材",
+    "vi": "Khẩu hiệu · Ảnh và tài liệu in"
+  },
+  "跨社群声援": {
+    "en": "Cross-community solidarity",
+    "zh-Hant": "跨社群聲援",
+    "ko": "커뮤니티 간 연대",
+    "ja": "コミュニティを越えた連帯",
+    "vi": "Đoàn kết liên cộng đồng"
+  },
+  "各界声援 · 可转发原帖": {
+    "en": "Voices of support · Posts to share",
+    "zh-Hant": "各界聲援 · 可轉發原貼",
+    "ko": "각계의 지지 · 공유할 원문",
+    "ja": "各界の支援 · 共有できる投稿",
+    "vi": "Tiếng nói ủng hộ · Bài đăng để chia sẻ"
+  },
+  "把诉求带到现场": {
+    "en": "Bring your demands to the rally",
+    "zh-Hant": "把訴求帶到現場",
+    "ko": "요구를 현장으로",
+    "ja": "要望を現場へ届ける",
+    "vi": "Mang yêu cầu đến cuộc tuần hành"
+  },
+  "选用纽约现场出现过的标语，下载照片与海报，准备自己的表达。": {
+    "en": "Choose signs seen at the New York march, download photos and posters, and prepare your own message.",
+    "zh-Hant": "選用紐約現場出現過的標語，下載照片與海報，準備自己的表達。",
+    "ko": "뉴욕 집회에 등장한 구호를 고르고 사진과 포스터를 내려받아 자신의 메시지를 준비하세요.",
+    "ja": "ニューヨークの行進で使われた標語を選び、写真やポスターをダウンロードして、自分のメッセージを準備しましょう。",
+    "vi": "Chọn khẩu hiệu từng xuất hiện tại cuộc tuần hành New York, tải ảnh và áp phích để chuẩn bị thông điệp của bạn."
+  },
+  "工具包内容": {
+    "en": "Toolkit contents",
+    "zh-Hant": "工具包內容",
+    "ko": "도구 모음 내용",
+    "ja": "ツールキットの内容",
+    "vi": "Nội dung bộ công cụ"
+  },
+  "纽约现场标语": {
+    "en": "Signs from the New York march",
+    "zh-Hant": "紐約現場標語",
+    "ko": "뉴욕 집회 구호",
+    "ja": "ニューヨークの行進の標語",
+    "vi": "Khẩu hiệu tại cuộc tuần hành New York"
+  },
+  "打印素材与中英口号": {
+    "en": "Print materials and Chinese–English slogans",
+    "zh-Hant": "列印素材與中英口號",
+    "ko": "인쇄 자료 및 중국어·영어 구호",
+    "ja": "印刷素材と中国語・英語の標語",
+    "vi": "Tài liệu in và khẩu hiệu Trung–Anh"
+  },
+  "各地游行报道": {
+    "en": "Rally coverage across cities",
+    "zh-Hant": "各地遊行報導",
+    "ko": "각지 집회 보도",
+    "ja": "各地の行進の報道",
+    "vi": "Tin về tuần hành tại các nơi"
+  },
+  "正在载入工具包…": {
+    "en": "Loading the toolkit…",
+    "zh-Hant": "正在載入工具包…",
+    "ko": "도구 모음을 불러오는 중…",
+    "ja": "ツールキットを読み込み中…",
+    "vi": "Đang tải bộ công cụ…"
+  },
+  "请转发跨社群支持": {
+    "en": "Share cross-community support",
+    "zh-Hant": "請轉發跨社群支持",
+    "ko": "커뮤니티 간 지지를 공유해 주세요",
+    "ja": "コミュニティを越えた支援を共有する",
+    "vi": "Chia sẻ sự ủng hộ liên cộng đồng"
+  },
+  "让公开声援被更多人看见，也向愿意站出来的支持者表达感谢。": {
+    "en": "Help more people see these public statements of support, and thank those who have spoken up.",
+    "zh-Hant": "讓公開聲援被更多人看見，也向願意站出來的支持者表達感謝。",
+    "ko": "공개적인 지지의 목소리를 널리 알리고, 나서 준 지지자들에게 감사를 전하세요.",
+    "ja": "公の支援の声をより多くの人に届け、声を上げた支援者に感謝を伝えましょう。",
+    "vi": "Giúp nhiều người nhìn thấy những lời ủng hộ công khai và cảm ơn những người đã lên tiếng."
+  },
+  "按社群筛选支持帖子": {
+    "en": "Filter support posts by community",
+    "zh-Hant": "按社群篩選支持貼文",
+    "ko": "커뮤니티별 지지 게시물 필터",
+    "ja": "コミュニティで支援投稿を絞り込む",
+    "vi": "Lọc bài đăng ủng hộ theo cộng đồng"
+  },
+  "更多现场与组织声援": {
+    "en": "More support from events and organizations",
+    "zh-Hant": "更多現場與組織聲援",
+    "ko": "더 많은 현장 및 단체 지지",
+    "ja": "現地・団体からのさらなる支援",
+    "vi": "Thêm sự ủng hộ tại sự kiện và từ tổ chức"
+  },
+  "下一次开庭": {
+    "en": "Next court hearing",
+    "zh-Hant": "下一次開庭",
+    "ko": "다음 법정 기일",
+    "ja": "次回の期日",
+    "vi": "Phiên tòa tiếp theo"
+  },
+  "日期已过，后续结果待确认": {
+    "en": "Date passed; outcome awaiting confirmation",
+    "zh-Hant": "日期已過，後續結果待確認",
+    "ko": "날짜 경과, 후속 결과 확인 대기",
+    "ja": "予定日は経過、結果は確認待ち",
+    "vi": "Ngày đã qua; chờ xác nhận kết quả"
+  },
+  "重点看": {
+    "en": "Watch for",
+    "zh-Hant": "重點看",
+    "ko": "확인할 핵심",
+    "ja": "注目点",
+    "vi": "Điểm cần theo dõi"
+  },
+  "三名涉案者，分别跟进": {
+    "en": "Track the three cases separately",
+    "zh-Hant": "三名涉案者，分別跟進",
+    "ko": "세 피의자의 절차를 각각 추적",
+    "ja": "3人の手続きを個別に追う",
+    "vi": "Theo dõi riêng từng trường hợp của ba người liên quan"
+  },
+  "目前进展": {
+    "en": "Current status",
+    "zh-Hant": "目前進展",
+    "ko": "현재 진행 상황",
+    "ja": "現在の状況",
+    "vi": "Tiến triển hiện tại"
+  },
+  "下一步盯什么": {
+    "en": "What to watch next",
+    "zh-Hant": "下一步盯什麼",
+    "ko": "다음 확인 사항",
+    "ja": "次に確認すること",
+    "vi": "Điều cần theo dõi tiếp theo"
+  },
+  "为什么开过庭，还不等于审结？": {
+    "en": "Why a hearing does not mean the case is over",
+    "zh-Hant": "為什麼開過庭，還不等於審結？",
+    "ko": "심리가 열려도 사건이 종결된 것은 아닌 이유",
+    "ja": "期日が開かれても、事件の終結とは限らない理由",
+    "vi": "Vì sao đã mở phiên tòa không có nghĩa vụ án đã kết thúc?"
+  },
+  "联署与诉求，哪些要继续、哪些要调整？": {
+    "en": "Petitions and demands: what should continue or change?",
+    "zh-Hant": "聯署與訴求，哪些要繼續、哪些要調整？",
+    "ko": "청원과 요구: 무엇을 이어가고 조정할 것인가?",
+    "ja": "署名と要望：何を続け、何を見直すか",
+    "vi": "Kiến nghị và yêu cầu: điều gì cần tiếp tục, điều gì cần điều chỉnh?"
+  },
+  "联署仍开放，不代表原文每项要求都仍适用于当前阶段。先看案件进展，再选择行动。": {
+    "en": "An open petition may include requests that no longer fit the current stage. Check the case status before choosing an action.",
+    "zh-Hant": "聯署仍開放，不代表原文每項要求都仍適用於當前階段。先看案件進展，再選擇行動。",
+    "ko": "청원이 열려 있어도 모든 요구가 현재 단계에 적용되는 것은 아닙니다. 사건 진행 상황을 확인한 뒤 행동을 선택하세요.",
+    "ja": "署名受付中でも、すべての要求が現在の段階に適しているとは限りません。事件の進捗を確認してから行動を選びましょう。",
+    "vi": "Kiến nghị còn mở không có nghĩa mọi yêu cầu vẫn phù hợp với giai đoạn hiện tại. Hãy xem tiến triển vụ án trước khi chọn hành động."
+  },
+  "查看后续进展 →": {
+    "en": "View subsequent developments →",
+    "zh-Hant": "查看後續進展 →",
+    "ko": "후속 진행 상황 보기 →",
+    "ja": "その後の進展を見る →",
+    "vi": "Xem diễn biến tiếp theo →"
+  },
+  "案件后续跟进": {
+    "en": "Case follow-up",
+    "zh-Hant": "案件後續跟進",
+    "ko": "사건 후속 추적",
+    "ja": "事件の今後の経過",
+    "vi": "Theo dõi vụ án"
+  },
+  "把后续追问交给对应责任方": {
+    "en": "Direct follow-up questions to those responsible",
+    "zh-Hant": "把後續追問交給對應責任方",
+    "ko": "책임 있는 기관에 후속 질문하기",
+    "ja": "担当機関に今後の対応を問いかける",
+    "vi": "Gửi câu hỏi tiếp theo đến bên có trách nhiệm"
+  },
+  "联系渠道与中英参考文案": {
+    "en": "Contacts and Chinese–English sample messages",
+    "zh-Hant": "聯絡渠道與中英參考文案",
+    "ko": "연락처 및 중국어·영어 예시문",
+    "ja": "連絡先と中国語・英語の文例",
+    "vi": "Kênh liên hệ và mẫu nội dung Trung–Anh"
+  },
+  "过去时间线": {
+    "en": "Past developments",
+    "zh-Hant": "過去時間線",
+    "ko": "지난 경과",
+    "ja": "これまでの経過",
+    "vi": "Diễn biến đã qua"
+  },
+  "最新在前，按日期查看事件与后续变化。": {
+    "en": "Browse events and follow-up developments by date, newest first.",
+    "zh-Hant": "最新在前，按日期查看事件與後續變化。",
+    "ko": "최신순으로 날짜별 사건과 후속 변화를 확인하세요.",
+    "ja": "新しい順に、日付ごとの出来事とその後の変化を確認できます。",
+    "vi": "Xem sự kiện và diễn biến tiếp theo theo ngày, mới nhất trước."
+  },
+  "相关影像": {
+    "en": "Related images",
+    "zh-Hant": "相關影像",
+    "ko": "관련 이미지",
+    "ja": "関連画像",
+    "vi": "Hình ảnh liên quan"
+  },
+  "梁杰才生前照": {
+    "en": "Portrait of Jacky Liang before the attack",
+    "zh-Hant": "梁杰才生前照",
+    "ko": "생전의 Jacky Liang 사진",
+    "ja": "事件前のJacky Liangさんの写真",
+    "vi": "Ảnh Jacky Liang khi còn sống"
+  },
+  "生前照：Jimmy Wu / ABC": {
+    "en": "Portrait: Jimmy Wu / ABC",
+    "zh-Hant": "生前照：Jimmy Wu / ABC",
+    "ko": "생전 사진: Jimmy Wu / ABC",
+    "ja": "生前の写真：Jimmy Wu / ABC",
+    "vi": "Ảnh khi còn sống: Jimmy Wu / ABC"
+  },
+  "地铁站袭击画面": {
+    "en": "Image of the subway station attack",
+    "zh-Hant": "地鐵站襲擊畫面",
+    "ko": "지하철역 폭행 장면",
+    "ja": "地下鉄駅での襲撃の画像",
+    "vi": "Hình ảnh vụ tấn công tại ga tàu điện ngầm"
+  },
+  "来源 ↗": {
+    "en": "Source ↗",
+    "zh-Hant": "來源 ↗",
+    "ko": "출처 ↗",
+    "ja": "出典 ↗",
+    "vi": "Nguồn ↗"
+  },
+  "全部联署": {
+    "en": "All petitions",
+    "zh-Hant": "全部聯署",
+    "ko": "모든 청원",
+    "ja": "すべての署名",
+    "vi": "Tất cả kiến nghị"
+  },
+  "查看并签署 ↗": {
+    "en": "View and sign ↗",
+    "zh-Hant": "查看並簽署 ↗",
+    "ko": "보기 및 서명 ↗",
+    "ja": "確認して署名する ↗",
+    "vi": "Xem và ký tên ↗"
+  },
+  "查看请愿 ↗": {
+    "en": "View petition ↗",
+    "zh-Hant": "查看請願 ↗",
+    "ko": "청원 보기 ↗",
+    "ja": "署名ページを見る ↗",
+    "vi": "Xem kiến nghị ↗"
+  },
+  "联署诉求": {
+    "en": "Petition demands",
+    "zh-Hant": "聯署訴求",
+    "ko": "청원 요구 사항",
+    "ja": "署名の要望",
+    "vi": "Yêu cầu của kiến nghị"
+  },
+  "发起者": {
+    "en": "Organizer",
+    "zh-Hant": "發起者",
+    "ko": "발의자",
+    "ja": "発起人",
+    "vi": "Người khởi xướng"
+  },
+  "诉求对象": {
+    "en": "Addressed to",
+    "zh-Hant": "訴求對象",
+    "ko": "요구 대상",
+    "ja": "要望先",
+    "vi": "Đối tượng được yêu cầu"
+  },
+  "案件进展与诉求变化 →": {
+    "en": "Case progress and changing demands →",
+    "zh-Hant": "案件進展與訴求變化 →",
+    "ko": "사건 진행과 요구 변화 →",
+    "ja": "事件の進捗と要望の変化 →",
+    "vi": "Tiến triển vụ án và thay đổi yêu cầu →"
+  },
+  "查看发起人更新 ↗": {
+    "en": "Read the organizer’s update ↗",
+    "zh-Hant": "查看發起人更新 ↗",
+    "ko": "발의자의 업데이트 보기 ↗",
+    "ja": "発起人の更新情報を見る ↗",
+    "vi": "Xem cập nhật của người khởi xướng ↗"
+  },
+  "人签名": {
+    "en": "signatures",
+    "zh-Hant": "人簽名",
+    "ko": "명 서명",
+    "ja": "人の署名",
+    "vi": "chữ ký"
+  },
+  "签名数见请愿页": {
+    "en": "See petition page for signature count",
+    "zh-Hant": "簽名數見請願頁",
+    "ko": "서명 수는 청원 페이지 참조",
+    "ja": "署名数は署名ページで確認",
+    "vi": "Xem số chữ ký trên trang kiến nghị"
+  },
+  "发起于 {date}": {
+    "en": "Launched {date}",
+    "zh-Hant": "發起於 {date}",
+    "ko": "{date} 시작",
+    "ja": "{date} 開始",
+    "vi": "Khởi xướng ngày {date}"
+  },
+  "按诉求筛选联署": {
+    "en": "Filter petitions by demand",
+    "zh-Hant": "按訴求篩選聯署",
+    "ko": "요구별 청원 필터",
+    "ja": "要望で署名を絞り込む",
+    "vi": "Lọc kiến nghị theo yêu cầu"
+  },
+  "更多联系渠道与可复制的中英文参考文案 →": {
+    "en": "More contacts and copyable Chinese–English messages →",
+    "zh-Hant": "更多聯絡渠道與可複製的中英文參考文案 →",
+    "ko": "더 많은 연락처와 복사 가능한 중국어·영어 예시문 →",
+    "ja": "その他の連絡先とコピーできる中国語・英語の文例 →",
+    "vi": "Thêm kênh liên hệ và mẫu Trung–Anh có thể sao chép →"
+  },
+  "负责什么": {
+    "en": "Responsibilities",
+    "zh-Hant": "負責什麼",
+    "ko": "담당 업무",
+    "ja": "担当すること",
+    "vi": "Trách nhiệm"
+  },
+  "可以要求": {
+    "en": "What you can request",
+    "zh-Hant": "可以要求",
+    "ko": "요구할 수 있는 것",
+    "ja": "求められること",
+    "vi": "Bạn có thể yêu cầu gì"
+  },
+  "具体服务问题与投诉": {
+    "en": "Service issues and complaints",
+    "zh-Hant": "具體服務問題與投訴",
+    "ko": "서비스 문제 및 민원",
+    "ja": "サービスの問題・苦情",
+    "vi": "Vấn đề dịch vụ và khiếu nại"
+  },
+  "职责边界": {
+    "en": "Limits of authority",
+    "zh-Hant": "職責邊界",
+    "ko": "권한의 범위",
+    "ja": "権限の範囲",
+    "vi": "Giới hạn thẩm quyền"
+  },
+  "如何让诉求更具体": {
+    "en": "Make your request specific",
+    "zh-Hant": "如何讓訴求更具體",
+    "ko": "요구를 구체화하는 방법",
+    "ja": "要望を具体的にするには",
+    "vi": "Làm rõ yêu cầu của bạn"
+  },
+  "联系对应代表": {
+    "en": "Contact the relevant representative",
+    "zh-Hant": "聯絡對應代表",
+    "ko": "해당 대표에게 연락",
+    "ja": "該当する代表者に連絡",
+    "vi": "Liên hệ đại diện phù hợp"
+  },
+  "政府回应与安全计划": {
+    "en": "Government response and safety plans",
+    "zh-Hant": "政府回應與安全計畫",
+    "ko": "정부 대응 및 안전 계획",
+    "ja": "行政の対応と安全計画",
+    "vi": "Phản hồi của chính quyền và kế hoạch an toàn"
+  },
+  "市府 · NYPD · MTA": {
+    "en": "City Hall · NYPD · MTA",
+    "zh-Hant": "市府 · NYPD · MTA",
+    "ko": "시청 · NYPD · MTA",
+    "ja": "市当局 · NYPD · MTA",
+    "vi": "Tòa thị chính · NYPD · MTA"
+  },
+  "司法与家属保障": {
+    "en": "Justice and family support",
+    "zh-Hant": "司法與家屬保障",
+    "ko": "사법 절차 및 유가족 지원",
+    "ja": "司法と遺族支援",
+    "vi": "Tư pháp và hỗ trợ gia đình"
+  },
+  "检方 · 法院 · 援助机构": {
+    "en": "Prosecutors · Courts · Support agencies",
+    "zh-Hant": "檢方 · 法院 · 援助機構",
+    "ko": "검찰 · 법원 · 지원 기관",
+    "ja": "検察 · 裁判所 · 支援機関",
+    "vi": "Công tố · Tòa án · Cơ quan hỗ trợ"
+  },
+  "立法与选区代表": {
+    "en": "Legislation and district representatives",
+    "zh-Hant": "立法與選區代表",
+    "ko": "입법 및 지역구 대표",
+    "ja": "立法と選挙区の代表",
+    "vi": "Lập pháp và đại diện khu vực"
+  },
+  "州议会 · 国会议员": {
+    "en": "State legislature · Members of Congress",
+    "zh-Hant": "州議會 · 國會議員",
+    "ko": "주의회 · 연방의원",
+    "ja": "州議会 · 連邦議会議員",
+    "vi": "Cơ quan lập pháp tiểu bang · Nghị sĩ liên bang"
+  },
+  "报道更正与持续追踪": {
+    "en": "Corrections and continued coverage",
+    "zh-Hant": "報導更正與持續追蹤",
+    "ko": "보도 정정 및 지속 취재",
+    "ja": "報道の訂正と継続取材",
+    "vi": "Đính chính và tiếp tục đưa tin"
+  },
+  "媒体编辑部": {
+    "en": "Newsrooms",
+    "zh-Hant": "媒體編輯部",
+    "ko": "언론 편집국",
+    "ja": "報道機関の編集部",
+    "vi": "Tòa soạn"
+  },
+  "附录：继续跟进的政府行动": {
+    "en": "Appendix: government actions to track",
+    "zh-Hant": "附錄：繼續跟進的政府行動",
+    "ko": "부록: 계속 추적할 정부 조치",
+    "ja": "付録：引き続き確認する行政の対応",
+    "vi": "Phụ lục: hành động của chính quyền cần tiếp tục theo dõi"
+  },
+  "已公开提出的诉求": {
+    "en": "Publicly stated demands",
+    "zh-Hant": "已公開提出的訴求",
+    "ko": "공개적으로 제기된 요구",
+    "ja": "公に示された要望",
+    "vi": "Các yêu cầu đã công khai"
+  },
+  "具体要求": {
+    "en": "Specific request",
+    "zh-Hant": "具體要求",
+    "ko": "구체적 요구",
+    "ja": "具体的な要望",
+    "vi": "Yêu cầu cụ thể"
+  },
+  "怎样知道有进展": {
+    "en": "How to measure progress",
+    "zh-Hant": "怎樣知道有進展",
+    "ko": "진전을 확인하는 방법",
+    "ja": "進展を確かめる方法",
+    "vi": "Cách xác định có tiến triển"
+  },
+  "依据": {
+    "en": "Supporting source",
+    "zh-Hant": "依據",
+    "ko": "근거 자료",
+    "ja": "根拠となる資料",
+    "vi": "Nguồn căn cứ"
+  },
+  "两类责任方": {
+    "en": "Two areas of responsibility",
+    "zh-Hant": "兩類責任方",
+    "ko": "두 가지 책임 주체",
+    "ja": "2つの責任分野",
+    "vi": "Hai nhóm trách nhiệm"
+  },
+  "公共机构与民选官员": {
+    "en": "Public agencies and elected officials",
+    "zh-Hant": "公共機構與民選官員",
+    "ko": "공공기관 및 선출직 공직자",
+    "ja": "公的機関と公選職の担当者",
+    "vi": "Cơ quan công quyền và quan chức dân cử"
+  },
+  "理解职责 · 提出要求 · 跟进落实": {
+    "en": "Understand responsibilities · Make requests · Track delivery",
+    "zh-Hant": "理解職責 · 提出要求 · 跟進落實",
+    "ko": "직무 이해 · 요구 제기 · 이행 추적",
+    "ja": "職務を理解 · 要望を伝える · 実行を確認",
+    "vi": "Hiểu trách nhiệm · Nêu yêu cầu · Theo dõi thực hiện"
+  },
+  "媒体与其他相关机构": {
+    "en": "Media and other relevant organizations",
+    "zh-Hant": "媒體與其他相關機構",
+    "ko": "언론 및 기타 관련 기관",
+    "ja": "メディアとその他の関係機関",
+    "vi": "Truyền thông và các tổ chức liên quan"
+  },
+  "要求更正 · 持续报道 · 寻求协助": {
+    "en": "Request corrections · Seek continued coverage · Get help",
+    "zh-Hant": "要求更正 · 持續報導 · 尋求協助",
+    "ko": "정정 요구 · 지속 보도 · 도움 요청",
+    "ja": "訂正を求める · 継続報道 · 支援を探す",
+    "vi": "Yêu cầu đính chính · Tiếp tục đưa tin · Tìm hỗ trợ"
+  },
+  "按诉求寻找责任方": {
+    "en": "Find who is responsible for your request",
+    "zh-Hant": "按訴求尋找責任方",
+    "ko": "요구에 맞는 책임 기관 찾기",
+    "ja": "要望に応じた担当先を探す",
+    "vi": "Tìm bên chịu trách nhiệm theo yêu cầu"
+  },
+  "了解他们应当做什么，通过对应渠道要求明确答复和落实进度。": {
+    "en": "Understand their responsibilities, then use the appropriate channels to request clear answers and progress updates.",
+    "zh-Hant": "了解他們應當做什麼，透過對應渠道要求明確答覆和落實進度。",
+    "ko": "담당 업무를 이해하고 적절한 경로로 명확한 답변과 이행 상황을 요구하세요.",
+    "ja": "担当する職務を理解し、適切な窓口から明確な回答と実施状況を求めましょう。",
+    "vi": "Hiểu những gì họ phải làm, rồi dùng đúng kênh để yêu cầu câu trả lời rõ ràng và tiến độ thực hiện."
+  },
+  "向具体编辑部追问报道，向相关服务机构寻求协助。": {
+    "en": "Ask the relevant newsroom about its coverage and seek help from appropriate service organizations.",
+    "zh-Hant": "向具體編輯部追問報導，向相關服務機構尋求協助。",
+    "ko": "해당 편집국에 보도를 묻고 관련 서비스 기관에 도움을 요청하세요.",
+    "ja": "担当編集部に報道について問いかけ、関係する支援機関に協力を求めましょう。",
+    "vi": "Đặt câu hỏi về bài đưa tin với tòa soạn cụ thể và tìm hỗ trợ từ các cơ quan dịch vụ liên quan."
+  },
+  "CNN 程序表述：一项可核对的更正要求": {
+    "en": "CNN’s description of court procedure: a verifiable correction request",
+    "zh-Hant": "CNN 程序表述：一項可核對的更正要求",
+    "ko": "CNN의 절차 설명: 확인 가능한 정정 요구",
+    "ja": "CNNの手続きに関する表現：検証可能な訂正要請",
+    "vi": "Cách CNN mô tả thủ tục: một yêu cầu đính chính có thể kiểm chứng"
+  },
+  "阅读评论": {
+    "en": "Read commentary",
+    "zh-Hant": "閱讀評論",
+    "ko": "논평 읽기",
+    "ja": "論評を読む",
+    "vi": "Đọc bình luận"
+  },
+  "观看现场录像": {
+    "en": "Watch event video",
+    "zh-Hant": "觀看現場錄影",
+    "ko": "현장 영상 보기",
+    "ja": "現場の映像を見る",
+    "vi": "Xem video tại hiện trường"
+  },
+  "查看报道原帖": {
+    "en": "View original news post",
+    "zh-Hant": "查看報導原貼",
+    "ko": "보도 원문 게시물 보기",
+    "ja": "報道の元の投稿を見る",
+    "vi": "Xem bài đăng tin gốc"
+  },
+  "阅读报道": {
+    "en": "Read article",
+    "zh-Hant": "閱讀報導",
+    "ko": "보도 읽기",
+    "ja": "記事を読む",
+    "vi": "Đọc bài đưa tin"
+  },
+  "对媒体的具体追问": {
+    "en": "Specific questions for the media",
+    "zh-Hant": "對媒體的具體追問",
+    "ko": "언론에 대한 구체적 질문",
+    "ja": "メディアへの具体的な問い",
+    "vi": "Câu hỏi cụ thể dành cho truyền thông"
+  },
+  "围绕措辞、事实更正与编辑标准，选择值得转发的 X 帖子。": {
+    "en": "Find X posts worth sharing about wording, factual corrections and editorial standards.",
+    "zh-Hant": "圍繞措辭、事實更正與編輯標準，選擇值得轉發的 X 貼文。",
+    "ko": "표현, 사실 정정, 편집 기준에 관해 공유할 만한 X 게시물을 찾아보세요.",
+    "ja": "表現、事実の訂正、編集基準について、共有する価値のあるXの投稿を探しましょう。",
+    "vi": "Chọn bài đăng X đáng chia sẻ về cách dùng từ, đính chính sự thật và chuẩn mực biên tập."
+  },
+  "查看媒体问责帖子": {
+    "en": "View media accountability posts",
+    "zh-Hant": "查看媒體問責貼文",
+    "ko": "언론 책임 관련 게시물 보기",
+    "ja": "メディアの責任を問う投稿を見る",
+    "vi": "Xem bài đăng yêu cầu trách nhiệm truyền thông"
+  },
+  "请支持X舆论导向": {
+    "en": "Help shape the conversation on X",
+    "zh-Hant": "請支持 X 輿論導向",
+    "ko": "X에서 여론 형성에 힘을 보태세요",
+    "ja": "Xで議論を広げる",
+    "vi": "Góp tiếng nói trên X"
+  },
+  "政府履责": {
+    "en": "Demand government action",
+    "zh-Hant": "政府履責",
+    "ko": "정부의 책임 이행",
+    "ja": "行政に責務の履行を求める",
+    "vi": "Yêu cầu chính quyền thực hiện trách nhiệm"
+  },
+  "42 岁的华人移民、厨师和父亲梁杰才下班途中遭袭，抢救九天后去世。华人和亚裔的安全与尊严，需要持续的关注和切实保护。游行之后，要把声援变成行动，让每个人安全回家，防止悲剧重演。": {
+    "en": "Jacky Liang, a 42-year-old Chinese immigrant, chef and father, was attacked on his way home from work and died after nine days of emergency treatment. Chinese and Asian communities deserve sustained attention to their safety and dignity, and meaningful protection. After the march, turn solidarity into action so everyone can get home safely and such a tragedy does not happen again.",
+    "zh-Hant": "42 歲的華人移民、廚師和父親梁杰才下班途中遭襲，搶救九天後去世。華人和亞裔的安全與尊嚴，需要持續的關注和切實保護。遊行之後，要把聲援變成行動，讓每個人安全回家，防止悲劇重演。",
+    "ko": "중국계 이민자이자 요리사, 아버지였던 42세 Jacky Liang은 퇴근길에 폭행을 당한 뒤 9일간 치료를 받다 숨졌습니다. 중국계와 아시아계의 안전과 존엄에는 지속적인 관심과 실질적인 보호가 필요합니다. 집회 이후에는 연대를 행동으로 이어가 모두가 안전하게 귀가하고 비극이 되풀이되지 않도록 해야 합니다.",
+    "ja": "中国系移民で料理人、父親でもあった42歳のJacky Liangさんは仕事帰りに襲われ、9日間の救命治療の末に亡くなりました。中国系・アジア系の人々の安全と尊厳には、継続した関心と実効的な保護が必要です。行進の後も連帯を行動につなげ、誰もが安全に帰宅でき、悲劇が繰り返されないようにしましょう。",
+    "vi": "Jacky Liang, người nhập cư gốc Hoa, đầu bếp và người cha 42 tuổi, bị tấn công trên đường tan làm và qua đời sau chín ngày cấp cứu. An toàn và phẩm giá của cộng đồng gốc Hoa và gốc Á cần được quan tâm lâu dài và bảo vệ thực chất. Sau cuộc tuần hành, hãy biến sự ủng hộ thành hành động để mọi người về nhà an toàn và ngăn bi kịch tái diễn."
+  },
+  "追问迟缓回应与选择性关注，要求市长、州长、NYPD、MTA 正面回应华人与亚裔的安全诉求，公布地铁与社区安全措施、执行期限和进展。": {
+    "en": "Question slow responses and selective attention. Ask the mayor, governor, NYPD and MTA to address Chinese and Asian communities’ safety concerns and publish subway and neighborhood safety measures, deadlines and progress.",
+    "zh-Hant": "追問遲緩回應與選擇性關注，要求市長、州長、NYPD、MTA 正面回應華人與亞裔的安全訴求，公布地鐵與社區安全措施、執行期限和進展。",
+    "ko": "늦은 대응과 선택적 관심을 묻고, 시장·주지사·NYPD·MTA가 중국계와 아시아계의 안전 요구에 답하며 지하철·지역 안전 대책, 이행 기한과 진척을 공개하도록 요구하세요.",
+    "ja": "遅い対応や選択的な関心について問い、市長・州知事・NYPD・MTAに中国系・アジア系の安全への要望に応え、地下鉄と地域の安全対策、実施期限、進捗を公表するよう求めましょう。",
+    "vi": "Chất vấn phản hồi chậm và sự quan tâm có chọn lọc; yêu cầu thị trưởng, thống đốc, NYPD và MTA đáp ứng nhu cầu an toàn của cộng đồng gốc Hoa và gốc Á, công bố biện pháp an toàn tàu điện ngầm và khu dân cư, thời hạn và tiến độ."
+  },
+  "跟进三名涉案者的司法程序，全面调查是否涉及反亚裔仇恨动机；检讨严重少年暴力案件的处理与干预机制，保障华人及其他受害者平等获得司法保护。": {
+    "en": "Follow the proceedings for all three accused and seek a thorough investigation into any anti-Asian bias motive. Review how serious youth violence is handled and prevented, ensuring equal access to justice for Chinese and other victims.",
+    "zh-Hant": "跟進三名涉案者的司法程序，全面調查是否涉及反亞裔仇恨動機；檢討嚴重少年暴力案件的處理與干預機制，保障華人及其他受害者平等獲得司法保護。",
+    "ko": "피의자 세 명의 사법 절차를 추적하고 반아시아계 혐오 동기 여부를 철저히 조사하도록 요구하세요. 중대한 청소년 폭력의 처리·개입 제도를 검토하고 중국계 및 다른 피해자가 평등한 사법 보호를 받도록 해야 합니다.",
+    "ja": "3人の司法手続きを追い、反アジア系の偏見が動機にあったか徹底した調査を求めましょう。重大な少年暴力事件の扱いと介入の仕組みを検討し、中国系を含む被害者への平等な司法保護を確保する必要があります。",
+    "vi": "Theo dõi thủ tục pháp lý của cả ba người bị cáo buộc, điều tra đầy đủ động cơ thù ghét người gốc Á; xem xét cách xử lý và can thiệp với bạo lực nghiêm trọng ở thanh thiếu niên, bảo đảm nạn nhân gốc Hoa và những nạn nhân khác được pháp luật bảo vệ bình đẳng."
+  },
+  "要求 CNN、ABC、NYT 回应报道争议、纠正错误，准确呈现华人受害者的经历与亚裔社群的安全诉求，并持续追踪庭审、安全整改与承诺兑现。": {
+    "en": "Ask CNN, ABC and NYT to address disputed coverage, correct errors and accurately represent the Chinese victim’s experience and Asian communities’ safety concerns. Seek continued reporting on court proceedings, safety improvements and delivery on promises.",
+    "zh-Hant": "要求 CNN、ABC、NYT 回應報導爭議、糾正錯誤，準確呈現華人受害者的經歷與亞裔社群的安全訴求，並持續追蹤庭審、安全整改與承諾兌現。",
+    "ko": "CNN·ABC·NYT에 보도 논란에 대한 답변과 오류 정정, 중국계 피해자의 경험과 아시아계 안전 요구의 정확한 전달을 요구하세요. 재판, 안전 개선, 약속 이행도 지속적으로 보도해야 합니다.",
+    "ja": "CNN・ABC・NYTに報道への異議に応え、誤りを訂正し、中国系被害者の経験とアジア系コミュニティの安全への要望を正確に伝えるよう求めましょう。裁判、安全対策の改善、約束の実行も継続して追う必要があります。",
+    "vi": "Yêu cầu CNN, ABC và NYT trả lời tranh cãi về đưa tin, sửa sai, phản ánh chính xác trải nghiệm của nạn nhân gốc Hoa và nhu cầu an toàn của cộng đồng gốc Á, đồng thời tiếp tục theo dõi xét xử, cải thiện an toàn và thực hiện cam kết."
+  },
+  "联合跨社群力量": {
+    "en": "Unite across communities",
+    "zh-Hant": "聯合跨社群力量",
+    "ko": "커뮤니티를 넘어 힘을 모으기",
+    "ja": "コミュニティを越えて力を合わせる",
+    "vi": "Liên kết sức mạnh các cộng đồng"
+  },
+  "找到本地行动，准备现场材料，让跨社群声援继续扩大。": {
+    "en": "Find local actions, prepare rally materials and broaden solidarity across communities.",
+    "zh-Hant": "找到本地行動，準備現場材料，讓跨社群聲援繼續擴大。",
+    "ko": "지역 활동을 찾고 현장 자료를 준비하여 커뮤니티 간 연대를 넓히세요.",
+    "ja": "地域の活動を見つけ、現場で使う資料を用意し、コミュニティを越えた支援を広げましょう。",
+    "vi": "Tìm hoạt động địa phương, chuẩn bị tài liệu tại hiện trường và mở rộng đoàn kết liên cộng đồng."
+  },
+  "犹太社群": {
+    "en": "Jewish community",
+    "zh-Hant": "猶太社群",
+    "ko": "유대인 커뮤니티",
+    "ja": "ユダヤ人コミュニティ",
+    "vi": "Cộng đồng Do Thái"
+  },
+  "印度裔支持者": {
+    "en": "Supporters of Indian heritage",
+    "zh-Hant": "印度裔支持者",
+    "ko": "인도계 지지자",
+    "ja": "インド系の支援者",
+    "vi": "Người ủng hộ gốc Ấn"
+  },
+  "黑人与非洲裔声援": {
+    "en": "Black and African-heritage solidarity",
+    "zh-Hant": "黑人與非洲裔聲援",
+    "ko": "흑인·아프리카계 연대",
+    "ja": "黒人・アフリカ系の連帯",
+    "vi": "Sự ủng hộ từ người da đen và gốc Phi"
+  },
+  "乘客与民权组织": {
+    "en": "Riders and civil rights groups",
+    "zh-Hant": "乘客與民權組織",
+    "ko": "승객 및 민권 단체",
+    "ja": "利用者・公民権団体",
+    "vi": "Hành khách và các tổ chức dân quyền"
+  },
+  "公众与民选代表": {
+    "en": "Public figures and elected representatives",
+    "zh-Hant": "公眾與民選代表",
+    "ko": "공인 및 선출직 대표",
+    "ja": "各界の人々と公選代表",
+    "vi": "Công chúng và đại diện dân cử"
+  },
+  "各地游行与集会": {
+    "en": "Marches and gatherings by city",
+    "zh-Hant": "各地遊行與集會",
+    "ko": "각지의 행진과 집회",
+    "ja": "各地の行進・集会",
+    "vi": "Tuần hành và tập hợp tại các nơi"
+  },
+  "查找当地游行、守夜与纪念集会；也可加入组织中的城市筹备。日期和时间均按当地时区列出，出发前请查看最新活动公告。": {
+    "en": "Find local marches, vigils and memorial gatherings, or help organize an event in your city. Dates and times are local; check the latest announcement before leaving.",
+    "zh-Hant": "查找當地遊行、守夜與紀念集會；也可加入組織中的城市籌備。日期和時間均按當地時區列出，出發前請查看最新活動公告。",
+    "ko": "지역 행진·추모 집회를 찾거나 준비 중인 도시의 활동에 참여하세요. 날짜와 시간은 현지 시간 기준이며, 출발 전에 최신 공지를 확인하세요.",
+    "ja": "地域の行進、追悼集会を探したり、準備中の都市で運営に参加したりできます。日時は現地時間です。出発前に最新の告知を確認してください。",
+    "vi": "Tìm tuần hành, thắp nến và tưởng niệm tại địa phương, hoặc tham gia chuẩn bị ở thành phố đang tổ chức. Ngày giờ theo múi giờ địa phương; hãy kiểm tra thông báo mới nhất trước khi đi."
+  },
+  "案件进展与下一步": {
+    "en": "Case progress and next steps",
+    "zh-Hant": "案件進展與下一步",
+    "ko": "사건 진행과 다음 단계",
+    "ja": "事件の進捗と次の段階",
+    "vi": "Tiến triển vụ án và bước tiếp theo"
+  },
+  "跟踪事件发展，紧盯下一次开庭、指控变化与法院裁决。庭期均为纽约时间，以法院最新通知为准。": {
+    "en": "Track developments, the next hearing, changes to charges and court decisions. Hearing times are in New York time and subject to the court’s latest notice.",
+    "zh-Hant": "跟蹤事件發展，緊盯下一次開庭、指控變化與法院裁決。庭期均為紐約時間，以法院最新通知為準。",
+    "ko": "사건 진행, 다음 기일, 혐의 변경과 법원 결정을 추적하세요. 기일은 뉴욕 시간이며 법원의 최신 공지를 따릅니다.",
+    "ja": "事件の進展、次回期日、訴因の変更、裁判所の判断を追います。期日はニューヨーク時間で、裁判所の最新の通知が優先されます。",
+    "vi": "Theo dõi diễn biến, phiên tòa tiếp theo, thay đổi cáo buộc và phán quyết. Lịch tòa theo giờ New York và căn cứ thông báo mới nhất của tòa."
+  },
+  "受害者与家属": {
+    "en": "Victim and family",
+    "zh-Hant": "受害者與家屬",
+    "ko": "피해자 및 유가족",
+    "ja": "被害者と遺族",
+    "vi": "Nạn nhân và gia đình"
+  },
+  "涉案者与司法": {
+    "en": "Accused and legal proceedings",
+    "zh-Hant": "涉案者與司法",
+    "ko": "피의자 및 사법 절차",
+    "ja": "関係者と司法手続き",
+    "vi": "Người liên quan và thủ tục pháp lý"
+  },
+  "媒体报道与争议": {
+    "en": "Media coverage and disputes",
+    "zh-Hant": "媒體報導與爭議",
+    "ko": "언론 보도 및 논란",
+    "ja": "報道と論争",
+    "vi": "Đưa tin và tranh cãi truyền thông"
+  },
+  "社群声援与组织行动": {
+    "en": "Community support and organized action",
+    "zh-Hant": "社群聲援與組織行動",
+    "ko": "커뮤니티 지지 및 조직적 활동",
+    "ja": "コミュニティの支援・組織的行動",
+    "vi": "Sự ủng hộ cộng đồng và hoạt động tổ chức"
+  },
+  "筹款与社区行动": {
+    "en": "Fundraising and community action",
+    "zh-Hant": "籌款與社區行動",
+    "ko": "모금 및 지역 활동",
+    "ja": "募金と地域活動",
+    "vi": "Gây quỹ và hoạt động cộng đồng"
+  },
+  "已提出谋杀起诉": {
+    "en": "Murder charge filed",
+    "zh-Hant": "已提出謀殺起訴",
+    "ko": "살인 혐의 기소",
+    "ja": "殺人罪で起訴済み",
+    "vi": "Đã truy tố tội giết người"
+  },
+  "家庭法院 · 未审结": {
+    "en": "Family Court · Case ongoing",
+    "zh-Hant": "家庭法院 · 未審結",
+    "ko": "가정법원 · 진행 중",
+    "ja": "家庭裁判所 · 審理継続中",
+    "vi": "Tòa gia đình · Chưa kết thúc"
+  },
+  "家庭法院 · 指控调整": {
+    "en": "Family Court · Charges revised",
+    "zh-Hant": "家庭法院 · 指控調整",
+    "ko": "가정법원 · 혐의 조정",
+    "ja": "家庭裁判所 · 訴因変更",
+    "vi": "Tòa gia đình · Điều chỉnh cáo buộc"
+  },
+  "阶段进展 → 转向审理": {
+    "en": "Progress made → Focus on proceedings",
+    "zh-Hant": "階段進展 → 轉向審理",
+    "ko": "단계적 진전 → 심리 추적",
+    "ja": "段階的進展 → 審理を追う",
+    "vi": "Có tiến triển → Chuyển sang theo dõi xét xử"
+  },
+  "程序诉求 → 确认责任对象": {
+    "en": "Procedural requests → Identify the responsible authority",
+    "zh-Hant": "程序訴求 → 確認責任對象",
+    "ko": "절차상 요구 → 책임 기관 확인",
+    "ja": "手続き上の要望 → 担当先を確認",
+    "vi": "Yêu cầu thủ tục → Xác định bên chịu trách nhiệm"
+  },
+  "持续推动 → 要具体方案": {
+    "en": "Keep pressing → Seek specific plans",
+    "zh-Hant": "持續推動 → 要具體方案",
+    "ko": "지속 요구 → 구체적 방안 요청",
+    "ja": "働きかけを継続 → 具体策を求める",
+    "vi": "Tiếp tục thúc đẩy → Cần kế hoạch cụ thể"
+  },
+  "若以后审结 → 调整行动": {
+    "en": "If proceedings conclude → Adjust your action",
+    "zh-Hant": "若以後審結 → 調整行動",
+    "ko": "향후 종결 시 → 행동 조정",
+    "ja": "今後終結した場合 → 行動を見直す",
+    "vi": "Nếu vụ án kết thúc → Điều chỉnh hành động"
+  },
+  "联署支持": {
+    "en": "Support petitions",
+    "zh-Hant": "聯署支持",
+    "ko": "청원 지지",
+    "ja": "署名で支援",
+    "vi": "Ủng hộ kiến nghị"
+  },
+  "汇聚诉求，让更多人响应。了解每份请愿的具体主张，选择认同的诉求签名或分享。": {
+    "en": "Bring demands together and build wider support. Read each petition’s requests, then sign or share those you support.",
+    "zh-Hant": "匯聚訴求，讓更多人響應。了解每份請願的具體主張，選擇認同的訴求簽名或分享。",
+    "ko": "요구를 모아 더 넓은 지지를 이끌어 내세요. 각 청원의 주장을 읽고 동의하는 청원에 서명하거나 공유하세요.",
+    "ja": "要望を集め、より多くの賛同を得ましょう。各署名の主張を確認し、賛同するものに署名・共有できます。",
+    "vi": "Tập hợp yêu cầu để được hưởng ứng rộng rãi. Tìm hiểu đề xuất cụ thể của từng kiến nghị, rồi ký hoặc chia sẻ những yêu cầu bạn ủng hộ."
+  },
+  "向责任部门表达诉求": {
+    "en": "Send requests to the responsible offices",
+    "zh-Hant": "向責任部門表達訴求",
+    "ko": "담당 기관에 요구 전달",
+    "ja": "担当部署に要望を伝える",
+    "vi": "Gửi yêu cầu đến cơ quan có trách nhiệm"
+  },
+  "联署之外，也可以直接联系检方、市长与州长，要求具体回应与后续行动。": {
+    "en": "Beyond petitions, contact the prosecutor, mayor or governor directly to request specific answers and follow-up action.",
+    "zh-Hant": "聯署之外，也可以直接聯絡檢方、市長與州長，要求具體回應與後續行動。",
+    "ko": "청원 외에도 검찰·시장·주지사에게 직접 연락해 구체적인 답변과 후속 조치를 요구할 수 있습니다.",
+    "ja": "署名に加えて、検察、市長、州知事に直接連絡し、具体的な回答と今後の対応を求めることもできます。",
+    "vi": "Ngoài kiến nghị, bạn có thể liên hệ trực tiếp công tố, thị trưởng và thống đốc để yêu cầu phản hồi cụ thể và hành động tiếp theo."
+  },
+  "综合诉求": {
+    "en": "Broad demands",
+    "zh-Hant": "綜合訴求",
+    "ko": "종합 요구",
+    "ja": "総合的な要望",
+    "vi": "Yêu cầu tổng hợp"
+  },
+  "司法与法官": {
+    "en": "Courts and judges",
+    "zh-Hant": "司法與法官",
+    "ko": "사법 및 판사",
+    "ja": "司法・裁判官",
+    "vi": "Tư pháp và thẩm phán"
+  },
+  "少年司法": {
+    "en": "Juvenile justice",
+    "zh-Hant": "少年司法",
+    "ko": "소년 사법",
+    "ja": "少年司法",
+    "vi": "Tư pháp vị thành niên"
+  },
+  "联邦审查": {
+    "en": "Federal review",
+    "zh-Hant": "聯邦審查",
+    "ko": "연방 검토",
+    "ja": "連邦による審査",
+    "vi": "Rà soát liên bang"
+  },
+  "开放联署": {
+    "en": "Open for signatures",
+    "zh-Hant": "開放聯署",
+    "ko": "서명 접수 중",
+    "ja": "署名受付中",
+    "vi": "Đang nhận chữ ký"
+  },
+  "了解你的权利，让责任方回应": {
+    "en": "Know your rights. Get answers from those responsible.",
+    "zh-Hant": "了解你的權利，讓責任方回應",
+    "ko": "권리를 이해하고 책임 있는 답변을 요구하세요",
+    "ja": "権利を知り、責任ある回答を求める",
+    "vi": "Hiểu quyền của bạn, yêu cầu bên có trách nhiệm trả lời"
+  },
+  "从公共机构到媒体编辑部：了解谁应当做什么，找到联系渠道，用具体诉求推动答复与行动。": {
+    "en": "From public agencies to newsrooms: understand who should do what, find the right contact and make specific requests for answers and action.",
+    "zh-Hant": "從公共機構到媒體編輯部：了解誰應當做什麼，找到聯絡渠道，用具體訴求推動答覆與行動。",
+    "ko": "공공기관부터 언론 편집국까지 누가 무엇을 해야 하는지 이해하고, 연락처를 찾아 구체적인 요구로 답변과 행동을 이끌어 내세요.",
+    "ja": "公的機関から報道機関の編集部まで、誰が何を担うべきかを理解し、連絡先を見つけ、具体的な要望で回答と行動を求めましょう。",
+    "vi": "Từ cơ quan công quyền đến tòa soạn: hiểu ai phải làm gì, tìm kênh liên hệ và dùng yêu cầu cụ thể để thúc đẩy trả lời và hành động."
+  },
+  "选好责任方，复制中文或英文正文，再打开对应联系渠道。邮件主题可单独复制；发送前替换方括号内容，只写你能够确认的情况。": {
+    "en": "Choose the responsible office, copy the Chinese or English message, then open its contact channel. You can copy the email subject separately. Replace bracketed text before sending and include only information you can confirm.",
+    "zh-Hant": "選好責任方，複製中文或英文正文，再開啟對應聯絡渠道。郵件主題可單獨複製；發送前替換方括號內容，只寫你能夠確認的情況。",
+    "ko": "담당 기관을 고르고 중국어 또는 영어 본문을 복사한 뒤 연락 채널을 여세요. 이메일 제목은 따로 복사할 수 있습니다. 보내기 전에 대괄호 내용을 바꾸고 확인 가능한 사실만 적으세요.",
+    "ja": "担当先を選び、中国語または英語の本文をコピーして、連絡窓口を開きます。件名は個別にコピーできます。送信前に角括弧の内容を置き換え、確認できる情報だけを記載してください。",
+    "vi": "Chọn bên chịu trách nhiệm, sao chép nội dung tiếng Trung hoặc tiếng Anh rồi mở kênh liên hệ. Có thể sao chép riêng tiêu đề email. Thay nội dung trong ngoặc vuông trước khi gửi và chỉ ghi những gì bạn có thể xác nhận."
+  },
+  "公共安全与政策": {
+    "en": "Public safety and policy",
+    "zh-Hant": "公共安全與政策",
+    "ko": "공공 안전 및 정책",
+    "ja": "公共の安全と政策",
+    "vi": "An toàn công cộng và chính sách"
+  },
+  "调查、起诉与裁判": {
+    "en": "Investigation, prosecution and adjudication",
+    "zh-Hant": "調查、起訴與裁判",
+    "ko": "수사·기소·재판",
+    "ja": "捜査・起訴・裁判",
+    "vi": "Điều tra, truy tố và xét xử"
+  },
+  "联邦协助": {
+    "en": "Federal assistance",
+    "zh-Hant": "聯邦協助",
+    "ko": "연방 지원",
+    "ja": "連邦の支援",
+    "vi": "Hỗ trợ liên bang"
+  },
+  "媒体编辑部：准确报道与持续追踪": {
+    "en": "Newsrooms: accurate reporting and continued coverage",
+    "zh-Hant": "媒體編輯部：準確報導與持續追蹤",
+    "ko": "편집국: 정확한 보도와 지속 취재",
+    "ja": "編集部：正確な報道と継続取材",
+    "vi": "Tòa soạn: đưa tin chính xác và tiếp tục theo dõi"
+  },
+  "其他相关机构：法律资源与社区协助": {
+    "en": "Other organizations: legal resources and community support",
+    "zh-Hant": "其他相關機構：法律資源與社區協助",
+    "ko": "기타 기관: 법률 자원 및 지역 지원",
+    "ja": "その他の機関：法律情報と地域支援",
+    "vi": "Tổ chức liên quan khác: nguồn lực pháp lý và hỗ trợ cộng đồng"
+  },
+  "与案发车站相关的选区代表": {
+    "en": "Representatives for districts around the station",
+    "zh-Hant": "與案發車站相關的選區代表",
+    "ko": "사건 발생 역 관련 지역구 대표",
+    "ja": "事件が起きた駅に関係する選挙区の代表",
+    "vi": "Đại diện khu vực liên quan đến ga xảy ra vụ án"
+  },
+  "主流媒体报道": {
+    "en": "Mainstream media coverage",
+    "zh-Hant": "主流媒體報導",
+    "ko": "주요 언론 보도",
+    "ja": "主要メディアの報道",
+    "vi": "Đưa tin của truyền thông chính thống"
+  },
+  "从案情、家属到游行与公共安全，集中阅读原报道、现场发言及评论。": {
+    "en": "Read original reporting, event statements and commentary on the case, the family, the marches and public safety.",
+    "zh-Hant": "從案情、家屬到遊行與公共安全，集中閱讀原報導、現場發言及評論。",
+    "ko": "사건·유가족·집회·공공 안전에 관한 원문 보도, 현장 발언과 논평을 한곳에서 읽어보세요.",
+    "ja": "事件、遺族、行進、公共の安全について、元の記事、現場の発言、論評をまとめて読めます。",
+    "vi": "Đọc tập trung bài đưa tin gốc, phát biểu tại hiện trường và bình luận về vụ án, gia đình, tuần hành và an toàn công cộng."
+  },
+  "案情与司法进展": {
+    "en": "Case facts and legal developments",
+    "zh-Hant": "案情與司法進展",
+    "ko": "사건 및 사법 진행",
+    "ja": "事件と司法手続きの進展",
+    "vi": "Tình tiết vụ án và tiến triển pháp lý"
+  },
+  "游行、家属与跨社群支持": {
+    "en": "Marches, family and cross-community support",
+    "zh-Hant": "遊行、家屬與跨社群支持",
+    "ko": "집회·유가족·커뮤니티 간 지지",
+    "ja": "行進・遺族・コミュニティを越えた支援",
+    "vi": "Tuần hành, gia đình và ủng hộ liên cộng đồng"
+  },
+  "回看早期报道": {
+    "en": "Earlier coverage",
+    "zh-Hant": "回看早期報導",
+    "ko": "초기 보도 돌아보기",
+    "ja": "初期の報道を振り返る",
+    "vi": "Xem lại các tin ban đầu"
+  },
+  "评论与公共安全诉求": {
+    "en": "Commentary and public safety demands",
+    "zh-Hant": "評論與公共安全訴求",
+    "ko": "논평 및 공공 안전 요구",
+    "ja": "論評と公共の安全への要望",
+    "vi": "Bình luận và yêu cầu an toàn công cộng"
+  },
+  "纽约": {
+    "en": "New York",
+    "zh-Hant": "紐約",
+    "ko": "뉴욕",
+    "ja": "ニューヨーク",
+    "vi": "New York"
+  },
+  "波士顿": {
+    "en": "Boston",
+    "zh-Hant": "波士頓",
+    "ko": "보스턴",
+    "ja": "ボストン",
+    "vi": "Boston"
+  },
+  "旧金山湾区": {
+    "en": "San Francisco Bay Area",
+    "zh-Hant": "舊金山灣區",
+    "ko": "샌프란시스코 베이 지역",
+    "ja": "サンフランシスコ・ベイエリア",
+    "vi": "Vùng Vịnh San Francisco"
+  },
+  "波特兰": {
+    "en": "Portland",
+    "zh-Hant": "波特蘭",
+    "ko": "포틀랜드",
+    "ja": "ポートランド",
+    "vi": "Portland"
+  },
+  "洛杉矶": {
+    "en": "Los Angeles",
+    "zh-Hant": "洛杉磯",
+    "ko": "로스앤젤레스",
+    "ja": "ロサンゼルス",
+    "vi": "Los Angeles"
+  },
+  "亚特兰大": {
+    "en": "Atlanta",
+    "zh-Hant": "亞特蘭大",
+    "ko": "애틀랜타",
+    "ja": "アトランタ",
+    "vi": "Atlanta"
+  },
+  "华盛顿 DC": {
+    "en": "Washington, DC",
+    "zh-Hant": "華盛頓 DC",
+    "ko": "워싱턴 DC",
+    "ja": "ワシントンDC",
+    "vi": "Washington, DC"
+  },
+  "芝加哥": {
+    "en": "Chicago",
+    "zh-Hant": "芝加哥",
+    "ko": "시카고",
+    "ja": "シカゴ",
+    "vi": "Chicago"
+  },
+  "蒙特克莱尔": {
+    "en": "Montclair",
+    "zh-Hant": "蒙特克萊爾",
+    "ko": "몬트클레어",
+    "ja": "モントクレア",
+    "vi": "Montclair"
+  },
+  "蒙特利公园": {
+    "en": "Monterey Park",
+    "zh-Hant": "蒙特利公園",
+    "ko": "몬터레이파크",
+    "ja": "モントレーパーク",
+    "vi": "Monterey Park"
+  },
+  "西雅图／贝尔维尤": {
+    "en": "Seattle / Bellevue",
+    "zh-Hant": "西雅圖／貝爾維尤",
+    "ko": "시애틀 / 벨뷰",
+    "ja": "シアトル／ベルビュー",
+    "vi": "Seattle / Bellevue"
+  },
+  "市议会 · 第38、44选区": {
+    "en": "City Council · Districts 38 and 44",
+    "zh-Hant": "市議會 · 第38、44選區",
+    "ko": "시의회 · 38·44선거구",
+    "ja": "市議会 · 第38・44選挙区",
+    "vi": "Hội đồng thành phố · Khu vực 38 và 44"
+  },
+  "州参议会 · 第22选区": {
+    "en": "State Senate · District 22",
+    "zh-Hant": "州參議會 · 第22選區",
+    "ko": "주상원 · 22선거구",
+    "ja": "州上院 · 第22選挙区",
+    "vi": "Thượng viện tiểu bang · Khu vực 22"
+  },
+  "州众议会 · 第48、51选区": {
+    "en": "State Assembly · Districts 48 and 51",
+    "zh-Hant": "州眾議會 · 第48、51選區",
+    "ko": "주하원 · 48·51선거구",
+    "ja": "州下院 · 第48・51選挙区",
+    "vi": "Hạ viện tiểu bang · Khu vực 48 và 51"
+  },
+  "联邦众议院 · 纽约第10选区": {
+    "en": "U.S. House · New York’s 10th District",
+    "zh-Hant": "聯邦眾議院 · 紐約第10選區",
+    "ko": "연방하원 · 뉴욕 10선거구",
+    "ja": "連邦下院 · ニューヨーク第10選挙区",
+    "vi": "Hạ viện liên bang · Khu vực 10 New York"
+  },
+  "庄文怡、刘醇逸、孟昭文等，为什么也与本案有关？": {
+    "en": "Why are Susan Zhuang, John Liu, Grace Meng and others also involved?",
+    "zh-Hant": "莊文怡、劉醇逸、孟昭文等，為什麼也與本案有關？",
+    "ko": "Susan Zhuang, John Liu, Grace Meng 등이 이 사건에 관여하는 이유는?",
+    "ja": "Susan Zhuang氏、John Liu氏、Grace Meng氏らも関わるのはなぜか",
+    "vi": "Vì sao Susan Zhuang, John Liu, Grace Meng và những người khác cũng liên quan?"
+  },
+  "程序诉求｜跟进法官分派": {
+    "en": "Procedure · Track judicial assignment",
+    "zh-Hant": "程序訴求｜跟進法官分派",
+    "ko": "절차 요구 · 판사 배정 추적",
+    "ja": "手続きの要望 · 担当裁判官の割当を追う",
+    "vi": "Thủ tục · Theo dõi phân công thẩm phán"
+  },
+  "原文有误｜不宜照抄": {
+    "en": "Original contains errors · Do not copy verbatim",
+    "zh-Hant": "原文有誤｜不宜照抄",
+    "ko": "원문 오류 있음 · 그대로 복사 금지",
+    "ja": "原文に誤りあり · そのまま転用しない",
+    "vi": "Bản gốc có lỗi · Không nên sao chép nguyên văn"
+  },
+  "持续推动｜调查与政策回应": {
+    "en": "Keep pressing · Investigation and policy response",
+    "zh-Hant": "持續推動｜調查與政策回應",
+    "ko": "지속 추진 · 수사 및 정책 대응",
+    "ja": "働きかけを継続 · 調査と政策対応",
+    "vi": "Tiếp tục thúc đẩy · Điều tra và phản hồi chính sách"
+  },
+  "立法倡议｜仍可推动": {
+    "en": "Legislative proposal · Advocacy remains relevant",
+    "zh-Hant": "立法倡議｜仍可推動",
+    "ko": "입법 제안 · 계속 추진 가능",
+    "ja": "立法提案 · 引き続き働きかけ可能",
+    "vi": "Đề xuất lập pháp · Vẫn có thể thúc đẩy"
+  },
+  "长期改革｜仍可推动": {
+    "en": "Long-term reform · Advocacy remains relevant",
+    "zh-Hant": "長期改革｜仍可推動",
+    "ko": "장기 개혁 · 계속 추진 가능",
+    "ja": "長期的改革 · 引き続き働きかけ可能",
+    "vi": "Cải cách dài hạn · Vẫn có thể thúc đẩy"
+  },
+  "纪律问责｜不替代案件程序": {
+    "en": "Disciplinary accountability · Separate from the case",
+    "zh-Hant": "紀律問責｜不替代案件程序",
+    "ko": "징계 책임 · 사건 절차를 대체하지 않음",
+    "ja": "懲戒上の責任 · 事件手続きとは別",
+    "vi": "Trách nhiệm kỷ luật · Không thay thế thủ tục vụ án"
+  },
+  "已有起诉进展｜继续跟踪": {
+    "en": "Charges have progressed · Keep tracking",
+    "zh-Hant": "已有起訴進展｜繼續追蹤",
+    "ko": "기소 진전 있음 · 계속 추적",
+    "ja": "起訴に進展あり · 引き続き確認",
+    "vi": "Đã có tiến triển truy tố · Tiếp tục theo dõi"
+  },
+  "要求市府给出防止悲剧重演的执行方案": {
+    "en": "Ask City Hall for an action plan to prevent another tragedy",
+    "zh-Hant": "要求市府給出防止悲劇重演的執行方案",
+    "ko": "비극 재발 방지를 위한 시정부 실행 계획 요구",
+    "ja": "悲劇の再発防止に向けた市の実施計画を求める",
+    "vi": "Yêu cầu thành phố có kế hoạch thực hiện để ngăn bi kịch tái diễn"
+  },
+  "要求公开听证，追踪预算与承诺落实": {
+    "en": "Request a public hearing and track budgets and promises",
+    "zh-Hant": "要求公開聽證，追蹤預算與承諾落實",
+    "ko": "공청회를 요구하고 예산과 약속 이행 추적",
+    "ja": "公開公聴会を求め、予算と約束の実行を追う",
+    "vi": "Yêu cầu điều trần công khai, theo dõi ngân sách và thực hiện cam kết"
+  },
+  "追问巡防、响应与语言服务落实": {
+    "en": "Ask about patrols, response and language access",
+    "zh-Hant": "追問巡防、回應與語言服務落實",
+    "ko": "순찰·대응·언어 서비스 이행 확인",
+    "ja": "巡回・対応・言語支援の実施状況を問う",
+    "vi": "Hỏi về tuần tra, ứng phó và thực hiện dịch vụ ngôn ngữ"
+  },
+  "具体语言服务问题：提交事实并要求调查答复": {
+    "en": "Language access issue: provide facts and request an investigation and response",
+    "zh-Hant": "具體語言服務問題：提交事實並要求調查答覆",
+    "ko": "언어 서비스 문제: 사실 제출 및 조사 답변 요구",
+    "ja": "言語支援の問題：事実を示して調査と回答を求める",
+    "vi": "Vấn đề dịch vụ ngôn ngữ: cung cấp sự thật, yêu cầu điều tra và trả lời"
+  },
+  "要求MTA把设施与夜间安全承诺变成进度表": {
+    "en": "Ask MTA to put facility and nighttime safety promises on a timetable",
+    "zh-Hant": "要求 MTA 把設施與夜間安全承諾變成進度表",
+    "ko": "MTA에 시설·야간 안전 약속의 이행 일정 요구",
+    "ja": "MTAに設備と夜間安全の約束を実施日程にするよう求める",
+    "vi": "Yêu cầu MTA lập tiến độ cho cam kết về cơ sở vật chất và an toàn ban đêm"
+  },
+  "要求州长提出安全与严重少年暴力的具体政策": {
+    "en": "Ask the governor for specific policies on safety and serious youth violence",
+    "zh-Hant": "要求州長提出安全與嚴重少年暴力的具體政策",
+    "ko": "주지사에게 안전 및 중대한 청소년 폭력 대책 요구",
+    "ja": "州知事に安全と重大な少年暴力への具体策を求める",
+    "vi": "Yêu cầu thống đốc có chính sách cụ thể về an toàn và bạo lực nghiêm trọng ở thanh thiếu niên"
+  },
+  "要求州议员公开审议，说明支持什么改革": {
+    "en": "Ask state legislators to hold public deliberations and explain which reforms they support",
+    "zh-Hant": "要求州議員公開審議，說明支持什麼改革",
+    "ko": "주의원에게 공개 심의 및 지지하는 개혁 설명 요구",
+    "ja": "州議員に公開審議と支持する改革の説明を求める",
+    "vi": "Yêu cầu nghị sĩ tiểu bang thảo luận công khai và nêu cải cách họ ủng hộ"
+  },
+  "要求审计安全投入和语言服务是否有效": {
+    "en": "Request an audit of safety spending and language services",
+    "zh-Hant": "要求審計安全投入和語言服務是否有效",
+    "ko": "안전 예산 및 언어 서비스 효과 감사 요구",
+    "ja": "安全対策費と言語支援の有効性の監査を求める",
+    "vi": "Yêu cầu kiểm toán hiệu quả đầu tư an toàn và dịch vụ ngôn ngữ"
+  },
+  "要求追踪部门答复，让服务投诉有结果": {
+    "en": "Ask for agency follow-up and meaningful resolution of service complaints",
+    "zh-Hant": "要求追蹤部門答覆，讓服務投訴有結果",
+    "ko": "기관 답변 추적 및 서비스 민원 해결 요구",
+    "ja": "部署の回答を追い、サービスへの苦情の解決を求める",
+    "vi": "Yêu cầu theo dõi trả lời của cơ quan để khiếu nại dịch vụ có kết quả"
+  },
+  "请车站相关市议员协调现场安全改进": {
+    "en": "Ask the station’s City Council representatives to coordinate safety improvements",
+    "zh-Hant": "請車站相關市議員協調現場安全改進",
+    "ko": "역 관련 시의원에게 현장 안전 개선 조율 요청",
+    "ja": "駅に関係する市議員に現場の安全改善の調整を求める",
+    "vi": "Đề nghị đại diện hội đồng thành phố liên quan đến ga phối hợp cải thiện an toàn"
+  },
+  "要求依法追责，明确案件与家属支持进展": {
+    "en": "Request accountability under the law and clear case and family-support updates",
+    "zh-Hant": "要求依法追責，明確案件與家屬支持進展",
+    "ko": "법에 따른 책임 추궁 및 사건·유가족 지원 진행 공개 요구",
+    "ja": "法に基づく責任追及と事件・遺族支援の進捗を求める",
+    "vi": "Yêu cầu truy cứu theo pháp luật và làm rõ tiến triển vụ án, hỗ trợ gia đình"
+  },
+  "追问少年司法程序和防止再犯的措施": {
+    "en": "Ask about juvenile proceedings and measures to prevent reoffending",
+    "zh-Hant": "追問少年司法程序和防止再犯的措施",
+    "ko": "소년 사법 절차 및 재범 방지 대책 확인",
+    "ja": "少年司法手続きと再犯防止策を問う",
+    "vi": "Hỏi về thủ tục tư pháp vị thành niên và biện pháp ngăn tái phạm"
+  },
+  "查询公开庭期、旁听与程序信息": {
+    "en": "Ask about public hearing dates, attendance and court procedure",
+    "zh-Hant": "查詢公開庭期、旁聽與程序資訊",
+    "ko": "공개 기일·방청·절차 정보 문의",
+    "ja": "公開期日・傍聴・手続きの情報を問い合わせる",
+    "vi": "Hỏi lịch tòa công khai, tham dự và thông tin thủ tục"
+  },
+  "询问中文口译和程序协助": {
+    "en": "Ask about Chinese interpretation and procedural assistance",
+    "zh-Hant": "詢問中文口譯和程序協助",
+    "ko": "중국어 통역 및 절차 지원 문의",
+    "ja": "中国語通訳と手続き支援を問い合わせる",
+    "vi": "Hỏi về phiên dịch tiếng Trung và hỗ trợ thủ tục"
+  },
+  "具体司法行为问题：提出有依据的投诉": {
+    "en": "Judicial conduct issue: submit a complaint supported by evidence",
+    "zh-Hant": "具體司法行為問題：提出有依據的投訴",
+    "ko": "구체적 사법 행위 문제: 근거 있는 민원 제기",
+    "ja": "裁判官の具体的な行為：根拠のある苦情を提出する",
+    "vi": "Vấn đề hành vi tư pháp cụ thể: khiếu nại có căn cứ"
+  },
+  "查询赔偿申请与中文援助资源": {
+    "en": "Ask about compensation applications and Chinese-language support",
+    "zh-Hant": "查詢賠償申請與中文援助資源",
+    "ko": "보상 신청 및 중국어 지원 문의",
+    "ja": "補償申請と中国語支援を問い合わせる",
+    "vi": "Hỏi về đơn bồi thường và nguồn hỗ trợ tiếng Trung"
+  },
+  "要求联邦支持、预算与监督行动": {
+    "en": "Request federal support, funding and oversight",
+    "zh-Hant": "要求聯邦支持、預算與監督行動",
+    "ko": "연방 지원·예산·감독 조치 요구",
+    "ja": "連邦の支援・予算・監督を求める",
+    "vi": "Yêu cầu hỗ trợ, ngân sách và giám sát liên bang"
+  },
+  "就联邦民权审查与受害者支持提出关切": {
+    "en": "Raise concerns about federal civil rights review and victim support",
+    "zh-Hant": "就聯邦民權審查與受害者支持提出關切",
+    "ko": "연방 민권 검토 및 피해자 지원에 대한 우려 전달",
+    "ja": "連邦の公民権審査と被害者支援への懸念を伝える",
+    "vi": "Nêu quan ngại về rà soát dân quyền liên bang và hỗ trợ nạn nhân"
+  },
+  "向民权或执法部门提供具体线索": {
+    "en": "Provide specific information to civil rights or law enforcement agencies",
+    "zh-Hant": "向民權或執法部門提供具體線索",
+    "ko": "민권·법집행 기관에 구체적 단서 제공",
+    "ja": "公民権・法執行機関に具体的な情報を提供する",
+    "vi": "Cung cấp thông tin cụ thể cho cơ quan dân quyền hoặc thực thi pháp luật"
+  },
+  "咨询公益法律服务与社区协作": {
+    "en": "Ask about public-interest legal services and community cooperation",
+    "zh-Hant": "諮詢公益法律服務與社區協作",
+    "ko": "공익 법률 서비스 및 지역 협력 문의",
+    "ja": "公益法律サービスと地域協力を相談する",
+    "vi": "Tư vấn về dịch vụ pháp lý công ích và hợp tác cộng đồng"
+  },
+  "有联邦机构个案需要：先询问受理及授权程序": {
+    "en": "For an individual federal-agency matter: ask about intake and authorization first",
+    "zh-Hant": "有聯邦機構個案需要：先詢問受理及授權程序",
+    "ko": "연방기관 개별 사안: 먼저 접수·위임 절차 문의",
+    "ja": "連邦機関の個別案件：まず受付と委任の手続きを確認",
+    "vi": "Với vụ việc cá nhân thuộc cơ quan liên bang: hỏi thủ tục tiếp nhận và ủy quyền trước"
+  },
+  "要求审查具体报道，并答复处理结果": {
+    "en": "Request a review of a specific article and a response on the outcome",
+    "zh-Hant": "要求審查具體報導，並答覆處理結果",
+    "ko": "특정 보도 검토 및 처리 결과 답변 요구",
+    "ja": "具体的な報道の検証と対応結果の回答を求める",
+    "vi": "Yêu cầu xem xét bài đưa tin cụ thể và trả lời kết quả xử lý"
+  },
+  "请车站相关州议员说明改革立场与推进时间表": {
+    "en": "Ask the station’s state legislators about their reform positions and timetable",
+    "zh-Hant": "請車站相關州議員說明改革立場與推進時間表",
+    "ko": "역 관련 주의원에게 개혁 입장 및 추진 일정 요청",
+    "ja": "駅に関係する州議員に改革への立場と日程を求める",
+    "vi": "Đề nghị nghị sĩ tiểu bang liên quan đến ga nêu lập trường cải cách và tiến độ"
+  },
+  "向车站所在联邦选区办公室提出政策要求": {
+    "en": "Send policy requests to the station’s congressional district office",
+    "zh-Hant": "向車站所在聯邦選區辦公室提出政策要求",
+    "ko": "역 소재 연방 지역구 사무소에 정책 요구 전달",
+    "ja": "駅の所在する連邦選挙区事務所に政策要望を伝える",
+    "vi": "Gửi yêu cầu chính sách đến văn phòng khu vực bầu cử liên bang của ga"
+  },
+  "提供后续报道线索": {
+    "en": "Submit a lead for follow-up reporting",
+    "zh-Hant": "提供後續報導線索",
+    "ko": "후속 취재 단서 제공",
+    "ja": "続報のための情報を提供する",
+    "vi": "Cung cấp thông tin cho bài đưa tin tiếp theo"
+  },
+  "对评论框架提出异议，要求解释和讨论空间": {
+    "en": "Challenge an opinion piece’s framing and request an explanation and room for debate",
+    "zh-Hant": "對評論框架提出異議，要求解釋和討論空間",
+    "ko": "논평 관점에 이의를 제기하고 설명과 토론 공간 요구",
+    "ja": "論評の枠組みに異議を示し、説明と議論の場を求める",
+    "vi": "Phản đối cách định khung bình luận, yêu cầu giải thích và không gian thảo luận"
+  },
+  "具体法院口译问题：要求登记与答复": {
+    "en": "Court interpretation issue: request a record and response",
+    "zh-Hant": "具體法院口譯問題：要求登記與答覆",
+    "ko": "법원 통역 문제: 접수 기록 및 답변 요청",
+    "ja": "裁判所の通訳の問題：記録と回答を求める",
+    "vi": "Vấn đề phiên dịch tại tòa: yêu cầu ghi nhận và trả lời"
+  },
+  "查询受害者及家属可获得的服务": {
+    "en": "Ask about services available to victims and families",
+    "zh-Hant": "查詢受害者及家屬可獲得的服務",
+    "ko": "피해자·유가족 지원 서비스 문의",
+    "ja": "被害者と遺族が利用できるサービスを問い合わせる",
+    "vi": "Hỏi về dịch vụ dành cho nạn nhân và gia đình"
+  },
+  "X 报道帖": {
+    "en": "News post on X",
+    "zh-Hant": "X 報導貼文",
+    "ko": "X 보도 게시물",
+    "ja": "Xの報道投稿",
+    "vi": "Bài đưa tin trên X"
+  },
+  "两地现场采访": {
+    "en": "Reporting from two locations",
+    "zh-Hant": "兩地現場採訪",
+    "ko": "두 지역 현장 취재",
+    "ja": "2か所での現地取材",
+    "vi": "Phỏng vấn tại hai địa điểm"
+  },
+  "中文报道与影像": {
+    "en": "Chinese-language report and images",
+    "zh-Hant": "中文報導與影像",
+    "ko": "중국어 보도 및 이미지",
+    "ja": "中国語の報道・映像",
+    "vi": "Đưa tin và hình ảnh tiếng Trung"
+  },
+  "公开信报道": {
+    "en": "Coverage of an open letter",
+    "zh-Hant": "公開信報導",
+    "ko": "공개서한 보도",
+    "ja": "公開書簡に関する報道",
+    "vi": "Tin về thư ngỏ"
+  },
+  "司法进展与家属采访": {
+    "en": "Legal developments and family interview",
+    "zh-Hant": "司法進展與家屬採訪",
+    "ko": "사법 진행 및 유가족 인터뷰",
+    "ja": "司法の進展と遺族への取材",
+    "vi": "Tiến triển pháp lý và phỏng vấn gia đình"
+  },
+  "司法进展报道": {
+    "en": "Legal developments",
+    "zh-Hant": "司法進展報導",
+    "ko": "사법 진행 보도",
+    "ja": "司法の進展に関する報道",
+    "vi": "Tin về tiến triển pháp lý"
+  },
+  "国际报道": {
+    "en": "International coverage",
+    "zh-Hant": "國際報導",
+    "ko": "국제 보도",
+    "ja": "国際報道",
+    "vi": "Đưa tin quốc tế"
+  },
+  "图集报道": {
+    "en": "Photo report",
+    "zh-Hant": "圖集報導",
+    "ko": "사진 보도",
+    "ja": "写真特集",
+    "vi": "Phóng sự ảnh"
+  },
+  "声明报道": {
+    "en": "Coverage of a statement",
+    "zh-Hant": "聲明報導",
+    "ko": "성명 보도",
+    "ja": "声明に関する報道",
+    "vi": "Tin về tuyên bố"
+  },
+  "外交部记者会报道": {
+    "en": "Foreign ministry press briefing",
+    "zh-Hant": "外交部記者會報導",
+    "ko": "외교부 기자회견 보도",
+    "ja": "外務当局の記者会見の報道",
+    "vi": "Tin về họp báo Bộ Ngoại giao"
+  },
+  "媒体争议与回应": {
+    "en": "Media controversy and response",
+    "zh-Hant": "媒體爭議與回應",
+    "ko": "언론 논란 및 대응",
+    "ja": "報道をめぐる論争と回答",
+    "vi": "Tranh cãi truyền thông và phản hồi"
+  },
+  "媒体争议报道": {
+    "en": "Coverage of media controversy",
+    "zh-Hant": "媒體爭議報導",
+    "ko": "언론 논란 보도",
+    "ja": "報道をめぐる論争の記事",
+    "vi": "Tin về tranh cãi truyền thông"
+  },
+  "家属与专家采访": {
+    "en": "Family and expert interviews",
+    "zh-Hant": "家屬與專家採訪",
+    "ko": "유가족·전문가 인터뷰",
+    "ja": "遺族・専門家への取材",
+    "vi": "Phỏng vấn gia đình và chuyên gia"
+  },
+  "家属与官方回应报道": {
+    "en": "Family and official responses",
+    "zh-Hant": "家屬與官方回應報導",
+    "ko": "유가족 및 공식 대응 보도",
+    "ja": "遺族と当局の回答に関する報道",
+    "vi": "Tin về phản hồi của gia đình và cơ quan chức năng"
+  },
+  "家属支持报道": {
+    "en": "Coverage of family support",
+    "zh-Hant": "家屬支持報導",
+    "ko": "유가족 지원 보도",
+    "ja": "遺族支援に関する報道",
+    "vi": "Tin về hỗ trợ gia đình"
+  },
+  "家属采访": {
+    "en": "Family interview",
+    "zh-Hant": "家屬採訪",
+    "ko": "유가족 인터뷰",
+    "ja": "遺族への取材",
+    "vi": "Phỏng vấn gia đình"
+  },
+  "庭审进展报道": {
+    "en": "Court proceedings report",
+    "zh-Hant": "庭審進展報導",
+    "ko": "재판 진행 보도",
+    "ja": "審理の進展に関する報道",
+    "vi": "Tin về tiến trình xét xử"
+  },
+  "报道": {
+    "en": "Report",
+    "zh-Hant": "報導",
+    "ko": "보도",
+    "ja": "報道",
+    "vi": "Bài đưa tin"
+  },
+  "数据与采访": {
+    "en": "Data and interviews",
+    "zh-Hant": "數據與採訪",
+    "ko": "자료 및 인터뷰",
+    "ja": "データと取材",
+    "vi": "Dữ liệu và phỏng vấn"
+  },
+  "数据报道": {
+    "en": "Data reporting",
+    "zh-Hant": "數據報導",
+    "ko": "데이터 보도",
+    "ja": "データ報道",
+    "vi": "Đưa tin bằng dữ liệu"
+  },
+  "新闻报道": {
+    "en": "News report",
+    "zh-Hant": "新聞報導",
+    "ko": "뉴스 보도",
+    "ja": "ニュース報道",
+    "vi": "Tin tức"
+  },
+  "新闻行业组织声明": {
+    "en": "Journalism organization statement",
+    "zh-Hant": "新聞行業組織聲明",
+    "ko": "언론업계 단체 성명",
+    "ja": "報道業界団体の声明",
+    "vi": "Tuyên bố của tổ chức báo chí"
+  },
+  "法律解释与采访": {
+    "en": "Legal explanation and interviews",
+    "zh-Hant": "法律解釋與採訪",
+    "ko": "법률 설명 및 인터뷰",
+    "ja": "法律解説と取材",
+    "vi": "Giải thích pháp luật và phỏng vấn"
+  },
+  "法院现场报道": {
+    "en": "Reporting from court",
+    "zh-Hant": "法院現場報導",
+    "ko": "법원 현장 보도",
+    "ja": "裁判所からの現地報道",
+    "vi": "Đưa tin tại tòa"
+  },
+  "现场发言": {
+    "en": "Remarks at the event",
+    "zh-Hant": "現場發言",
+    "ko": "현장 발언",
+    "ja": "現地での発言",
+    "vi": "Phát biểu tại sự kiện"
+  },
+  "现场影像报道": {
+    "en": "On-site visual report",
+    "zh-Hant": "現場影像報導",
+    "ko": "현장 영상 보도",
+    "ja": "現地の映像報道",
+    "vi": "Đưa tin hình ảnh tại hiện trường"
+  },
+  "现场报道": {
+    "en": "On-site reporting",
+    "zh-Hant": "現場報導",
+    "ko": "현장 보도",
+    "ja": "現地報道",
+    "vi": "Đưa tin tại hiện trường"
+  },
+  "现场视频报道": {
+    "en": "On-site video report",
+    "zh-Hant": "現場影片報導",
+    "ko": "현장 동영상 보도",
+    "ja": "現地の動画報道",
+    "vi": "Đưa tin video tại hiện trường"
+  },
+  "现场采访": {
+    "en": "On-site interview",
+    "zh-Hant": "現場採訪",
+    "ko": "현장 인터뷰",
+    "ja": "現地取材",
+    "vi": "Phỏng vấn tại hiện trường"
+  },
+  "社区行动": {
+    "en": "Community action",
+    "zh-Hant": "社區行動",
+    "ko": "지역사회 활동",
+    "ja": "地域の活動",
+    "vi": "Hoạt động cộng đồng"
+  },
+  "社群组织声明报道": {
+    "en": "Coverage of community organizations’ statements",
+    "zh-Hant": "社群組織聲明報導",
+    "ko": "커뮤니티 단체 성명 보도",
+    "ja": "コミュニティ団体の声明に関する報道",
+    "vi": "Tin về tuyên bố của tổ chức cộng đồng"
+  },
+  "联署行动报道": {
+    "en": "Petition coverage",
+    "zh-Hant": "聯署行動報導",
+    "ko": "청원 활동 보도",
+    "ja": "署名活動の報道",
+    "vi": "Tin về hoạt động kiến nghị"
+  },
+  "联邦回应报道": {
+    "en": "Coverage of federal responses",
+    "zh-Hant": "聯邦回應報導",
+    "ko": "연방 대응 보도",
+    "ja": "連邦の対応に関する報道",
+    "vi": "Tin về phản hồi liên bang"
+  },
+  "西语报道": {
+    "en": "Spanish-language report",
+    "zh-Hant": "西語報導",
+    "ko": "스페인어 보도",
+    "ja": "スペイン語の報道",
+    "vi": "Đưa tin tiếng Tây Ban Nha"
+  },
+  "视频报道": {
+    "en": "Video report",
+    "zh-Hant": "影片報導",
+    "ko": "영상 보도",
+    "ja": "動画報道",
+    "vi": "Đưa tin video"
+  },
+  "议员评论": {
+    "en": "Legislator’s commentary",
+    "zh-Hant": "議員評論",
+    "ko": "의원 논평",
+    "ja": "議員の論評",
+    "vi": "Bình luận của nghị sĩ"
+  },
+  "记者问询／领事回应": {
+    "en": "Reporter’s inquiry / consular response",
+    "zh-Hant": "記者問詢／領事回應",
+    "ko": "기자 질문 / 영사 답변",
+    "ja": "記者の質問／領事の回答",
+    "vi": "Phóng viên hỏi / lãnh sự trả lời"
+  },
+  "评论": {
+    "en": "Commentary",
+    "zh-Hant": "評論",
+    "ko": "논평",
+    "ja": "論評",
+    "vi": "Bình luận"
+  },
+  "跨城声援": {
+    "en": "Support across cities",
+    "zh-Hant": "跨城聲援",
+    "ko": "도시 간 지지",
+    "ja": "都市を越えた支援",
+    "vi": "Ủng hộ liên thành phố"
+  },
+  "跨社群报道": {
+    "en": "Cross-community coverage",
+    "zh-Hant": "跨社群報導",
+    "ko": "커뮤니티 간 연대 보도",
+    "ja": "コミュニティを越えた支援の報道",
+    "vi": "Đưa tin liên cộng đồng"
+  },
+  "通讯社报道": {
+    "en": "News agency report",
+    "zh-Hant": "通訊社報導",
+    "ko": "통신사 보도",
+    "ja": "通信社の報道",
+    "vi": "Tin từ hãng thông tấn"
+  },
+  "采访报道": {
+    "en": "Interview report",
+    "zh-Hant": "採訪報導",
+    "ko": "인터뷰 보도",
+    "ja": "取材記事",
+    "vi": "Bài phỏng vấn"
+  },
+  "韩语报道": {
+    "en": "Korean-language report",
+    "zh-Hant": "韓語報導",
+    "ko": "한국어 보도",
+    "ja": "韓国語の報道",
+    "vi": "Đưa tin tiếng Hàn"
+  },
+  "活动安排截至 {events}；城市筹备信息截至 {planning}": {
+    "en": "Event schedules as of {events}; city organizing information as of {planning}",
+    "zh-Hant": "活動安排截至 {events}；城市籌備資訊截至 {planning}",
+    "ko": "행사 일정: {events} 기준 · 도시별 준비 정보: {planning} 기준",
+    "ja": "開催予定は {events} 時点、各都市の準備情報は {planning} 時点",
+    "vi": "Lịch sự kiện tính đến {events}; thông tin tổ chức tại các thành phố tính đến {planning}"
+  },
+  "{date} · 目前公布庭期": {
+    "en": "{date} · Currently announced hearing date",
+    "zh-Hant": "{date} · 目前公布庭期",
+    "ko": "{date} · 현재 발표된 심리일",
+    "ja": "{date} · 現時点で公表されている審理日",
+    "vi": "{date} · Ngày xét xử đã được công bố"
+  }
+}

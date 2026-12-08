@@ -1,0 +1,282 @@
+{
+  "界面语言": {
+    "en": "Language",
+    "zh-Hant": "介面語言",
+    "ko": "화면 언어",
+    "ja": "表示言語",
+    "vi": "Ngôn ngữ"
+  },
+  "跳到正文": {
+    "en": "Skip to content",
+    "zh-Hant": "跳到正文",
+    "ko": "본문으로 건너뛰기",
+    "ja": "本文へ移動",
+    "vi": "Chuyển đến nội dung"
+  },
+  "纽约大游行结束了，": {
+    "en": "The New York march is over.",
+    "zh-Hant": "紐約大遊行結束了，",
+    "ko": "뉴욕 대행진은 끝났지만,",
+    "ja": "ニューヨークの大行進は終わっても、",
+    "vi": "Cuộc tuần hành lớn tại New York đã kết thúc."
+  },
+  "工作还没有结束，": {
+    "en": "The work is not finished.",
+    "zh-Hant": "工作還沒有結束，",
+    "ko": "해야 할 일은 끝나지 않았고,",
+    "ja": "取り組みはまだ終わらず、",
+    "vi": "Công việc vẫn chưa hoàn thành."
+  },
+  "改变还没有到来。": {
+    "en": "Change has yet to come.",
+    "zh-Hant": "改變還沒有到來。",
+    "ko": "변화는 아직 오지 않았습니다.",
+    "ja": "変化はまだ訪れていません。",
+    "vi": "Thay đổi vẫn chưa đến."
+  },
+  "具体诉求 · 责任追究 · 实际行动": {
+    "en": "Concrete demands · Accountability · Action",
+    "zh-Hant": "具體訴求 · 責任追究 · 實際行動",
+    "ko": "구체적인 요구 · 책임 규명 · 실질적 행동",
+    "ja": "具体的な要求 · 責任の追及 · 実際の行動",
+    "vi": "Yêu cầu cụ thể · Trách nhiệm giải trình · Hành động"
+  },
+  "We need concrete demands, accountability, and action.": {
+    "en": "We need concrete demands, accountability, and action.",
+    "zh-Hant": "我們需要具體訴求、責任追究與實際行動。",
+    "ko": "구체적인 요구와 책임 규명, 실질적인 행동이 필요합니다.",
+    "ja": "具体的な要求、責任の追及、そして実際の行動が必要です。",
+    "vi": "Chúng ta cần yêu cầu cụ thể, trách nhiệm giải trình và hành động."
+  },
+  "参与行动": {
+    "en": "Take action",
+    "zh-Hant": "參與行動",
+    "ko": "행동에 참여하기",
+    "ja": "行動に参加",
+    "vi": "Tham gia hành động"
+  },
+  "参与联署": {
+    "en": "Sign a petition",
+    "zh-Hant": "參與聯署",
+    "ko": "청원에 서명하기",
+    "ja": "署名に参加",
+    "vi": "Ký kiến nghị"
+  },
+  "联系责任方": {
+    "en": "Contact those responsible",
+    "zh-Hant": "聯繫責任方",
+    "ko": "담당 기관에 연락하기",
+    "ja": "責任を担う機関へ連絡",
+    "vi": "Liên hệ bên có trách nhiệm"
+  },
+  "梁杰才遭袭后在医院接受治疗": {
+    "en": "Jacky Liang receiving hospital treatment after the attack",
+    "zh-Hant": "梁傑才遇襲後在醫院接受治療",
+    "ko": "공격을 당한 뒤 병원에서 치료를 받는 재키 량",
+    "ja": "襲撃後、病院で治療を受けるジャッキー・リャン",
+    "vi": "Jacky Liang được điều trị tại bệnh viện sau vụ tấn công"
+  },
+  "支持家属 · GoFundMe ↗": {
+    "en": "Support the family · GoFundMe ↗",
+    "zh-Hant": "支持家屬 · GoFundMe ↗",
+    "ko": "유가족 지원 · GoFundMe ↗",
+    "ja": "ご家族を支援 · GoFundMe ↗",
+    "vi": "Hỗ trợ gia đình · GoFundMe ↗"
+  },
+  "寻找本地游行": {
+    "en": "Find a local rally",
+    "zh-Hant": "尋找本地遊行",
+    "ko": "지역 집회 찾기",
+    "ja": "近くの集会を探す",
+    "vi": "Tìm cuộc tuần hành gần bạn"
+  },
+  "网站页面": {
+    "en": "Site navigation",
+    "zh-Hant": "網站頁面",
+    "ko": "사이트 탐색",
+    "ja": "サイトナビゲーション",
+    "vi": "Điều hướng trang web"
+  },
+  "请支持X舆论导向": {
+    "en": "Speak up on X",
+    "zh-Hant": "請支持 X 輿論導向",
+    "ko": "X에서 목소리 내기",
+    "ja": "Xで声を届ける",
+    "vi": "Lên tiếng trên X"
+  },
+  "联合跨社群力量": {
+    "en": "Cross-community solidarity",
+    "zh-Hant": "聯合跨社群力量",
+    "ko": "공동체 간 연대",
+    "ja": "コミュニティを越えて連帯",
+    "vi": "Đoàn kết liên cộng đồng"
+  },
+  "联署支持": {
+    "en": "Petitions",
+    "zh-Hant": "聯署支持",
+    "ko": "청원 참여",
+    "ja": "署名で支援",
+    "vi": "Ký tên ủng hộ"
+  },
+  "案件进展与下一步": {
+    "en": "Case updates & next steps",
+    "zh-Hant": "案件進展與下一步",
+    "ko": "사건 진행 상황과 다음 단계",
+    "ja": "事件の進展と今後",
+    "vi": "Diễn biến vụ án và bước tiếp theo"
+  },
+  "权利与责任": {
+    "en": "Rights & accountability",
+    "zh-Hant": "權利與責任",
+    "ko": "권리와 책임",
+    "ja": "権利と責任",
+    "vi": "Quyền lợi và trách nhiệm"
+  },
+  "主流媒体报道": {
+    "en": "Media coverage",
+    "zh-Hant": "主流媒體報導",
+    "ko": "주요 언론 보도",
+    "ja": "主要メディアの報道",
+    "vi": "Báo chí chính thống"
+  },
+  "正在载入内容…": {
+    "en": "Loading content…",
+    "zh-Hant": "正在載入內容…",
+    "ko": "콘텐츠를 불러오는 중…",
+    "ja": "コンテンツを読み込み中…",
+    "vi": "Đang tải nội dung…"
+  },
+  "请启用 JavaScript 查看内容。": {
+    "en": "Please enable JavaScript to view this content.",
+    "zh-Hant": "請啟用 JavaScript 查看內容。",
+    "ko": "콘텐츠를 보려면 JavaScript를 활성화해 주세요.",
+    "ja": "コンテンツを見るにはJavaScriptを有効にしてください。",
+    "vi": "Vui lòng bật JavaScript để xem nội dung."
+  },
+  "了解你的权利，让责任方回应": {
+    "en": "Know your rights. Demand a response.",
+    "zh-Hant": "了解你的權利，讓責任方回應",
+    "ko": "권리를 알고, 책임 있는 답변을 요구하세요",
+    "ja": "権利を知り、責任ある回答を求める",
+    "vi": "Hiểu quyền của bạn, yêu cầu bên có trách nhiệm trả lời"
+  },
+  "具体诉求，一页选帖。支持家属，推动司法追责与安全措施落实，防止悲剧重演。": {
+    "en": "Find posts to share around concrete demands. Support the family, press for justice and safety measures, and help prevent another tragedy.",
+    "zh-Hant": "具體訴求，一頁選帖。支持家屬，推動司法追責與安全措施落實，防止悲劇重演。",
+    "ko": "구체적인 요구를 담은 게시물을 한곳에서 찾아보세요. 유가족을 지원하고 사법적 책임과 안전 대책의 이행을 촉구해 비극의 재발을 막습니다.",
+    "ja": "具体的な要求を伝える投稿を一か所で。ご家族を支え、司法上の責任追及と安全対策の実施を求め、悲劇の再発を防ぎます。",
+    "vi": "Chọn bài đăng theo yêu cầu cụ thể tại một nơi. Hỗ trợ gia đình, thúc đẩy trách nhiệm pháp lý và thực hiện biện pháp an toàn để ngăn bi kịch tái diễn."
+  },
+  "游行之后，把声援变成行动。推动司法追责、安全整改与承诺兑现，防止悲剧重演。": {
+    "en": "After the march, turn solidarity into action. Press for justice, safety improvements and fulfilled commitments to prevent another tragedy.",
+    "zh-Hant": "遊行之後，把聲援變成行動。推動司法追責、安全整改與承諾兌現，防止悲劇重演。",
+    "ko": "행진 이후에는 연대를 행동으로 이어갑니다. 사법적 책임, 안전 개선, 약속 이행을 촉구해 비극의 재발을 막습니다.",
+    "ja": "行進の後も、連帯を行動へ。司法上の責任追及、安全対策の改善、約束の履行を求め、悲劇の再発を防ぎます。",
+    "vi": "Sau tuần hành, biến sự ủng hộ thành hành động. Thúc đẩy trách nhiệm pháp lý, cải thiện an toàn và thực hiện cam kết để ngăn bi kịch tái diễn."
+  },
+  "查找本地游行与集会、联系筹备人、准备打印素材，并转发跨社群声援。": {
+    "en": "Find local marches and vigils, contact organizers, prepare printable materials and share cross-community support.",
+    "zh-Hant": "查找本地遊行與集會、聯繫籌備人、準備列印素材，並轉發跨社群聲援。",
+    "ko": "지역 행진과 집회를 찾고, 주최 측에 연락하고, 인쇄물을 준비하고, 공동체 간 연대 메시지를 공유하세요.",
+    "ja": "近くの行進や集会を探し、主催者に連絡し、印刷素材を準備して、コミュニティを越えた支援を広げましょう。",
+    "vi": "Tìm các cuộc tuần hành và tập hợp tại địa phương, liên hệ ban tổ chức, chuẩn bị tài liệu in và chia sẻ tiếng nói ủng hộ từ các cộng đồng."
+  },
+  "寻找本地行动，使用游行工具包，让跨社群声援继续扩大。": {
+    "en": "Find local actions and rally materials to keep cross-community solidarity growing.",
+    "zh-Hant": "尋找本地行動，使用遊行工具包，讓跨社群聲援繼續擴大。",
+    "ko": "지역 활동과 집회 자료를 찾아 공동체 간 연대를 넓혀가세요.",
+    "ja": "地域の活動と集会用の素材を見つけ、コミュニティを越えた連帯を広げましょう。",
+    "vi": "Tìm hoạt động địa phương và tài liệu cho tuần hành để tiếp tục mở rộng sự đoàn kết giữa các cộng đồng."
+  },
+  "紧盯下一庭期、三案进度与诉求变化，持续跟进司法问责和公共安全。": {
+    "en": "Track the next court date, progress in all three cases and evolving demands for justice and public safety.",
+    "zh-Hant": "緊盯下一庭期、三案進度與訴求變化，持續跟進司法問責和公共安全。",
+    "ko": "다음 재판 일정과 세 사건의 진행 상황, 변화하는 요구를 살피며 사법적 책임과 공공안전을 계속 점검합니다.",
+    "ja": "次の期日、3件の手続きの進展、要求の変化を追い、司法上の責任と公共の安全を継続して確認します。",
+    "vi": "Theo dõi lịch tòa tiếp theo, tiến độ cả ba vụ án và những thay đổi trong yêu cầu về trách nhiệm pháp lý và an toàn công cộng."
+  },
+  "下一节点、三案进度、联署适用情况与持续更新的事件时间线。": {
+    "en": "Upcoming court milestones, progress in all three cases, petition relevance and an updated timeline.",
+    "zh-Hant": "下一節點、三案進度、聯署適用情況與持續更新的事件時間線。",
+    "ko": "향후 재판 일정, 세 사건의 진행 상황, 청원의 현재 적용 가능성, 계속 갱신되는 사건 연표.",
+    "ja": "今後の裁判日程、3件の手続きの進展、署名活動の現状、随時更新される時系列。",
+    "vi": "Các mốc xét xử sắp tới, tiến độ ba vụ án, mức độ phù hợp của kiến nghị và dòng thời gian được cập nhật."
+  },
+  "从公共机构到媒体编辑部：了解谁应当做什么，找到联系渠道，用具体诉求推动答复与行动。": {
+    "en": "From public agencies to newsrooms: understand each role, find contact channels and use concrete demands to seek answers and action.",
+    "zh-Hant": "從公共機構到媒體編輯部：了解誰應當做什麼，找到聯繫管道，用具體訴求推動答覆與行動。",
+    "ko": "공공기관부터 언론사 편집국까지, 각자의 책무와 연락 방법을 알아보고 구체적인 요구로 답변과 행동을 촉구하세요.",
+    "ja": "公的機関から報道機関まで、それぞれの役割と連絡先を知り、具体的な要求で回答と行動を求めましょう。",
+    "vi": "Từ cơ quan công quyền đến tòa soạn: hiểu trách nhiệm của từng bên, tìm kênh liên hệ và đưa ra yêu cầu cụ thể để thúc đẩy trả lời và hành động."
+  },
+  "为梁杰才联署支持：了解各份请愿的具体诉求、发起者、签名人数与行动入口。": {
+    "en": "Sign petitions for Jacky Liang: review each petition’s demands, organizer, signature count and action link.",
+    "zh-Hant": "為梁傑才聯署支持：了解各份請願的具體訴求、發起者、簽名人數與行動入口。",
+    "ko": "재키 량을 위한 청원에 참여하세요. 각 청원의 구체적인 요구, 발의자, 서명 수와 참여 링크를 확인할 수 있습니다.",
+    "ja": "ジャッキー・リャンのために署名を。各請願の要求、発起人、署名数、参加先を確認できます。",
+    "vi": "Ký kiến nghị ủng hộ Jacky Liang: tìm hiểu yêu cầu cụ thể, người khởi xướng, số chữ ký và đường dẫn tham gia của từng kiến nghị."
+  },
+  "为梁杰才联署支持，推动司法问责、公共安全与家属权益保障。": {
+    "en": "Sign petitions for Jacky Liang to advance justice, public safety and support for his family’s rights.",
+    "zh-Hant": "為梁傑才聯署支持，推動司法問責、公共安全與家屬權益保障。",
+    "ko": "재키 량을 위한 청원에 서명해 사법적 책임, 공공안전, 유가족의 권리 보호를 촉구하세요.",
+    "ja": "ジャッキー・リャンのために署名し、司法上の責任、公共の安全、ご家族の権利保護を求めましょう。",
+    "vi": "Ký kiến nghị ủng hộ Jacky Liang, thúc đẩy trách nhiệm pháp lý, an toàn công cộng và bảo vệ quyền lợi gia đình."
+  },
+  "按主题阅读报道，分清新闻、评论与现场记录。支持家属，推动司法追责与安全措施落实，防止悲剧重演。": {
+    "en": "Read coverage by topic, distinguishing news, opinion and firsthand reporting. Support the family, justice and safety measures to prevent another tragedy.",
+    "zh-Hant": "按主題閱讀報導，分清新聞、評論與現場記錄。支持家屬，推動司法追責與安全措施落實，防止悲劇重演。",
+    "ko": "주제별로 보도를 읽고 뉴스, 논평, 현장 기록을 구분하세요. 유가족을 지원하고 사법적 책임과 안전 대책의 이행을 촉구해 비극의 재발을 막습니다.",
+    "ja": "テーマ別に報道を読み、ニュース、論評、現場記録を区別しましょう。ご家族を支え、司法上の責任追及と安全対策の実施を求め、悲劇の再発を防ぎます。",
+    "vi": "Đọc theo chủ đề và phân biệt tin tức, bình luận, ghi nhận tại hiện trường. Hỗ trợ gia đình, thúc đẩy trách nhiệm pháp lý và biện pháp an toàn để ngăn bi kịch tái diễn."
+  },
+  "集中阅读案情进展、游行报道、现场发言与评论。": {
+    "en": "Read case updates, march coverage, on-site statements and commentary in one place.",
+    "zh-Hant": "集中閱讀案情進展、遊行報導、現場發言與評論。",
+    "ko": "사건 진행 상황, 행진 보도, 현장 발언과 논평을 한곳에서 읽어보세요.",
+    "ja": "事件の進展、行進の報道、現場での発言、論評をまとめて読めます。",
+    "vi": "Đọc diễn biến vụ án, tin tuần hành, phát biểu tại hiện trường và bình luận tại một nơi."
+  },
+  "请支持X舆论导向｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Speak up on X | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "請支持 X 輿論導向 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "X에서 목소리 내기 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "Xで声を届ける | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Lên tiếng trên X | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "联合跨社群力量｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Build community solidarity | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "聯合跨社群力量 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "공동체 간 연대 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "コミュニティを越えて連帯 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Kết nối sức mạnh liên cộng đồng | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "案件进展与下一步｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Case updates & next steps | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "案件進展與下一步 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "사건 진행 상황과 다음 단계 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "事件の進展と今後 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Diễn biến vụ án và bước tiếp theo | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "了解你的权利，让责任方回应｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Know your rights. Demand a response. | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "了解你的權利，讓責任方回應 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "권리를 알고, 책임 있는 답변을 요구하세요 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "権利を知り、責任ある回答を求める | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Hiểu quyền của bạn, yêu cầu bên có trách nhiệm trả lời | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "联署支持｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Petitions | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "聯署支持 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "청원 참여 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "署名で支援 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Ký tên ủng hộ | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "主流媒体报道｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Media coverage | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "主流媒體報導 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "주요 언론 보도 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "主要メディアの報道 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Tin tức từ báo chí chính thống | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  }
+}

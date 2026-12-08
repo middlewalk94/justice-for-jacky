@@ -1,0 +1,604 @@
+{
+  "复制中文": {
+    "en": "Copy Chinese",
+    "zh-Hant": "複製中文",
+    "ko": "중국어 복사",
+    "ja": "中国語をコピー",
+    "vi": "Sao chép tiếng Trung"
+  },
+  "Copy English": {
+    "en": "Copy English",
+    "zh-Hant": "複製英文",
+    "ko": "영어 복사",
+    "ja": "英語をコピー",
+    "vi": "Sao chép tiếng Anh"
+  },
+  "打印英文标语": {
+    "en": "Print English sign",
+    "zh-Hant": "列印英文標語",
+    "ko": "영문 피켓 인쇄",
+    "ja": "英語のプラカードを印刷",
+    "vi": "In biểu ngữ tiếng Anh"
+  },
+  "打印英文标语：{slogan}": {
+    "en": "Print English sign: {slogan}",
+    "zh-Hant": "列印英文標語：{slogan}",
+    "ko": "영문 피켓 인쇄: {slogan}",
+    "ja": "英語のプラカードを印刷：{slogan}",
+    "vi": "In biểu ngữ tiếng Anh: {slogan}"
+  },
+  "摄影：{author}": {
+    "en": "Photo: {author}",
+    "zh-Hant": "攝影：{author}",
+    "ko": "사진: {author}",
+    "ja": "撮影：{author}",
+    "vi": "Ảnh: {author}"
+  },
+  "查看照片来源": {
+    "en": "Photo source",
+    "zh-Hant": "查看照片來源",
+    "ko": "사진 출처 보기",
+    "ja": "写真の出典を見る",
+    "vi": "Xem nguồn ảnh"
+  },
+  "查看许可": {
+    "en": "View license",
+    "zh-Hant": "查看授權",
+    "ko": "이용 허가 보기",
+    "ja": "ライセンスを見る",
+    "vi": "Xem giấy phép"
+  },
+  "查看现场来源 ↗": {
+    "en": "View on-site source ↗",
+    "zh-Hant": "查看現場來源 ↗",
+    "ko": "현장 자료 출처 보기 ↗",
+    "ja": "現地資料の出典を見る ↗",
+    "vi": "Xem nguồn tư liệu tại hiện trường ↗"
+  },
+  "纽约游行现场 · 12 月 5 日": {
+    "en": "New York march · December 5",
+    "zh-Hant": "紐約遊行現場 · 12 月 5 日",
+    "ko": "뉴욕 행진 현장 · 12월 5일",
+    "ja": "ニューヨーク行進の現場 · 12月5日",
+    "vi": "Cuộc tuần hành tại New York · 5/12"
+  },
+  "附录 · {city}现场标语": {
+    "en": "Appendix · Signs from {city}",
+    "zh-Hant": "附錄 · {city}現場標語",
+    "ko": "부록 · {city} 현장 피켓",
+    "ja": "付録 · {city}の現場のプラカード",
+    "vi": "Phụ lục · Biểu ngữ tại {city}"
+  },
+  "纽约现场用过的标语": {
+    "en": "Signs from the New York march",
+    "zh-Hant": "紐約現場用過的標語",
+    "ko": "뉴욕 행진에서 사용된 피켓",
+    "ja": "ニューヨークの行進で使われたプラカード",
+    "vi": "Biểu ngữ đã dùng tại New York"
+  },
+  "12 月 5 日纽约游行的真实标牌与横幅。英文为现场原文，中文为译意。": {
+    "en": "Actual signs and banners from the December 5 New York march. English is the original wording; Chinese conveys its meaning.",
+    "zh-Hant": "12 月 5 日紐約遊行的真實標牌與橫幅。英文為現場原文，中文為譯意。",
+    "ko": "12월 5일 뉴욕 행진에서 사용된 실제 피켓과 현수막입니다. 영어는 원문이고 중국어는 의미를 옮긴 번역입니다.",
+    "ja": "12月5日のニューヨーク行進で使われた実際のプラカードと横断幕。英語が原文で、中国語はその意味を訳したものです。",
+    "vi": "Biểu ngữ và băng rôn thực tế tại cuộc tuần hành New York ngày 5/12. Tiếng Anh là nguyên văn; tiếng Trung diễn đạt ý nghĩa."
+  },
+  "查看各地游行报道": {
+    "en": "See march coverage by location",
+    "zh-Hant": "查看各地遊行報導",
+    "ko": "지역별 행진 보도 보기",
+    "ja": "各地の行進の報道を見る",
+    "vi": "Xem tin về các cuộc tuần hành"
+  },
+  "整合页二维码海报": {
+    "en": "QR poster for this resource hub",
+    "zh-Hant": "整合頁 QR Code 海報",
+    "ko": "이 자료 모음 사이트의 QR 포스터",
+    "ja": "この情報サイトのQRコード付きポスター",
+    "vi": "Áp phích mã QR cho trang tổng hợp này"
+  },
+  "海报图片 ↗": {
+    "en": "Poster image ↗",
+    "zh-Hant": "海報圖片 ↗",
+    "ko": "포스터 이미지 ↗",
+    "ja": "ポスター画像 ↗",
+    "vi": "Ảnh áp phích ↗"
+  },
+  "下载原图": {
+    "en": "Download original image",
+    "zh-Hant": "下載原圖",
+    "ko": "원본 이미지 다운로드",
+    "ja": "元画像をダウンロード",
+    "vi": "Tải ảnh gốc"
+  },
+  "查看出处 ↗": {
+    "en": "View source ↗",
+    "zh-Hant": "查看出處 ↗",
+    "ko": "출처 보기 ↗",
+    "ja": "出典を見る ↗",
+    "vi": "Xem nguồn ↗"
+  },
+  "纪念与声援海报": {
+    "en": "Memorial and solidarity posters",
+    "zh-Hant": "紀念與聲援海報",
+    "ko": "추모·연대 포스터",
+    "ja": "追悼と連帯のポスター",
+    "vi": "Áp phích tưởng niệm và ủng hộ"
+  },
+  "受害者与袭击现场照片": {
+    "en": "Photos of the victim and attack scene",
+    "zh-Hant": "受害者與襲擊現場照片",
+    "ko": "피해자와 사건 현장 사진",
+    "ja": "被害者と襲撃現場の写真",
+    "vi": "Ảnh nạn nhân và hiện trường vụ tấn công"
+  },
+  "来源": {
+    "en": "Source",
+    "zh-Hant": "來源",
+    "ko": "출처",
+    "ja": "出典",
+    "vi": "Nguồn"
+  },
+  "打印素材与中英口号": {
+    "en": "Print materials and Chinese–English slogans",
+    "zh-Hant": "列印素材與中英口號",
+    "ko": "인쇄 자료와 중국어·영어 구호",
+    "ja": "印刷素材と中国語・英語のスローガン",
+    "vi": "Tài liệu in và khẩu hiệu Trung–Anh"
+  },
+  "下载照片与海报，复制中英口号；英文打印版一条一页、白底大字。": {
+    "en": "Download photos and posters, or copy Chinese and English slogans. Each English printout uses one page with large text on white.",
+    "zh-Hant": "下載照片與海報，複製中英口號；英文列印版一條一頁、白底大字。",
+    "ko": "사진과 포스터를 내려받고 중국어·영어 구호를 복사하세요. 영문 인쇄물은 흰 바탕에 큰 글씨로 구호당 한 페이지입니다.",
+    "ja": "写真やポスターをダウンロードし、中国語・英語のスローガンをコピーできます。英語の印刷版は1枚に1つ、白地に大きな文字で表示します。",
+    "vi": "Tải ảnh, áp phích hoặc sao chép khẩu hiệu tiếng Trung và tiếng Anh. Bản in tiếng Anh dùng chữ lớn trên nền trắng, mỗi khẩu hiệu một trang."
+  },
+  "中英标语与口号": {
+    "en": "Chinese and English slogans",
+    "zh-Hant": "中英標語與口號",
+    "ko": "중국어·영어 구호",
+    "ja": "中国語と英語のスローガン",
+    "vi": "Khẩu hiệu tiếng Trung và tiếng Anh"
+  },
+  "活动": {
+    "en": "Event",
+    "zh-Hant": "活動",
+    "ko": "행사",
+    "ja": "開催日",
+    "vi": "Sự kiện"
+  },
+  "发布": {
+    "en": "Published",
+    "zh-Hant": "發布",
+    "ko": "게시",
+    "ja": "公開日",
+    "vi": "Đăng tải"
+  },
+  "各地游行报道": {
+    "en": "March coverage by location",
+    "zh-Hant": "各地遊行報導",
+    "ko": "지역별 행진 보도",
+    "ja": "各地の行進の報道",
+    "vi": "Tin về các cuộc tuần hành"
+  },
+  "游行、守夜与纪念集会的新闻报道、视频及现场原帖。": {
+    "en": "News, videos, and original posts from marches, vigils, and memorial gatherings.",
+    "zh-Hant": "遊行、守夜與紀念集會的新聞報導、影片及現場原帖。",
+    "ko": "행진, 촛불 추모, 추모 집회의 뉴스 보도와 영상 및 현장 원문 게시물입니다.",
+    "ja": "行進、追悼の集い、追悼集会のニュース、動画、現地からのオリジナル投稿。",
+    "vi": "Tin tức, video và bài đăng gốc về tuần hành, lễ thắp nến và các buổi tưởng niệm."
+  },
+  "复制标语": {
+    "en": "Copy slogan",
+    "zh-Hant": "複製標語",
+    "ko": "구호 복사",
+    "ja": "スローガンをコピー",
+    "vi": "Sao chép khẩu hiệu"
+  },
+  "请选择下面的文字并复制。": {
+    "en": "Select the text below and copy it.",
+    "zh-Hant": "請選取下方文字並複製。",
+    "ko": "아래 문구를 선택해 복사하세요.",
+    "ja": "下のテキストを選択してコピーしてください。",
+    "vi": "Hãy chọn và sao chép nội dung bên dưới."
+  },
+  "标语文字": {
+    "en": "Slogan text",
+    "zh-Hant": "標語文字",
+    "ko": "구호 문구",
+    "ja": "スローガンのテキスト",
+    "vi": "Nội dung khẩu hiệu"
+  },
+  "完成": {
+    "en": "Done",
+    "zh-Hant": "完成",
+    "ko": "완료",
+    "ja": "完了",
+    "vi": "Xong"
+  },
+  "中文标语已复制": {
+    "en": "Chinese slogan copied",
+    "zh-Hant": "中文標語已複製",
+    "ko": "중국어 구호를 복사했습니다",
+    "ja": "中国語のスローガンをコピーしました",
+    "vi": "Đã sao chép khẩu hiệu tiếng Trung"
+  },
+  "English slogan copied": {
+    "en": "English slogan copied",
+    "zh-Hant": "英文標語已複製",
+    "ko": "영어 구호를 복사했습니다",
+    "ja": "英語のスローガンをコピーしました",
+    "vi": "Đã sao chép khẩu hiệu tiếng Anh"
+  },
+  "正在载入工具包…": {
+    "en": "Loading toolkit…",
+    "zh-Hant": "正在載入工具包…",
+    "ko": "도구 모음 불러오는 중…",
+    "ja": "ツールキットを読み込み中…",
+    "vi": "Đang tải bộ công cụ…"
+  },
+  "工具包暂时未能载入。": {
+    "en": "The toolkit could not be loaded.",
+    "zh-Hant": "工具包暫時無法載入。",
+    "ko": "도구 모음을 불러오지 못했습니다.",
+    "ja": "ツールキットを読み込めませんでした。",
+    "vi": "Không thể tải bộ công cụ."
+  },
+  "重新载入": {
+    "en": "Reload",
+    "zh-Hant": "重新載入",
+    "ko": "다시 불러오기",
+    "ja": "再読み込み",
+    "vi": "Tải lại"
+  },
+  "少年重罪与成人审判": {
+    "en": "Serious juvenile offenses and adult trials",
+    "zh-Hant": "少年重罪與成人審判",
+    "ko": "청소년 중범죄와 성인 재판",
+    "ja": "少年の重大犯罪と成人としての裁判",
+    "vi": "Tội nghiêm trọng ở người chưa thành niên và xét xử như người trưởng thành"
+  },
+  "拒绝纵容暴力": {
+    "en": "No tolerance for violence",
+    "zh-Hant": "拒絕縱容暴力",
+    "ko": "폭력 방관 반대",
+    "ja": "暴力を容認しない",
+    "vi": "Không dung túng bạo lực"
+  },
+  "司法追责": {
+    "en": "Legal accountability",
+    "zh-Hant": "司法追責",
+    "ko": "사법적 책임 추궁",
+    "ja": "司法上の責任追及",
+    "vi": "Truy cứu trách nhiệm pháp lý"
+  },
+  "发声与问责": {
+    "en": "Speak up and demand accountability",
+    "zh-Hant": "發聲與問責",
+    "ko": "목소리 내기와 책임 추궁",
+    "ja": "声を上げ、責任を問う",
+    "vi": "Lên tiếng và yêu cầu trách nhiệm"
+  },
+  "公共安全": {
+    "en": "Public safety",
+    "zh-Hant": "公共安全",
+    "ko": "공공 안전",
+    "ja": "公共の安全",
+    "vi": "An toàn công cộng"
+  },
+  "亚裔与跨社群团结": {
+    "en": "Asian and cross-community solidarity",
+    "zh-Hant": "亞裔與跨社群團結",
+    "ko": "아시아계와 공동체 간 연대",
+    "ja": "アジア系とコミュニティを越えた連帯",
+    "vi": "Đoàn kết cộng đồng gốc Á và giữa các cộng đồng"
+  },
+  "纽约现场标语 · News12": {
+    "en": "New York rally sign · News12",
+    "zh-Hant": "紐約現場標語 · News12",
+    "ko": "뉴욕 현장 피켓 · News12",
+    "ja": "ニューヨークの現場のプラカード · News12",
+    "vi": "Biểu ngữ tại New York · News12"
+  },
+  "倡议改写 · 家属律师采访": {
+    "en": "Adapted slogan · Interview with the family's attorney",
+    "zh-Hant": "倡議改寫 · 家屬律師採訪",
+    "ko": "의미를 재구성한 구호 · 유가족 변호사 인터뷰",
+    "ja": "提案としての書き換え · 遺族側弁護士のインタビュー",
+    "vi": "Khẩu hiệu biên soạn lại · Phỏng vấn luật sư gia đình"
+  },
+  "Tiffany Fong · X 原帖": {
+    "en": "Tiffany Fong · Original X post",
+    "zh-Hant": "Tiffany Fong · X 原帖",
+    "ko": "Tiffany Fong · X 원문",
+    "ja": "Tiffany Fong · Xの原投稿",
+    "vi": "Tiffany Fong · Bài đăng gốc trên X"
+  },
+  "倡议改写 · 庄文怡公开诉求": {
+    "en": "Adapted slogan · Susan Zhuang's public demands",
+    "zh-Hant": "倡議改寫 · 莊文怡公開訴求",
+    "ko": "의미를 재구성한 구호 · Susan Zhuang의 공개 요구",
+    "ja": "提案としての書き換え · Susan Zhuangの公の要求",
+    "vi": "Khẩu hiệu biên soạn lại · Yêu cầu công khai của Susan Zhuang"
+  },
+  "倡议改写 · 审前释放改革诉求": {
+    "en": "Adapted slogan · Calls for pretrial release reform",
+    "zh-Hant": "倡議改寫 · 審前釋放改革訴求",
+    "ko": "의미를 재구성한 구호 · 재판 전 석방 제도 개혁 요구",
+    "ja": "提案としての書き換え · 公判前釈放制度の改革要求",
+    "vi": "Khẩu hiệu biên soạn lại · Yêu cầu cải cách việc thả người trước xét xử"
+  },
+  "纽约现场标语": {
+    "en": "New York rally sign",
+    "zh-Hant": "紐約現場標語",
+    "ko": "뉴욕 현장 피켓",
+    "ja": "ニューヨークの現場のプラカード",
+    "vi": "Biểu ngữ tại New York"
+  },
+  "口号参考表": {
+    "en": "Slogan reference sheet",
+    "zh-Hant": "口號參考表",
+    "ko": "구호 참고 시트",
+    "ja": "スローガン参考シート",
+    "vi": "Bảng tham khảo khẩu hiệu"
+  },
+  "庄文怡现场发言 · 记者原帖": {
+    "en": "Susan Zhuang's rally speech · Reporter's original post",
+    "zh-Hant": "莊文怡現場發言 · 記者原帖",
+    "ko": "Susan Zhuang의 현장 발언 · 기자 원문",
+    "ja": "Susan Zhuangの現場での発言 · 記者の原投稿",
+    "vi": "Phát biểu tại hiện trường của Susan Zhuang · Bài gốc của phóng viên"
+  },
+  "庄文怡 · X 原帖": {
+    "en": "Susan Zhuang · Original X post",
+    "zh-Hant": "莊文怡 · X 原帖",
+    "ko": "Susan Zhuang · X 원문",
+    "ja": "Susan Zhuang · Xの原投稿",
+    "vi": "Susan Zhuang · Bài đăng gốc trên X"
+  },
+  "口号参考表 · 语法校正": {
+    "en": "Slogan reference sheet · Grammar corrected",
+    "zh-Hant": "口號參考表 · 文法修正",
+    "ko": "구호 참고 시트 · 문법 수정",
+    "ja": "スローガン参考シート · 文法を修正",
+    "vi": "Bảng tham khảo khẩu hiệu · Đã chỉnh ngữ pháp"
+  },
+  "In Loving Memory · 纪念海报": {
+    "en": "In Loving Memory · Memorial poster",
+    "zh-Hant": "In Loving Memory · 紀念海報",
+    "ko": "In Loving Memory · 추모 포스터",
+    "ja": "In Loving Memory · 追悼ポスター",
+    "vi": "In Loving Memory · Áp phích tưởng niệm"
+  },
+  "Ken Jeong 原帖 ↗": {
+    "en": "Ken Jeong's original post ↗",
+    "zh-Hant": "Ken Jeong 原帖 ↗",
+    "ko": "Ken Jeong 원문 ↗",
+    "ja": "Ken Jeongの原投稿 ↗",
+    "vi": "Bài đăng gốc của Ken Jeong ↗"
+  },
+  "下载「讨回公道」版本（195 × 259）": {
+    "en": "Download “Seek Justice” version (195 × 259)",
+    "zh-Hant": "下載「討回公道」版本（195 × 259）",
+    "ko": "“Seek Justice” 버전 다운로드 (195 × 259)",
+    "ja": "「Seek Justice」版をダウンロード（195 × 259）",
+    "vi": "Tải phiên bản “Đòi lại công lý” (195 × 259)"
+  },
+  "We Stand with Jacky Liang · 声援举牌": {
+    "en": "We Stand with Jacky Liang · Rally sign",
+    "zh-Hant": "We Stand with Jacky Liang · 聲援舉牌",
+    "ko": "We Stand with Jacky Liang · 연대 피켓",
+    "ja": "We Stand with Jacky Liang · 連帯のプラカード",
+    "vi": "We Stand with Jacky Liang · Biểu ngữ ủng hộ"
+  },
+  "为梁先生发声 · 从哀悼到行动": {
+    "en": "Speak up for Jacky Liang · From mourning to action",
+    "zh-Hant": "為梁先生發聲 · 從哀悼到行動",
+    "ko": "Jacky Liang을 위해 목소리를 내다 · 애도에서 행동으로",
+    "ja": "Jacky Liangのために声を上げる · 追悼から行動へ",
+    "vi": "Lên tiếng cho Jacky Liang · Từ tưởng niệm đến hành động"
+  },
+  "声援插画海报": {
+    "en": "Illustrated solidarity poster",
+    "zh-Hant": "聲援插畫海報",
+    "ko": "일러스트 연대 포스터",
+    "ja": "イラストの連帯ポスター",
+    "vi": "Áp phích minh họa ủng hộ"
+  },
+  "北美高校联盟 NACUAA ↗": {
+    "en": "NACUAA ↗",
+    "zh-Hant": "北美高校聯盟 NACUAA ↗",
+    "ko": "NACUAA ↗",
+    "ja": "NACUAA ↗",
+    "vi": "NACUAA ↗"
+  },
+  "12/12 全国声援海报": {
+    "en": "December 12 nationwide solidarity poster",
+    "zh-Hant": "12/12 全國聲援海報",
+    "ko": "12월 12일 전국 연대 포스터",
+    "ja": "12月12日の全米連帯ポスター",
+    "vi": "Áp phích ủng hộ trên toàn nước Mỹ ngày 12/12"
+  },
+  "12/12 活动 · 插画海报": {
+    "en": "December 12 events · Illustrated poster",
+    "zh-Hant": "12/12 活動 · 插畫海報",
+    "ko": "12월 12일 행사 · 일러스트 포스터",
+    "ja": "12月12日の活動 · イラストポスター",
+    "vi": "Sự kiện 12/12 · Áp phích minh họa"
+  },
+  "海报发布与下载页 ↗": {
+    "en": "Poster publication and download page ↗",
+    "zh-Hant": "海報發布與下載頁 ↗",
+    "ko": "포스터 게시·다운로드 페이지 ↗",
+    "ja": "ポスターの公開・ダウンロードページ ↗",
+    "vi": "Trang đăng và tải áp phích ↗"
+  },
+  "海报署名：United Chinese Americans（UCA）": {
+    "en": "Poster credit: United Chinese Americans (UCA)",
+    "zh-Hant": "海報署名：United Chinese Americans（UCA）",
+    "ko": "포스터 표기: United Chinese Americans (UCA)",
+    "ja": "ポスターのクレジット：United Chinese Americans（UCA）",
+    "vi": "Ghi tên trên áp phích: United Chinese Americans (UCA)"
+  },
+  "小尺寸原图": {
+    "en": "Small original image",
+    "zh-Hant": "小尺寸原圖",
+    "ko": "작은 원본 이미지",
+    "ja": "小さいサイズの元画像",
+    "vi": "Ảnh gốc kích thước nhỏ"
+  },
+  "梁杰才生前照片": {
+    "en": "Photo of Jacky Liang before the attack",
+    "zh-Hant": "梁杰才生前照片",
+    "ko": "사건 전 Jacky Liang의 사진",
+    "ja": "襲撃前のJacky Liangの写真",
+    "vi": "Ảnh Jacky Liang trước vụ tấn công"
+  },
+  "照片：Jimmy Wu / ABC": {
+    "en": "Photo: Jimmy Wu / ABC",
+    "zh-Hant": "照片：Jimmy Wu / ABC",
+    "ko": "사진: Jimmy Wu / ABC",
+    "ja": "写真：Jimmy Wu / ABC",
+    "vi": "Ảnh: Jimmy Wu / ABC"
+  },
+  "住院照片": {
+    "en": "Hospital photo",
+    "zh-Hant": "住院照片",
+    "ko": "입원 중 사진",
+    "ja": "入院中の写真",
+    "vi": "Ảnh tại bệnh viện"
+  },
+  "袭击现场": {
+    "en": "Attack scene",
+    "zh-Hant": "襲擊現場",
+    "ko": "습격 현장",
+    "ja": "襲撃現場",
+    "vi": "Hiện trường vụ tấn công"
+  },
+  "扩音器领呼与现场标语": {
+    "en": "A march leader with a megaphone and rally signs",
+    "zh-Hant": "擴音器領呼與現場標語",
+    "ko": "확성기로 구호를 이끄는 참가자와 현장 피켓",
+    "ja": "拡声器で呼びかける参加者と現場のプラカード",
+    "vi": "Người dẫn hô khẩu hiệu bằng loa và các biểu ngữ tại hiện trường"
+  },
+  "跨桥游行前排与肖像横幅": {
+    "en": "Front row of the bridge march with a portrait banner",
+    "zh-Hant": "跨橋遊行前排與肖像橫幅",
+    "ko": "다리를 건너는 행진의 선두와 초상 현수막",
+    "ja": "橋を渡る行進の先頭と肖像入り横断幕",
+    "vi": "Hàng đầu đoàn tuần hành qua cầu với băng rôn chân dung"
+  },
+  "Asian Lives Matter手写标语": {
+    "en": "Handwritten Asian Lives Matter sign",
+    "zh-Hant": "Asian Lives Matter 手寫標語",
+    "ko": "손글씨 Asian Lives Matter 피켓",
+    "ja": "手書きのAsian Lives Matterプラカード",
+    "vi": "Biểu ngữ viết tay Asian Lives Matter"
+  },
+  "游行队伍前排与受害者肖像横幅": {
+    "en": "Front row of the march with the victim's portrait banner",
+    "zh-Hant": "遊行隊伍前排與受害者肖像橫幅",
+    "ko": "행진 선두와 피해자 초상 현수막",
+    "ja": "行進の先頭と被害者の肖像入り横断幕",
+    "vi": "Hàng đầu đoàn tuần hành với băng rôn chân dung nạn nhân"
+  },
+  "Stop Violence 手写标语": {
+    "en": "Handwritten Stop Violence sign",
+    "zh-Hant": "Stop Violence 手寫標語",
+    "ko": "손글씨 Stop Violence 피켓",
+    "ja": "手書きのStop Violenceプラカード",
+    "vi": "Biểu ngữ viết tay Stop Violence"
+  },
+  "布鲁克林大桥游行全景": {
+    "en": "Wide view of the Brooklyn Bridge march",
+    "zh-Hant": "布魯克林大橋遊行全景",
+    "ko": "브루클린 다리 행진 전경",
+    "ja": "ブルックリン橋の行進の全景",
+    "vi": "Toàn cảnh đoàn tuần hành trên cầu Brooklyn"
+  },
+  "受害者肖像与共同安全诉求": {
+    "en": "Victim portraits and demands for everyone's safety",
+    "zh-Hant": "受害者肖像與共同安全訴求",
+    "ko": "피해자 초상과 모두의 안전을 위한 요구",
+    "ja": "被害者の肖像と皆の安全を求める声",
+    "vi": "Chân dung nạn nhân và yêu cầu an toàn cho mọi người"
+  },
+  "市政厅附近集会全景": {
+    "en": "Wide view of the rally near City Hall",
+    "zh-Hant": "市政廳附近集會全景",
+    "ko": "시청 인근 집회 전경",
+    "ja": "市庁舎付近の集会の全景",
+    "vi": "Toàn cảnh cuộc tập hợp gần Tòa thị chính"
+  },
+  "纽约": {
+    "en": "New York",
+    "zh-Hant": "紐約",
+    "ko": "뉴욕",
+    "ja": "ニューヨーク",
+    "vi": "New York"
+  },
+  "多地": {
+    "en": "Multiple locations",
+    "zh-Hant": "多地",
+    "ko": "여러 지역",
+    "ja": "複数の地域",
+    "vi": "Nhiều địa điểm"
+  },
+  "山景城 · 旧金山湾区": {
+    "en": "Mountain View · San Francisco Bay Area",
+    "zh-Hant": "山景城 · 舊金山灣區",
+    "ko": "마운틴뷰 · 샌프란시스코 베이 지역",
+    "ja": "マウンテンビュー · サンフランシスコ・ベイエリア",
+    "vi": "Mountain View · Vùng Vịnh San Francisco"
+  },
+  "纽约、旧金山": {
+    "en": "New York and San Francisco",
+    "zh-Hant": "紐約、舊金山",
+    "ko": "뉴욕·샌프란시스코",
+    "ja": "ニューヨーク・サンフランシスコ",
+    "vi": "New York và San Francisco"
+  },
+  "蒙特利公园": {
+    "en": "Monterey Park",
+    "zh-Hant": "蒙特利公園",
+    "ko": "몬터레이파크",
+    "ja": "モントレーパーク",
+    "vi": "Monterey Park"
+  },
+  "旧金山": {
+    "en": "San Francisco",
+    "zh-Hant": "舊金山",
+    "ko": "샌프란시스코",
+    "ja": "サンフランシスコ",
+    "vi": "San Francisco"
+  },
+  "芝加哥": {
+    "en": "Chicago",
+    "zh-Hant": "芝加哥",
+    "ko": "시카고",
+    "ja": "シカゴ",
+    "vi": "Chicago"
+  },
+  "新闻报道": {
+    "en": "News report",
+    "zh-Hant": "新聞報導",
+    "ko": "뉴스 보도",
+    "ja": "ニュース記事",
+    "vi": "Tin tức"
+  },
+  "现场视频": {
+    "en": "On-site video",
+    "zh-Hant": "現場影片",
+    "ko": "현장 영상",
+    "ja": "現地動画",
+    "vi": "Video tại hiện trường"
+  },
+  "现场原帖": {
+    "en": "Original on-site post",
+    "zh-Hant": "現場原帖",
+    "ko": "현장 원문 게시물",
+    "ja": "現地からの原投稿",
+    "vi": "Bài đăng gốc tại hiện trường"
+  }
+}

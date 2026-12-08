@@ -96019,6 +96019,24 @@
       "new_url": "https://middlewalk94.github.io/justice-for-jacky/",
       "repository": "middlewalk94/justice-for-jacky",
       "note": "Updated public canonical/share URLs and publisher repository; preserve old ccl pages, query strings, fragments and downloaded assets through the organization root site. Existing task cadence and expiry unchanged."
+    },
+    {
+      "at": "2026-12-08T04:41:10.201183Z",
+      "type": "user_requested_six_interface_languages",
+      "locales": [
+        "en",
+        "zh-Hans",
+        "zh-Hant",
+        "ko",
+        "ja",
+        "vi"
+      ],
+      "updated_record_ids": [
+        "shared-header",
+        "six-page-interface",
+        "toolkit-interface"
+      ],
+      "note": "Added persistent six-language interface selector across all six pages, localized navigation, calls to action, section introductions, filters, sort options, counts, status messages, contact labels and toolkit controls. Query links preserve language and anchors. Original evidence bodies, X posts, media assets and Chinese/English copy payloads preserved. No source freshness, signatures, views or case status updated."
     }
   ]
 }
