@@ -97105,6 +97105,124 @@
         "shared-analytics-notice"
       ],
       "note": "Expanded user-authorized GA4 scope to page views/standard landing reports, main and community tabs, canonical petition entry CTAs, actual X status links and GoFundMe links. Single analytics dispatcher keeps legacy copy/filter/sort/preview hooks inert; clicks do not indicate completed signatures or donations. Same-page language/hash changes do not send extra site-owned page_view events. GA backend reports, custom definitions and Enhanced measurement setting remain unverified without login. No source freshness timestamps changed."
+    },
+    {
+      "at": "2026-12-08T06:24:34Z",
+      "type": "configure_ga4_backend",
+      "updated_record_ids": [
+        "analytics-backend",
+        "analytics-exploration"
+      ],
+      "measurement_id": "G-8L6TRGJHPW",
+      "property_id": "558505564",
+      "stream_id": "16209192300",
+      "stream_name": "CBI Archive Web",
+      "enhanced_measurement": "already_off_left_off",
+      "event_scoped_dimensions": {
+        "page_id": "页面",
+        "tab_id": "目标标签页",
+        "petition_id": "联署",
+        "post_id": "原帖",
+        "link_position": "点击位置"
+      },
+      "realtime_events_verified": [
+        "page_view",
+        "tab_click",
+        "post_click",
+        "gofundme_click",
+        "petition_click"
+      ],
+      "realtime_parameters_verified": {
+        "post_id": "x_2129638014225645579",
+        "petition_id": "change-491650712"
+      },
+      "exploration": {
+        "name": "网站访问与点击统计",
+        "url": "https://analytics.google.com/analytics/web/#/analysis/a411411600p558505564/edit/9mIxLpyfSVKpDs0PDoIdiw",
+        "date_range": "This month",
+        "tabs": [
+          {
+            "name": "点击总览",
+            "rows": [
+              "Event name"
+            ],
+            "metrics": [
+              "Event count",
+              "Total users"
+            ],
+            "event_name_filter": "^(tab_click|petition_click|post_click|gofundme_click)$"
+          },
+          {
+            "name": "标签页点击",
+            "rows": [
+              "tab_id"
+            ],
+            "metrics": [
+              "Event count",
+              "Total users"
+            ],
+            "event_name_filter": "^tab_click$"
+          },
+          {
+            "name": "联署点击",
+            "rows": [
+              "petition_id"
+            ],
+            "metrics": [
+              "Event count",
+              "Total users"
+            ],
+            "event_name_filter": "^petition_click$"
+          },
+          {
+            "name": "原帖点击",
+            "rows": [
+              "post_id"
+            ],
+            "metrics": [
+              "Event count",
+              "Total users"
+            ],
+            "event_name_filter": "^post_click$",
+            "show_rows": 500
+          },
+          {
+            "name": "GoFundMe 点击",
+            "rows": [
+              "page_id",
+              "link_position"
+            ],
+            "metrics": [
+              "Event count",
+              "Total users"
+            ],
+            "event_name_filter": "^gofundme_click$"
+          },
+          {
+            "name": "页面浏览量",
+            "rows": [
+              "Page title"
+            ],
+            "metrics": [
+              "Total users",
+              "Views"
+            ],
+            "event_name_filter": null
+          },
+          {
+            "name": "首次进入页面",
+            "rows": [
+              "Landing page"
+            ],
+            "metrics": [
+              "Total users",
+              "Sessions"
+            ],
+            "event_name_filter": null
+          }
+        ]
+      },
+      "note": "Verified the exact user-provided measurement ID in GA Admin and retained the existing disabled Enhanced measurement setting. Created five event-scoped custom dimensions; Realtime received page_view and all four requested click events, including exact post and petition identifiers. Saved the seven-tab exploration and selected the User behavior Reports snapshot template. One genuine test click each on GoFundMe, an original post, main navigation and a petition entry is included in production counts; no donation, signature or message was submitted. Exploration tables are still empty while processing; new custom dimensions generally take 24–48 hours to become report-ready. Clicks do not indicate completed signatures or donations. Preserved all prior history and source freshness timestamps."
     }
   ],
   "run_archives": [
