@@ -95975,6 +95975,15 @@
         "toolkit-theme"
       ],
       "note": "Visual refresh based on supplied screenshot: navy gradient, bold white type, red primary CTA, white secondary CTA and blue-gray cards/pills. Added links to existing petitions and responsibility pages. No source facts, metrics, observation dates, photos or PDF content changed."
+    },
+    {
+      "at": "2026-12-08T04:01:29.511221Z",
+      "type": "user_requested_share_tab_rename",
+      "updated_record_ids": [
+        "share-page-label",
+        "shared-navigation"
+      ],
+      "note": "Renamed the share tab and page heading to 请支持X舆论导向 across navigation, metadata, site-data and redirect fallback. No post content, source checks or sorting changed."
     }
   ]
 }
