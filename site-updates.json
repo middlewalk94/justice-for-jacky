@@ -95750,6 +95750,26 @@
         }
       ],
       "note": "Review original text, attached statements and directly linked source material; distinguish government accountability from judicial demands, safety, family support and social reflection. Preserve all posts, source/metric timestamps and view-first ranking. Susan Zhuang early statement image unavailable in this review; existing safety-only category retained. No full-site freshness claim."
+    },
+    {
+      "at": "2026-12-08T00:54:17.892111Z",
+      "type": "user_requested_assailant_accountability_classification",
+      "updated_record_ids": [
+        "2128871263351296134"
+      ],
+      "classification_changes": [
+        {
+          "id": "2128871263351296134",
+          "before": [
+            "reflection"
+          ],
+          "after": [
+            "justice"
+          ],
+          "reason": "针对本案以“自卫”为由替袭击开脱、倒置施暴者与受害者责任的内容归司法追责；本条主旨是拒绝脱责，而非一般教养讨论。"
+        }
+      ],
+      "note": "Clarify title, summary and accountability target using the existing verified post record and user correction. Preserve post URL, all metrics and original observation times; no new source freshness claim."
     }
   ]
 }
