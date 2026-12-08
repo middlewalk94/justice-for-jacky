@@ -433,5 +433,51 @@
     }
   ],
   "photo_usage": "照片：Yang Li / Wikimedia Commons，CC BY-SA 4.0。打印或发布时保留署名、来源与许可；有裁切或改动请注明，改编作品沿用相同许可。",
-  "source_date": "2026-12-07"
+  "source_date": "2026-12-07",
+  "print_materials": {
+    "posters": [
+      {
+        "id": "seek-justice",
+        "title_zh": "讨回公道 · 纪念海报",
+        "src": "assets/toolkit/memorial/seek-justice.jpg",
+        "width": 195,
+        "height": 259,
+        "format_note": "小尺寸原图",
+        "origin": "user_supplied"
+      },
+      {
+        "id": "justice-for-jacky",
+        "title_zh": "Justice for Jacky Jie Cai Liang",
+        "src": "assets/toolkit/memorial/justice-for-jacky.jpg",
+        "width": 224,
+        "height": 224,
+        "format_note": "小尺寸原图",
+        "origin": "user_supplied"
+      }
+    ],
+    "victim_photos": [
+      {
+        "id": "jacky-portrait",
+        "title_zh": "梁杰才生前照片",
+        "src": "assets/jacky.jpg",
+        "width": 3072,
+        "height": 1728,
+        "credit_text": "照片：Jimmy Wu / ABC"
+      },
+      {
+        "id": "jacky-hospital",
+        "title_zh": "住院照片",
+        "src": "assets/hospital.jpg",
+        "width": 720,
+        "height": 405
+      },
+      {
+        "id": "jacky-incident",
+        "title_zh": "袭击现场",
+        "src": "assets/incident.jpg",
+        "width": 1179,
+        "height": 1201
+      }
+    ]
+  }
 }

@@ -147,3 +147,5 @@ git diff --check
 
 
 用户12/7要求工具包删除照片定位与制作建议等外围说明：现场标语卡不显示 caption，照片卡不显示 description_zh；保留标题、原文、译意、来源、摄影署名、许可与下载。单条打印入口指向独立单页英文 PDF（assets/toolkit/signs/），白底黑字、Impact 加粗窄体、全大写、按语义换行并尽量放大，纸面不得包含中文、网址、标题说明或其他信息。print_url 必须指向对应口号的文件；新增或变更口号时运行 scripts/build_slogan_pdfs.py，检查一页、英文完整、无裁切。中英复制功能继续保留。
+
+用户12/7进一步将 `#print-materials` 限定为「受害者照片与现场海报」：维护 `print_materials.posters` 与 `print_materials.victim_photos`，纪念／声援海报优先，其后为生前、住院及袭击现场照片；整合页二维码海报保留小型下载入口。8张纽约游行队伍照片归入 `#media-reference` 现场影像，不重新混回打印素材区；`#nyc-signs` 的标语来源照片照旧。用户上传的两张纪念海报保留原图与实际像素，不伪称高清；新照片和海报不得套用纽约现场照片的摄影者与CC许可。

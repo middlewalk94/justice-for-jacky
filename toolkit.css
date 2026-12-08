@@ -62,6 +62,17 @@
 .embedded-toolkit .photo-dimensions{margin:10px 0 12px;font-size:11px!important;font-variant-numeric:tabular-nums}
 .embedded-toolkit .photo-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
 .embedded-toolkit .photo-actions>a:not(.download-button){font-size:12px}
+.embedded-toolkit .material-group+.material-group{margin-top:30px}
+.embedded-toolkit .material-group>h3{font-size:19px;color:var(--green);padding-bottom:12px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.embedded-toolkit .material-card h4{font-size:17px;line-height:1.45;margin-bottom:7px}
+.embedded-toolkit .material-preview{display:block}
+.embedded-toolkit .memorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.embedded-toolkit .memorial-grid .material-preview{background:#111}
+.embedded-toolkit .memorial-grid img{height:320px;aspect-ratio:auto;object-fit:contain;background:#111}
+.embedded-toolkit .victim-photo-grid img{height:240px;aspect-ratio:auto;object-fit:contain}
+.embedded-toolkit .poster-resource-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+.embedded-toolkit .poster-resource-links strong{font-size:14px}
+@media(max-width:650px){.embedded-toolkit .photo-grid.memorial-grid,.embedded-toolkit .photo-grid.victim-photo-grid{grid-template-columns:1fr}.embedded-toolkit .memorial-grid img{height:300px}}
 .embedded-toolkit .license-line{margin-top:22px;padding:16px 20px;background:#eef2eb;border-left:3px solid #87a695;font-size:12px;line-height:1.9;color:#48605f}
 .embedded-toolkit .slogan-group+.slogan-group{margin-top:28px}
 .embedded-toolkit .slogan-group>h3{font-size:19px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:16px}
