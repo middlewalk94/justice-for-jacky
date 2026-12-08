@@ -60,15 +60,17 @@ timestamp(activities['checked_at'], 'local activities')
 unique(activities['items'], 'local activities')
 for activity in activities['items']:
     aid = activity['id']
-    require(activity.get('status') in ('scheduled', 'completed', 'cancelled'), aid + ': invalid activity status')
+    require(activity.get('status') in ('scheduled', 'planning', 'completed', 'cancelled'), aid + ': invalid activity status')
     for field in ('city_id', 'city', 'time_label', 'location', 'organizer', 'title', 'evidence_urls'):
         require(bool(activity.get(field)), aid + ': missing ' + field)
     timestamp(activity.get('checked_at'), aid)
+    planning = activity.get('status') == 'planning'
+    require(not planning or 'date' not in activity, aid + ': planning activity must not have a confirmed date')
     try:
         local_day = datetime.now(ZoneInfo(activity['timezone'])).date()
-        activity_day = datetime.strptime(activity['date'], '%Y-%m-%d').date()
+        activity_day = datetime.strptime(activity['expected_date'] if planning else activity['date'], '%Y-%m-%d').date()
         require(activity['status'] != 'completed' or activity_day <= local_day, aid + ': future activity marked completed')
-    except (KeyError, ValueError, ZoneInfoNotFoundError):
+    except (KeyError, TypeError, ValueError, ZoneInfoNotFoundError):
         errors.append(aid + ': invalid local activity date/timezone')
     require(bool(activity.get('links')), aid + ': missing public activity source link')
     for link in activity['links']:

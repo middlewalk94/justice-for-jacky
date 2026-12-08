@@ -7952,9 +7952,9 @@
     ],
     "activities": {
       "title": "各地游行与集会",
-      "intro": "查找当地声援活动：游行、守夜与纪念集会。日期和时间均按活动所在地时区列出；出发前请查看主办方最新公告。",
+      "intro": "查找当地游行、守夜与纪念集会；也可加入组织中的城市筹备。日期和时间均按当地时区列出，出发前请查看最新活动公告。",
       "checked_at": "2026-12-07T23:31:19.865478Z",
-      "as_of": "活动信息更新至 2026/12/07 15:31 PST（美西）",
+      "as_of": "活动安排截至 12/7 15:31 PST；城市筹备信息截至 12/7 19:43 PST（美西）",
       "items": [
         {
           "id": "boston-vigil-20261212",
@@ -7976,13 +7976,18 @@
             {
               "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s1600/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
               "label": "更新版活动海报 ↗"
+            },
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:E2",
+              "label": "波士顿筹备群二维码（协调表） ↗"
             }
           ],
           "evidence_urls": [
             "https://www.bostonorange.com/2026/12/blog-post_07.html",
             "https://www.cacaboston.org/us/history/",
             "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s1600/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
-            "https://www.cahf.us/contact"
+            "https://www.cahf.us/contact",
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:E2"
           ],
           "checked_at": "2026-12-07T23:19:30.749885Z",
           "participation": {
@@ -8030,12 +8035,20 @@
               "superseded_at": "2026-12-07T23:19:30.749885Z",
               "note": "Prior black Candlelight Vigil flyer; updated color flyer in same article gives 15:00."
             }
-          ]
+          ],
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A2:E2",
+            "qr_cell": "E2",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z",
+            "scope": "Regional coordination group, not verification of this specific event or its organizer."
+          }
         },
         {
           "id": "bellevue-rally-20261212",
           "city_id": "bellevue",
-          "city": "贝尔维尤 · Washington",
+          "city": "西雅图／贝尔维尤 · Washington",
           "date": "2026-12-12",
           "time_label": "11:00–12:00 PST（美西）",
           "timezone": "America/Los_Angeles",
@@ -8048,10 +8061,15 @@
             {
               "url": "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
               "label": "活动时间与地点 ↗"
+            },
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A10:E10",
+              "label": "西雅图地区筹备群二维码（协调表） ↗"
             }
           ],
           "evidence_urls": [
-            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/"
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A10:E10"
           ],
           "checked_at": "2026-12-07T22:54:17.662970Z",
           "participation": {
@@ -8078,6 +8096,14 @@
                 "verified_at": "2026-12-07T23:19:30.749885Z"
               }
             ]
+          },
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A10:E10",
+            "qr_cell": "E10",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z",
+            "scope": "Regional coordination group, not verification of this specific event or its organizer."
           }
         },
         {
@@ -8146,13 +8172,26 @@
             {
               "url": "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai",
               "label": "活动背景与公告 ↗"
+            },
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E4",
+              "label": "纽约／新泽西筹备群二维码（协调表） ↗"
             }
           ],
           "evidence_urls": [
             "https://queenoftheclick.com/wp-content/uploads/2026/12/image-51.png",
-            "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai"
+            "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai",
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E4"
           ],
-          "checked_at": "2026-12-07T23:31:19.865478Z"
+          "checked_at": "2026-12-07T23:31:19.865478Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A4:E4",
+            "qr_cell": "E4",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z",
+            "scope": "Regional coordination group, not verification of this specific event or its organizer."
+          }
         },
         {
           "id": "montclair-vigil-20261215",
@@ -8170,13 +8209,18 @@
             {
               "url": "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
               "label": "主办方活动页 ↗"
+            },
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E4",
+              "label": "纽约／新泽西地区群（非本场报名） ↗"
             }
           ],
           "evidence_urls": [
             "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
             "https://aapinewjersey.org/events-cal/category/advocacy/list/",
             "https://www.protestusa.com/events/245913",
-            "https://www.mobilize.us/aapinewjersey/event/1084396/"
+            "https://www.mobilize.us/aapinewjersey/event/1084396/",
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E4"
           ],
           "checked_at": "2026-12-07T23:13:08.683358Z",
           "schedule_evidence": {
@@ -8230,6 +8274,14 @@
                 "verified_at": "2026-12-07T23:19:30.749885Z"
               }
             ]
+          },
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A4:E4",
+            "qr_cell": "E4",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z",
+            "scope": "Regional coordination group, not verification of this specific event or its organizer."
           }
         },
         {
@@ -8418,11 +8470,220 @@
               }
             ]
           }
+        },
+        {
+          "id": "portland-planning-20261212",
+          "city_id": "portland",
+          "city": "波特兰 · Oregon",
+          "expected_date": "2026-12-12",
+          "time_label": "待公布 · 组织中",
+          "timezone": "America/Los_Angeles",
+          "title": "波特兰声援活动筹备",
+          "location": "集合地点待公布",
+          "organizer": "组织者与筹备进展见协调表",
+          "detail": "全国城市协调表已列波特兰筹备群。拟于 12/12 声援梁杰才，具体时间、集合地点与活动安排待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A3:E3",
+              "label": "查看本地群二维码（表内定位） ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A3:E3"
+          ],
+          "checked_at": "2026-12-08T03:43:09Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A3:E3",
+            "qr_cell": "E3",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z"
+          },
+          "schedule_evidence": {
+            "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A3:E3",
+            "checked_at": "2026-12-08T03:43:09Z",
+            "date_status": "tentative",
+            "date_basis": "User requested expected 12/12 for cities listed in the coordination sheet; not an announced or approved event date.",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced"
+          }
+        },
+        {
+          "id": "washington-dc-planning-20261212",
+          "city_id": "washington-dc",
+          "city": "华盛顿 DC · District of Columbia",
+          "expected_date": "2026-12-12",
+          "time_label": "待公布 · 组织中",
+          "timezone": "America/New_York",
+          "title": "华盛顿 DC 声援活动筹备",
+          "location": "集合地点待公布",
+          "organizer": "组织者与筹备进展见协调表",
+          "detail": "全国城市协调表已列 DC 地区群与活动资讯入口。拟于 12/12 开展声援行动，具体安排待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A6:E6",
+              "label": "查看本地群二维码（表内定位） ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A6:E6"
+          ],
+          "checked_at": "2026-12-08T03:43:09Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A6:E6",
+            "qr_cell": "E6",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z"
+          },
+          "schedule_evidence": {
+            "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A6:E6",
+            "checked_at": "2026-12-08T03:43:09Z",
+            "date_status": "tentative",
+            "date_basis": "User requested expected 12/12 for cities listed in the coordination sheet; not an announced or approved event date.",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced"
+          }
+        },
+        {
+          "id": "chicago-planning-20261212",
+          "city_id": "chicago",
+          "city": "芝加哥 · Illinois",
+          "expected_date": "2026-12-12",
+          "time_label": "待公布 · 组织中",
+          "timezone": "America/Chicago",
+          "title": "芝加哥声援活动筹备",
+          "location": "集合地点待公布",
+          "organizer": "组织者与筹备进展见协调表",
+          "detail": "12/5 集会之后，芝加哥继续筹备声援行动。预计 12/12，时间、地点与主办安排待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A8:E8",
+              "label": "查看本地群二维码（表内定位） ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A8:E8"
+          ],
+          "checked_at": "2026-12-08T03:43:09Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A8:E8",
+            "qr_cell": "E8",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z"
+          },
+          "schedule_evidence": {
+            "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A8:E8",
+            "checked_at": "2026-12-08T03:43:09Z",
+            "date_status": "tentative",
+            "date_basis": "User requested expected 12/12 for cities listed in the coordination sheet; not an announced or approved event date.",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced"
+          }
+        },
+        {
+          "id": "los-angeles-planning-20261212",
+          "city_id": "los-angeles",
+          "city": "洛杉矶 · California",
+          "expected_date": "2026-12-12",
+          "time_label": "待公布 · 组织中",
+          "timezone": "America/Los_Angeles",
+          "title": "洛杉矶声援活动筹备",
+          "location": "集合地点待公布",
+          "organizer": "组织者与筹备进展见协调表",
+          "detail": "预计 12/12，具体时间、地点与主办安排待公布。协调表注明现有群已满 200 人、暂无法扫码加入，请查看表内后续入口更新。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A9:E9",
+              "label": "查看本地群二维码（表内定位） ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A9:E9"
+          ],
+          "checked_at": "2026-12-08T03:43:09Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A9:E9",
+            "qr_cell": "E9",
+            "qr_present": true,
+            "observed_at": "2026-12-08T03:43:09Z"
+          },
+          "schedule_evidence": {
+            "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A9:E9",
+            "checked_at": "2026-12-08T03:43:09Z",
+            "date_status": "tentative",
+            "date_basis": "User requested expected 12/12 for cities listed in the coordination sheet; not an announced or approved event date.",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced"
+          }
+        },
+        {
+          "id": "atlanta-planning-20261212",
+          "city_id": "atlanta",
+          "city": "亚特兰大 · Georgia",
+          "expected_date": "2026-12-12",
+          "time_label": "待公布 · 组织中",
+          "timezone": "America/New_York",
+          "title": "亚特兰大声援活动筹备",
+          "location": "集合地点待公布",
+          "organizer": "组织者与筹备进展见协调表",
+          "detail": "亚特兰大已列入全国城市协调表，预计 12/12。时间、地点、负责人及群二维码尚待补充，可查看表内筹备进展。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A11:E11",
+              "label": "查看城市筹备信息（表内定位） ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A11:E11"
+          ],
+          "checked_at": "2026-12-08T03:43:09Z",
+          "coordination_source": {
+            "sheet_id": 1734390007,
+            "range": "A11:E11",
+            "qr_cell": "E11",
+            "qr_present": false,
+            "observed_at": "2026-12-08T03:43:09Z"
+          },
+          "schedule_evidence": {
+            "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A11:E11",
+            "checked_at": "2026-12-08T03:43:09Z",
+            "date_status": "tentative",
+            "date_basis": "User requested expected 12/12 for cities listed in the coordination sheet; not an announced or approved event date.",
+            "time_status": "to_be_announced",
+            "location_status": "to_be_announced"
+          }
         }
       ],
       "coordination_sheet": {
         "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007",
-        "title": "全国城市协调表"
+        "title": "全国城市协调表",
+        "checked_at": "2026-12-08T03:43:09Z",
+        "range": "全国城市总控表!A1:K12",
+        "source_modified_at": "2026-12-08T03:41:49.643Z",
+        "city_rows": {
+          "boston": 2,
+          "portland": 3,
+          "new-york-new-jersey": [
+            4,
+            5
+          ],
+          "washington-dc": [
+            6,
+            7
+          ],
+          "chicago": 8,
+          "los-angeles": 9,
+          "seattle": 10,
+          "atlanta": 11
+        }
       }
     }
   },

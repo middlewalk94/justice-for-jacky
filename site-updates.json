@@ -95932,6 +95932,27 @@
         "next-townhall"
       ],
       "note": "Limit upcoming milestones to court proceedings. Keep the existing public-safety townhall announcement in historical timeline and repair its community-page link. Court facts and verification times unchanged."
+    },
+    {
+      "at": "2026-12-08T03:43:09Z",
+      "type": "user_requested_city_planning_and_sheet_pins",
+      "added_record_ids": [
+        "portland-planning-20261212",
+        "washington-dc-planning-20261212",
+        "chicago-planning-20261212",
+        "los-angeles-planning-20261212",
+        "atlanta-planning-20261212"
+      ],
+      "updated_record_ids": [
+        "boston-vigil-20261212",
+        "bellevue-rally-20261212",
+        "brooklyn-vigil-20261212",
+        "montclair-vigil-20261215"
+      ],
+      "sources": [
+        "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007"
+      ],
+      "note": "Read 全国城市总控表 A1:K12 and export drawing anchors; added 5 tentative 12/12 planning entries, kept all confirmed schedules and existing observation times. Added 4 regional group links to existing upcoming cards. Links select each city row through column E; group QR images and personal WeChat IDs are not published. Atlanta E11 has no QR yet. LA row states group is full. No source Sheet edits, registration or outreach."
     }
   ]
 }
