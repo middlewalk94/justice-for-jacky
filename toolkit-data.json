@@ -437,13 +437,21 @@
   "print_materials": {
     "posters": [
       {
-        "id": "seek-justice",
-        "title_zh": "讨回公道 · 纪念海报",
-        "src": "assets/toolkit/memorial/seek-justice.jpg",
-        "width": 195,
-        "height": 259,
-        "format_note": "小尺寸原图",
-        "origin": "user_supplied"
+        "id": "in-loving-memory",
+        "title_zh": "In Loving Memory · 纪念海报",
+        "src": "assets/toolkit/memorial/in-loving-memory.jpg",
+        "width": 985,
+        "height": 1071,
+        "origin": "x_original",
+        "source_url": "https://x.com/kenjeong/status/2129427687978709402",
+        "source_label": "Ken Jeong 原帖 ↗",
+        "source_image_url": "https://pbs.twimg.com/media/HY0_MpWa8AAxhj-?format=jpg&name=orig",
+        "alternate": {
+          "src": "assets/toolkit/memorial/seek-justice.jpg",
+          "label": "下载「讨回公道」版本（195 × 259）",
+          "width": 195,
+          "height": 259
+        }
       },
       {
         "id": "justice-for-jacky",
