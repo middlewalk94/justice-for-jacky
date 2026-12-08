@@ -16,6 +16,22 @@
     {id:'awareness',label:'扩大声量'}
   ];
   let setShareFilter,setCommunityFilter,setPetitionFilter;
+  function orderPostIds(ids,getPost,mode) {
+    if(mode==='recommended')return [...ids];
+    const weights={demand:1.6,advocacy:1.2,update:1};
+    const entries=ids.map((id,index)=>{
+      const post=getPost(id);
+      const match=String(post?.x_views_display||'').replace(/,/g,'').match(/^(\d+(?:\.\d+)?)([KM])?$/i);
+      const views=Number.isFinite(post?.views_snapshot)?post.views_snapshot:match?Number(match[1])*({K:1000,M:1000000}[match[2]?.toUpperCase()]||1):null;
+      // A bounded boost moves demands ahead only when reach is comparable.
+      const weight=mode==='default'?(weights[post?.sharing_intent]||1):1;
+      return {id,index,views,score:views===null?null:views*weight};
+    });
+    return entries.sort((a,b)=>{
+      if(a.views===null||b.views===null)return a.views===b.views?a.index-b.index:a.views===null?1:-1;
+      return b.score-a.score||b.views-a.views||a.index-b.index;
+    }).map(entry=>entry.id);
+  }
   function followHash({scroll=false}={}) {
     const hash=location.hash.slice(1);
     const route=page==='share'&&legacyRoutes[hash];
@@ -218,14 +234,8 @@
       ...categoryOrder.flatMap(id=>categories.get(id)?.post_ids||[]),
       ...sharePosts.keys()
     ])].filter(id=>sharePosts.has(id)&&!communityPostIds.has(id));
-    let sortMode='views',activeFilter='all';
-    const viewCount=id=>{
-      const p=sharePosts.get(id);
-      if(Number.isFinite(p?.views_snapshot))return p.views_snapshot;
-      const match=String(p?.x_views_display||'').replace(/,/g,'').match(/^(\d+(?:\.\d+)?)([KM])?$/i);
-      return match?Number(match[1])*({K:1000,M:1000000}[match[2]?.toUpperCase()]||1):null;
-    };
-    const sortedIds=(ids,postId=id=>id)=>sortMode==='views'?[...ids].sort((a,b)=>(viewCount(postId(b))??-1)-(viewCount(postId(a))??-1)):ids;
+    let sortMode=page==='share'?'default':'views',activeFilter='all';
+    const sortedIds=(ids,postId=id=>id)=>orderPostIds(ids,id=>sharePosts.get(postId(id)),sortMode);
     const reorderCards=(container,ids)=>{
       const cards=new Map([...container.children].map(card=>[card.dataset.postId||card.dataset.supporterId,card]));
       ids.forEach((id,index)=>{
@@ -235,7 +245,7 @@
         else container.insertBefore(card,before);
       });
     };
-    const sortControl='<label class="post-sort" for="post-sort">排序<select id="post-sort" aria-label="帖子排序"><option value="views">浏览量优先</option><option value="recommended">综合推荐</option></select></label>';
+    const sortControl='<label class="post-sort" for="post-sort">排序<select id="post-sort" aria-label="帖子排序">'+(page==='share'?'<option value="default">默认排序</option><option value="views">浏览量优先</option>':'<option value="views">浏览量优先</option><option value="recommended">综合推荐</option>')+'</select></label>';
     const postCategories=id=>{
       const ids=[...(membership.get(id)||[])];
       return ids.sort((a,b)=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b));
@@ -378,7 +388,7 @@
           if(!card.hidden)visible++;
         });
         buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.postFilter===filter)));
-        const orderLabel=sortMode==='views'?'浏览量优先':'综合推荐';
+        const orderLabel=sortMode==='views'?'浏览量优先':'默认排序';
         count.textContent=(filter==='all'?`全部 ${visible} 条`:`${option.label} · ${visible} 条`)+` · ${orderLabel}`;
         if(updateHash)history.replaceState(null,'',filter==='all'?'#posts':'#filter-'+filter);
         if(trackEvent)track('filter_click',{filter_id:filter,visible_count:visible,total_count:cards.length});
@@ -435,7 +445,7 @@
       setPetitionFilter('all');
     }
     document.getElementById('post-sort')?.addEventListener('change',event=>{
-      sortMode=event.target.value==='views'?'views':'recommended';
+      sortMode=event.target.value==='views'?'views':page==='share'?'default':'recommended';
       if(page==='share')setShareFilter(activeFilter);
       if(page==='thanks')setCommunityFilter(activeFilter);
       track('sort_change',{sort_mode:sortMode,filter_id:activeFilter});

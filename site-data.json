@@ -20,7 +20,7 @@
     "title_en": "The march is over. The work is not.",
     "x_links_updated": "2026-12-07 13:54 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
-    "post_ordering": "recorded_views_descending_by_default_with_optional_editorial_recommendation",
+    "post_ordering": "share_default_by_reach_and_intent; community_recorded_views_descending",
     "share_post_count": 75,
     "community_post_count": 53,
     "latest_content_check_at": "2026-12-07T21:54:11.094513Z",
@@ -243,7 +243,8 @@
           "views": 3042547,
           "observed_at": "2026-12-07T21:45:31.788423Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "ABC｜报道措辞",
@@ -327,7 +328,8 @@
           "views": 5605993,
           "observed_at": "2026-12-07T21:45:31.768947Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "NYT｜族裔信息遗漏",
@@ -370,7 +372,8 @@
           "views": 490897,
           "observed_at": "2026-12-07T21:45:31.830302Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "NYT｜同类案件双重标准",
@@ -406,7 +409,8 @@
           "views": 769979,
           "observed_at": "2026-12-07T21:45:31.841328Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Bill Ackman",
@@ -438,7 +442,8 @@
           "views": 675101,
           "observed_at": "2026-12-07T21:45:31.847324Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Song Yadong",
@@ -470,7 +475,8 @@
           "views": 1184959,
           "observed_at": "2026-12-07T21:45:31.813817Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "市政府｜治安与服务",
@@ -527,7 +533,8 @@
           "views": 58756,
           "observed_at": "2026-12-07T21:45:31.978516Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "市长｜兑现安全承诺",
@@ -562,7 +569,8 @@
           "views": 4317477,
           "observed_at": "2026-12-07T21:45:31.940076Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "市长｜回应迟缓",
@@ -598,7 +606,8 @@
           "views": 47338,
           "observed_at": "2026-12-07T21:45:32.024022Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "左派政策｜党派批评",
@@ -634,7 +643,8 @@
           "views": 21902,
           "observed_at": "2026-12-07T21:45:32.095360Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Hakeem Jeffries",
@@ -667,7 +677,8 @@
           "views": 819671,
           "observed_at": "2026-12-07T21:45:32.096457Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "施暴者｜集会促严惩",
@@ -703,7 +714,8 @@
           "views": 5872833,
           "observed_at": "2026-12-07T21:45:32.025518Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "category": "家属｜法律援助",
@@ -739,7 +751,8 @@
           "views": 174062,
           "observed_at": "2026-12-07T21:45:32.145721Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "name": "Lee Kuan Yimby",
@@ -771,7 +784,8 @@
           "views": 1020652,
           "observed_at": "2026-12-07T21:45:32.312792Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "name": "Tiffany Fong",
@@ -803,7 +817,8 @@
           "views": 105489,
           "observed_at": "2026-12-07T21:45:33.271428Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Sam E. Antar",
@@ -836,7 +851,8 @@
           "views": 6584,
           "observed_at": "2026-12-07T21:45:33.235923Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "NY Post Opinion",
@@ -870,7 +886,8 @@
           "views": 15693,
           "observed_at": "2026-12-07T21:45:32.283528Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Nicholas Spinnato",
@@ -903,7 +920,8 @@
           "views": 27252,
           "observed_at": "2026-12-07T21:45:32.291062Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Elizabeth Kim",
@@ -935,7 +953,8 @@
           "views": 239447,
           "observed_at": "2026-12-07T21:45:32.341008Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "name": "Matt Van Swol",
@@ -967,7 +986,8 @@
           "views": 5652060,
           "observed_at": "2026-12-07T21:45:32.440664Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129292089414611103",
@@ -998,7 +1018,8 @@
           "views": 4974781,
           "observed_at": "2026-12-07T21:45:32.471771Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2129088964481196152",
@@ -1035,7 +1056,8 @@
           "views": 81518,
           "observed_at": "2026-12-07T21:45:32.541592Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2128278157702901782",
@@ -1118,7 +1140,8 @@
           "views": 13489,
           "observed_at": "2026-12-07T21:45:32.513776Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129332359329649136",
@@ -1150,7 +1173,8 @@
           "views": 33459,
           "observed_at": "2026-12-07T21:45:32.596436Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129290058700406826",
@@ -1434,7 +1458,8 @@
           "views": 1623503,
           "observed_at": "2026-12-07T21:45:32.701809Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2129345396900327719",
@@ -1518,7 +1543,8 @@
           "views": 401206,
           "observed_at": "2026-12-07T21:45:32.767162Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129411754707030497",
@@ -1560,7 +1586,8 @@
           "views": 112639,
           "observed_at": "2026-12-07T21:45:32.754428Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129404794133491809",
@@ -1602,7 +1629,8 @@
           "views": 23145,
           "observed_at": "2026-12-07T21:45:32.752946Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129401479224303978",
@@ -1876,7 +1904,8 @@
           "views": 4785,
           "observed_at": "2026-12-07T21:45:32.932551Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129233915202490390",
@@ -1912,7 +1941,8 @@
           "views": 1199,
           "observed_at": "2026-12-07T21:45:32.929682Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129361078824095909",
@@ -1954,7 +1984,8 @@
           "views": 110202,
           "observed_at": "2026-12-07T21:45:32.979069Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129431940096823617",
@@ -1989,7 +2020,8 @@
           "views": 55087,
           "observed_at": "2026-12-07T21:45:32.955670Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129474777060700373",
@@ -2021,7 +2053,8 @@
           "views": 55180,
           "observed_at": "2026-12-07T21:45:33.073812Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129271006510633071",
@@ -2074,7 +2107,8 @@
           "views": 133193,
           "observed_at": "2026-12-07T21:45:33.090230Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129312561426473235",
@@ -2107,7 +2141,8 @@
           "views": 54640,
           "observed_at": "2026-12-07T21:45:33.137694Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129085983190819178",
@@ -2139,7 +2174,8 @@
           "views": 218534,
           "observed_at": "2026-12-07T21:45:33.112561Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129332401805357186",
@@ -2184,7 +2220,8 @@
           "views": 580,
           "observed_at": "2026-12-07T21:45:33.249820Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129369589481939212",
@@ -2608,7 +2645,8 @@
           "views": 1024211,
           "observed_at": "2026-12-07T21:45:33.292929Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129582885828997211",
@@ -2640,7 +2678,8 @@
           "views": 88074,
           "observed_at": "2026-12-07T21:45:33.291181Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129566859699601450",
@@ -2671,7 +2710,8 @@
           "views": 29712,
           "observed_at": "2026-12-07T21:45:33.319899Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129258560567808373",
@@ -2747,7 +2787,8 @@
           "views": 57070,
           "observed_at": "2026-12-07T21:45:33.433733Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129195968771785166",
@@ -2784,7 +2825,8 @@
           "views": 1050279,
           "observed_at": "2026-12-07T21:45:33.505905Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2129468201343885798",
@@ -2822,7 +2864,8 @@
           "views": 188282,
           "observed_at": "2026-12-07T21:45:33.513200Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129299771253010511",
@@ -2870,7 +2913,8 @@
           "views": 268694,
           "observed_at": "2026-12-07T21:45:33.456490Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129531301396955230",
@@ -3004,7 +3048,8 @@
           "views": 10487020,
           "observed_at": "2026-12-07T21:45:33.490436Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129684470932635924",
@@ -3222,7 +3267,8 @@
           "views": 1833,
           "observed_at": "2026-12-07T21:45:33.520131Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129703982990061703",
@@ -3264,7 +3310,8 @@
           "views": 92447,
           "observed_at": "2026-12-07T21:45:33.628806Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129702188343570717",
@@ -3421,7 +3468,8 @@
           "views": 1303,
           "observed_at": "2026-12-07T21:45:33.638341Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129723085918261597",
@@ -3466,7 +3514,8 @@
           "views": 6949,
           "observed_at": "2026-12-07T21:45:33.699123Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129775431620411446",
@@ -3498,7 +3547,8 @@
           "views": 73842,
           "observed_at": "2026-12-07T21:45:33.654856Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129664023352209612",
@@ -3534,7 +3584,8 @@
           "views": 205936,
           "observed_at": "2026-12-07T21:45:33.679768Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129464160626860464",
@@ -3754,7 +3805,8 @@
           "views": 1404,
           "observed_at": "2026-12-07T21:45:33.732411Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129743726092452063",
@@ -3877,7 +3929,8 @@
         }
       ],
       "content_updated_at": "2026-12-07T15:48:33.147113Z",
-      "updated_at": "2026-12-07T18:45:29.701906Z"
+      "updated_at": "2026-12-07T18:45:29.701906Z",
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129396822833602643",
@@ -3922,7 +3975,8 @@
           "views": 327951,
           "observed_at": "2026-12-07T21:45:33.842427Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129723348212990129",
@@ -4133,7 +4187,8 @@
           "views": 1206,
           "observed_at": "2026-12-07T21:45:34.072799Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129337814592758239",
@@ -4188,7 +4243,8 @@
           "views": 7219,
           "observed_at": "2026-12-07T21:45:33.925741Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129427687978709402",
@@ -4400,7 +4456,8 @@
           "views": 3869,
           "observed_at": "2026-12-07T21:45:33.888517Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129785122526519305",
@@ -4436,7 +4493,8 @@
           "views": 21196,
           "observed_at": "2026-12-07T21:45:33.917678Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "联邦审查｜正式致信",
@@ -4490,7 +4548,8 @@
           "views": 133564,
           "observed_at": "2026-12-07T21:45:34.027091Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "州级政策｜地铁安全",
@@ -4534,7 +4593,8 @@
           "views": 312,
           "observed_at": "2026-12-07T21:45:34.081454Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "全面调查｜偏见动机",
@@ -4575,7 +4635,8 @@
           "views": 329,
           "observed_at": "2026-12-07T21:45:34.100889Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "category": "民选官员声援",
@@ -4662,7 +4723,8 @@
           "views": 13032,
           "observed_at": "2026-12-07T21:45:34.120439Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129347838047924438",
@@ -4706,7 +4768,8 @@
           "views": 25887,
           "observed_at": "2026-12-07T21:45:34.216282Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129774219688812555",
@@ -4750,7 +4813,8 @@
           "views": 15824555,
           "observed_at": "2026-12-07T21:45:34.250856Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2128904153137094901",
@@ -4794,7 +4858,8 @@
           "views": 1500353,
           "observed_at": "2026-12-07T21:45:34.267919Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2129497557080449366",
@@ -4838,7 +4903,8 @@
           "views": 290493,
           "observed_at": "2026-12-07T21:45:34.285022Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2129396595510673485",
@@ -4882,7 +4948,8 @@
           "views": 62819,
           "observed_at": "2026-12-07T21:45:34.321098Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2129178466863997276",
@@ -4927,7 +4994,8 @@
           "views": 18575,
           "observed_at": "2026-12-07T21:45:34.429698Z"
         }
-      ]
+      ],
+      "sharing_intent": "demand"
     },
     {
       "id": "2129998640026406956",
@@ -5013,7 +5081,8 @@
           "views": 609,
           "observed_at": "2026-12-07T21:48:25.512369Z"
         }
-      ]
+      ],
+      "sharing_intent": "update"
     },
     {
       "id": "2130040994565369980",
@@ -5040,7 +5109,8 @@
       "destination": "share",
       "new": true,
       "new_this_revision": true,
-      "identity_url": "https://council.nyc.gov/district-43/"
+      "identity_url": "https://council.nyc.gov/district-43/",
+      "sharing_intent": "update"
     },
     {
       "id": "2129966708995809563",
@@ -5067,7 +5137,8 @@
       "destination": "share",
       "new": true,
       "new_this_revision": true,
-      "identity_url": "https://council.nyc.gov/district-20/"
+      "identity_url": "https://council.nyc.gov/district-20/",
+      "sharing_intent": "demand"
     },
     {
       "id": "2130019064797913343",
@@ -5093,7 +5164,8 @@
       "source_verified_at": "2026-12-07T21:47:04.120489Z",
       "destination": "share",
       "new": true,
-      "new_this_revision": true
+      "new_this_revision": true,
+      "sharing_intent": "demand"
     },
     {
       "id": "2130048522221215792",
@@ -5120,7 +5192,8 @@
       "source_verified_at": "2026-12-07T21:47:04.120582Z",
       "destination": "share",
       "new": true,
-      "new_this_revision": true
+      "new_this_revision": true,
+      "sharing_intent": "demand"
     },
     {
       "id": "2130022585568284744",
@@ -5146,7 +5219,8 @@
       "source_verified_at": "2026-12-07T21:47:04.120672Z",
       "destination": "share",
       "new": true,
-      "new_this_revision": true
+      "new_this_revision": true,
+      "sharing_intent": "demand"
     },
     {
       "id": "2129682112370336193",
@@ -5182,7 +5256,8 @@
           "views_snapshot": 657475,
           "metrics_checked_at": "2026-12-07T21:47:04.292861Z"
         }
-      ]
+      ],
+      "sharing_intent": "advocacy"
     },
     {
       "id": "2130051768281186481",

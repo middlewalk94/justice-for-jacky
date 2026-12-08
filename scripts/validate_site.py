@@ -93,6 +93,7 @@ for category in data['post_categories']:
 require(classified == sharing, 'Sharing posts without a demand category')
 for post in data['posts']:
     if post['id'] in sharing:
+        require(post.get('sharing_intent') in ('demand', 'advocacy', 'update'), post['id'] + ': missing sharing sort intent')
         membership = {c['id'] for c in data['post_categories'] if post['id'] in c['post_ids']}
         require(set(post.get('category_ids', [])) == membership, post['id'] + ': category metadata differs from filters')
         require(post.get('category_id') in membership, post['id'] + ': primary category missing from filters')
