@@ -7961,12 +7961,12 @@
           "city_id": "boston",
           "city": "波士顿 · Massachusetts",
           "date": "2026-12-12",
-          "time_label": "15:00 开始 EST（美东；更新版海报）",
+          "time_label": "15:00／16:00 EST（美东；待主办方确认）",
           "timezone": "America/New_York",
           "title": "烛光悼念会",
           "location": "Chinatown Gateway（中国城牌楼），Beach St & Hudson St, Boston",
           "organizer": "新英格兰华人联盟、UCA、波士顿同源会、CAHF、APAPA、Ed Flynn 市议员办公室",
-          "detail": "12/7 更新版海报安排 15:00 开始；较早海报列 16:00–17:00。请出发前向主办方确认最新安排。",
+          "detail": "12月12日于波士顿中国城牌楼举行。现有海报分别列 15:00 开始、16:00 开始及 16:00–17:00；尚未确认最终时间，出发前请联系主办机构 CAHF。",
           "status": "scheduled",
           "links": [
             {
@@ -7975,7 +7975,7 @@
             },
             {
               "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s1600/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
-              "label": "更新版活动海报 ↗"
+              "label": "Boston Orange 所载海报（15:00） ↗"
             },
             {
               "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:E2",
@@ -7989,7 +7989,7 @@
             "https://www.cahf.us/contact",
             "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:E2"
           ],
-          "checked_at": "2026-12-07T23:19:30.749885Z",
+          "checked_at": "2026-12-08T04:19:03.848305Z",
           "participation": {
             "note": "可联系发起机构 CAHF 确认到场时间与参与方式；以下为机构通用渠道。",
             "links": [
@@ -8001,7 +8001,7 @@
                 "evidence_urls": [
                   "https://www.cahf.us/contact"
                 ],
-                "verified_at": "2026-12-07T23:19:30.749885Z"
+                "verified_at": "2026-12-08T04:16:00Z"
               },
               {
                 "url": "tel:+18574965088",
@@ -8011,7 +8011,7 @@
                 "evidence_urls": [
                   "https://www.cahf.us/contact"
                 ],
-                "verified_at": "2026-12-07T23:19:30.749885Z"
+                "verified_at": "2026-12-08T04:16:00Z"
               },
               {
                 "url": "https://www.cahf.us/contact",
@@ -8021,7 +8021,7 @@
                 "evidence_urls": [
                   "https://www.cahf.us/contact"
                 ],
-                "verified_at": "2026-12-07T23:19:30.749885Z"
+                "verified_at": "2026-12-08T04:16:00Z"
               }
             ]
           },
@@ -8034,6 +8034,12 @@
               "source_url": "https://www.bostonorange.com/2026/12/blog-post_07.html",
               "superseded_at": "2026-12-07T23:19:30.749885Z",
               "note": "Prior black Candlelight Vigil flyer; updated color flyer in same article gives 15:00."
+            },
+            {
+              "time_label": "15:00 开始 EST（美东；更新版海报）",
+              "observed_at": "2026-12-07T23:19:30.749885Z",
+              "corrected_at": "2026-12-08T04:19:03.848305Z",
+              "note": "Corrected previously inferred version ordering. Public media image lists 15:00; two newly supplied flyers list 16:00 and 16:00–17:00. No organizer-confirmed final start time or version chronology was found."
             }
           ],
           "coordination_source": {
@@ -8043,7 +8049,39 @@
             "qr_present": true,
             "observed_at": "2026-12-08T03:43:09Z",
             "scope": "Regional coordination group, not verification of this specific event or its organizer."
-          }
+          },
+          "schedule_status": "conflicting_flyers_no_final_organizer_confirmation",
+          "posters": [
+            {
+              "id": "boston-vigil-black-4pm",
+              "src": "assets/activities/boston-vigil-black-4pm.jpg",
+              "label": "黑色版 · 16:00–17:00",
+              "origin": "user_supplied",
+              "width": 1023,
+              "height": 1280,
+              "checked_at": "2026-12-08T04:19:03.848305Z"
+            },
+            {
+              "id": "boston-vigil-color-4pm",
+              "src": "assets/activities/boston-vigil-color-4pm.jpg",
+              "label": "彩色版 · 16:00",
+              "origin": "user_supplied",
+              "width": 652,
+              "height": 1280,
+              "checked_at": "2026-12-08T04:19:03.848305Z"
+            },
+            {
+              "id": "boston-vigil-color-3pm",
+              "src": "assets/activities/boston-vigil-color-3pm.jpg",
+              "label": "Boston Orange 版 · 15:00",
+              "origin": "public_media",
+              "source_url": "https://www.bostonorange.com/2026/12/blog-post_07.html",
+              "source_image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s0/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
+              "width": 1280,
+              "height": 2508,
+              "checked_at": "2026-12-08T04:19:03.848305Z"
+            }
+          ]
         },
         {
           "id": "bellevue-rally-20261212",

@@ -506,6 +506,43 @@
         }
       },
       {
+        "id": "we-stand-with-jacky-liang",
+        "title_zh": "We Stand with Jacky Liang · 声援举牌",
+        "src": "assets/toolkit/memorial/we-stand-with-jacky-liang.jpg",
+        "origin": "user_supplied",
+        "width": 1280,
+        "height": 939
+      },
+      {
+        "id": "nacuaa-from-mourning-to-action",
+        "title_zh": "为梁先生发声 · 从哀悼到行动",
+        "src": "assets/toolkit/memorial/nacuaa-from-mourning-to-action.jpg",
+        "format_note": "声援插画海报",
+        "origin": "organization_website",
+        "source_url": "https://sv.nacuaa.ai/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/",
+        "source_image_url": "https://sv.nacuaa.ai/images/2026-12-06-nacuaa-statement-jacky-liang.jpg",
+        "source_label": "北美高校联盟 NACUAA ↗",
+        "published_at": "2026-12-06",
+        "checked_at": "2026-12-08T04:19:03.848305Z",
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "id": "uca-national-dec12",
+        "title_zh": "12/12 全国声援海报",
+        "src": "assets/toolkit/memorial/uca-national-dec12.jpg",
+        "format_note": "12/12 活动 · 插画海报",
+        "origin": "public_action_website",
+        "source_url": "https://justice-for-jacky.pages.dev/rally-permit",
+        "source_image_url": "https://justice-for-jacky.pages.dev/uca-dec12-poster.jpg",
+        "source_label": "海报发布与下载页 ↗",
+        "credit_text": "海报署名：United Chinese Americans（UCA）",
+        "qr_target": "https://justice-for-jacky.pages.dev",
+        "checked_at": "2026-12-08T04:19:03.848305Z",
+        "width": 997,
+        "height": 1577
+      },
+      {
         "id": "justice-for-jacky",
         "title_zh": "Justice for Jacky Jie Cai Liang",
         "src": "assets/toolkit/memorial/justice-for-jacky.jpg",

@@ -95994,6 +95994,23 @@
       ],
       "added_slogans": 4,
       "note": "Added one News12-documented NYC rally slogan and three clearly labelled advocacy adaptations on adult trials, soft-on-crime policies, and repeat violent offenders. News12 and ABC7 originals read today; existing verified Zhuang and Chell source records reused with their original timestamps. Retained all existing slogans; six themes with two or three slogans each. English-only single-page print versions and bilingual copy buttons preserved."
+    },
+    {
+      "at": "2026-12-08T04:19:03.848305Z",
+      "type": "user_requested_rally_posters",
+      "updated_record_ids": [
+        "toolkit-print-materials",
+        "boston-vigil-20261212"
+      ],
+      "added_print_posters": 3,
+      "added_activity_flyer_previews": 3,
+      "source_urls": [
+        "https://sv.nacuaa.ai/en/posts/2026-12-06-nacuaa-statement-condemning-nyc-subway-assault-jacky-liang/",
+        "https://justice-for-jacky.pages.dev/rally-permit",
+        "https://www.bostonorange.com/2026/12/blog-post_07.html",
+        "https://www.cahf.us/contact"
+      ],
+      "note": "Added user-provided red/black sign and two sourced illustrated advocacy posters with original pixels and download links. Attached two supplied 4pm Boston flyers plus the public 3pm flyer to the existing activity; corrected unsupported latest-version ordering, retained history, and flagged unresolved start-time conflict. National poster QR decoded to a public action website, not a personal contact. CACA/NECAA blocked; no definitive organizer schedule verified. No other tabs or monitoring freshness timestamps refreshed."
     }
   ]
 }
