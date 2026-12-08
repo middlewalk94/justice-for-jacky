@@ -75,7 +75,7 @@
 @media(max-width:650px){.embedded-toolkit .photo-grid.memorial-grid,.embedded-toolkit .photo-grid.victim-photo-grid{grid-template-columns:1fr}.embedded-toolkit .memorial-grid img{height:300px}}
 .embedded-toolkit .license-line{margin-top:22px;padding:16px 20px;background:#eef2eb;border-left:3px solid #87a695;font-size:12px;line-height:1.9;color:#48605f}
 .embedded-toolkit .slogan-group+.slogan-group{margin-top:28px}
-.embedded-toolkit .slogan-group>h3{font-size:19px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.embedded-toolkit .slogan-group>h4{font-size:19px;padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:16px}
 .embedded-toolkit .slogan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .embedded-toolkit .slogan-card{min-width:0;border:1px solid var(--line);border-radius:5px;padding:21px;background:#fff}
 .embedded-toolkit .slogan-zh{font-size:18px;line-height:1.5;font-weight:650;margin-bottom:9px}
@@ -143,9 +143,10 @@
 .embedded-toolkit .hero-links a{font-size:11px}
 .embedded-toolkit .sign-text{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.embedded-toolkit{scroll-behavior:auto}}
+.embedded-toolkit .slogan-collection{scroll-margin-top:110px}
 .embedded-toolkit .slogan-group{border:0;background:transparent}
 .embedded-toolkit .slogan-group+.slogan-group{margin-top:30px}
-.embedded-toolkit .slogan-group>h3{color:var(--green);font-size:19px;padding:0 0 12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.embedded-toolkit .slogan-group>h4{color:var(--green);font-size:19px;padding:0 0 12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
 .embedded-toolkit .slogan-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
 .embedded-toolkit .slogan-card{display:flex;flex-direction:column;padding:20px}
 .embedded-toolkit .slogan-en{font-size:21px;font-weight:750;line-height:1.35;color:var(--ink);margin-bottom:10px}
@@ -157,7 +158,7 @@
 .embedded-toolkit .evidence-grid+.reference-group{margin-top:24px}
 @media(max-width:900px){.embedded-toolkit .slogan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.embedded-toolkit .slogan-grid{grid-template-columns:1fr}
-.embedded-toolkit .slogan-group>h3{font-size:18px}
+.embedded-toolkit .slogan-group>h4{font-size:18px}
 .embedded-toolkit .slogan-card{padding:18px}
 .embedded-toolkit .slogan-en{font-size:21px}
 .embedded-toolkit .reference-group>h3{font-size:15px;padding:15px 17px}}
