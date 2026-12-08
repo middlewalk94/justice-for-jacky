@@ -1049,6 +1049,36 @@
       "source_records": [
         "site-data.json:thanks.activities:chicago-rally-20261205"
       ]
+    },
+    {
+      "id": "rally-56e095c5d464",
+      "city": "纽约",
+      "publisher": "AABANY 纽约亚美律师协会",
+      "title_zh": "律师协会记录纽约游行参与及后续法庭观察计划",
+      "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "组织活动记录",
+      "checked_at": "2026-12-08T08:12:53.480586Z",
+      "source_records": [
+        "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+      ]
+    },
+    {
+      "id": "rally-d15a55d98a8b",
+      "city": "伦顿／西雅图地区",
+      "publisher": "西雅图中文电台",
+      "title_zh": "伦顿烛光纪念与大西雅图地区社区声援",
+      "url": "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": "2026-12-06",
+      "format": "新闻报道",
+      "checked_at": "2026-12-08T08:12:53.480586Z",
+      "source_records": [
+        "site-data.json:thanks.activities:renton-vigil-20261206"
+      ]
     }
   ]
 }
