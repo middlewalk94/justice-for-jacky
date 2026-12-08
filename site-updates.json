@@ -95920,6 +95920,18 @@
         "embedded-toolkit"
       ],
       "note": "Remove city contact cards, individual WeChat IDs, direct group links and four published QR assets. Route coordinator enquiries to the source spreadsheet. Group local activities, printable toolkit, and community support into three clear views within the existing community page; replace header toolkit link with a local activity button. Existing event facts and observation times unchanged."
+    },
+    {
+      "at": "2026-12-08T02:40:47.693052Z",
+      "type": "user_requested_court_only_upcoming_nodes",
+      "updated_record_ids": [
+        "next-events",
+        "local-event-other"
+      ],
+      "removed_from_next_events": [
+        "next-townhall"
+      ],
+      "note": "Limit upcoming milestones to court proceedings. Keep the existing public-safety townhall announcement in historical timeline and repair its community-page link. Court facts and verification times unchanged."
     }
   ]
 }

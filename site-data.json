@@ -6437,27 +6437,6 @@
       ],
       "next_events": [
         {
-          "id": "next-townhall",
-          "date_label": "12月9日 · 19:00",
-          "scheduled_date": "2026-12-09",
-          "status": "scheduled",
-          "title": "公共安全居民大会",
-          "detail": "庄文怡办公室邀请 NYPD、FDNY 及市议长 Julie Menin 参与；地点为 6023 Fort Hamilton Parkway，提供中文等语言服务。",
-          "watch_for": "提出夜间巡防、紧急求助与语言服务问题，要求给出责任人、执行时间和后续答复。",
-          "links": [
-            {
-              "url": "https://x.com/CMSusanZhuang/status/2130040994565369980",
-              "label": "查看活动与报名原帖"
-            },
-            {
-              "href": "literacy.html#city-government",
-              "label": "准备向政府提出的问题"
-            }
-          ],
-          "source_verified_at": "2026-12-07T21:47:04.120052Z",
-          "related_event_id": "official-townhall-announcement-20261201"
-        },
-        {
           "id": "next-criminal-court",
           "date_label": "12月14日 · 目前公布庭期",
           "scheduled_date": "2026-12-14",
