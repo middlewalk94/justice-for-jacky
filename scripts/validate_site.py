@@ -209,6 +209,14 @@ for run in updates['runs']:
     require(set(run['tabs']) == set(run.get('scope_tabs', pages)), 'Run lacks a tab from its recorded scope')
     timestamp(run['completed_at'], 'run')
 
+toolkit = json.loads((ROOT / 'toolkit-data.json').read_text())
+printable_signs = toolkit['nyc_slogans'] + [p for group in toolkit['slogan_groups'] for p in group['pairs']]
+for sign in printable_signs:
+    url = sign.get('print_url', '')
+    require(bool(re.fullmatch(r'assets/toolkit/signs/[a-z0-9-]+\.pdf', url)), 'Missing or invalid English sign PDF')
+    path = ROOT / url
+    require(path.is_file() and path.read_bytes().startswith(b'%PDF-'), 'Missing print file: ' + url)
+
 if errors:
     raise SystemExit('\n'.join(errors))
 print('Site data valid: %d sharing posts, %d community posts, %d timeline events, %d petitions, %d tab checks.' %

@@ -7,7 +7,8 @@
       "translation": "为梁杰才讨回公道",
       "photo_id": "036",
       "caption": "扩音器旁的粉色牌写着完整姓名；同款标语亦见于前排照片。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg",
+      "print_url": "assets/toolkit/signs/justice-for-jacky-jie-cai-liang-454b1165.pdf"
     },
     {
       "id": "no-justice-no-peace",
@@ -15,7 +16,8 @@
       "translation": "没有正义，就没有安宁",
       "photo_id": "027",
       "caption": "左侧黄色手写牌下半部的两行文字；上半部另写有 Justice for Jacky。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_027.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_027.jpg",
+      "print_url": "assets/toolkit/signs/no-justice-no-peace-7ca63a03.pdf"
     },
     {
       "id": "stop-asian-hate",
@@ -23,7 +25,8 @@
       "translation": "停止仇恨亚裔！！",
       "photo_id": "044",
       "caption": "前排参与者举着红底白字的 STOP ASIAN HATE!! 标语。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+      "print_url": "assets/toolkit/signs/stop-asian-hate-5a217e34.pdf"
     },
     {
       "id": "stand-against-racism",
@@ -31,7 +34,8 @@
       "translation": "站出来反对种族歧视！",
       "photo_id": "044",
       "caption": "前排后方高举的红蓝标语牌；保留原牌末尾的感叹号。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+      "print_url": "assets/toolkit/signs/stand-against-racism-2822973e.pdf"
     },
     {
       "id": "protect-our-city",
@@ -39,7 +43,8 @@
       "translation": "防止下一次袭击，守护我们的城市",
       "photo_id": "044",
       "caption": "桥上队伍中部的白底黑字牌，完整四行清晰可见。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+      "print_url": "assets/toolkit/signs/prevent-the-next-attack-protect-our-city-ee1dd4fb.pdf"
     },
     {
       "id": "asian-lives-matter",
@@ -47,7 +52,8 @@
       "translation": "亚裔的生命也重要",
       "photo_id": "059",
       "caption": "集会现场的纸板手写标语特写，三行原文全部清晰可见。",
-      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg",
+      "print_url": "assets/toolkit/signs/asian-lives-matter-4964e1ed.pdf"
     }
   ],
   "photos": [
@@ -198,7 +204,8 @@
           "source_label": "纽约现场标语",
           "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg",
           "source_kind": "nyc",
-          "source_quote": "JUSTICE FOR\nJACKY JIE CAI\nLIANG"
+          "source_quote": "JUSTICE FOR\nJACKY JIE CAI\nLIANG",
+          "print_url": "assets/toolkit/signs/justice-for-jacky-jie-cai-liang-454b1165.pdf"
         },
         {
           "zh": "要求按成人程序审判",
@@ -206,7 +213,8 @@
           "source_label": "Tiffany Fong · X 原帖",
           "source_url": "https://x.com/TiffanyFong/status/2129041772709810541",
           "source_kind": "x",
-          "source_quote": "Try them as adults"
+          "source_quote": "Try them as adults",
+          "print_url": "assets/toolkit/signs/try-them-as-adults-7f3f0bc8.pdf"
         },
         {
           "zh": "轻判即是漠视生命",
@@ -214,7 +222,8 @@
           "source_label": "口号参考表",
           "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A2:B2",
           "source_kind": "reference",
-          "source_quote": "Leniency is ignoring Lives!"
+          "source_quote": "Leniency is ignoring Lives!",
+          "print_url": "assets/toolkit/signs/leniency-is-ignoring-lives-c629ac34.pdf"
         }
       ]
     },
@@ -227,7 +236,8 @@
           "source_label": "庄文怡现场发言 · 记者原帖",
           "source_url": "https://x.com/lizkimtweets/status/2129277954030973087",
           "source_kind": "x",
-          "source_quote": "Mayor Mamdani, the buck stops with you"
+          "source_quote": "Mayor Mamdani, the buck stops with you",
+          "print_url": "assets/toolkit/signs/the-buck-stops-with-you-bb70a9c3.pdf"
         },
         {
           "zh": "不再沉默，拒绝暴力",
@@ -235,7 +245,8 @@
           "source_label": "庄文怡 · X 原帖",
           "source_url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
           "source_kind": "x",
-          "source_quote": "NO MORE SILENCE. NO MORE VIOLENCE."
+          "source_quote": "NO MORE SILENCE. NO MORE VIOLENCE.",
+          "print_url": "assets/toolkit/signs/no-more-silence-no-more-violence-3db3cee7.pdf"
         }
       ]
     },
@@ -248,7 +259,8 @@
           "source_label": "口号参考表",
           "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A5",
           "source_kind": "reference",
-          "source_quote": "Safe Ride Home!!!"
+          "source_quote": "Safe Ride Home!!!",
+          "print_url": "assets/toolkit/signs/safe-ride-home-d2634fa3.pdf"
         },
         {
           "zh": "防止下一次袭击，守护我们的城市",
@@ -256,7 +268,8 @@
           "source_label": "纽约现场标语",
           "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
           "source_kind": "nyc",
-          "source_quote": "PREVENT THE\nNEXT ATTACK,\nPROTECT\nOUR CITY"
+          "source_quote": "PREVENT THE\nNEXT ATTACK,\nPROTECT\nOUR CITY",
+          "print_url": "assets/toolkit/signs/prevent-the-next-attack-protect-our-city-75284a76.pdf"
         }
       ]
     },
@@ -269,7 +282,8 @@
           "source_label": "纽约现场标语",
           "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg",
           "source_kind": "nyc",
-          "source_quote": "ASIAN\nLIVES\nMATTER"
+          "source_quote": "ASIAN\nLIVES\nMATTER",
+          "print_url": "assets/toolkit/signs/asian-lives-matter-4964e1ed.pdf"
         },
         {
           "zh": "停止仇恨亚裔",
@@ -277,7 +291,8 @@
           "source_label": "纽约现场标语",
           "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
           "source_kind": "nyc",
-          "source_quote": "STOP\nASIAN\nHATE!!"
+          "source_quote": "STOP\nASIAN\nHATE!!",
+          "print_url": "assets/toolkit/signs/stop-asian-hate-167d8306.pdf"
         },
         {
           "zh": "每一个生命都重要",
@@ -285,7 +300,8 @@
           "source_label": "口号参考表 · 语法校正",
           "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A4",
           "source_kind": "reference",
-          "source_quote": "All Lives matters!!!!"
+          "source_quote": "All Lives matters!!!!",
+          "print_url": "assets/toolkit/signs/all-lives-matter-59d89f5d.pdf"
         }
       ]
     }

@@ -41,7 +41,6 @@
 .embedded-toolkit .evidence-label{display:inline-block;font-size:11px;color:var(--green);font-weight:650;background:#eef4ee;border-radius:3px;padding:3px 8px;margin-bottom:12px}
 .embedded-toolkit .sign-text{font-size:25px;font-weight:750;letter-spacing:-.025em;line-height:1.3;overflow-wrap:anywhere}
 .embedded-toolkit .sign-translation{font-size:16px;font-weight:600;margin-top:8px}
-.embedded-toolkit .evidence-caption{font-size:13px;color:var(--muted);margin-top:13px;line-height:1.8}
 .embedded-toolkit .evidence-actions,.embedded-toolkit .slogan-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
 .embedded-toolkit .small-button,.embedded-toolkit .download-button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;border:1px solid #cbd9d0;border-radius:4px;background:#fff;color:var(--green);padding:7px 12px;font-size:12px;font-weight:600;text-decoration:none;line-height:1.6}
 .embedded-toolkit .small-button:hover,.embedded-toolkit .download-button:hover{background:#edf3ec}
@@ -88,7 +87,6 @@
 .embedded-toolkit .analytics-note{font-size:11px;color:var(--muted);padding-bottom:20px}
 .embedded-toolkit .copy-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:30;background:var(--navy);color:#fff;box-shadow:0 4px 18px #142f3626;border:1px solid #597a7a;border-radius:5px;padding:11px 18px;font-size:13px;max-width:calc(100vw - 32px);text-align:center;pointer-events:none}
 .embedded-toolkit .copy-toast:empty{display:none}
-.embedded-toolkit#civic-toolkit-print-sheet{display:none}
 .embedded-toolkit .copy-fallback{position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#fff;border:2px solid var(--green);padding:22px;border-radius:6px;box-shadow:0 20px 70px #0004;width:min(90vw,520px);z-index:40}
 .embedded-toolkit .copy-fallback p{font-size:14px;margin-bottom:12px}
 .embedded-toolkit .copy-fallback textarea{width:100%;height:150px;font:16px/1.7 inherit;resize:vertical;padding:12px;border:1px solid #a6bcb1}
@@ -134,15 +132,6 @@
 .embedded-toolkit .hero-links a{font-size:11px}
 .embedded-toolkit .sign-text{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.embedded-toolkit{scroll-behavior:auto}}
-@page toolkit-sign{size:A4 landscape;margin:12mm}
-@media print{.embedded-toolkit{background:#fff;color:#000}
-body.toolkit-printing>*{display:none!important}
-body.toolkit-printing>#civic-toolkit-print-sheet{page:toolkit-sign;display:flex!important;flex-direction:column;justify-content:center;align-items:center;width:273mm;height:182mm;text-align:center;overflow:hidden;page-break-after:avoid;break-inside:avoid;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
-.embedded-toolkit#civic-toolkit-print-sheet .print-primary{font-size:58pt;font-weight:900;line-height:1.12;max-width:100%;overflow-wrap:anywhere}
-.embedded-toolkit#civic-toolkit-print-sheet .print-secondary{font-size:29pt;font-weight:700;line-height:1.3;margin-top:12mm;max-width:100%;overflow-wrap:anywhere}
-.embedded-toolkit#civic-toolkit-print-sheet .print-primary.compact{font-size:43pt}
-.embedded-toolkit#civic-toolkit-print-sheet .print-primary.long{font-size:34pt}
-.embedded-toolkit#civic-toolkit-print-sheet .print-site{font-size:10pt;margin-top:13mm;letter-spacing:.04em;color:#333}}
 .embedded-toolkit .slogan-group{border:0;background:transparent}
 .embedded-toolkit .slogan-group+.slogan-group{margin-top:30px}
 .embedded-toolkit .slogan-group>h3{color:var(--green);font-size:19px;padding:0 0 12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
