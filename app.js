@@ -142,6 +142,25 @@
     if(copied)track(contact?'copy_contact':'copy_action',{item_id:button.dataset.copyContact||button.dataset.copyAction,language:language||'',part:contact?'contact':part});
   }
 
+  async function copyActivityContact(button) {
+    const text=document.getElementById(button.dataset.copyActivityContact)?.textContent;
+    const status=button.closest('.organizing-contact')?.querySelector('.copy-status');
+    if(!text||!status)return;
+    button.disabled=true;status.textContent='';
+    let copied=false;
+    try {await navigator.clipboard.writeText(text);copied=true;}
+    catch {
+      const field=document.createElement('textarea');
+      field.value=text;field.readOnly=true;field.className='sr-only';
+      document.body.append(field);field.select();
+      try {copied=document.execCommand('copy');} catch {}
+      field.remove();
+    }
+    button.disabled=false;button.focus({preventScroll:true});
+    status.textContent=copied?'已复制微信号。':'未能自动复制，请长按或选中微信号复制。';
+    if(copied)track('copy_contact',{item_id:button.dataset.itemId,contact_type:'wechat'});
+  }
+
   let widgetPromise;
   function getWidgets() {
     if (window.twttr?.widgets?.createTweet) return Promise.resolve(window.twttr.widgets);
@@ -194,6 +213,8 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
+    const activityContactButton=event.target.closest('[data-copy-activity-contact]');
+    if(activityContactButton){copyActivityContact(activityContactButton);return;}
     const actionButton=event.target.closest('[data-copy-action],[data-copy-contact]');
     if(actionButton){copyAction(actionButton);return;}
     const copyButton=event.target.closest('[data-copy-thanks]');
@@ -209,7 +230,10 @@
   });
 
   function render(data) {
-    if(page==='thanks')data.thanks.activities.items.flatMap(e=>[...e.links,...(e.participation?.links||[])]).forEach(l=>activitySources.add(new URL(l.url).href));
+    if(page==='thanks') {
+      data.thanks.activities.items.flatMap(e=>[...e.links,...(e.participation?.links||[])]).forEach(l=>activitySources.add(new URL(l.url).href));
+      (data.thanks.activities.organizing_contacts||[]).flatMap(c=>[c.source_url,...c.groups.map(g=>g.join_url)]).filter(Boolean).forEach(url=>activitySources.add(new URL(url).href));
+    }
     if(page==='petitions') {
       [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
     }
@@ -275,8 +299,15 @@
       return `<section>${opening}<div id="posts"><div class="post-filters" role="group" aria-label="按诉求筛选帖子">${filters}</div><div class="post-tools"><p class="post-count" id="post-count" role="status" aria-live="polite" aria-atomic="true">显示全部 ${orderedPostIds.length} 条帖子</p>${sortControl}</div><div class="card-grid share-grid" id="post-list" aria-describedby="post-count">${orderedPostIds.map(id=>card(id)).join('')}</div></div></section>`;
     }
 
+    function organizingContactsSection(items) {
+      if(!items.length)return '';
+      const contactCard=c=>`<article class="organizing-contact" data-coordination-id="${esc(c.id)}"><h4>${esc(c.city)}</h4><p class="coordination-detail">${esc(c.detail)}</p>${c.contacts.length?`<ul class="coordination-contacts">${c.contacts.map((contact,index)=>`<li><span>组织人${esc(contact.platform)}</span><div><code id="${esc(c.id)}-contact-${index}">${esc(contact.value)}</code><button type="button" class="copy-activity-contact" data-copy-activity-contact="${esc(c.id)}-contact-${index}" data-item-id="${esc(c.id)}" aria-label="复制${esc(c.city)}组织人微信">复制微信</button></div></li>`).join('')}</ul><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>`:'<p class="coordination-contact-pending">组织人联系方式待公布。</p>'}<div class="coordination-groups">${c.groups.map(g=>`<figure><figcaption>${esc(g.label)}</figcaption><a class="coordination-qr" href="${esc(g.image_src)}" target="_blank" rel="noopener" aria-label="打开${esc(g.label)}二维码原图" data-track="source_click" data-item-id="${esc(c.id)}" data-destination="activity-group-qr"><img src="${esc(g.image_src)}" alt="${esc(g.label)}入群二维码" loading="lazy"></a><div class="coordination-group-links"><a href="${esc(g.image_src)}" target="_blank" rel="noopener">打开二维码原图 ↗</a>${g.join_url?sourceLink(g.join_url,'微信入群入口 ↗',c.id):''}</div></figure>`).join('')}</div><p class="coordination-source">${sourceLink(c.source_url,'查看全国城市协调表 ↗',c.id)}</p></article>`;
+      return `<section class="organizing-contacts" id="organizing-contacts" aria-labelledby="organizing-contacts-title"><header class="progress-heading"><h3 id="organizing-contacts-title">各地活动群与负责人</h3><p>联系各地筹备人、加入活动群，确认后续安排。日期与集合地点以活动公告为准。</p></header><div class="organizing-contact-grid">${items.map(contactCard).join('')}</div></section>`;
+    }
+
     function activitiesSection() {
       const a=data.thanks.activities;
+      const organizing=a.organizing_contacts||[];
       const cities=[...new Map(a.items.map(e=>[e.city_id,e.city])).entries()];
       const elapsed=e=>e.status==='scheduled'&&e.date<new Intl.DateTimeFormat('en-CA',{timeZone:e.timezone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
       const participation=e=>e.participation?.links?.length?`<section class="event-participation" aria-label="${e.status==='completed'?'后续行动与联系':'参与与联系'}"><h5>${e.status==='completed'?'后续行动与联系':'参与与联系'}</h5><p>${esc(e.participation.note)}</p><ul>${e.participation.links.filter(l=>allowedSource(l.url)).map(l=>`<li><a class="${l.kind==='registration'?'event-register':''}" href="${esc(l.url)}" ${l.url.startsWith('https:')?'target="_blank" rel="noopener"':''} data-track="source_click" data-item-id="${esc(e.id)}" data-destination="activity-${esc(l.kind)}">${esc(l.label)}</a><small>${esc(l.scope)}</small></li>`).join('')}</ul></section>`:'';
@@ -286,7 +317,7 @@
       const past=a.items.filter(e=>e.status==='completed').sort((x,y)=>y.date.localeCompare(x.date));
       const cancelled=a.items.filter(e=>e.status==='cancelled').sort((x,y)=>y.date.localeCompare(x.date));
       const group=(id,title,items)=>`<section class="local-event-group" id="${id}"><h3>${title}</h3><div class="local-event-grid">${items.map(eventCard).join('')}</div><p class="event-empty" hidden>这个城市暂无已确认的${id==='upcoming-rallies'?'新活动公告':'活动记录'}。</p></section>`;
-      return `<section class="local-actions" id="local-actions" aria-labelledby="local-actions-title"><header class="progress-heading"><h3 id="local-actions-title">${esc(a.title)}</h3><p>${esc(a.intro)}</p><time datetime="${esc(a.checked_at)}">${esc(a.as_of)}</time></header><nav class="activity-status-links" aria-label="活动进度"><a href="#upcoming-rallies">即将举行 · 活动公告与报名 →</a><a href="#past-rallies">已举行 · 现场原帖与报道 →</a></nav><div class="post-filters" role="group" aria-label="按城市筛选活动"><button class="post-filter" type="button" data-city-filter="all" aria-pressed="true">全部城市</button>${cities.map(([id,city])=>`<button class="post-filter" type="button" data-city-filter="${esc(id)}" aria-pressed="false">${esc(city.split(' · ')[0])}</button>`).join('')}</div><p class="post-count" id="activity-count" role="status" aria-live="polite"></p>${group('upcoming-rallies','即将举行',upcoming)}${pending.length?group('pending-rallies','公告日期已过 · 后续待确认',pending):''}${cancelled.length?group('cancelled-rallies','已取消',cancelled):''}<details class="context-details" id="past-rallies"><summary>已举行活动 · ${past.length} 场</summary><div>${group('completed-rallies','过往活动',past)}</div></details><p class="local-event-other">另有公共安全居民大会：<a href="timeline.html#next-townhall">查看案件进展与下一步 →</a></p></section>`;
+      return `<section class="local-actions" id="local-actions" aria-labelledby="local-actions-title"><header class="progress-heading"><h3 id="local-actions-title">${esc(a.title)}</h3><p>${esc(a.intro)}</p><time datetime="${esc(a.checked_at)}">${esc(a.as_of)}</time></header><nav class="activity-status-links" aria-label="活动进度"><a href="#upcoming-rallies">即将举行 · 活动公告与报名 →</a>${organizing.length?'<a href="#organizing-contacts">活动群与负责人 →</a>':''}<a href="#past-rallies">已举行 · 现场原帖与报道 →</a></nav><div class="post-filters" role="group" aria-label="按城市筛选活动"><button class="post-filter" type="button" data-city-filter="all" aria-pressed="true">全部城市</button>${cities.map(([id,city])=>`<button class="post-filter" type="button" data-city-filter="${esc(id)}" aria-pressed="false">${esc(city.split(' · ')[0])}</button>`).join('')}</div><p class="post-count" id="activity-count" role="status" aria-live="polite"></p>${group('upcoming-rallies','即将举行',upcoming)}${pending.length?group('pending-rallies','公告日期已过 · 后续待确认',pending):''}${cancelled.length?group('cancelled-rallies','已取消',cancelled):''}${organizingContactsSection(organizing)}<details class="context-details" id="past-rallies"><summary>已举行活动 · ${past.length} 场</summary><div>${group('completed-rallies','过往活动',past)}</div></details><p class="local-event-other">另有公共安全居民大会：<a href="timeline.html#next-townhall">查看案件进展与下一步 →</a></p></section>`;
     }
 
     function thanksPage() {
@@ -299,7 +330,7 @@
       const posts=recommendedSupporters.filter(id=>supporters.get(id).post_id);
       const records=recommendedSupporters.filter(id=>!supporters.get(id).post_id);
       const wording=`<section class="thanks-wording" aria-labelledby="thanks-wording-title"><h3 id="thanks-wording-title">感谢参考文案</h3><div class="thanks-wording-grid">${[['zh','中文','zh-Hans'],['en','English','en']].map(([id,label,lang])=>`<div class="thanks-wording-card"><div class="thanks-wording-heading"><h4 lang="${lang}">${label}</h4><button type="button" class="copy-thanks" data-copy-thanks="thanks-wording-${id}" data-language="${id}">复制${id==='zh'?'中文':'英文'}</button></div><p id="thanks-wording-${id}" lang="${lang}">${esc(thanks.thank_you_wording[id])}</p></div>`).join('')}</div><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p></section>`;
-      return intro(thanks.title,thanks.subtitle)+`<nav class="community-jumps" aria-label="本页内容"><a href="#local-actions">各地游行与集会</a><a href="#community-posts">转发跨社群声援</a><a href="#thanks-wording-title">感谢参考文案</a></nav>`+activitiesSection()+wording+`<section id="community-posts"><h3 class="community-posts-title">请转发跨社群支持</h3><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
+      return intro(thanks.title,thanks.subtitle)+`<nav class="community-jumps" aria-label="本页内容"><a href="#local-actions">各地游行与集会</a>${thanks.activities.organizing_contacts?.length?'<a href="#organizing-contacts">活动群与负责人</a>':''}<a href="#community-posts">转发跨社群声援</a><a href="#thanks-wording-title">感谢参考文案</a></nav>`+activitiesSection()+wording+`<section id="community-posts"><h3 class="community-posts-title">请转发跨社群支持</h3><div class="post-filters" role="group" aria-label="按社群筛选支持帖子">${filters}</div><div class="post-tools"><p class="post-count" id="thanks-order" role="status" aria-live="polite"></p>${sortControl}</div><div class="card-grid" id="supporter-list" aria-describedby="thanks-order">${posts.map(id=>{const s=supporters.get(id);return card(s.post_id,{supporter_id:id,name:s.name,role:s.role,detail:s.summary,additional_sources:s.additional_sources});}).join('')}</div></section><details class="context-details" id="support-records"><summary>更多现场与组织声援</summary><div><div class="card-grid">${records.map(record).join('')}</div></div></details>`;
     }
 
     function timelinePage() {

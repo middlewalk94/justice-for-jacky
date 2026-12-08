@@ -95894,6 +95894,21 @@
       "reference_spreadsheet": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0",
       "reference_range": "游行口号!A1:H70",
       "note": "Replace lengthy editorial suggestions with ten short source-linked selections from documented NYC signs, previously verified X posts, and the user-provided slogan sheet. Keep each source quote and distinguish planning-sheet wording from onsite evidence. Normalize punctuation and correct All Lives matters grammar. Display all slogan themes and media references without collapsible sections; retain copy/print actions. Fix intrinsic photo height to avoid oversized empty image areas."
+    },
+    {
+      "at": "2026-12-08T01:55:28.632939Z",
+      "type": "user_requested_city_organizers_and_group_links",
+      "updated_record_ids": [
+        "coordination-boston",
+        "coordination-portland",
+        "coordination-new-york-new-jersey"
+      ],
+      "cities": 3,
+      "group_entries": 4,
+      "organizer_wechat_contacts": 2,
+      "reference_spreadsheet": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007",
+      "reference_range": "全国城市总控表!A1:K15",
+      "note": "Read city coordinator cells and visually confirmed four over-grid WeChat QR images in the shared source sheet. Extracted original PNGs from native XLSX export without image alteration; decoded four weixin.qq.com/g URLs. Published city coordination separately from confirmed event announcements. Do not infer personal names, link Boston contact to a particular already-listed event, or invent missing schedules. Existing event observations and status remain unchanged. QR destinations decoded only; no group joined or message sent."
     }
   ]
 }

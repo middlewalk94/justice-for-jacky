@@ -135,3 +135,8 @@ git diff --check
 ## 工具包口号精选
 
 用户12/7要求中英口号简短、每主题仅2–3条、全部直接展示。当前为4主题10条，来自纽约现场照片、已核实X原帖及用户提供的「游行口号」参考表（Google Sheet 1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8，gid=0）。各条保留 source_url、source_kind 和 source_quote；参考表是拟用口号，不得称已在现场使用。仅可规范英文语法、大小写和标点，不能把自编总结伪装为原句。不得恢复34条自编长文案或折叠主题；无合适短句的主题不必凑数。新闻及视频参考同样直接呈现，中英复制与单条打印保留。
+
+
+## 各地活动群与负责人
+
+用户12/7要求补充全国城市协调表的负责人及参与入口。维护 `thanks.activities.organizing_contacts`：波士顿微信 isweir、波特兰微信 lucyforsmile，纽约／新泽西尚未填写联系人；当前共4个微信群二维码。原始PNG提取自用户指定 Google Sheet（1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8，gid=1734390007）的XLSX导出，文件放 assets/activities/，保留来源、QR解码URL、图片hash及独立观察时间。城市筹备联系单独全部展开，与已公告场次、主办机构及活动计数分开；没有日期地点就不虚构活动或与现有场次强行绑定。二维码可更新，应保留源表入口并重新读取最新表与图；不得仅因链接可解码就声称已成功入群。不要替用户加群、添加好友或发送消息。

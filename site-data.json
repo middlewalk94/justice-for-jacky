@@ -8355,6 +8355,80 @@
             ]
           }
         }
+      ],
+      "organizing_contacts": [
+        {
+          "id": "coordination-boston",
+          "city": "波士顿 · Massachusetts",
+          "detail": "12/12 梁杰才声援活动群。组织人微信由全国城市协调表列出；具体场次安排请查看活动公告。",
+          "contacts": [
+            {
+              "platform": "微信",
+              "value": "isweir"
+            }
+          ],
+          "groups": [
+            {
+              "label": "波士顿 12/12 声援群",
+              "image_src": "assets/activities/boston-wechat-20261207.png",
+              "join_url": "https://weixin.qq.com/g/CQYAAGSqhXSAK1-D9l8Szq8zm_HoPwDSHFaVahA0iLtNtLhRlpoR0sDNJX7BAhnJ",
+              "image_width": 277,
+              "image_height": 327,
+              "source_image_sha256": "cab44a7aeb994dcc6434629e878193fd0ad50d921b5f940db5429c764b637935"
+            }
+          ],
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:G2",
+          "observed_at": "2026-12-08T01:55:28.632939Z"
+        },
+        {
+          "id": "coordination-portland",
+          "city": "波特兰 · Oregon",
+          "detail": "12/12 Jacky Liang Day 筹备群。具体时间与集合地点待公布，可向组织人询问参与安排。",
+          "contacts": [
+            {
+              "platform": "微信",
+              "value": "lucyforsmile"
+            }
+          ],
+          "groups": [
+            {
+              "label": "波特兰 OR · Jacky Liang Day 12.12",
+              "image_src": "assets/activities/portland-wechat-20261207.png",
+              "join_url": "https://weixin.qq.com/g/CQYAAJWZ1Db-_wYXvdbTWZPctm_1Dd2jywLI_PUajReglAcz5CPCSqAzZbkXooot",
+              "image_width": 472,
+              "image_height": 560,
+              "source_image_sha256": "ca6802c09368053977928e940eb2b68b684023a0a261491f4aecd31055bf4a78"
+            }
+          ],
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A3:G3",
+          "observed_at": "2026-12-08T01:55:28.632939Z"
+        },
+        {
+          "id": "coordination-new-york-new-jersey",
+          "city": "纽约／新泽西 · New York / New Jersey",
+          "detail": "全国城市协调表列出的两个 12/12 声援群。表内尚未填写负责人；各场活动时间和地点请以活动公告为准。",
+          "contacts": [],
+          "groups": [
+            {
+              "label": "NY/NJ · 12/12 National Jacky Liang Day",
+              "image_src": "assets/activities/ny-nj-wechat-20261207.png",
+              "join_url": "https://weixin.qq.com/g/AQYAADKohlDeUXNPA7aOsqL2f_p2NZVRKPcggslxHBKUgYH1xIpYsP9GV9hkHldB",
+              "image_width": 287,
+              "image_height": 328,
+              "source_image_sha256": "270ea7d4c66a316d20f50d518c931fbbef5c6d1ec63c0ec717e5bfb0879c5a7d"
+            },
+            {
+              "label": "纽约 12/12 声援群",
+              "image_src": "assets/activities/new-york-wechat-20261207.png",
+              "join_url": "https://weixin.qq.com/g/AwYAADF5Sl5Gh-sTZuIHD-F-rwOLzNgqpoBYGVtUZs-dwX0CPSoWc_zXEc9WMLFW",
+              "image_width": 526,
+              "image_height": 640,
+              "source_image_sha256": "2892032c0ad8d8e05a09c856b437f9a09a21e3d7172ee664157c8d1186e2fb48"
+            }
+          ],
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:G5",
+          "observed_at": "2026-12-08T01:55:28.632939Z"
+        }
       ]
     }
   },

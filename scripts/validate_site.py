@@ -82,6 +82,30 @@ for activity in activities['items']:
             require(bool(link.get('label')) and bool(link.get('scope')) and bool(link.get('evidence_urls')), aid + ': unverified participation link')
             timestamp(link.get('verified_at'), aid + ': participation link')
             require(activity['status'] != 'completed' or link.get('kind') != 'registration', aid + ': ended event invites registration')
+organizing_contacts = activities.get('organizing_contacts', [])
+require(isinstance(organizing_contacts, list), 'City organizing contacts must be an array')
+unique(organizing_contacts, 'city organizing contacts')
+for city in organizing_contacts:
+    cid = city['id']
+    require(bool(re.fullmatch(r'[a-z0-9-]+', cid)), cid + ': invalid city contact ID')
+    require(bool(city.get('city')) and bool(city.get('detail')), cid + ': missing city contact description')
+    source = urlparse(city.get('source_url', ''))
+    require(source.scheme == 'https' and bool(source.netloc), cid + ': missing public city contact source')
+    timestamp(city.get('observed_at'), cid + ': city contact source')
+    require(isinstance(city.get('contacts'), list), cid + ': contacts must be an array')
+    for contact in city.get('contacts', []):
+        require(contact.get('platform') == '微信' and bool(contact.get('value', '').strip()), cid + ': invalid organizing contact')
+    require(isinstance(city.get('groups'), list) and bool(city.get('groups')), cid + ': missing activity groups')
+    for group in city.get('groups', []):
+        require(bool(group.get('label')), cid + ': missing group label')
+        image_path = group.get('image_src', '')
+        image = ROOT / image_path
+        require(not urlparse(image_path).scheme and not image_path.startswith('/') and
+                image.resolve().is_relative_to(ROOT.resolve()) and image.is_file() and
+                image.suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp'), cid + ': missing local group QR image')
+        if group.get('join_url'):
+            join = urlparse(group['join_url'])
+            require(join.scheme == 'https' and join.hostname in ('weixin.qq.com', 'u.wechat.com', 'wechat.com'), cid + ': invalid WeChat group link')
 sharing = post_ids - community
 ranked = data['recommended_post_ids']
 require(set(ranked) == sharing and len(ranked) == len(sharing), 'Sharing ranking missing/duplicate/community posts')
