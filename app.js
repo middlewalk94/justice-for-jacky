@@ -25,8 +25,9 @@
       const post=getPost(id);
       const match=String(post?.x_views_display||'').replace(/,/g,'').match(/^(\d+(?:\.\d+)?)([KM])?$/i);
       const views=Number.isFinite(post?.views_snapshot)?post.views_snapshot:match?Number(match[1])*({K:1000,M:1000000}[match[2]?.toUpperCase()]||1):null;
-      // A bounded boost moves demands ahead only when reach is comparable.
-      const weight=mode==='default'?(weights[post?.sharing_intent]||1):1;
+      // Prioritize concrete justice demands while keeping measured reach significant.
+      const justiceDemand=post?.sharing_intent==='demand'&&(post.category_ids||[post.category_id]).includes('justice');
+      const weight=mode==='default'?(weights[post?.sharing_intent]||1)*(justiceDemand?1.5:1):1;
       return {id,index,views,score:views===null?null:views*weight};
     });
     return entries.sort((a,b)=>{

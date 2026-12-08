@@ -97223,6 +97223,17 @@
         ]
       },
       "note": "Verified the exact user-provided measurement ID in GA Admin and retained the existing disabled Enhanced measurement setting. Created five event-scoped custom dimensions; Realtime received page_view and all four requested click events, including exact post and petition identifiers. Saved the seven-tab exploration and selected the User behavior Reports snapshot template. One genuine test click each on GoFundMe, an original post, main navigation and a petition entry is included in production counts; no donation, signature or message was submitted. Exploration tables are still empty while processing; new custom dimensions generally take 24–48 hours to become report-ready. Clicks do not indicate completed signatures or donations. Preserved all prior history and source freshness timestamps."
+    },
+    {
+      "at": "2026-12-08T07:48:12Z",
+      "type": "prioritize_concrete_justice_demands",
+      "updated_record_ids": [
+        "share-default-sort"
+      ],
+      "existing_post_ids_confirmed": [
+        "2129975463137493174"
+      ],
+      "note": "In default sorting, justice-category demand posts receive an additional 1.5 multiplier (2.4 total versus other demands 1.6, advocacy 1.2, updates 1.0). Applies to concrete judicial accountability, sentencing and juvenile-justice reform demands; measured reach remains significant. Pure view sorting, community sorting and unknown-count-last behavior are unchanged. The user-provided Nicole Malliotakis post was already included exactly once with justice/government tags and her own follow-up; no duplicate added. Post content, counts and source observation timestamps are unchanged."
     }
   ],
   "run_archives": [
