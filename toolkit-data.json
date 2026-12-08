@@ -487,5 +487,487 @@
         "height": 1201
       }
     ]
-  }
+  },
+  "city_slogan_appendices": [],
+  "rally_reports": [
+    {
+      "id": "rally-da902383eb9f",
+      "city": "纽约",
+      "publisher": "Documented",
+      "title_zh": "12/5游行照片与家属现场发言",
+      "url": "https://documentedny.com/2026/12/07/jacky-jie-cai-liang-protest/",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "toolkit-data.json:news[2]"
+      ]
+    },
+    {
+      "id": "rally-6b12b5f67920",
+      "city": "多地",
+      "publisher": "Yahoo News",
+      "title_zh": "纽约及多城市声援照片汇集",
+      "url": "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": null,
+      "format": "新闻报道",
+      "source_records": [
+        "toolkit-data.json:news[3]",
+        "site-data.json:media_coverage:yahoo-multicity-march-photos"
+      ],
+      "checked_at": "2026-12-07T21:45:49.292996Z",
+      "published_at": "2026-12-07T21:02:04Z",
+      "updated_at": "2026-12-07T21:02:04Z"
+    },
+    {
+      "id": "rally-f92e05a3b1bd",
+      "city": "纽约",
+      "publisher": "EL PAÍS",
+      "title_zh": "西语报道聚焦游行与地铁安全诉求",
+      "url": "https://elpais.com/us/migracion/2026-12-07/justicia-para-liang-jie-cai-conmocion-por-el-asesinato-a-golpes-de-un-inmigrante-chino-en-el-metro-de-nueva-york.html",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:elpais-spanish-march-safety"
+      ],
+      "checked_at": "2026-12-07T03:45:51Z",
+      "published_at": "2026-12-07T00:52:39Z"
+    },
+    {
+      "id": "rally-d9a3ac1eb7f0",
+      "city": "山景城 · 旧金山湾区",
+      "publisher": "ABC7 San Francisco",
+      "title_zh": "湾区 Mountain View 纪念梁杰才",
+      "url": "https://abc7news.com/videoClip/20128562/",
+      "date": "2026-12-07",
+      "date_kind": "published",
+      "event_date": null,
+      "format": "现场视频",
+      "source_records": [
+        "site-data.json:media_coverage:abc7-mountain-view-memorial"
+      ],
+      "checked_at": "2026-12-07T21:45:49.171946Z",
+      "published_at": "2026-12-07T18:44:00Z",
+      "updated_at": "2026-12-07T18:45:23Z"
+    },
+    {
+      "id": "rally-a4491246bfcb",
+      "city": "纽约",
+      "publisher": "Council Member Susan Zhuang",
+      "title_zh": "游行之后的调查、巡逻与追责诉求",
+      "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "toolkit-data.json:x_media[2]"
+      ]
+    },
+    {
+      "id": "rally-5589308e03d5",
+      "city": "纽约",
+      "publisher": "世界日报",
+      "title_zh": "游行者追问市长回应，并要求长期受害者支援",
+      "url": "https://www.worldjournal.com/wj/story/121382/9923243",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:world-community-accountability"
+      ],
+      "checked_at": "2026-12-06T09:35:49Z",
+      "published_at": "2026-12-06T06:30:00Z"
+    },
+    {
+      "id": "rally-4ae4af981c89",
+      "city": "纽约",
+      "publisher": "Hip Hop Enquirer",
+      "title_zh": "随队走过大桥：游行现场照片与影像",
+      "url": "https://hiphopenquirer.com/story/jacky-liang-brooklyn-subway-homicide",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:hiphop-enquirer-march-photos"
+      ],
+      "checked_at": "2026-12-06T18:30:21Z",
+      "published_at": "2026-12-06T13:02:37.530Z",
+      "updated_at": "2026-12-06T18:26:42.765Z"
+    },
+    {
+      "id": "rally-744611aa1942",
+      "city": "纽约、旧金山",
+      "publisher": "AsAmNews",
+      "title_zh": "从纽约到旧金山：安全、语言服务与被听见的权利",
+      "url": "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:asam-two-city-safety"
+      ],
+      "checked_at": "2026-12-06T21:45:58Z"
+    },
+    {
+      "id": "rally-10610c70c472",
+      "city": "纽约",
+      "publisher": "BBC News 中文",
+      "title_zh": "BBC 中文回顾遇袭经过与跨桥游行",
+      "url": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/simp",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:bbc-chinese-case-march"
+      ],
+      "checked_at": "2026-12-07T00:44:10Z",
+      "published_at": "2026-12-06T07:07:27.959Z",
+      "updated_at": "2026-12-06T07:07:27.959Z"
+    },
+    {
+      "id": "rally-4f1545ec5965",
+      "city": "蒙特利公园",
+      "publisher": "郑存柱 · 现场原帖",
+      "title_zh": "蒙特利公园市悼念会与街头游行",
+      "url": "https://x.com/cunzhuzheng/status/2129824498539237778",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-06",
+      "format": "现场原帖",
+      "source_records": [
+        "site-data.json:thanks.activities:monterey-march-20261206"
+      ]
+    },
+    {
+      "id": "rally-0aa8c0c053a7",
+      "city": "旧金山",
+      "publisher": "Betty Yu / KTVU FOX 2",
+      "title_zh": "旧金山市政厅烛光守夜现场视频",
+      "url": "https://x.com/bett_yu/status/2129627840480158167",
+      "date": "2026-12-06",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "site-data.json:thanks.activities:sf-vigil-20261205"
+      ]
+    },
+    {
+      "id": "rally-0e3d7057544e",
+      "city": "纽约",
+      "publisher": "Gothamist / WNYC",
+      "title_zh": "Cadman Plaza集会、参与者与标语",
+      "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "toolkit-data.json:news[0]",
+        "site-data.json:media_coverage:gothamist-march"
+      ],
+      "checked_at": "2026-12-06T06:26:32Z",
+      "published_at": "2026-12-05T21:21:00Z"
+    },
+    {
+      "id": "rally-a8fba16b2a47",
+      "city": "纽约",
+      "publisher": "世界日报",
+      "title_zh": "跨桥游行多图报道",
+      "url": "https://www.worldjournal.com/wj/story/121470/9922750",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "toolkit-data.json:news[1]",
+        "site-data.json:media_coverage:world-rally"
+      ]
+    },
+    {
+      "id": "rally-719ffb5daf74",
+      "city": "纽约",
+      "publisher": "ABC7 New York",
+      "title_zh": "游行视频、家属诉求及现场报道",
+      "url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "toolkit-data.json:news[4]",
+        "site-data.json:media_coverage:abc7-rally"
+      ],
+      "checked_at": "2026-12-06T06:26:32Z"
+    },
+    {
+      "id": "rally-87a63008a27a",
+      "city": "纽约",
+      "publisher": "Eyewitness News ABC7NY",
+      "title_zh": "纽约游行：悼念梁杰才，要求追究袭击责任",
+      "url": "https://www.youtube.com/watch?v=ABQLNugU3Uc",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "toolkit-data.json:youtube[0]"
+      ]
+    },
+    {
+      "id": "rally-2290fa17e2a2",
+      "city": "纽约",
+      "publisher": "FOX 5 New York",
+      "title_zh": "数千人纽约游行，要求为梁杰才讨公道",
+      "url": "https://www.youtube.com/watch?v=KUTEACYhths",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "toolkit-data.json:youtube[1]"
+      ]
+    },
+    {
+      "id": "rally-adeb8ae24814",
+      "city": "纽约",
+      "publisher": "CBS Evening News",
+      "title_zh": "纽约民众走上街头，声援遇害华裔移民",
+      "url": "https://www.youtube.com/watch?v=srjpGwgoYgY",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "toolkit-data.json:youtube[2]"
+      ]
+    },
+    {
+      "id": "rally-9674c81a213e",
+      "city": "纽约",
+      "publisher": "PIX11 News",
+      "title_zh": "数千人走过布鲁克林大桥，纪念梁杰才",
+      "url": "https://www.youtube.com/watch?v=em50awY6m4A",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "toolkit-data.json:youtube[3]"
+      ]
+    },
+    {
+      "id": "rally-5dd9e738bb7b",
+      "city": "纽约",
+      "publisher": "COMA / Chinatown Organization for Media Awakening",
+      "title_zh": "从 Cadman Plaza 经布鲁克林大桥到市政厅：游行全程",
+      "url": "https://www.youtube.com/watch?v=JKplXFVeWbM",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "toolkit-data.json:youtube[4]"
+      ]
+    },
+    {
+      "id": "rally-50689fdff33d",
+      "city": "纽约",
+      "publisher": "Oliya Scootercaster / FreedomNews.TV",
+      "title_zh": "跨桥游行原始现场视频",
+      "url": "https://x.com/ScooterCasterNY/status/2129303512559632753",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "toolkit-data.json:x_media[0]"
+      ]
+    },
+    {
+      "id": "rally-efee64510575",
+      "city": "纽约",
+      "publisher": "Council Member Susan Zhuang",
+      "title_zh": "庄文怡记录游行：不再沉默，不再容忍暴力",
+      "url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "toolkit-data.json:x_media[1]"
+      ]
+    },
+    {
+      "id": "rally-43ebcd404ae4",
+      "city": "纽约",
+      "publisher": "CBS News",
+      "title_zh": "游行新闻照片组",
+      "url": "https://x.com/CBSNews/status/2129396595510673485",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "toolkit-data.json:x_media[3]"
+      ]
+    },
+    {
+      "id": "rally-2692f8b1d9f9",
+      "city": "纽约",
+      "publisher": "Yiatin Chu",
+      "title_zh": "跨桥游行的人群与标语照片",
+      "url": "https://x.com/ycinnewyork/status/2129297460233408865",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场原帖",
+      "source_records": [
+        "toolkit-data.json:x_media[4]"
+      ]
+    },
+    {
+      "id": "rally-de43c06dfd90",
+      "city": "旧金山",
+      "publisher": "KTVU FOX 2",
+      "title_zh": "旧金山守夜声援：为梁杰财与亚裔安全发声",
+      "url": "https://www.ktvu.com/video/fmc-gk2q6yekjlgis0tr",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "site-data.json:media_coverage:ktvu-san-francisco-vigil"
+      ],
+      "checked_at": "2026-12-06T09:35:49Z",
+      "published_at": "2026-12-06T06:34:42Z"
+    },
+    {
+      "id": "rally-8832d6d584f0",
+      "city": "纽约",
+      "publisher": "世界日报",
+      "title_zh": "跨区巴士、商户支援与 MC Jin 现场协助",
+      "url": "https://www.worldjournal.com/wj/story/121470/9922759",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:world-community-mobilization"
+      ],
+      "checked_at": "2026-12-06T06:26:32Z",
+      "published_at": "2026-12-05T23:28:00Z"
+    },
+    {
+      "id": "rally-2d879bb06c36",
+      "city": "芝加哥",
+      "publisher": "世界日报",
+      "title_zh": "芝加哥声援梁杰财：表妹与社区代表到场",
+      "url": "https://www.worldjournal.com/wj/amp/story/121469/9922694",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:world-chicago"
+      ],
+      "checked_at": "2026-12-06T06:26:32Z"
+    },
+    {
+      "id": "rally-d715c7dfaa1c",
+      "city": "纽约",
+      "publisher": "AP",
+      "title_zh": "跨桥游行：把悲痛变成调查、安全与语言服务诉求",
+      "url": "https://apnews.com/article/16a45ae71f458404233451efbe35f29b",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:ap-march"
+      ],
+      "checked_at": "2026-12-06T06:26:32Z",
+      "published_at": "2026-12-05T21:52:29Z"
+    },
+    {
+      "id": "rally-db1fcfd9c9e5",
+      "city": "旧金山",
+      "publisher": "San Francisco Chronicle",
+      "title_zh": "旧金山守夜：把悼念转化为持续的安全投入",
+      "url": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:sfchronicle-vigil"
+      ],
+      "checked_at": "2026-12-06T15:34:36Z"
+    },
+    {
+      "id": "rally-64d7c2903eac",
+      "city": "纽约",
+      "publisher": "News 12 New York",
+      "title_zh": "“Adult crime; adult time”：居民追问少年暴力责任",
+      "url": "https://newyork.news12.com/adult-crime-adult-time-new-yorkers-pack-cadman-plaza-park-demanding-accountability-for-teens-responsible-for-brutal-thanksgiving-eve-subway-slaying",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:media_coverage:news12-adult-crime-rally"
+      ],
+      "checked_at": "2026-12-06T15:33:34Z",
+      "published_at": "2026-12-06T02:12:00Z"
+    },
+    {
+      "id": "rally-c9e0c97d0ba1",
+      "city": "纽约",
+      "publisher": "FOX5 New York",
+      "title_zh": "布鲁克林大桥游行现场发言",
+      "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk",
+      "date": "2026-12-05",
+      "date_kind": "event",
+      "event_date": "2026-12-05",
+      "format": "现场视频",
+      "source_records": [
+        "site-data.json:media_coverage:fox5-treyger",
+        "site-data.json:media_coverage:fox5-foy"
+      ],
+      "highlights": [
+        {
+          "title": "Mark Treyger：亚裔与犹太社区相互保护",
+          "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1370s"
+        },
+        {
+          "title": "Kirsten John Foy：为受害者支持和预防暴力投入经费",
+          "url": "https://www.youtube.com/watch?v=hQZ28uz7hyk&t=1194s"
+        }
+      ]
+    },
+    {
+      "id": "rally-0a20f041bb07",
+      "city": "芝加哥",
+      "publisher": "芝加哥时报",
+      "title_zh": "芝加哥中国城声援集会：现场采访与照片",
+      "url": "https://chicagochinesetimes.com/2026/12/05/华人怒吼：我们只想平安回家！纽约华裔厨师梁杰/",
+      "date": "2026-12-05",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "新闻报道",
+      "source_records": [
+        "site-data.json:thanks.activities:chicago-rally-20261205"
+      ]
+    }
+  ]
 }

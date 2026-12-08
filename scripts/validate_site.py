@@ -213,11 +213,32 @@ for run in updates['runs']:
 
 toolkit = json.loads((ROOT / 'toolkit-data.json').read_text())
 printable_signs = toolkit['nyc_slogans'] + [p for group in toolkit['slogan_groups'] for p in group['pairs']]
+photo_ids = {str(p['id']) for p in toolkit['photos']}
+for group in toolkit.get('city_slogan_appendices', []):
+    require(bool(group.get('city')) and bool(group.get('event_date')), 'City sign appendix lacks event context')
+    require(bool(group.get('slogans')), 'Empty city sign appendix')
+    for sign in group.get('slogans', []):
+        require(str(sign.get('photo_id')) in photo_ids and bool(sign.get('source_url')), 'City sign lacks photo evidence or source')
+        require(bool(sign.get('text')) and bool(sign.get('translation')), 'City sign lacks original or translation')
+        if sign.get('print_url'):
+            printable_signs.append(sign)
 for sign in printable_signs:
     url = sign.get('print_url', '')
     require(bool(re.fullmatch(r'assets/toolkit/signs/[a-z0-9-]+\.pdf', url)), 'Missing or invalid English sign PDF')
     path = ROOT / url
     require(path.is_file() and path.read_bytes().startswith(b'%PDF-'), 'Missing print file: ' + url)
+
+report_urls = set()
+report_ids = set()
+for report in toolkit.get('rally_reports', []):
+    require(report.get('url', '').startswith('https://'), 'Rally report lacks HTTPS source')
+    require(report.get('url') not in report_urls, 'Duplicate rally report URL')
+    require(report.get('id') and report['id'] not in report_ids, 'Missing or duplicate rally report ID')
+    require(all(report.get(k) for k in ('city', 'publisher', 'title_zh', 'format', 'source_records')), 'Rally report lacks provenance or reader context')
+    require(report.get('date_kind') in ('published', 'event'), 'Rally report date kind unclear')
+    require(bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}', report.get('date', ''))), 'Rally report date invalid')
+    report_urls.add(report.get('url'))
+    report_ids.add(report.get('id'))
 
 if errors:
     raise SystemExit('\n'.join(errors))

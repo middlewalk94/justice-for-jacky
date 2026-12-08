@@ -27,7 +27,7 @@
 .embedded-toolkit .hero-links span{margin-left:8px;color:#93b6ae}
 .embedded-toolkit .toolkit-main{padding-top:43px;padding-bottom:25px}
 .embedded-toolkit .loading{padding:20px 0}
-.embedded-toolkit .toolkit-section{scroll-margin-top:24px}
+.embedded-toolkit .toolkit-section{scroll-margin-top:110px}
 .embedded-toolkit .toolkit-section+.toolkit-section{border-top:1px solid #cdd9d0;margin-top:52px;padding-top:33px}
 .embedded-toolkit .section-heading{display:flex;gap:17px;align-items:flex-start;margin-bottom:25px}
 .embedded-toolkit .section-number{font:30px/1.35 Georgia,serif;color:var(--green);padding-top:3px}
@@ -49,6 +49,21 @@
 .embedded-toolkit .photo-credit a{color:inherit}
 .embedded-toolkit .section-tail{margin-top:22px;font-size:13px;color:var(--muted)}
 .embedded-toolkit .section-tail a{font-weight:600}
+.embedded-toolkit .city-slogan-appendix{margin-top:36px;padding-top:25px;border-top:1px solid var(--line)}
+.embedded-toolkit .city-slogan-appendix>h3{font-size:21px;color:var(--green);margin-bottom:20px}
+.embedded-toolkit .rally-report-list{border-top:2px solid var(--green)}
+.embedded-toolkit .rally-report-row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.embedded-toolkit .rally-report-meta{display:flex;align-items:flex-start;flex-direction:column;gap:8px}
+.embedded-toolkit .rally-city{display:inline-block;background:#e9f0e9;color:var(--green);font-size:12px;font-weight:650;padding:3px 9px;border-radius:3px}
+.embedded-toolkit .rally-report-meta time{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.embedded-toolkit .rally-report-byline{font-size:12px;color:var(--muted);margin-bottom:5px}
+.embedded-toolkit .rally-report-copy h3{font-size:18px;line-height:1.6}
+.embedded-toolkit .rally-report-copy h3 a{text-decoration:none}
+.embedded-toolkit .rally-report-copy h3 a:hover{text-decoration:underline}
+.embedded-toolkit .report-highlights{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin-top:10px;font-size:12px}
+@media(max-width:650px){.embedded-toolkit .rally-report-row{grid-template-columns:1fr;gap:10px;padding:20px 0}
+.embedded-toolkit .rally-report-meta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.embedded-toolkit .rally-report-copy h3{font-size:16px}}
 .embedded-toolkit .poster-strip{display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid #cfded1;background:#edf3ec;border-radius:6px;padding:24px;margin-bottom:24px}
 .embedded-toolkit .poster-strip h3{font-size:19px;margin-bottom:5px}
 .embedded-toolkit .poster-strip p{font-size:13px;color:#48605f}

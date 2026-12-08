@@ -95953,6 +95953,18 @@
         "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007"
       ],
       "note": "Read 全国城市总控表 A1:K12 and export drawing anchors; added 5 tentative 12/12 planning entries, kept all confirmed schedules and existing observation times. Added 4 regional group links to existing upcoming cards. Links select each city row through column E; group QR images and personal WeChat IDs are not published. Atlanta E11 has no QR yet. LA row states group is full. No source Sheet edits, registration or outreach."
+    },
+    {
+      "at": "2026-12-08T03:51:45.879081Z",
+      "type": "user_requested_unified_rally_reports_and_city_sign_appendices",
+      "updated_record_ids": [
+        "toolkit-media-reference",
+        "toolkit-nyc-signs"
+      ],
+      "report_count": 31,
+      "migrated_existing_toolkit_reports": 15,
+      "added_from_existing_site_records": 16,
+      "note": "Removed standalone NYC gallery; retained photos used by sign evidence cards. Combined existing verified site sources into one bottom report list, preserving observation times. Future city sign appendices render after NYC only when supported by actual event evidence. No new web research or source freshness claims."
     }
   ]
 }
