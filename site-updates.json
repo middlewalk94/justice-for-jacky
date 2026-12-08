@@ -13477,6 +13477,22 @@
         "checked_at": "2026-12-07T23:31:19.865478Z",
         "event_id": "brooklyn-vigil-20261212",
         "coverage": "Public flyer visually read; article independently confirms date, time and intersection."
+      },
+      {
+        "event_id": "fremont-tricity-vigil-20261212",
+        "url": "https://www.cbcsfbay.org/contact",
+        "checked_at": "2026-12-08T05:23:48Z",
+        "status": "partial",
+        "note": "Official CBC public email/telephone/contact form verified. Date/time/address are from user-supplied announcement, not independently obtained from this page. Homepage/calendar did not expose event; Facebook access limited.",
+        "schedule_evidence": {
+          "source_kind": "user_supplied_announcement",
+          "source_label": "用户提供的 Fremont／Tri-City 活动公告",
+          "published_at": null,
+          "checked_at": "2026-12-08T05:24:48.390015Z",
+          "confirmed_date": "2026-12-12",
+          "time_status": "listed_in_supplied_announcement",
+          "note": "Supplied announcement lists Saturday December12,2026 3:30–4:30PM, Free Speech Courthouse Plaza,39439Paseo Padre Parkway atWalnut Avenue,FremontCA94538 andCBC branding. Exact public event announcement URL not found; official contact page verifies organization/contact only. No poster image republished."
+        }
       }
     ],
     "local_activity_discovery": {
@@ -96300,7 +96316,7 @@
     "last_credible_posts_check_at": "2026-12-08T05:10:37.558445Z",
     "last_action_guide_update_at": "2026-12-08T05:13:53.146788Z",
     "last_case_progress_update_at": "2026-12-08T05:09:36.002865Z",
-    "last_local_actions_update_at": "2026-12-07T23:31:19.865478Z"
+    "last_local_actions_update_at": "2026-12-08T05:24:48.390015Z"
   },
   "editorial_changes": [
     {
@@ -97057,6 +97073,14 @@
         "uca-national-dec12"
       ],
       "note": "Removed event poster galleries, local event poster assets, direct event-image links and the dated UCA event poster from the toolkit. Preserved event details, article/registration/contact links and general memorial/sign materials. No source observations refreshed."
+    },
+    {
+      "at": "2026-12-08T05:24:48.390015Z",
+      "type": "add_fremont_under_bay_area",
+      "added_ids": [
+        "fremont-tricity-vigil-20261212"
+      ],
+      "note": "Added user-supplied Fremont/Tri-City December12 15:30–16:30PST announcement as a separate activity under the existing bay-area pill. Verified CBC official contact page; no exact public event announcement URL obtained. No event poster uploaded; existing source observation times unchanged."
     }
   ],
   "run_archives": [

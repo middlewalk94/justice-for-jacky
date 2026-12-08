@@ -10274,6 +10274,73 @@
           }
         },
         {
+          "id": "fremont-tricity-vigil-20261212",
+          "city_id": "bay-area",
+          "city": "旧金山湾区 · California",
+          "date": "2026-12-12",
+          "time_label": "15:30–16:30 PST（美西）",
+          "timezone": "America/Los_Angeles",
+          "title": "Fremont／Tri-City 纪念集会",
+          "location": "Free Speech Courthouse Plaza，39439 Paseo Padre Parkway（Walnut Avenue 路口），Fremont, CA 94538",
+          "organizer": "华益 Citizens for Better Community（CBC）",
+          "detail": "Fremont／Tri-City 社区纪念集会，悼念梁杰才。活动安排以主办方最新通知为准。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://www.cbcsfbay.org/contact",
+              "label": "主办方 CBC 联系页 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://www.cbcsfbay.org/contact"
+          ],
+          "checked_at": "2026-12-08T05:24:48.390015Z",
+          "schedule_evidence": {
+            "source_kind": "user_supplied_announcement",
+            "source_label": "用户提供的 Fremont／Tri-City 活动公告",
+            "published_at": null,
+            "checked_at": "2026-12-08T05:24:48.390015Z",
+            "confirmed_date": "2026-12-12",
+            "time_status": "listed_in_supplied_announcement",
+            "note": "Supplied announcement lists Saturday December12,2026 3:30–4:30PM, Free Speech Courthouse Plaza,39439Paseo Padre Parkway atWalnut Avenue,FremontCA94538 andCBC branding. Exact public event announcement URL not found; official contact page verifies organization/contact only. No poster image republished."
+          },
+          "participation": {
+            "note": "可向 CBC 确认最新活动安排；以下为机构公开联系渠道。",
+            "links": [
+              {
+                "url": "https://www.cbcsfbay.org/contact",
+                "label": "CBC 官方联系表单 ↗",
+                "kind": "contact",
+                "scope": "机构通用咨询，可确认本场安排",
+                "evidence_urls": [
+                  "https://www.cbcsfbay.org/contact"
+                ],
+                "verified_at": "2026-12-08T05:23:48Z"
+              },
+              {
+                "url": "mailto:cbcoutreach20@gmail.com",
+                "label": "邮件：cbcoutreach20@gmail.com",
+                "kind": "contact",
+                "scope": "CBC 公开机构邮箱",
+                "evidence_urls": [
+                  "https://www.cbcsfbay.org/contact"
+                ],
+                "verified_at": "2026-12-08T05:23:48Z"
+              },
+              {
+                "url": "tel:+15107706160",
+                "label": "电话：(510) 770-6160",
+                "kind": "contact",
+                "scope": "CBC 公开联系电话",
+                "evidence_urls": [
+                  "https://www.cbcsfbay.org/contact"
+                ],
+                "verified_at": "2026-12-08T05:23:48Z"
+              }
+            ]
+          }
+        },
+        {
           "id": "brooklyn-vigil-20261212",
           "city_id": "new-york",
           "city": "纽约 · New York",
