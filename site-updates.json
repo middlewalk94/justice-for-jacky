@@ -95984,6 +95984,16 @@
         "shared-navigation"
       ],
       "note": "Renamed the share tab and page heading to 请支持X舆论导向 across navigation, metadata, site-data and redirect fallback. No post content, source checks or sorting changed."
+    },
+    {
+      "at": "2026-12-08T04:09:03.710903Z",
+      "type": "user_requested_accountability_rally_slogans",
+      "updated_record_ids": [
+        "toolkit-slogans",
+        "toolkit-print-signs"
+      ],
+      "added_slogans": 4,
+      "note": "Added one News12-documented NYC rally slogan and three clearly labelled advocacy adaptations on adult trials, soft-on-crime policies, and repeat violent offenders. News12 and ABC7 originals read today; existing verified Zhuang and Chell source records reused with their original timestamps. Retained all existing slogans; six themes with two or three slogans each. English-only single-page print versions and bilingual copy buttons preserved."
     }
   ]
 }

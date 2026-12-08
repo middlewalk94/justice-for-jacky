@@ -196,6 +196,67 @@
   ],
   "slogan_groups": [
     {
+      "title": "少年重罪与成人审判",
+      "pairs": [
+        {
+          "zh": "犯成人重罪，担成人刑责。",
+          "en": "Adult crime. Adult time.",
+          "source_label": "纽约现场标语 · News12",
+          "source_url": "https://newyork.news12.com/adult-crime-adult-time-new-yorkers-pack-cadman-plaza-park-demanding-accountability-for-teens-responsible-for-brutal-thanksgiving-eve-subway-slaying",
+          "source_kind": "nyc_report",
+          "source_quote": "Adult crime; adult time",
+          "source_checked_at": "2026-12-08T04:09:03.710903Z",
+          "print_url": "assets/toolkit/signs/adult-crime-adult-time-9520a872.pdf"
+        },
+        {
+          "zh": "既然能杀人，就应按成人程序受审。",
+          "en": "Old enough to kill. Old enough to be tried as an adult.",
+          "source_label": "倡议改写 · 家属律师采访",
+          "source_url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
+          "source_kind": "adapted",
+          "source_quote": "the law should be flexible enough to treat you as someone who behaved that way",
+          "source_checked_at": "2026-12-08T04:09:03.710903Z",
+          "print_url": "assets/toolkit/signs/old-enough-to-kill-old-enough-to-be-tried-as-an-adult-7b4ee4bd.pdf"
+        },
+        {
+          "zh": "要求按成人程序审判",
+          "en": "Try them as adults",
+          "source_label": "Tiffany Fong · X 原帖",
+          "source_url": "https://x.com/TiffanyFong/status/2129041772709810541",
+          "source_kind": "x",
+          "source_quote": "Try them as adults",
+          "print_url": "assets/toolkit/signs/try-them-as-adults-7f3f0bc8.pdf"
+        }
+      ]
+    },
+    {
+      "title": "拒绝纵容暴力",
+      "pairs": [
+        {
+          "zh": "拒绝纵容犯罪的政策。",
+          "en": "No more soft-on-crime policies.",
+          "source_label": "倡议改写 · 庄文怡公开诉求",
+          "source_url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+          "source_kind": "adapted",
+          "source_quote": "Ensuring we are not soft on crime",
+          "source_record_id": "2129694327370883512",
+          "source_checked_at": "2026-12-07T21:17:08.835166Z",
+          "print_url": "assets/toolkit/signs/no-more-soft-on-crime-policies-2b9791ad.pdf"
+        },
+        {
+          "zh": "停止对反复施暴者抓了又放。",
+          "en": "End catch-and-release for violent repeat offenders.",
+          "source_label": "倡议改写 · 审前释放改革诉求",
+          "source_url": "https://x.com/JohnMChell/status/2130001409407959256",
+          "source_kind": "adapted",
+          "source_context": "Policy slogan proposed in response to calls for preventing repeat violence and considering public safety in pretrial release. Not a verbatim Chell quotation or a statement of current law.",
+          "source_record_id": "2129027948925555128",
+          "source_checked_at": "2026-12-07T18:45:29.718115Z",
+          "print_url": "assets/toolkit/signs/end-catch-and-release-for-violent-repeat-offenders-58111fba.pdf"
+        }
+      ]
+    },
+    {
       "title": "司法追责",
       "pairs": [
         {
@@ -206,15 +267,6 @@
           "source_kind": "nyc",
           "source_quote": "JUSTICE FOR\nJACKY JIE CAI\nLIANG",
           "print_url": "assets/toolkit/signs/justice-for-jacky-jie-cai-liang-454b1165.pdf"
-        },
-        {
-          "zh": "要求按成人程序审判",
-          "en": "Try them as adults",
-          "source_label": "Tiffany Fong · X 原帖",
-          "source_url": "https://x.com/TiffanyFong/status/2129041772709810541",
-          "source_kind": "x",
-          "source_quote": "Try them as adults",
-          "print_url": "assets/toolkit/signs/try-them-as-adults-7f3f0bc8.pdf"
         },
         {
           "zh": "轻判即是漠视生命",

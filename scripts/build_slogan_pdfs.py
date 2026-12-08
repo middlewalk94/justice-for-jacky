@@ -29,6 +29,10 @@ LAYOUTS = {
     'PREVENT THE NEXT ATTACK, PROTECT OUR CITY': ['PREVENT THE', 'NEXT ATTACK,', 'PROTECT', 'OUR CITY'],
     'ASIAN LIVES MATTER': ['ASIAN', 'LIVES', 'MATTER'],
     'TRY THEM AS ADULTS': ['TRY THEM', 'AS ADULTS'],
+    'ADULT CRIME. ADULT TIME.': ['ADULT CRIME.', 'ADULT TIME.'],
+    'OLD ENOUGH TO KILL. OLD ENOUGH TO BE TRIED AS AN ADULT.': ['OLD ENOUGH', 'TO KILL.', 'OLD ENOUGH', 'TO BE TRIED', 'AS AN ADULT.'],
+    'NO MORE SOFT-ON-CRIME POLICIES.': ['NO MORE', 'SOFT-ON-CRIME', 'POLICIES.'],
+    'END CATCH-AND-RELEASE FOR VIOLENT REPEAT OFFENDERS.': ['END', 'CATCH-AND-RELEASE', 'FOR VIOLENT', 'REPEAT OFFENDERS.'],
     'LENIENCY IS IGNORING LIVES!': ['LENIENCY', 'IS IGNORING', 'LIVES!'],
     'THE BUCK STOPS WITH YOU.': ['THE BUCK', 'STOPS WITH', 'YOU.'],
     'NO MORE SILENCE. NO MORE VIOLENCE.': ['NO MORE', 'SILENCE.', 'NO MORE', 'VIOLENCE.'],
@@ -36,6 +40,11 @@ LAYOUTS = {
     'PREVENT THE NEXT ATTACK. PROTECT OUR CITY.': ['PREVENT THE', 'NEXT ATTACK.', 'PROTECT', 'OUR CITY.'],
     'STOP ASIAN HATE!': ['STOP', 'ASIAN', 'HATE!'],
     'ALL LIVES MATTER!': ['ALL', 'LIVES', 'MATTER!'],
+}
+
+# A dense five-line sign needs extra vertical clearance on home printers.
+SIZE_LIMITS = {
+    'OLD ENOUGH TO KILL. OLD ENOUGH TO BE TRIED AS AN ADULT.': 107,
 }
 
 
@@ -89,6 +98,7 @@ def build(font_path):
         lines = choose_lines(text, raster_font)
         assert ' '.join(lines) == text, 'Print layout changed source wording'
         size, boxes, heights, height = dimensions(lines, raster_font)
+        size = min(size, SIZE_LIMITS.get(text, size))
         doc = canvas.Canvas(str(path), pagesize=(PAGE_WIDTH, PAGE_HEIGHT),
                             pageCompression=1, invariant=1)
         doc.setTitle(text)
