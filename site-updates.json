@@ -95909,6 +95909,17 @@
       "reference_spreadsheet": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007",
       "reference_range": "全国城市总控表!A1:K15",
       "note": "Read city coordinator cells and visually confirmed four over-grid WeChat QR images in the shared source sheet. Extracted original PNGs from native XLSX export without image alteration; decoded four weixin.qq.com/g URLs. Published city coordination separately from confirmed event announcements. Do not infer personal names, link Boston contact to a particular already-listed event, or invent missing schedules. Existing event observations and status remain unchanged. QR destinations decoded only; no group joined or message sent."
+    },
+    {
+      "at": "2026-12-08T02:31:41.617897Z",
+      "type": "user_requested_community_hub_and_sheet_only_contacts",
+      "updated_record_ids": [
+        "community-navigation",
+        "header-local-actions",
+        "city-coordination-sheet",
+        "embedded-toolkit"
+      ],
+      "note": "Remove city contact cards, individual WeChat IDs, direct group links and four published QR assets. Route coordinator enquiries to the source spreadsheet. Group local activities, printable toolkit, and community support into three clear views within the existing community page; replace header toolkit link with a local activity button. Existing event facts and observation times unchanged."
     }
   ]
 }
