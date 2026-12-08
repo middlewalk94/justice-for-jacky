@@ -292,5 +292,12 @@
     "ko": "주요 언론 보도 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
     "ja": "主要メディアの報道 | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
     "vi": "Tin tức từ báo chí chính thống | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "本网站使用 Google Analytics 统计访问量，不记录按钮或导航点击。": {
+    "en": "This site uses Google Analytics to count visits, without tracking button or navigation clicks.",
+    "zh-Hant": "本網站使用 Google Analytics 統計造訪量，不記錄按鈕或導覽點擊。",
+    "ko": "이 사이트는 Google Analytics로 방문 수를 집계하며, 버튼이나 탐색 메뉴 클릭은 추적하지 않습니다.",
+    "ja": "このサイトは Google Analytics でアクセス数を集計します。ボタンやナビゲーションのクリックは記録しません。",
+    "vi": "Trang web dùng Google Analytics để thống kê lượt truy cập, không theo dõi thao tác nhấp vào nút hoặc mục điều hướng."
   }
 }

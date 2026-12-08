@@ -96055,6 +96055,15 @@
         "shared-header"
       ],
       "note": "Restored deep teal/green interface with warm cream surfaces, sage panels and gold emphasis. Hero actions use gold, cream and outlined treatments; links and selected navigation use evergreen. Preserved layout, all six languages, source data and printable assets. No source freshness timestamps changed."
+    },
+    {
+      "at": "2026-12-08T04:58:06.632360Z",
+      "type": "user_requested_visits_only_analytics",
+      "updated_record_ids": [
+        "analytics",
+        "shared-header-translations"
+      ],
+      "note": "Prepared page-visit-only GA4 code and disabled custom click events. Measurement ID remains empty pending Google Analytics login and stream configuration; tracking is not active. Enhanced measurement must be disabled before activation. No source freshness timestamps changed."
     }
   ]
 }
