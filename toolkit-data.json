@@ -1,0 +1,487 @@
+{
+  "event": "2026年12月5日纽约游行",
+  "nyc_slogans": [
+    {
+      "id": "justice-for-jacky",
+      "text": "JUSTICE FOR\nJACKY JIE CAI\nLIANG",
+      "translation": "为梁杰才讨回公道",
+      "photo_id": "036",
+      "caption": "扩音器旁的粉色牌写着完整姓名；同款标语亦见于前排照片。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg"
+    },
+    {
+      "id": "no-justice-no-peace",
+      "text": "NO JUSTICE\nNO PEACE",
+      "translation": "没有正义，就没有安宁",
+      "photo_id": "027",
+      "caption": "左侧黄色手写牌下半部的两行文字；上半部另写有 Justice for Jacky。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_027.jpg"
+    },
+    {
+      "id": "stop-asian-hate",
+      "text": "STOP\nASIAN\nHATE!!",
+      "translation": "停止仇恨亚裔！！",
+      "photo_id": "044",
+      "caption": "前排参与者举着红底白字的 STOP ASIAN HATE!! 标语。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+    },
+    {
+      "id": "stand-against-racism",
+      "text": "STAND\nAGAINST\nRACISM!",
+      "translation": "站出来反对种族歧视！",
+      "photo_id": "044",
+      "caption": "前排后方高举的红蓝标语牌；保留原牌末尾的感叹号。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+    },
+    {
+      "id": "protect-our-city",
+      "text": "PREVENT THE\nNEXT ATTACK,\nPROTECT\nOUR CITY",
+      "translation": "防止下一次袭击，守护我们的城市",
+      "photo_id": "044",
+      "caption": "桥上队伍中部的白底黑字牌，完整四行清晰可见。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg"
+    },
+    {
+      "id": "asian-lives-matter",
+      "text": "ASIAN\nLIVES\nMATTER",
+      "translation": "亚裔的生命也重要",
+      "photo_id": "059",
+      "caption": "集会现场的纸板手写标语特写，三行原文全部清晰可见。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "id": "036",
+      "title_zh": "扩音器领呼与现场标语",
+      "description_zh": "领呼者持扩音器，周围可见正义诉求标语；适合参考带领口号与现场组织。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-036.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "044",
+      "title_zh": "跨桥游行前排与肖像横幅",
+      "description_zh": "前排队伍、肖像横幅与大桥结构同时入镜，适合活动回顾与大幅打印。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-044.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "059",
+      "title_zh": "Asian Lives Matter手写标语",
+      "description_zh": "纸板标语的清晰特写，适合参考简洁字数、黑白对比与远距离可读性。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-059.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "027",
+      "title_zh": "游行队伍前排与受害者肖像横幅",
+      "description_zh": "队伍出发时，前排参与者举肖像与反仇恨标语，适合展示组织与横幅的实际样式。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_027.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-027.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "039",
+      "title_zh": "Stop Violence 手写标语",
+      "description_zh": "手写标牌、花束与现场参与者，可参考黑白大字的呈现方式。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_039.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-039.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6807,
+      "height": 4538,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "029",
+      "title_zh": "布鲁克林大桥游行全景",
+      "description_zh": "桥塔与密集队伍构成清晰全景，适合作为海报或活动回顾的大幅背景。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_029.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-029.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "049",
+      "title_zh": "受害者肖像与共同安全诉求",
+      "description_zh": "前排参与者举肖像、共同安全与正义标语；适合参考诉求如何放在一起呈现。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_049.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-049.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    },
+    {
+      "id": "060",
+      "title_zh": "市政厅附近集会全景",
+      "description_zh": "人群、标语与市政建筑同框，适合展示游行终点与集会规模。",
+      "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_060.jpg",
+      "author": "Yang Li",
+      "date": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Yang Li / Wikimedia Commons, CC BY-SA 4.0",
+      "src": "assets/toolkit/nyc-060.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5%2C_2026_-_060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9984,
+      "height": 6656,
+      "preview_width": 1280,
+      "preview_height": 853
+    }
+  ],
+  "slogan_groups": [
+    {
+      "title": "公正与司法追责",
+      "pairs": [
+        {
+          "zh": "为梁杰才讨公道",
+          "en": "Justice for Jacky Liang"
+        },
+        {
+          "zh": "彻查真相，依法追责",
+          "en": "Investigate fully. Hold offenders accountable."
+        },
+        {
+          "zh": "彻查一切可能的仇恨动机",
+          "en": "Investigate every possible bias motive."
+        },
+        {
+          "zh": "少年暴力，必须严肃追责",
+          "en": "Serious youth violence demands accountability."
+        },
+        {
+          "zh": "受害者的生命，不能被遗忘",
+          "en": "Victims must never be forgotten."
+        },
+        {
+          "zh": "公道不应随热度消失",
+          "en": "Justice must outlast the headlines."
+        }
+      ]
+    },
+    {
+      "title": "政府问责与兑现承诺",
+      "pairs": [
+        {
+          "zh": "具体诉求。明确责任。实际行动。",
+          "en": "Concrete demands. Accountability. Action."
+        },
+        {
+          "zh": "市长、州长：把承诺变成行动",
+          "en": "Mayor. Governor. Turn promises into action."
+        },
+        {
+          "zh": "谁负责？何时落实？",
+          "en": "Who is responsible? What is the deadline?"
+        },
+        {
+          "zh": "安全承诺，要有预算和期限",
+          "en": "Safety promises need budgets and deadlines."
+        },
+        {
+          "zh": "每一项承诺，都要有交代",
+          "en": "Every promise needs follow-through."
+        },
+        {
+          "zh": "游行结束，真正的工作还没有结束",
+          "en": "The march is over. The work is not."
+        }
+      ]
+    },
+    {
+      "title": "亚裔与华人的生命和尊严",
+      "pairs": [
+        {
+          "zh": "亚裔的安全，不可忽视",
+          "en": "Asian safety cannot be ignored."
+        },
+        {
+          "zh": "华人的生命，同样值得守护",
+          "en": "Chinese lives deserve equal protection."
+        },
+        {
+          "zh": "我们不是隐形的受害者",
+          "en": "We are not invisible victims."
+        },
+        {
+          "zh": "亚裔受害者，值得同等关注",
+          "en": "Asian victims deserve equal attention."
+        },
+        {
+          "zh": "停止反亚裔暴力",
+          "en": "Stop anti-Asian violence."
+        },
+        {
+          "zh": "我们的尊严，不容轻视",
+          "en": "Our dignity is not optional."
+        }
+      ]
+    },
+    {
+      "title": "公共安全：每一个人都能平安回家",
+      "pairs": [
+        {
+          "zh": "让每一个人平安回家",
+          "en": "Safe rides home for all."
+        },
+        {
+          "zh": "下班回家，不该危及生命",
+          "en": "Getting home from work should not cost a life."
+        },
+        {
+          "zh": "安全地铁，安全街区",
+          "en": "Safe subways. Safe neighborhoods."
+        },
+        {
+          "zh": "夜班劳动者，也要安全回家",
+          "en": "Night-shift workers deserve safe rides home."
+        },
+        {
+          "zh": "公共安全，是每个人的需要",
+          "en": "Public safety is for everyone."
+        },
+        {
+          "zh": "防止下一场悲剧，现在行动",
+          "en": "Prevent the next tragedy. Act now."
+        }
+      ]
+    },
+    {
+      "title": "联合跨社群力量",
+      "pairs": [
+        {
+          "zh": "感谢每一位站出来的你",
+          "en": "Thank you for standing with us."
+        },
+        {
+          "zh": "不同社群，共同守护生命",
+          "en": "Different communities. Shared humanity."
+        },
+        {
+          "zh": "为梁杰才发声，为每个人的安全行动",
+          "en": "Justice for Jacky. Safety for everyone."
+        },
+        {
+          "zh": "你为我们发声，我们与你并肩",
+          "en": "You stand with us. We stand with you."
+        },
+        {
+          "zh": "不把任何社群，留在恐惧之中",
+          "en": "No community should live in fear."
+        },
+        {
+          "zh": "把声援变成持续行动",
+          "en": "Turn solidarity into lasting action."
+        }
+      ]
+    },
+    {
+      "title": "媒体责任与持续报道",
+      "pairs": [
+        {
+          "zh": "准确报道，纠正错误",
+          "en": "Report the facts. Correct the record."
+        },
+        {
+          "zh": "受害者值得被准确呈现",
+          "en": "Victims deserve accurate reporting."
+        },
+        {
+          "zh": "跟进承诺，报道结果",
+          "en": "Track the promises. Report the results."
+        },
+        {
+          "zh": "报道不能在热度之后结束",
+          "en": "Keep reporting after the headlines fade."
+        }
+      ]
+    }
+  ],
+  "poster": {
+    "pdf": "assets/toolkit/site-poster.pdf",
+    "png": "assets/toolkit/site-poster.png"
+  },
+  "news": [
+    {
+      "publisher": "Gothamist / WNYC",
+      "author": "Carol Chen",
+      "date": "2026-12-05",
+      "title_zh": "Cadman Plaza集会、参与者与标语",
+      "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+      "description_zh": "现场报道及Carol Chen拍摄的集会照片，适合参考标语、人群与社区组织参与方式。"
+    },
+    {
+      "publisher": "世界日报",
+      "author": "刘梓祁",
+      "date": "2026-12-05",
+      "title_zh": "跨桥游行多图报道",
+      "url": "https://www.worldjournal.com/wj/story/121470/9922750",
+      "description_zh": "包含多张记者拍摄的游行照片，可观察中英文标语、亲属及民选官员的现场参与。"
+    },
+    {
+      "publisher": "Documented",
+      "author": "Aorui Pi",
+      "date": "2026-12-07",
+      "title_zh": "12/5游行照片与家属现场发言",
+      "url": "https://documentedny.com/2026/12/07/jacky-jie-cai-liang-protest/",
+      "description_zh": "移民新闻机构的现场摄影报道，摄影为Aorui Pi。"
+    },
+    {
+      "publisher": "Yahoo News",
+      "author": "Kate Murphy；照片署名含 Ryan Murphy/Getty Images、Xavier Diaz/AdMedia/MediaPunch/IPX via AP、Katie Godowski/MediaPunch/IPX via AP",
+      "date": "2026-12-07",
+      "title_zh": "纽约及多城市声援照片汇集",
+      "url": "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html",
+      "description_zh": "图集包含纽约跨桥队伍与Cadman Plaza现场；逐图保留摄影和通讯社署名。"
+    },
+    {
+      "publisher": "ABC7 New York",
+      "author": "Marcus Solis、CeFaan Kim；视频记者Brian Shlonsky",
+      "date": "2026-12-05",
+      "title_zh": "游行视频、家属诉求及现场报道",
+      "url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+      "description_zh": "报道家属希望把悲痛化为团结，以及每个人安全回家的诉求。"
+    }
+  ],
+  "youtube": [
+    {
+      "publisher": "Eyewitness News ABC7NY",
+      "date": "2026-12-05",
+      "title": "March held after chef dies from injuries in subway attack",
+      "url": "https://www.youtube.com/watch?v=ABQLNugU3Uc",
+      "description_zh": "Brian Shlonsky的游行现场报道，适合看现场标语、队伍与参与者表达。"
+    },
+    {
+      "publisher": "FOX 5 New York",
+      "date": "2026-12-05",
+      "title": "Thousands march in NYC demanding justice after deadly subway attack",
+      "url": "https://www.youtube.com/watch?v=KUTEACYhths",
+      "description_zh": "从Cadman Plaza跨桥至市政厅的游行新闻片段。"
+    },
+    {
+      "publisher": "CBS Evening News",
+      "date": "2026-12-05",
+      "title": "Thousands protest in New York City after death of Chinese immigrant beaten on subway",
+      "url": "https://www.youtube.com/watch?v=srjpGwgoYgY",
+      "description_zh": "Katrina Kaufman的全国新闻报道，包含集会与游行画面。"
+    },
+    {
+      "publisher": "PIX11 News",
+      "date": "2026-12-05",
+      "title": "Thousands march across Brooklyn Bridge in memory of Jacky Liang",
+      "url": "https://www.youtube.com/watch?v=em50awY6m4A",
+      "description_zh": "纽约地方电视台游行现场报道。"
+    },
+    {
+      "publisher": "COMA / Chinatown Organization for Media Awakening",
+      "date": "2026-12-05",
+      "title": "Justice for Jacky Jie Cai Liang March, Cadman Plaza to City Hall, via Brooklyn Bridge Dec. 5, 2026",
+      "url": "https://www.youtube.com/watch?v=JKplXFVeWbM",
+      "description_zh": "社区媒体的游行记录，可参考路线、现场参与和活动组织。"
+    }
+  ],
+  "x_media": [
+    {
+      "publisher": "Oliya Scootercaster / FreedomNews.TV",
+      "author": "Video by Jonathan Fernandes",
+      "date": "2026-12-05",
+      "title_zh": "跨桥游行原始现场视频",
+      "url": "https://x.com/ScooterCasterNY/status/2129303512559632753",
+      "description_zh": "112秒现场视频；优先链接记者原帖。授权联系以原帖所列FreedomNews.TV为准。",
+      "duration_seconds": 112.734
+    },
+    {
+      "publisher": "Council Member Susan Zhuang",
+      "date": "2026-12-05",
+      "title_zh": "No more silence. No more violence.",
+      "url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
+      "description_zh": "市议员发布的60秒竖屏视频，适合参考领呼、游行现场与简短口号。",
+      "duration_seconds": 60
+    },
+    {
+      "publisher": "Council Member Susan Zhuang",
+      "date": "2026-12-06",
+      "title_zh": "游行之后的调查、巡逻与追责诉求",
+      "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+      "description_zh": "127秒FOX5片段，由市议员原帖列出彻查仇恨动机、增加地铁巡逻与追责三项诉求。",
+      "duration_seconds": 127.6
+    },
+    {
+      "publisher": "CBS News",
+      "date": "2026-12-05（纽约时间）",
+      "title_zh": "游行新闻照片组",
+      "url": "https://x.com/CBSNews/status/2129396595510673485",
+      "description_zh": "六张新闻图片，适合作为新闻呈现与社交传播参考；这是图片帖，不是视频。",
+      "type": "photo"
+    },
+    {
+      "publisher": "Yiatin Chu",
+      "date": "2026-12-05",
+      "title_zh": "跨桥游行的人群与标语照片",
+      "url": "https://x.com/ycinnewyork/status/2129297460233408865",
+      "description_zh": "现场照片原帖，包含跨桥队伍、标语与声援诉求。",
+      "type": "photo"
+    }
+  ],
+  "photo_usage": "照片：Yang Li / Wikimedia Commons，CC BY-SA 4.0。打印或发布时保留署名、来源与许可；有裁切或改动请注明，改编作品沿用相同许可。",
+  "source_date": "2026-12-07"
+}

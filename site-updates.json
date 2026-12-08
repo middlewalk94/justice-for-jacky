@@ -95770,6 +95770,18 @@
         }
       ],
       "note": "Clarify title, summary and accountability target using the existing verified post record and user correction. Preserve post URL, all metrics and original observation times; no new source freshness claim."
+    },
+    {
+      "at": "2026-12-08T01:15:13.598652Z",
+      "type": "user_requested_header_march_toolkit",
+      "updated_record_ids": [
+        "header-toolkit",
+        "toolkit-nyc-signs",
+        "toolkit-print-photos",
+        "toolkit-suggested-slogans",
+        "toolkit-media"
+      ],
+      "note": "Add standalone toolkit linked under shared hero photo and GoFundMe, without a navigation tab. Lead with 6 slogans verified in NYC Dec5 photos, 8 CC BY-SA photos and high-resolution source links; include 34 bilingual suggestions, poster, sourced media/video references; omit organizer runbook per user correction. Do not publish private Drive links or claim full-site freshness."
     }
   ]
 }

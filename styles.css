@@ -30,6 +30,7 @@ h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:norma
 .hero-photo figcaption{padding-top:3px;line-height:1.5}
 .hero-photo .header-fundraiser{display:inline-flex;align-items:center;min-height:28px;padding:4px 0;color:#bfcfd0;font-size:11px;line-height:1.5;text-decoration:underline;text-underline-offset:3px}
 .hero-photo .header-fundraiser:hover{color:#fff}
+.hero-photo .header-toolkit{display:block;width:fit-content;max-width:100%;padding:3px 0;color:var(--gold);font-size:11px;line-height:1.5;text-decoration:underline;text-underline-offset:3px}.hero-photo .header-toolkit:hover{color:#fff}.hero-photo .header-toolkit:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .hero-compact .hero-actions{margin-top:14px}
 .hero-compact .hero-inner{grid-template-columns:minmax(0,1fr) 195px;padding-top:25px;padding-bottom:25px;gap:12px 30px}
 .hero-copy{grid-column:1;grid-row:1;min-width:0}.hero-focus{grid-column:1;grid-row:2}
