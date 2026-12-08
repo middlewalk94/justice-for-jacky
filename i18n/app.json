@@ -2294,5 +2294,12 @@
     "ko": "{date} · 현재 발표된 심리일",
     "ja": "{date} · 現時点で公表されている審理日",
     "vi": "{date} · Ngày xét xử đã được công bố"
+  },
+  "菲律宾裔社群": {
+    "en": "Filipino community",
+    "zh-Hant": "菲律賓裔社群",
+    "ko": "필리핀계 커뮤니티",
+    "ja": "フィリピン系コミュニティ",
+    "vi": "Cộng đồng người Philippines"
   }
 }

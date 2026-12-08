@@ -1106,6 +1106,39 @@
       "source_records": [
         "site-data.json:thanks.activities:renton-vigil-20261206"
       ]
+    },
+    {
+      "id": "reuters-fort-lee-20261207",
+      "city": "李堡 · New Jersey",
+      "publisher": "Reuters",
+      "title_zh": "Reuters：新泽西州李堡烛光悼念",
+      "url": "https://www.youtube.com/watch?v=f7g01hGqqMQ",
+      "date": "2026-12-08",
+      "date_kind": "published",
+      "event_date": "2026-12-07",
+      "format": "现场视频",
+      "checked_at": "2026-12-08T11:14:49.098522+00:00",
+      "source_records": [
+        "site-data.json:thanks.activities:fort-lee-vigil-20261207"
+      ]
+    },
+    {
+      "id": "cbs-fort-lee-20261207",
+      "city": "李堡 · New Jersey",
+      "publisher": "CBS News",
+      "title_zh": "CBS News：李堡社区携蜡烛、鲜花与照片悼念梁杰才",
+      "url": "https://x.com/CBSNews/status/2130254529199247555",
+      "date": "2026-12-08",
+      "date_kind": "published",
+      "event_date": "2026-12-07",
+      "format": "新闻原帖",
+      "checked_at": "2026-12-08T11:14:49.098522+00:00",
+      "source_records": [
+        "site-data.json:thanks.activities:fort-lee-vigil-20261207"
+      ],
+      "published_at": "2026-12-08T10:53:52Z",
+      "views_snapshot": 4287,
+      "metrics_checked_at": "2026-12-08T11:09:06.487600+00:00"
     }
   ]
 }
