@@ -57,6 +57,15 @@
   const selector = document.getElementById('site-language');
   if (selector) {
     selector.value = locale;
+    // Keep the real selection while offering a clear English entry point on Chinese pages.
+    if (locale === 'zh-Hans' || locale === 'zh-Hant') {
+      const cover = document.createElement('span');
+      cover.className = 'language-cover';
+      cover.textContent = 'English';
+      cover.setAttribute('aria-hidden', 'true');
+      selector.insertAdjacentElement('afterend', cover);
+      selector.parentElement.classList.add('has-language-cover');
+    }
     selector.addEventListener('change', () => {
       const next = normalize(selector.value);
       if (!next || next === locale) return;

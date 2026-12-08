@@ -97081,6 +97081,11 @@
         "fremont-tricity-vigil-20261212"
       ],
       "note": "Added user-supplied Fremont/Tri-City December12 15:30–16:30PST announcement as a separate activity under the existing bay-area pill. Verified CBC official contact page; no exact public event announcement URL obtained. No event poster uploaded; existing source observation times unchanged."
+    },
+    {
+      "at": "2026-12-08T05:27:47.591690Z",
+      "type": "english_language_dropdown_cover_on_chinese",
+      "note": "Chinese interfaces show English on the closed language selector cover while retaining the actual Chinese selected value and all six native menu choices. Other locales and language persistence unchanged."
     }
   ],
   "run_archives": [
