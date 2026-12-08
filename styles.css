@@ -20,6 +20,7 @@ img{display:block;max-width:100%}[hidden]{display:none!important}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.13em;color:var(--gold);margin-bottom:15px}
 h1{font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:clamp(37px,4.5vw,58px);line-height:1.25;letter-spacing:.015em;font-weight:600}
 .headline-clause{display:inline-block}
+.headline-opening,.hero-compact h1 .headline-clause{display:block}
 h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:normal}
 .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
 .button{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:1px solid transparent;border-radius:4px;text-decoration:none;font-size:14px;font-weight:650;line-height:1.6;min-height:44px}
@@ -113,7 +114,7 @@ h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:norma
  html{scroll-padding-top:110px}.container{padding-left:20px;padding-right:20px}.hero-inner{grid-template-columns:1fr;padding-top:32px;padding-bottom:30px;gap:27px}
  h1{font-size:42px}
  .hero-actions{margin-top:22px;gap:9px}.hero-photo{width:100%;max-width:470px}.hero-photo figcaption{padding-top:11px;gap:2px}.hero-photo strong{font-size:16px}
- .hero-compact .hero-inner{grid-template-columns:minmax(0,1fr) 130px;gap:16px 15px;padding-top:21px;padding-bottom:21px}.hero-compact h1{font-size:24px}.hero-compact h1 br{display:block}.hero-compact .eyebrow{font-size:9px;letter-spacing:.06em}.hero-compact .hero-photo{grid-row:1;align-self:start}.hero-compact .hero-photo figcaption{padding-top:3px}
+ .hero-compact .hero-inner{grid-template-columns:minmax(0,1fr) 130px;gap:16px 15px;padding-top:21px;padding-bottom:21px}.hero-compact h1{font-size:clamp(18px,5vw,24px)}.hero-compact h1 br{display:block}.hero-compact .eyebrow{font-size:9px;letter-spacing:.06em}.hero-compact .hero-photo{grid-row:1;align-self:start}.hero-compact .hero-photo figcaption{padding-top:3px}
  .hero-focus{grid-column:1 / -1}.hero-priorities{font-size:17px}.hero-purpose{font-size:12px}
  .page-nav-inner{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:8px;padding-right:8px}.page-nav a{font-size:13px;padding:12px 5px 10px;border-bottom-width:2px}
  .page-main{padding-top:27px;padding-bottom:40px}.section-intro{margin-bottom:22px}.section-intro h2{font-size:26px}.section-intro>p{font-size:14px;line-height:1.85}
@@ -129,7 +130,7 @@ h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:norma
  .literacy-directory{gap:10px;margin-bottom:28px}.literacy-directory a{padding:13px}.literacy-directory strong{font-size:14px}.literacy-card{padding:21px;scroll-margin-top:112px}.literacy-card h4{font-size:19px}
  .milestone{grid-template-columns:1fr;gap:15px;padding:21px}.milestone header{padding-bottom:12px;border-bottom:1px solid var(--line)}.milestone .owner{margin-top:3px}.note-box{padding:18px 20px}.milestones-section{scroll-margin-top:112px}
 }
-@media(max-width:370px){.container{padding-left:16px;padding-right:16px}h1{font-size:38px}.hero-compact .hero-inner{grid-template-columns:1fr 105px}.hero-compact h1{font-size:22px}.post-card{padding:18px}.card-actions{gap:12px}.card-expanders summary{font-size:12px;padding:9px}.page-nav a{font-size:13px}}
+@media(max-width:370px){.container{padding-left:16px;padding-right:16px}h1{font-size:38px}.hero-compact .hero-inner{grid-template-columns:1fr 105px}.hero-compact h1{font-size:clamp(18px,5vw,24px)}.post-card{padding:18px}.card-actions{gap:12px}.card-expanders summary{font-size:12px;padding:9px}.page-nav a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.page-nav,.hero-actions,.card-expanders,.post-filters,.post-tools,.next-page,.literacy-directory{display:none}.hero{background:white;color:var(--ink)}.hero-photo{max-width:300px}.hero-photo figcaption,.hero-photo strong{color:var(--ink)}.hero-inner{padding-top:15px;padding-bottom:20px}.post-card,.petition-card,.contact-card,.literacy-card,.district-card,.timeline-event,.milestone{break-inside:avoid}.page-main{padding-top:20px}.post-card{box-shadow:none}}
 

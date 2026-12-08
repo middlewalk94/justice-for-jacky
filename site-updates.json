@@ -95869,6 +95869,17 @@
         "update": 10
       },
       "note": "Label the sharing feed default sort as default; use recorded views weighted by original-post intent (demand 1.6, advocacy 1.2, update 1.0), bounded to comparable reach. Retain pure views option; community sorting unchanged. Classify existing records using stored verified original text and prior statement-image review, without refreshing observations or changing published summaries/metrics."
+    },
+    {
+      "at": "2026-12-08T01:32:16.292014Z",
+      "type": "user_requested_nyc_march_title",
+      "updated_record_ids": [
+        "site-title",
+        "shared-hero",
+        "toolkit-editorial-slogan",
+        "downloadable-site-poster"
+      ],
+      "note": "Scope the site headline to the New York march; emphasize unfinished work and change still to come. Update six page titles, share metadata and one suggested toolkit slogan; preserve historical quotations, source content and metric observations. Synchronize downloadable PDF/PNG poster; verify mobile headline layout, poster QR and PDF links."
     }
   ]
 }

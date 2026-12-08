@@ -67,5 +67,5 @@
     const source=event.target.closest('a[data-track]');if(source)track(source.dataset.track,{item_id:source.dataset.itemId||'',destination:source.dataset.destination||'',link_url:source.href});
     else{const anchor=event.target.closest('a[href^="#"]');if(anchor)track('section_click',{section:anchor.hash.slice(1)});}
   });
-  fetch('toolkit-data.json?v=20261207-toolkit').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).then(render).catch(()=>{loading.innerHTML='工具包暂时未能载入。请刷新重试，或<a href="index.html">返回整合页</a>。';});
+  fetch('toolkit-data.json?v=20261207-nyc-title').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).then(render).catch(()=>{loading.innerHTML='工具包暂时未能载入。请刷新重试，或<a href="index.html">返回整合页</a>。';});
 })();
