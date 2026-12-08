@@ -96011,6 +96011,14 @@
         "https://www.cahf.us/contact"
       ],
       "note": "Added user-provided red/black sign and two sourced illustrated advocacy posters with original pixels and download links. Attached two supplied 4pm Boston flyers plus the public 3pm flyer to the existing activity; corrected unsupported latest-version ordering, retained history, and flagged unresolved start-time conflict. National poster QR decoded to a public action website, not a personal contact. CACA/NECAA blocked; no definitive organizer schedule verified. No other tabs or monitoring freshness timestamps refreshed."
+    },
+    {
+      "at": "2026-12-08T04:25:23.490551Z",
+      "type": "user_requested_public_url_rename",
+      "old_url": "https://middlewalk94.github.io/ccl/",
+      "new_url": "https://middlewalk94.github.io/justice-for-jacky/",
+      "repository": "middlewalk94/justice-for-jacky",
+      "note": "Updated public canonical/share URLs and publisher repository; preserve old ccl pages, query strings, fragments and downloaded assets through the organization root site. Existing task cadence and expiry unchanged."
     }
   ]
 }
