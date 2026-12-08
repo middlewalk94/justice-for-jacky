@@ -8,7 +8,7 @@
     "as_of_date": "2026-12-08",
     "metrics_checked": "浏览量截至各帖所标时间，未取得新计数的保留原快照。",
     "metrics_note": "浏览量截至各帖所标时间，非实时数字。",
-    "post_count": 142,
+    "post_count": 143,
     "timeline_event_count": 55,
     "milestone_count": 7,
     "layout": {
@@ -21,7 +21,7 @@
     "x_links_updated": "2026-12-08 00:16 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "share_default_by_reach_and_intent; community_recorded_views_descending",
-    "share_post_count": 83,
+    "share_post_count": 84,
     "community_post_count": 59,
     "latest_content_check_at": "2026-12-08T08:16:46.157448Z",
     "petition_count": 7
@@ -130,7 +130,8 @@
         "2130016149127438732",
         "2130148464893862173",
         "2130129486700257769",
-        "2130082428974760393"
+        "2130082428974760393",
+        "2128908304638255415"
       ]
     },
     {
@@ -702,15 +703,15 @@
       "category": "市长｜兑现安全承诺",
       "name": "Daniel Dae Kim",
       "role": "韩裔演员",
-      "ask": "要求市长兑现保护亚裔社区的承诺。",
-      "views": "4,375,906",
+      "ask": "要求市长正视受害者的权利与亚裔居民的安全。",
+      "views": "4,385,829",
       "handle": "danieldaekim",
       "id": "2129129611997155797",
       "new": false,
-      "title": "市长，保护亚裔的承诺如何兑现？",
-      "detail": "Daniel Dae Kim 从梁先生下班乘车遇害写起，将这场悲剧与亚裔长期的不安全感联系起来。他直接追问市长能否兑现改变的承诺，真正保护亚裔居民，而非成为又一位忽视他们、只做表面功夫的政客。",
-      "x_views_display": "4,375,906",
-      "metrics_checked": "2026-12-08 00:10 PT",
+      "title": "比起受害者，更关心施暴者的权利？",
+      "detail": "Daniel Dae Kim 直接追问纽约市长：会兑现改变的承诺，还是继续忽视亚裔，甚至“比起受害者，更关心施暴者的权利”？他从梁杰才下班遇害写起，要求市长正视亚裔长期的不安全感，让保护居民的承诺成为实际行动。",
+      "x_views_display": "4,385,829",
+      "metrics_checked": "2026-12-08 02:11 PT",
       "new_this_revision": false,
       "url": "https://x.com/danieldaekim/status/2129129611997155797",
       "profile": "https://x.com/danieldaekim",
@@ -720,8 +721,8 @@
       ],
       "target": "纽约市长",
       "published_at": "2026-12-05T08:23:51Z",
-      "views_snapshot": 4375906,
-      "metrics_checked_at": "2026-12-08T08:10:28.575303Z",
+      "views_snapshot": 4385829,
+      "metrics_checked_at": "2026-12-08T10:11:49.577893Z",
       "metrics_history": [
         {
           "views": 4297830,
@@ -738,9 +739,20 @@
         {
           "views": 4375906,
           "observed_at": "2026-12-08T08:10:28.575303Z"
+        },
+        {
+          "views": 4385829,
+          "observed_at": "2026-12-08T10:11:49.577893Z"
         }
       ],
-      "sharing_intent": "demand"
+      "sharing_intent": "demand",
+      "source_verified_at": "2026-12-08T10:11:49.577893Z",
+      "evidence_urls": [
+        "https://x.com/danieldaekim/status/2129129611997155797",
+        "https://api.fxtwitter.com/danieldaekim/status/2129129611997155797",
+        "https://instalker.org/danieldaekim/status/2129129611997155797"
+      ],
+      "source_excerpt": "care more for the assailants’ rights than the victim’s?"
     },
     {
       "category": "市长｜回应迟缓",
@@ -8207,6 +8219,49 @@
       "source_verified_at": "2026-12-08T08:11:08.712310+00:00",
       "destination": "thanks",
       "posted_date": "2026-12-07"
+    },
+    {
+      "id": "2128908304638255415",
+      "name": "Inna Vernikov",
+      "handle": "InnaVernikov",
+      "role": "纽约市议员 · 第48选区",
+      "published_at": "2026-12-04T17:44:27Z",
+      "url": "https://x.com/InnaVernikov/status/2128908304638255415",
+      "target": "法官与司法系统",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ],
+      "sharing_intent": "demand",
+      "ask": "要求司法回应正视受害者遭受的伤害与家属的公正诉求。",
+      "category": "司法回应与受害者权益",
+      "title": "法官安抚被告时，谁在关心受害者？",
+      "detail": "Inna Vernikov 引用有关法官庭上安抚被告的报道，追问为何对受害者缺少同样的关切：“请对受害者拿出一点同情！”她批评对犯罪过度宽容会让无辜者承担代价，要求司法回应正视受害者遭受的伤害。这是她在12月4日、梁杰才仍住院时发出的质问。",
+      "profile": "https://x.com/InnaVernikov",
+      "destination": "share",
+      "action_type": "demand",
+      "source_verified_at": "2026-12-08T10:12:41.999774Z",
+      "evidence_urls": [
+        "https://x.com/InnaVernikov/status/2128908304638255415",
+        "https://api.fxtwitter.com/InnaVernikov/status/2128908304638255415",
+        "https://council.nyc.gov/inna-vernikov/",
+        "https://legistar.council.nyc.gov/PersonDetail.aspx?GUID=8A5E4604-BE67-4188-874D-47EC25E341E6&ID=259854"
+      ],
+      "source_excerpt": "show a little compassion for the VICTIM!",
+      "source_note": "Exact status, author, publication time and views verified from the public FxTwitter status response. Council identity verified against the official District 48 biography. Summarized as attributed criticism; did not adopt the post’s rejection of the presumption of innocence or its characterization of unadjudicated charges as fact.",
+      "new": true,
+      "new_this_revision": true,
+      "views": "12,145",
+      "x_views_display": "12,145",
+      "views_snapshot": 12145,
+      "metrics_checked_at": "2026-12-08T10:12:41.999774Z",
+      "metrics_checked": "2026-12-08 02:12 PT",
+      "metrics_history": [
+        {
+          "views": 12145,
+          "observed_at": "2026-12-08T10:12:41.999774Z"
+        }
+      ]
     }
   ],
   "headline_demands": [
@@ -15020,7 +15075,8 @@
     "2130129486700257769",
     "2130082428974760393",
     "2130168915754156081",
-    "2130108194903007534"
+    "2130108194903007534",
+    "2128908304638255415"
   ],
   "media_coverage": {
     "title": "主流媒体报道",

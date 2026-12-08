@@ -27928,6 +27928,36 @@
         "\"Jacky Liang\" \"RepAOC\" statement",
         "\"Jacky Liang\" \"Raise the Age\" \"December 8\""
       ]
+    },
+    "victims_rights_20261208": {
+      "checked_at": "2026-12-08T10:17:06.735508Z",
+      "status": "checked",
+      "scope_tabs": [
+        "share",
+        "thanks"
+      ],
+      "checked_urls": [
+        "https://x.com/danieldaekim/status/2129129611997155797",
+        "https://x.com/InnaVernikov/status/2128908304638255415",
+        "https://council.nyc.gov/inna-vernikov/"
+      ],
+      "verified_post_ids": [
+        "2129129611997155797",
+        "2128908304638255415"
+      ],
+      "queries": [
+        "\"Jacky Liang\" \"victims\" \"rights\" site:x.com",
+        "\"Jacky Liang\" \"criminals\" \"rights\" site:x.com",
+        "\"梁杰才\" \"更关心\"",
+        "\"Daniel Dae Kim\" \"rights\" \"victims\" Liang",
+        "\"Liang\" \"victims have rights\" site:x.com",
+        "\"Jacky\" \"victim’s rights\" site:x.com"
+      ],
+      "failed_or_limited": [
+        "X page extraction was unavailable; exact-status public FxTwitter responses verified original authors, text, IDs, publication times and view snapshots.",
+        "No evidence located that either new short slogan appeared verbatim at a NYC rally; labeled adaptation or X excerpt."
+      ],
+      "note": "Focused research for the user’s victims-rights wording request, not a new full six-tab monitoring run."
     }
   },
   "pending_claims": [
@@ -102082,6 +102112,27 @@
         "https://www.nysenate.gov/legislation/laws/FCT/355.3"
       ],
       "note": "Added exactly once under justice with demand intent, so the existing enhanced justice-demand default weight applies. Preserved the original short sentencing-accountability message without inventing a federal-prosecution proposal. Added a concise distinction between initial placement and a final case sentence, supported by FCT353.3/355.3. Only this user-requested post and account identity were checked; other tabs and previous freshness/metrics timestamps are unchanged."
+    },
+    {
+      "at": "2026-12-08T10:17:06.735508Z",
+      "type": "foreground_victims_rights_and_add_sourced_signs",
+      "scope_tabs": [
+        "share",
+        "thanks"
+      ],
+      "updated_record_ids": [
+        "2129129611997155797"
+      ],
+      "added_record_ids": [
+        "2128908304638255415"
+      ],
+      "added_slogan_count": 2,
+      "evidence_urls": [
+        "https://x.com/danieldaekim/status/2129129611997155797",
+        "https://x.com/InnaVernikov/status/2128908304638255415",
+        "https://council.nyc.gov/inna-vernikov/"
+      ],
+      "note": "Targeted user request: surfaced Daniel Dae Kim’s existing mayor-directed question without a duplicate card or changing its government category. Added one verified Inna Vernikov judicial-accountability original. Added two short printable bilingual slogans: one explicit adaptation, one original excerpt; neither presented as a verified NYC march sign. Only these two post metrics were refreshed at their actual observation times; other tabs and prior full monitoring timestamps unchanged."
     }
   ],
   "run_archives": [

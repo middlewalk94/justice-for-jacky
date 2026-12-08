@@ -22,6 +22,8 @@ FONT = 'RallyCondensed'
 
 # Break at phrases, retain every word and punctuation mark from the source.
 LAYOUTS = {
+    "WHAT ABOUT VICTIMS' RIGHTS?": ['WHAT ABOUT', "VICTIMS'", 'RIGHTS?'],
+    'SHOW A LITTLE COMPASSION FOR THE VICTIM!': ['SHOW A LITTLE', 'COMPASSION', 'FOR THE VICTIM!'],
     'JUSTICE FOR JACKY JIE CAI LIANG': ['JUSTICE FOR', 'JACKY JIE CAI', 'LIANG'],
     'NO JUSTICE NO PEACE': ['NO JUSTICE', 'NO PEACE'],
     'STOP ASIAN HATE!!': ['STOP', 'ASIAN', 'HATE!!'],

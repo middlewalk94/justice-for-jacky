@@ -196,6 +196,33 @@
   ],
   "slogan_groups": [
     {
+      "title": "受害者的权利",
+      "pairs": [
+        {
+          "zh": "受害者的权利呢？",
+          "en": "What about victims' rights?",
+          "source_label": "倡议改写 · Daniel Dae Kim 原帖",
+          "source_url": "https://x.com/danieldaekim/status/2129129611997155797",
+          "source_kind": "adapted",
+          "source_quote": "care more for the assailants’ rights than the victim’s?",
+          "source_record_id": "2129129611997155797",
+          "source_checked_at": "2026-12-08T10:11:49.577893Z",
+          "print_url": "assets/toolkit/signs/what-about-victims-rights-dea74c21.pdf"
+        },
+        {
+          "zh": "请对受害者拿出一点同情！",
+          "en": "Show a little compassion for the victim!",
+          "source_label": "Inna Vernikov · X 原帖节选",
+          "source_url": "https://x.com/InnaVernikov/status/2128908304638255415",
+          "source_kind": "x",
+          "source_quote": "show a little compassion for the VICTIM!",
+          "source_record_id": "2128908304638255415",
+          "source_checked_at": "2026-12-08T10:12:41.999774Z",
+          "print_url": "assets/toolkit/signs/show-a-little-compassion-for-the-victim-e46c0b29.pdf"
+        }
+      ]
+    },
+    {
       "title": "少年重罪与成人审判",
       "pairs": [
         {

@@ -600,5 +600,26 @@
     "ko": "현장 원문 게시물",
     "ja": "現地からの原投稿",
     "vi": "Bài đăng gốc tại hiện trường"
+  },
+  "受害者的权利": {
+    "en": "Victims' rights",
+    "zh-Hant": "受害者的權利",
+    "ko": "피해자의 권리",
+    "ja": "被害者の権利",
+    "vi": "Quyền của nạn nhân"
+  },
+  "倡议改写 · Daniel Dae Kim 原帖": {
+    "en": "Adapted from Daniel Dae Kim’s X post",
+    "zh-Hant": "倡議改寫 · Daniel Dae Kim 原帖",
+    "ko": "Daniel Dae Kim의 X 게시물을 바탕으로 각색",
+    "ja": "Daniel Dae Kim の X 投稿をもとに改作",
+    "vi": "Phỏng theo bài đăng X của Daniel Dae Kim"
+  },
+  "Inna Vernikov · X 原帖节选": {
+    "en": "Inna Vernikov · X post excerpt",
+    "zh-Hant": "Inna Vernikov · X 原帖節選",
+    "ko": "Inna Vernikov · X 게시물 발췌",
+    "ja": "Inna Vernikov · X 投稿より抜粋",
+    "vi": "Inna Vernikov · Trích bài đăng X"
   }
 }
