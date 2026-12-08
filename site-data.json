@@ -5484,7 +5484,7 @@
       "id": "2129975463137493174",
       "new": true,
       "title": "要求联邦检察官独立审查：查清是否涉及仇恨犯罪与地铁暴力联邦罪",
-      "detail": "Malliotakis 已致信纽约东区联邦检察官，要求与 FBI、司法部民权部门协调，审查偏见动机及联邦起诉条件。她要求核查袭击前后的言论、社交媒体、录像与证人证言。下一步要跟进检方是否回复、是否启动审查。",
+      "detail": "Malliotakis 在12月7日公开信中要求纽约东区联邦检察官会同 FBI 与司法部民权部门，审查联邦起诉依据：18 U.S.C. §249（仇恨犯罪）、§241（侵犯联邦权利的共谋）、§245（干预受联邦保护的活动），以及 §1992(a)(7)（在法条指定的铁路、公共交通场所意图致死或重伤的行为）。信中指出，§249 对致死犯罪规定的最高刑可至终身监禁；但本案能否联邦起诉、是否适用成人程序及如何量刑，仍须满足证据、管辖与未成年人司法条件。她要求审查言论、社交媒体、录像和证人证言，不能仅凭受害者族裔认定仇恨犯罪。这是调查与起诉评估请求，不能据此认定检方已升级指控或已突破未成年人量刑限制。",
       "x_views_display": "265,671",
       "metrics_checked": "2026-12-07 21:04 PT",
       "new_this_revision": true,
@@ -5504,7 +5504,11 @@
         "https://x.com/RepNicole/status/2129975463137493174",
         "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
         "https://pbs.twimg.com/media/HY8xZNkXsAEjsI0.jpg?name=orig",
-        "https://pbs.twimg.com/media/HY8xZN5XQAAcEAD.jpg?name=orig"
+        "https://pbs.twimg.com/media/HY8xZN5XQAAcEAD.jpg?name=orig",
+        "https://www.justice.gov/crt/statutes-enforced-criminal-section",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/pdf/USCODE-2024-title18-partI-chap97-sec1992.pdf",
+        "https://www.justice.gov/jm/jm-9-8000-juveniles",
+        "https://uscode.house.gov/us/usc/119-149/t34/subtitleIII-chapter305.html"
       ],
       "source_verified_at": "2026-12-07T18:44:40.586630Z",
       "destination": "share",
@@ -5541,7 +5545,8 @@
           "observed_at": "2026-12-08T05:04:15.710958Z"
         }
       ],
-      "sharing_intent": "demand"
+      "sharing_intent": "demand",
+      "legal_context_verified_at": "2026-12-08T07:54:12Z"
     },
     {
       "category": "州级政策｜地铁安全",
