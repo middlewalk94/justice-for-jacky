@@ -95965,6 +95965,16 @@
       "migrated_existing_toolkit_reports": 15,
       "added_from_existing_site_records": 16,
       "note": "Removed standalone NYC gallery; retained photos used by sign evidence cards. Combined existing verified site sources into one bottom report list, preserving observation times. Future city sign appendices render after NYC only when supported by actual event evidence. No new web research or source freshness claims."
+    },
+    {
+      "at": "2026-12-08T03:57:15.305083Z",
+      "type": "user_requested_navy_red_action_theme",
+      "updated_record_ids": [
+        "shared-header",
+        "six-page-theme",
+        "toolkit-theme"
+      ],
+      "note": "Visual refresh based on supplied screenshot: navy gradient, bold white type, red primary CTA, white secondary CTA and blue-gray cards/pills. Added links to existing petitions and responsibility pages. No source facts, metrics, observation dates, photos or PDF content changed."
     }
   ]
 }
