@@ -5548,7 +5548,8 @@
             "detail": "感恩节前夕结束长班，搭 D 线回家。被挑衅后自卫，离开车厢仍被追到站台殴打、踢踩头部。",
             "source_key": "video",
             "source_url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
-            "sort_date": "2026-11-25"
+            "sort_date": "2026-11-25",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "victim-02",
@@ -5558,7 +5559,8 @@
             "detail": "接受脑部手术，依赖生命支持。据 TAAF 澄清：警方当晚通知缺翻译，家属次日才知情。",
             "source_key": "taaf",
             "source_url": "https://x.com/taaforg/status/2128240099296940284",
-            "sort_date": "2026-11-25"
+            "sort_date": "2026-11-25",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "victim-03",
@@ -5574,7 +5576,8 @@
                 "label": "家属中英器官捐献声明（郑永佳发布）",
                 "url": "https://x.com/AMLesterChangNY/status/2128989045384724558"
               }
-            ]
+            ],
+            "source_label": "CBS 报道 ↗"
           },
           {
             "id": "victim-family-arrangements-20261205",
@@ -5588,7 +5591,8 @@
               "https://www.worldjournal.com/wj/story/121382/9922791"
             ],
             "status": "historical_interview_followed_by_visa_request_approval",
-            "follow_up_event_id": "official-visas-trump-20261206"
+            "follow_up_event_id": "official-visas-trump-20261206",
+            "source_label": "世界日报报道 ↗"
           }
         ]
       },
@@ -5604,7 +5608,8 @@
             "detail": "11/27：12 岁男孩；12/1：17 岁男孩；12/2：15 岁女孩。",
             "source_key": "arrests",
             "source_url": "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/",
-            "sort_date": "2026-11-27"
+            "sort_date": "2026-11-27",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "justice-02",
@@ -5616,7 +5621,8 @@
             "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
             "sort_date": "2026-12-04",
             "follow_up_event_id": "justice-family-court-20261207",
-            "status": "historical_report_followed_by_dec7_charge_updates"
+            "status": "historical_report_followed_by_dec7_charge_updates",
+            "source_label": "ABC News 报道 ↗"
           },
           {
             "id": "justice-03",
@@ -5643,7 +5649,8 @@
               }
             ],
             "follow_up_event_id": "justice-family-court-20261207",
-            "status": "historical_report_followed_by_dec7_charge_updates"
+            "status": "historical_report_followed_by_dec7_charge_updates",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "justice-04",
@@ -5675,7 +5682,8 @@
               "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
               "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/"
             ],
-            "source_verified_at": "2026-12-07T22:28:00Z"
+            "source_verified_at": "2026-12-07T22:28:00Z",
+            "source_label": "检方官方公告 ↗"
           },
           {
             "id": "justice-family-court-20261207",
@@ -5739,7 +5747,8 @@
                 "label": "Lieber到庭表态",
                 "url": "https://x.com/ABC7NY/status/2130019064797913343"
               }
-            ]
+            ],
+            "source_label": "CNN 报道 ↗"
           },
           {
             "id": "justice-murder-indictment-20261207",
@@ -5756,7 +5765,8 @@
               "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878"
             ],
             "source_verified_at": "2026-12-07T21:47:14.590016Z",
-            "status": "grand_jury_indictment_returned"
+            "status": "grand_jury_indictment_returned",
+            "source_label": "X 原帖 ↗"
           }
         ]
       },
@@ -5772,7 +5782,8 @@
             "detail": "Daily News 报道袭击及警方通缉。",
             "source_key": "early",
             "source_url": "https://www.nydailynews.com/2026/11/26/man-beaten-into-critical-condition-on-brooklyn-subway-train-by-two-young-men/",
-            "sort_date": "2026-11-26"
+            "sort_date": "2026-11-26",
+            "source_label": "Daily News 报道 ↗"
           },
           {
             "id": "media-02",
@@ -5782,7 +5793,8 @@
             "detail": "CeFaan Kim 披露伤情，并采访表亲讲述其看过的监控内容。",
             "source_key": "cousin",
             "source_url": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
-            "sort_date": "2026-11-30"
+            "sort_date": "2026-11-30",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "media-03",
@@ -5792,7 +5804,8 @@
             "detail": "NYPost、ABC7 报道视频中的追打经过。",
             "source_key": "video",
             "source_url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
-            "sort_date": "2026-12-03"
+            "sort_date": "2026-12-03",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "media-04",
@@ -5802,7 +5815,8 @@
             "detail": "CNN、ABC 报道死亡，NYT 发布死讯帖。",
             "source_key": "cnn4",
             "source_url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "CNN 报道 ↗"
           },
           {
             "id": "media-05",
@@ -5812,7 +5826,8 @@
             "detail": "Ackman 等质问 CNN、NYT 的族裔披露；Qu 要求 ABC 删帖道歉，否则组织撤广告。",
             "source_key": "qu",
             "source_url": "https://x.com/quxiaoyin/status/2129349926530499016",
-            "sort_date": "2026-12-05"
+            "sort_date": "2026-12-05",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "media-abc-ad-call-20261206",
@@ -5833,7 +5848,8 @@
                 "metrics_checked_at": "2026-12-07T06:51:03.200083Z"
               }
             ],
-            "verification_note": "公开呼吁及截图已核；截图仍含Save按钮，不能据此认定设置已保存、广告实际停投金额或ABC收入变化。"
+            "verification_note": "公开呼吁及截图已核；截图仍含Save按钮，不能据此认定设置已保存、广告实际停投金额或ABC收入变化。",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "media-cnn-new-procedures-20261207",
@@ -5842,7 +5858,7 @@
             "heading": "12/7 · CNN 新稿区分三案司法程序",
             "title": "CNN 新稿区分三案司法程序",
             "detail": "CNN新稿明确17岁被告在州最高法院少年庭出庭，另两案涉及家庭法院；12/4旧稿及12/5授权稿仍待同步修订。",
-            "source_url": "",
+            "source_url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
             "evidence_urls": [
               "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
               "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
@@ -5851,8 +5867,18 @@
             "status": "new_report_published_old_versions_not_corrected",
             "published_at": "2026-12-07T08:00:15.966Z",
             "checked_at": "2026-12-07T09:48:38.438356Z",
-            "public_link_policy": "非X/GFM证据只留内部；媒体tab可链接原文。",
-            "reason": "媒体责任的实质可检验变化；不是新司法裁定或承认原稿已更正。"
+            "reason": "媒体责任的实质可检验变化；不是新司法裁定或承认原稿已更正。",
+            "additional_sources": [
+              {
+                "url": "https://edition.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack",
+                "label": "12/4 CNN 旧稿 ↗"
+              },
+              {
+                "url": "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/",
+                "label": "12/5 KESQ 授权稿 ↗"
+              }
+            ],
+            "source_label": "CNN 报道 ↗"
           }
         ]
       },
@@ -5868,7 +5894,8 @@
             "detail": "谴责袭击，同时强调“犯罪下降”；引发回应迟缓、淡化事件的批评。",
             "source_key": "mayor2",
             "source_url": "https://x.com/NYCMayor/status/2128244404267995444",
-            "sort_date": "2026-12-02"
+            "sort_date": "2026-12-02",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-02",
@@ -5878,7 +5905,8 @@
             "detail": "办公室协助办理签证，要求按潜在仇恨犯罪调查。",
             "source_key": "jeffries",
             "source_url": "https://x.com/RepJeffries/status/2129014631012114730",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-03",
@@ -5888,7 +5916,8 @@
             "detail": "表达哀悼，再次要求全面追究责任。",
             "source_key": "mayor4",
             "source_url": "https://x.com/NYCMayor/status/2129078068656456059",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-04",
@@ -5908,7 +5937,8 @@
                 "url": "https://x.com/bradhoylman/status/2129350649330434363"
               }
             ],
-            "source_verified_at": "2026-12-06T21:40:55.857195Z"
+            "source_verified_at": "2026-12-06T21:40:55.857195Z",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-mta-20261204",
@@ -5922,7 +5952,8 @@
               "https://kesq.com/news/national-world/cnn-national/2026/12/05/brooklyn-chef-dies-after-brutal-subway-attack/"
             ],
             "status": "reported_completed",
-            "evidence_note": "CNN 正文明确 Friday；这是公开回应，不是安全整改计划已公布。"
+            "evidence_note": "CNN 正文明确 Friday；这是公开回应，不是安全整改计划已公布。",
+            "source_label": "CNN 授权稿（KESQ） ↗"
           },
           {
             "id": "official-visas-20261201",
@@ -5931,7 +5962,8 @@
             "sort_date": "2026-12-01",
             "title": "庄文怡与 Jeffries 协调家属签证",
             "detail": "庄文怡称其办公室已与 Jeffries 合作协调家属签证，持续联络家属并转介社区援助。",
-            "source_url": "https://x.com/CMSusanZhuang/status/2127873604507287977"
+            "source_url": "https://x.com/CMSusanZhuang/status/2127873604507287977",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-townhall-announcement-20261201",
@@ -5980,7 +6012,8 @@
                 "source_verified_at": "2026-12-06T15:34:37.074568Z"
               }
             ],
-            "evidence_note": "Dec7originalandflyervisuallyverifiedbyroot. SameeventasDec1announcement;noextratimelineentry."
+            "evidence_note": "Dec7originalandflyervisuallyverifiedbyroot. SameeventasDec1announcement;noextratimelineentry.",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-visas-trump-20261206",
@@ -5995,7 +6028,8 @@
             "evidence_urls": [
               "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
             ],
-            "content_updated_at": "2026-12-07T15:52:38.106259Z"
+            "content_updated_at": "2026-12-07T15:52:38.106259Z",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-consulate-response-20261206",
@@ -6012,7 +6046,8 @@
             ],
             "source_note": "新华社12/7 12:12:33北京时间报道记者12/6问询；中新网转载央视12/7 12:14:18北京时间同声明。未核实对应X原帖。",
             "source_verified_at": "2026-12-07T06:56:11Z",
-            "source_link_verified_at": "2026-12-07T09:47:10.166971Z"
+            "source_link_verified_at": "2026-12-07T09:47:10.166971Z",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-mfa-representations-20261207",
@@ -6030,7 +6065,8 @@
             ],
             "source_note": "已交涉细节由外交部完整记者会实录及毛宁同日X原帖直接支持；保留07:26Z首次现场报道时间，交涉具体时间及结果未公布。",
             "source_verified_at": "2026-12-07T12:48:15.933117Z",
-            "source_link_verified_at": "2026-12-07T12:47:05.577871Z"
+            "source_link_verified_at": "2026-12-07T12:47:05.577871Z",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "official-malliotakis-federal-review-letter-20261207",
@@ -6046,7 +6082,8 @@
               "https://pbs.twimg.com/media/HY8xZN5XQAAcEAD.jpg?name=orig"
             ],
             "status": "letter_sent_federal_review_requested",
-            "source_verified_at": "2026-12-07T18:51:19.651280Z"
+            "source_verified_at": "2026-12-07T18:51:19.651280Z",
+            "source_label": "X 原帖 ↗"
           }
         ]
       },
@@ -6068,7 +6105,8 @@
                 "url": "https://x.com/taaforg/status/2128199753993478343"
               }
             ],
-            "sort_date": "2026-12-02"
+            "sort_date": "2026-12-02",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "organizations-02",
@@ -6078,7 +6116,8 @@
             "detail": "亚美法律保护与教育基金声援家属，指出此案再度引发亚裔安全焦虑。",
             "source_key": "aaldef",
             "source_url": "https://www.aaldef.org/press-release/aaldef-statement-on-the-nyc-subway-attack-on-jacky-jie-cai-liang/",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "AALDEF 声明 ↗"
           },
           {
             "id": "organizations-03",
@@ -6088,7 +6127,8 @@
             "detail": "美国华人联盟发布海报，号召翌日全国一分钟默哀及纽约声援游行。",
             "source_key": "uca",
             "source_url": "https://x.com/ucasocial/status/2129036593025400891",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "organizations-04",
@@ -6098,7 +6138,8 @@
             "detail": "Passengers United 要求加强巡逻，将拥堵费收入用于地铁安全。",
             "source_key": "letter",
             "source_url": "https://www.aol.com/articles/rider-advocacy-group-declares-subway-182923000.html",
-            "sort_date": "2026-12-05"
+            "sort_date": "2026-12-05",
+            "source_label": "AOL 报道 ↗"
           },
           {
             "id": "org-chicago-20261205",
@@ -6112,7 +6153,8 @@
               "https://www.worldjournal.com/wj/amp/story/121469/9922694"
             ],
             "status": "reported_completed",
-            "evidence_note": "报道中的要求 FBI 介入是活动方诉求，不代表 FBI 已立案。"
+            "evidence_note": "报道中的要求 FBI 介入是活动方诉求，不代表 FBI 已立案。",
+            "source_label": "世界日报报道 ↗"
           },
           {
             "id": "org-mobilization-20261205",
@@ -6125,7 +6167,8 @@
             "evidence_urls": [
               "https://www.worldjournal.com/wj/story/121470/9922759"
             ],
-            "status": "reported_completed"
+            "status": "reported_completed",
+            "source_label": "世界日报报道 ↗"
           },
           {
             "id": "org-c100-20261205",
@@ -6138,7 +6181,8 @@
             "evidence_urls": [
               "https://www.committee100.org/media-center/committee-of-100-mourns-the-death-of-liang-jie-cai/"
             ],
-            "status": "organization_statement_published"
+            "status": "organization_statement_published",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "org-san-francisco-vigil-20261205",
@@ -6169,7 +6213,8 @@
                 "url": "https://x.com/JayChengSF/status/2129651368894099739"
               }
             ],
-            "source_verified_at": "2026-12-06T21:45:58Z"
+            "source_verified_at": "2026-12-06T21:45:58Z",
+            "source_label": "KTVU 现场报道 ↗"
           },
           {
             "id": "org-aaja-media-statement-20261206",
@@ -6185,7 +6230,7 @@
             "status": "已发布组织声明",
             "published_at": "2026-12-06T22:00:36Z",
             "checked_at": "2026-12-07T03:41:53Z",
-            "public_link_policy": "非X/GoFundMe URL只存证据；时间线不要渲染外链，媒体tab卡可链接原文。"
+            "source_label": "AAJA 声明 ↗"
           },
           {
             "id": "org-voice-of-immigrants-letter-20261206",
@@ -6198,7 +6243,8 @@
             "published_at": "2026-12-06T20:20:50Z",
             "checked_at": "2026-12-07T03:43:40.206575Z",
             "status": "公开信已发布",
-            "verification_note": "核实公开发布，不代表白宫收到或回应；不将其与之后的签证请求获同意作因果连接。"
+            "verification_note": "核实公开发布，不代表白宫收到或回应；不将其与之后的签证请求获同意作因果连接。",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "org-monterey-park-20261206",
@@ -6210,7 +6256,8 @@
             "source_url": "https://x.com/cunzhuzheng/status/2129824498539237778",
             "published_at": "2026-12-07T06:25:05Z",
             "checked_at": "2026-12-07T06:50:14.925394Z",
-            "verification_note": "原帖全文与附图已核；图可见悼念梁杰才/反社区暴力标牌及GarveyAve街牌。日期和活动叙述归原作者；未独立核人数、完整视频或组织者名单。"
+            "verification_note": "原帖全文与附图已核；图可见悼念梁杰才/反社区暴力标牌及GarveyAve街牌。日期和活动叙述归原作者；未独立核人数、完整视频或组织者名单。",
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "org-napaba-language-access-20261206",
@@ -6224,7 +6271,8 @@
               "https://blog.aabany.org/2026/12/07/napaba-mourns-the-killing-of-liang-jie-cai-and-calls-for-justice/"
             ],
             "source_verified_at": "2026-12-07T21:51:48.679050Z",
-            "status": "statement_published"
+            "status": "statement_published",
+            "source_label": "NAPABA 声明（AABANY 转载）↗"
           },
           {
             "id": "org-aabany-courtwatch-announcement-20261207",
@@ -6238,21 +6286,23 @@
               "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
             ],
             "source_verified_at": "2026-12-07T21:51:48.679050Z",
-            "status": "statement_published"
+            "status": "statement_published",
+            "source_label": "AABANY 公告 ↗"
           },
           {
             "id": "org-black-asian-joint-statement-20261207",
             "date_label": "12/7",
             "sort_date": "2026-12-07",
-            "heading": "12/7 · 亚裔与黑人组织发表联合声明",
-            "title": "亚裔与黑人组织发表联合声明",
-            "detail": "NAKASEC与UndocuBlack Network共同反对族群集体归罪，要求正当程序与修复性、更生司法；两组织反对以增派警力作为回应。",
+            "heading": "12/7 · NAKASEC 与 UndocuBlack：反对族群归罪与扩大警务",
+            "title": "NAKASEC 与 UndocuBlack：反对族群归罪与扩大警务",
+            "detail": "NAKASEC（韩裔及亚裔组织网络）与 UndocuBlack（黑人移民组织）表示，不应把个人暴力归咎于整个族群。据 AsAmNews 报道，两组织主张保障正当法律程序，强调修复伤害与帮助违法者更生，并反对扩大警务执法。",
             "source_url": "https://asamnews.com/2026/12/07/black-asian-unity-jacky-liang-murder-visas-mamdani-trump/",
             "evidence_urls": [
               "https://asamnews.com/2026/12/07/black-asian-unity-jacky-liang-murder-visas-mamdani-trump/"
             ],
             "source_verified_at": "2026-12-07T21:51:48.679050Z",
-            "status": "statement_published"
+            "status": "statement_published",
+            "source_label": "AsAmNews 报道与声明摘录 ↗"
           }
         ]
       },
@@ -6268,7 +6318,8 @@
             "detail": "表亲 Jiming Wu 发起募捐，帮助梁及直系亲属承担经济负担。",
             "source_key": "family",
             "source_url": "https://gofund.me/af64698d4",
-            "sort_date": "2026-12-01"
+            "sort_date": "2026-12-01",
+            "source_label": "家属募款页面 ↗"
           },
           {
             "id": "support-02",
@@ -6278,7 +6329,8 @@
             "detail": "据 Documented 当日报道，已有超过 1.5 万人捐助家属。",
             "source_key": "documented",
             "source_url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
-            "sort_date": "2026-12-04"
+            "sort_date": "2026-12-04",
+            "source_label": "Documented 报道 ↗"
           },
           {
             "id": "support-03",
@@ -6297,7 +6349,8 @@
             ],
             "evidence_urls": [
               "https://www.caipa.com/latest-events/united-against-hate-and-violence-justice-for-jacky-liang/"
-            ]
+            ],
+            "source_label": "X 原帖 ↗"
           },
           {
             "id": "support-04",
@@ -6307,7 +6360,8 @@
             "detail": "表亲 Jimmy Wu 呼吁正义而非复仇，希望每个普通人都能安全回家。",
             "source_key": "rally",
             "source_url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
-            "sort_date": "2026-12-05"
+            "sort_date": "2026-12-05",
+            "source_label": "ABC7 报道 ↗"
           },
           {
             "id": "support-fundraiser-20261205",
@@ -6322,7 +6376,8 @@
             ],
             "status": "reported_completed",
             "is_historical_snapshot": true,
-            "evidence_note": "报道时间 18:28 ET；金额是下午快照，非当前实时数。若已有更晚直接 GoFundMe 核验，以其作为 header 最新数。"
+            "evidence_note": "报道时间 18:28 ET；金额是下午快照，非当前实时数。若已有更晚直接 GoFundMe 核验，以其作为 header 最新数。",
+            "source_label": "世界日报报道 ↗"
           },
           {
             "id": "support-fundraiser-20261206",
@@ -6340,7 +6395,8 @@
             "amount_usd": 3353855,
             "donations_display": "55.7K",
             "donors_display": "55773",
-            "observed_at": "2026-12-06T09:31:53Z"
+            "observed_at": "2026-12-06T09:31:53Z",
+            "source_label": "家属募款页面 ↗"
           },
           {
             "id": "support-fundraiser-4m-20261206",
@@ -6360,7 +6416,8 @@
             "donations_display": "68.9K",
             "donation_count": 68978,
             "observed_at": "2026-12-07T00:44:10Z",
-            "evidence_note": "本站本轮首次直接观测超过400万；19:44ET是观察时间，不是确定的跨线时刻。保留此前335万历史快照，不为本轮其他金额变化建事件。目标由系统上调至570万，不归因于家属主动加码。"
+            "evidence_note": "本站本轮首次直接观测超过400万；19:44ET是观察时间，不是确定的跨线时刻。保留此前335万历史快照，不为本轮其他金额变化建事件。目标由系统上调至570万，不归因于家属主动加码。",
+            "source_label": "家属募款页面 ↗"
           },
           {
             "id": "support-fundraiser-5m-20261207",
@@ -6414,7 +6471,8 @@
                 "observed_at": "2026-12-07T18:47:37.314889Z",
                 "evidence_note": "Direct fundraiser page currentAmount/donationCount read at observed_at. Official X independently verifies >$5m/80k. Goal5.7m is not amount raised. Observation time is not the threshold crossing time; preserve4mhistory."
               }
-            ]
+            ],
+            "source_label": "X 原帖 ↗"
           }
         ]
       }
@@ -6446,8 +6504,8 @@
           "watch_for": "是否留在刑事法院、羁押决定及下一庭期；起诉并不等于定罪。",
           "links": [
             {
-              "href": "media.html#cbs-family-court-dec7",
-              "label": "查看庭期报道"
+              "url": "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+              "label": "CBS 庭期报道"
             },
             {
               "href": "literacy.html#courts",
@@ -6474,6 +6532,10 @@
           "next_step": "目前公布12月14日再次出庭；跟进新指控传讯、案件是否留在刑事法院及后续审理。",
           "links": [
             {
+              "url": "https://x.com/BrooklynDA/status/2130035950168481881",
+              "label": "检方谋杀起诉公告"
+            },
+            {
               "href": "literacy.html#brooklyn-da",
               "label": "向布鲁克林检方追问"
             }
@@ -6481,7 +6543,8 @@
           "evidence_urls": [
             "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
             "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
-            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://x.com/BrooklynDA/status/2130035950168481881"
           ]
         },
         {
@@ -6491,6 +6554,10 @@
           "current": "12月7日被控二级谋杀与误杀，否认指控；法官拒绝将其转入更严密的监管设施。",
           "next_step": "下一庭期待确认。紧盯事实认定、羁押复核与最终处置，不能把“18个月”当作已判结果。",
           "links": [
+            {
+              "url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+              "label": "ABC7 庭审报道"
+            },
             {
               "href": "literacy.html#law-department-family-court",
               "label": "向市法律局追问"
@@ -6509,6 +6576,10 @@
           "current": "12月7日指控减为企图伤害、盗用服务及恐吓；法官拒绝让其由母亲带回。",
           "next_step": "下一庭期待确认。要求说明调整指控的证据与理由，跟进剩余指控、羁押安排及处置结果。",
           "links": [
+            {
+              "url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+              "label": "ABC7 庭审报道"
+            },
             {
               "href": "literacy.html#law-department-family-court",
               "label": "向市法律局追问"
@@ -6584,6 +6655,20 @@
               "label": "选择对应的联系渠道"
             }
           ]
+        }
+      ],
+      "process_sources": [
+        {
+          "url": "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+          "label": "法院：少年司法程序说明 ↗"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+          "label": "纽约州法：安置期限 ↗"
+        },
+        {
+          "url": "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+          "label": "纽约州法：延长安置的条件 ↗"
         }
       ]
     }
@@ -11934,8 +12019,8 @@
             "date_label": "12/7",
             "sort_date": "2026-12-07",
             "kind": "社群组织声明报道",
-            "title": "亚裔与黑人组织联合发声，反对把个人暴力归罪整个社群",
-            "summary": "NAKASEC 与 UndocuBlack Network 声援受害者，反对反亚裔、反黑人种族主义与族群对立；两组织主张正当程序和修复性、更生司法，并反对以增加警力作为回应。",
+            "title": "NAKASEC 与 UndocuBlack：反对族群归罪与扩大警务",
+            "summary": "NAKASEC（韩裔及亚裔组织网络）与 UndocuBlack（黑人移民组织）表示，不应把个人暴力归咎于整个族群。据 AsAmNews 报道，两组织主张保障正当法律程序，强调修复伤害与帮助违法者更生，并反对扩大警务执法。",
             "url": "https://asamnews.com/2026/12/07/black-asian-unity-jacky-liang-murder-visas-mamdani-trump/",
             "byline": "Randall",
             "published_at": null,
