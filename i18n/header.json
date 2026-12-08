@@ -62,6 +62,20 @@
     "ja": "署名に参加",
     "vi": "Ký kiến nghị"
   },
+  "寻找本地集会": {
+    "en": "Find a local rally",
+    "zh-Hant": "尋找本地集會",
+    "ko": "지역 집회 찾기",
+    "ja": "近くの集会を探す",
+    "vi": "Tìm cuộc mít tinh gần bạn"
+  },
+  "舆论导向支持": {
+    "en": "Speak up on X",
+    "zh-Hant": "輿論導向支持",
+    "ko": "X에서 목소리 내기",
+    "ja": "Xで声を届ける",
+    "vi": "Lên tiếng trên X"
+  },
   "联系责任方": {
     "en": "Contact those responsible",
     "zh-Hant": "聯繫責任方",

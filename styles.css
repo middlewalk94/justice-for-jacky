@@ -346,3 +346,15 @@ html:not([lang^="zh"]) .community-views strong{line-height:1.4}
  html:not([lang^="zh"]) .community-views span{font-size:10px}
 }
 @media print{.language-control{display:none}}
+
+/* Three clear entry points, without a second local-event link beside the photo. */
+.hero-compact .hero-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero-actions .button{min-width:0;gap:8px;text-align:center;overflow-wrap:break-word}
+.hero-actions .button [data-i18n]{min-width:0}
+@media screen and (max-width:700px){
+ .hero-actions .button{padding:11px 6px;font-size:13px;min-height:54px}
+ .hero-actions .button [aria-hidden]{display:none}
+ .hero-compact .hero-photo{display:block;width:160px;max-width:100%;margin:0 auto;border-top:0;padding-top:0;text-align:center}
+ .hero-photo .header-fundraiser{white-space:normal}
+}
+@media screen and (max-width:370px){.hero-actions .button{font-size:12px}}
