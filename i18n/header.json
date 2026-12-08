@@ -70,11 +70,11 @@
     "vi": "Tìm cuộc mít tinh gần bạn"
   },
   "舆论导向支持": {
-    "en": "Speak up on X",
+    "en": "Speak up",
     "zh-Hant": "輿論導向支持",
-    "ko": "X에서 목소리 내기",
-    "ja": "Xで声を届ける",
-    "vi": "Lên tiếng trên X"
+    "ko": "목소리 내기",
+    "ja": "声を届ける",
+    "vi": "Lên tiếng"
   },
   "联系责任方": {
     "en": "Contact those responsible",
@@ -111,12 +111,12 @@
     "ja": "サイトナビゲーション",
     "vi": "Điều hướng trang web"
   },
-  "请支持X舆论导向": {
-    "en": "Speak up on X",
-    "zh-Hant": "請支持 X 輿論導向",
-    "ko": "X에서 목소리 내기",
-    "ja": "Xで声を届ける",
-    "vi": "Lên tiếng trên X"
+  "请支持舆论导向": {
+    "en": "Speak up",
+    "zh-Hant": "請支持輿論導向",
+    "ko": "목소리 내기",
+    "ja": "声を届ける",
+    "vi": "Lên tiếng"
   },
   "联合跨社群力量": {
     "en": "Cross-community solidarity",
@@ -251,12 +251,12 @@
     "ja": "事件の進展、行進の報道、現場での発言、論評をまとめて読めます。",
     "vi": "Đọc diễn biến vụ án, tin tuần hành, phát biểu tại hiện trường và bình luận tại một nơi."
   },
-  "请支持X舆论导向｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
-    "en": "Speak up on X | The New York march is over. The work is not finished. Change has yet to come.",
-    "zh-Hant": "請支持 X 輿論導向 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
-    "ko": "X에서 목소리 내기 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
-    "ja": "Xで声を届ける | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
-    "vi": "Lên tiếng trên X | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  "请支持舆论导向｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Speak up | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "請支持輿論導向 | 紐約大遊行結束了， 工作還沒有結束， 改變還沒有到來。",
+    "ko": "목소리 내기 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고, 변화는 아직 오지 않았습니다.",
+    "ja": "声を届ける | ニューヨークの大行進は終わっても、 取り組みはまだ終わらず、 変化はまだ訪れていません。",
+    "vi": "Lên tiếng | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
   },
   "联合跨社群力量｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
     "en": "Build community solidarity | The New York march is over. The work is not finished. Change has yet to come.",

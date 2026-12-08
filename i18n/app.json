@@ -1252,12 +1252,12 @@
     "ja": "メディアの責任を問う投稿を見る",
     "vi": "Xem bài đăng yêu cầu trách nhiệm truyền thông"
   },
-  "请支持X舆论导向": {
-    "en": "Help shape the conversation on X",
-    "zh-Hant": "請支持 X 輿論導向",
-    "ko": "X에서 여론 형성에 힘을 보태세요",
-    "ja": "Xで議論を広げる",
-    "vi": "Góp tiếng nói trên X"
+  "请支持舆论导向": {
+    "en": "Speak up",
+    "zh-Hant": "請支持輿論導向",
+    "ko": "목소리 내기",
+    "ja": "声を届ける",
+    "vi": "Lên tiếng"
   },
   "政府履责": {
     "en": "Demand government action",

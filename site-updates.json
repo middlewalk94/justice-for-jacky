@@ -96064,6 +96064,16 @@
         "shared-header-translations"
       ],
       "note": "Prepared page-visit-only GA4 code and disabled custom click events. Measurement ID remains empty pending Google Analytics login and stream configuration; tracking is not active. Enhanced measurement must be disabled before activation. No source freshness timestamps changed."
+    },
+    {
+      "at": "2026-12-08T04:59:43.128373Z",
+      "type": "rename_public_voice_tab",
+      "updated_record_ids": [
+        "shared-navigation",
+        "share-heading",
+        "share-page-title"
+      ],
+      "note": "Renamed 请支持X舆论导向 to 请支持舆论导向 across page heading, navigation and titles; language labels no longer specify X. Source descriptions, original post links and observation timestamps are unchanged."
     }
   ]
 }
