@@ -95880,6 +95880,20 @@
         "downloadable-site-poster"
       ],
       "note": "Scope the site headline to the New York march; emphasize unfinished work and change still to come. Update six page titles, share metadata and one suggested toolkit slogan; preserve historical quotations, source content and metric observations. Synchronize downloadable PDF/PNG poster; verify mobile headline layout, poster QR and PDF links."
+    },
+    {
+      "at": "2026-12-08T01:42:43.514008Z",
+      "type": "user_requested_source_backed_slogan_selection",
+      "updated_record_ids": [
+        "toolkit-slogan-groups",
+        "toolkit-expanded-references"
+      ],
+      "previous_slogan_count": 34,
+      "slogan_count": 10,
+      "group_count": 4,
+      "reference_spreadsheet": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0",
+      "reference_range": "游行口号!A1:H70",
+      "note": "Replace lengthy editorial suggestions with ten short source-linked selections from documented NYC signs, previously verified X posts, and the user-provided slogan sheet. Keep each source quote and distinguish planning-sheet wording from onsite evidence. Normalize punctuation and correct All Lives matters grammar. Display all slogan themes and media references without collapsible sections; retain copy/print actions. Fix intrinsic photo height to avoid oversized empty image areas."
     }
   ]
 }

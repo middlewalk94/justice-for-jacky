@@ -190,168 +190,102 @@
   ],
   "slogan_groups": [
     {
-      "title": "公正与司法追责",
+      "title": "司法追责",
       "pairs": [
         {
-          "zh": "为梁杰才讨公道",
-          "en": "Justice for Jacky Liang"
+          "zh": "为梁杰才讨回公道",
+          "en": "Justice for Jacky Jie Cai Liang",
+          "source_label": "纽约现场标语",
+          "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_036.jpg",
+          "source_kind": "nyc",
+          "source_quote": "JUSTICE FOR\nJACKY JIE CAI\nLIANG"
         },
         {
-          "zh": "彻查真相，依法追责",
-          "en": "Investigate fully. Hold offenders accountable."
+          "zh": "要求按成人程序审判",
+          "en": "Try them as adults",
+          "source_label": "Tiffany Fong · X 原帖",
+          "source_url": "https://x.com/TiffanyFong/status/2129041772709810541",
+          "source_kind": "x",
+          "source_quote": "Try them as adults"
         },
         {
-          "zh": "彻查一切可能的仇恨动机",
-          "en": "Investigate every possible bias motive."
-        },
-        {
-          "zh": "少年暴力，必须严肃追责",
-          "en": "Serious youth violence demands accountability."
-        },
-        {
-          "zh": "受害者的生命，不能被遗忘",
-          "en": "Victims must never be forgotten."
-        },
-        {
-          "zh": "公道不应随热度消失",
-          "en": "Justice must outlast the headlines."
+          "zh": "轻判即是漠视生命",
+          "en": "Leniency is ignoring lives!",
+          "source_label": "口号参考表",
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A2:B2",
+          "source_kind": "reference",
+          "source_quote": "Leniency is ignoring Lives!"
         }
       ]
     },
     {
-      "title": "政府问责与兑现承诺",
+      "title": "发声与问责",
       "pairs": [
         {
-          "zh": "具体诉求。明确责任。实际行动。",
-          "en": "Concrete demands. Accountability. Action."
+          "zh": "责任不能推卸",
+          "en": "The buck stops with you.",
+          "source_label": "庄文怡现场发言 · 记者原帖",
+          "source_url": "https://x.com/lizkimtweets/status/2129277954030973087",
+          "source_kind": "x",
+          "source_quote": "Mayor Mamdani, the buck stops with you"
         },
         {
-          "zh": "市长、州长：把承诺变成行动",
-          "en": "Mayor. Governor. Turn promises into action."
-        },
-        {
-          "zh": "谁负责？何时落实？",
-          "en": "Who is responsible? What is the deadline?"
-        },
-        {
-          "zh": "安全承诺，要有预算和期限",
-          "en": "Safety promises need budgets and deadlines."
-        },
-        {
-          "zh": "每一项承诺，都要有交代",
-          "en": "Every promise needs follow-through."
-        },
-        {
-          "zh": "纽约大游行结束了，工作还没有结束，改变还没有到来",
-          "en": "The New York march is over. Our work continues. Change is still to come."
+          "zh": "不再沉默，拒绝暴力",
+          "en": "No more silence. No more violence.",
+          "source_label": "庄文怡 · X 原帖",
+          "source_url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
+          "source_kind": "x",
+          "source_quote": "NO MORE SILENCE. NO MORE VIOLENCE."
         }
       ]
     },
     {
-      "title": "亚裔与华人的生命和尊严",
+      "title": "公共安全",
       "pairs": [
         {
-          "zh": "亚裔的安全，不可忽视",
-          "en": "Asian safety cannot be ignored."
+          "zh": "平安乘车回家！",
+          "en": "Safe ride home!",
+          "source_label": "口号参考表",
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A5",
+          "source_kind": "reference",
+          "source_quote": "Safe Ride Home!!!"
         },
         {
-          "zh": "华人的生命，同样值得守护",
-          "en": "Chinese lives deserve equal protection."
-        },
-        {
-          "zh": "我们不是隐形的受害者",
-          "en": "We are not invisible victims."
-        },
-        {
-          "zh": "亚裔受害者，值得同等关注",
-          "en": "Asian victims deserve equal attention."
-        },
-        {
-          "zh": "停止反亚裔暴力",
-          "en": "Stop anti-Asian violence."
-        },
-        {
-          "zh": "我们的尊严，不容轻视",
-          "en": "Our dignity is not optional."
+          "zh": "防止下一次袭击，守护我们的城市",
+          "en": "Prevent the next attack. Protect our city.",
+          "source_label": "纽约现场标语",
+          "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+          "source_kind": "nyc",
+          "source_quote": "PREVENT THE\nNEXT ATTACK,\nPROTECT\nOUR CITY"
         }
       ]
     },
     {
-      "title": "公共安全：每一个人都能平安回家",
+      "title": "亚裔与跨社群团结",
       "pairs": [
         {
-          "zh": "让每一个人平安回家",
-          "en": "Safe rides home for all."
+          "zh": "亚裔的生命也重要",
+          "en": "Asian lives matter",
+          "source_label": "纽约现场标语",
+          "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_059.jpg",
+          "source_kind": "nyc",
+          "source_quote": "ASIAN\nLIVES\nMATTER"
         },
         {
-          "zh": "下班回家，不该危及生命",
-          "en": "Getting home from work should not cost a life."
+          "zh": "停止仇恨亚裔",
+          "en": "Stop Asian hate!",
+          "source_label": "纽约现场标语",
+          "source_url": "https://commons.wikimedia.org/wiki/File:March_for_Justice_and_Public_Safety_in_memory_of_Jacky_Jie_Cai_Liang_in_New_York_City_on_December_5,_2026_-_044.jpg",
+          "source_kind": "nyc",
+          "source_quote": "STOP\nASIAN\nHATE!!"
         },
         {
-          "zh": "安全地铁，安全街区",
-          "en": "Safe subways. Safe neighborhoods."
-        },
-        {
-          "zh": "夜班劳动者，也要安全回家",
-          "en": "Night-shift workers deserve safe rides home."
-        },
-        {
-          "zh": "公共安全，是每个人的需要",
-          "en": "Public safety is for everyone."
-        },
-        {
-          "zh": "防止下一场悲剧，现在行动",
-          "en": "Prevent the next tragedy. Act now."
-        }
-      ]
-    },
-    {
-      "title": "联合跨社群力量",
-      "pairs": [
-        {
-          "zh": "感谢每一位站出来的你",
-          "en": "Thank you for standing with us."
-        },
-        {
-          "zh": "不同社群，共同守护生命",
-          "en": "Different communities. Shared humanity."
-        },
-        {
-          "zh": "为梁杰才发声，为每个人的安全行动",
-          "en": "Justice for Jacky. Safety for everyone."
-        },
-        {
-          "zh": "你为我们发声，我们与你并肩",
-          "en": "You stand with us. We stand with you."
-        },
-        {
-          "zh": "不把任何社群，留在恐惧之中",
-          "en": "No community should live in fear."
-        },
-        {
-          "zh": "把声援变成持续行动",
-          "en": "Turn solidarity into lasting action."
-        }
-      ]
-    },
-    {
-      "title": "媒体责任与持续报道",
-      "pairs": [
-        {
-          "zh": "准确报道，纠正错误",
-          "en": "Report the facts. Correct the record."
-        },
-        {
-          "zh": "受害者值得被准确呈现",
-          "en": "Victims deserve accurate reporting."
-        },
-        {
-          "zh": "跟进承诺，报道结果",
-          "en": "Track the promises. Report the results."
-        },
-        {
-          "zh": "报道不能在热度之后结束",
-          "en": "Keep reporting after the headlines fade."
+          "zh": "每一个生命都重要",
+          "en": "All lives matter!",
+          "source_label": "口号参考表 · 语法校正",
+          "source_url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=0&range=A4",
+          "source_kind": "reference",
+          "source_quote": "All Lives matters!!!!"
         }
       ]
     }
