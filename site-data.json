@@ -8,7 +8,7 @@
     "as_of_date": "2026-12-08",
     "metrics_checked": "2026-12-07 21:04 PT 起，各帖标注实际观察时间",
     "metrics_note": "浏览量截至各帖所标时间，非实时数字。",
-    "post_count": 138,
+    "post_count": 139,
     "timeline_event_count": 53,
     "milestone_count": 7,
     "layout": {
@@ -21,7 +21,7 @@
     "x_links_updated": "2026-12-07 21:10 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "share_default_by_reach_and_intent; community_recorded_views_descending",
-    "share_post_count": 80,
+    "share_post_count": 81,
     "community_post_count": 58,
     "latest_content_check_at": "2026-12-08T05:13:53.146788Z",
     "petition_count": 7
@@ -129,7 +129,8 @@
         "2130071513185263987",
         "2130016149127438732",
         "2130148464893862173",
-        "2130129486700257769"
+        "2130129486700257769",
+        "2130082428974760393"
       ]
     },
     {
@@ -7179,6 +7180,49 @@
           "observed_at": "2026-12-08T05:07:59.085139Z"
         }
       ]
+    },
+    {
+      "id": "2130082428974760393",
+      "name": "Rep. Nancy Mace",
+      "handle": "RepNancyMace",
+      "role": "美国联邦众议员 · 南卡罗来纳州第1选区（共和党）",
+      "category": "量刑与司法问责",
+      "category_id": "justice",
+      "category_ids": [
+        "justice"
+      ],
+      "title": "Mace：18个月绝不是对谋杀的问责",
+      "ask": "要求对致命暴力承担实质司法责任",
+      "detail": "Mace 写道：“18个月绝不是对谋杀的问责。”她质疑严重暴力犯罪的处置力度。纽约家庭法院法中的18个月指部分重罪案件的初次安置期限，法院可依法延长；不能把这句话当成本案已判处18个月的消息。",
+      "target": "严重暴力犯罪的司法问责与少年司法处置",
+      "url": "https://x.com/RepNancyMace/status/2130082428974760393",
+      "profile": "https://x.com/RepNancyMace",
+      "published_at": "2026-12-07T23:30:00Z",
+      "views": "104,688",
+      "x_views_display": "104,688",
+      "views_snapshot": 104688,
+      "metrics_checked": "2026-12-07 23:56 PT",
+      "metrics_checked_at": "2026-12-08T07:56:52.411290Z",
+      "metrics_history": [
+        {
+          "views": 104688,
+          "observed_at": "2026-12-08T07:56:52.411290Z"
+        }
+      ],
+      "source_verified_at": "2026-12-08T07:56:52.411290Z",
+      "evidence_urls": [
+        "https://x.com/RepNancyMace/status/2130082428974760393",
+        "https://mace.house.gov/",
+        "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+        "https://www.nysenate.gov/legislation/laws/FCT/355.3"
+      ],
+      "source_text": "18 months is NOT accountability for murder.",
+      "source_note": "Exact status text, account, publication time and view count obtained from the public FxTwitter response. The official congressional website links RepNancyMace. No quoted post, attachment or reply was returned; do not infer a specific federal charge or detailed proposal from this brief statement.",
+      "destination": "share",
+      "sharing_intent": "demand",
+      "action_type": "demand",
+      "new": true,
+      "new_this_revision": true
     }
   ],
   "headline_demands": [
@@ -13704,7 +13748,8 @@
     "2130016149127438732",
     "2130072850027655641",
     "2130148464893862173",
-    "2130129486700257769"
+    "2130129486700257769",
+    "2130082428974760393"
   ],
   "media_coverage": {
     "title": "主流媒体报道",

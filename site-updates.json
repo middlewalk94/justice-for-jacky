@@ -77,7 +77,8 @@
       "VickieforNYC",
       "ycinnewyork",
       "ZhangDajun",
-      "CB_Cotton"
+      "CB_Cotton",
+      "RepNancyMace"
     ],
     "community_accounts": [
       "AJCGlobal",
@@ -192,7 +193,8 @@
       "SenSteveChan",
       "susanzhuangnyc",
       "VickieforNYC",
-      "WhipKClark"
+      "WhipKClark",
+      "RepNancyMace"
     ],
     "discovered_community_accounts": [
       "elonmusk"
@@ -9831,6 +9833,23 @@
         "newer_related_urls": [],
         "coverage_note": "额外公开时间线首屏；未找到不等于未发声，不完整覆盖回复/附图/视频。",
         "fetch_exit_code": 0
+      },
+      {
+        "source": "RepNancyMace",
+        "kind": "official_or_agency",
+        "status": "partial",
+        "checked_at": "2026-12-08T07:56:52.411290Z",
+        "checked_urls": [
+          "https://x.com/RepNancyMace/status/2130082428974760393",
+          "https://mace.house.gov/"
+        ],
+        "related_urls": [
+          "https://x.com/RepNancyMace/status/2130082428974760393"
+        ],
+        "newer_related_urls": [
+          "https://x.com/RepNancyMace/status/2130082428974760393"
+        ],
+        "coverage_note": "Targeted user-supplied status only; identity cross-checked through the official congressional website. Public FxTwitter response supplied exact text/date/count; direct X web extraction failed. No full timeline coverage claimed."
       }
     ],
     "media_accounts": [
@@ -12047,6 +12066,16 @@
         "views_snapshot": 9744,
         "previous_views_snapshot": 9696,
         "changed": true
+      },
+      {
+        "id": "2130082428974760393",
+        "url": "https://x.com/RepNancyMace/status/2130082428974760393",
+        "checked_at": "2026-12-08T07:56:52.411290Z",
+        "status": "verified",
+        "views_snapshot": 104688,
+        "previous_views_snapshot": null,
+        "changed": true,
+        "method": "https://api.fxtwitter.com/repnancymace/status/2130082428974760393"
       }
     ],
     "new_official_records": [
@@ -97250,6 +97279,27 @@
         "https://uscode.house.gov/us/usc/119-149/t34/subtitleIII-chapter305.html"
       ],
       "note": "Read both pages of the original Dec7 signed letter and checked official statutory/DOJ sources. Expanded the post description with the requested review of 18 USC249,241,245 and1992(a)(7), and the conditional statutory life maximum for death resulting under249. Distinguished a congressional investigation/prosecution-assessment request from upgraded federal charges, and retained evidence, jurisdiction and federal juvenile-procedure qualifications.34USCCh305 is an assistance/grant/reporting framework, not a separate life-sentence offense;241 and245 are distinct offenses, not blanket authority triggered by dissatisfaction with state penalties. Post metrics and their observation timestamps were not refreshed."
+    },
+    {
+      "at": "2026-12-08T07:56:52.411290Z",
+      "type": "add_user_requested_nancy_mace_sentencing_post",
+      "scope_tabs": [
+        "share"
+      ],
+      "added_record_ids": [
+        "2130082428974760393"
+      ],
+      "updated_record_ids": [],
+      "source_text": "18 months is NOT accountability for murder.",
+      "published_at": "2026-12-07T23:30:00Z",
+      "views_snapshot": 104688,
+      "evidence_urls": [
+        "https://x.com/RepNancyMace/status/2130082428974760393",
+        "https://mace.house.gov/",
+        "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+        "https://www.nysenate.gov/legislation/laws/FCT/355.3"
+      ],
+      "note": "Added exactly once under justice with demand intent, so the existing enhanced justice-demand default weight applies. Preserved the original short sentencing-accountability message without inventing a federal-prosecution proposal. Added a concise distinction between initial placement and a final case sentence, supported by FCT353.3/355.3. Only this user-requested post and account identity were checked; other tabs and previous freshness/metrics timestamps are unchanged."
     }
   ],
   "run_archives": [
