@@ -97046,6 +97046,17 @@
         "share-page-title"
       ],
       "note": "Renamed 请支持X舆论导向 to 请支持舆论导向 across page heading, navigation and titles; language labels no longer specify X. Source descriptions, original post links and observation timestamps are unchanged."
+    },
+    {
+      "at": "2026-12-08T05:19:13.322033Z",
+      "type": "remove_all_event_posters",
+      "removed_ids": [
+        "boston-vigil-black-4pm",
+        "boston-vigil-color-4pm",
+        "boston-vigil-color-3pm",
+        "uca-national-dec12"
+      ],
+      "note": "Removed event poster galleries, local event poster assets, direct event-image links and the dated UCA event poster from the toolkit. Preserved event details, article/registration/contact links and general memorial/sign materials. No source observations refreshed."
     }
   ],
   "run_archives": [

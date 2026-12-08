@@ -10084,16 +10084,12 @@
           "title": "烛光悼念会",
           "location": "Chinatown Gateway（中国城牌楼），Beach St & Hudson St, Boston",
           "organizer": "新英格兰华人联盟、UCA、波士顿同源会、CAHF、APAPA、Ed Flynn 市议员办公室",
-          "detail": "12月12日于波士顿中国城牌楼举行。现有海报分别列 15:00 开始、16:00 开始及 16:00–17:00；尚未确认最终时间，出发前请联系主办机构 CAHF。",
+          "detail": "12月12日于波士顿中国城牌楼举行。公开公告分别列 15:00 开始、16:00 开始及 16:00–17:00；尚未确认最终时间，出发前请联系主办机构 CAHF。",
           "status": "scheduled",
           "links": [
             {
               "url": "https://www.bostonorange.com/2026/12/blog-post_07.html",
-              "label": "活动海报与说明 ↗"
-            },
-            {
-              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s1600/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
-              "label": "Boston Orange 所载海报（15:00） ↗"
+              "label": "活动公告与说明 ↗"
             },
             {
               "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A2:E2",
@@ -10168,38 +10164,7 @@
             "observed_at": "2026-12-08T03:43:09Z",
             "scope": "Regional coordination group, not verification of this specific event or its organizer."
           },
-          "schedule_status": "conflicting_flyers_no_final_organizer_confirmation",
-          "posters": [
-            {
-              "id": "boston-vigil-black-4pm",
-              "src": "assets/activities/boston-vigil-black-4pm.jpg",
-              "label": "黑色版 · 16:00–17:00",
-              "origin": "user_supplied",
-              "width": 1023,
-              "height": 1280,
-              "checked_at": "2026-12-08T04:19:03.848305Z"
-            },
-            {
-              "id": "boston-vigil-color-4pm",
-              "src": "assets/activities/boston-vigil-color-4pm.jpg",
-              "label": "彩色版 · 16:00",
-              "origin": "user_supplied",
-              "width": 652,
-              "height": 1280,
-              "checked_at": "2026-12-08T04:19:03.848305Z"
-            },
-            {
-              "id": "boston-vigil-color-3pm",
-              "src": "assets/activities/boston-vigil-color-3pm.jpg",
-              "label": "Boston Orange 版 · 15:00",
-              "origin": "public_media",
-              "source_url": "https://www.bostonorange.com/2026/12/blog-post_07.html",
-              "source_image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s0/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
-              "width": 1280,
-              "height": 2508,
-              "checked_at": "2026-12-08T04:19:03.848305Z"
-            }
-          ]
+          "schedule_status": "conflicting_flyers_no_final_organizer_confirmation"
         },
         {
           "id": "bellevue-rally-20261212",
@@ -10317,14 +10282,10 @@
           "timezone": "America/New_York",
           "title": "布鲁克林社区烛光守夜",
           "location": "44th Street 与 Fort Hamilton Parkway 交口，Brooklyn",
-          "organizer": "社区守夜活动（海报未列具名主办方）",
+          "organizer": "社区守夜活动（公告未列具名主办方）",
           "detail": "邀请社区点燃蜡烛纪念梁杰才，与家属一同悼念、表达支持。",
           "status": "scheduled",
           "links": [
-            {
-              "url": "https://queenoftheclick.com/wp-content/uploads/2026/12/image-51.png",
-              "label": "活动海报 · 时间与地点 ↗"
-            },
             {
               "url": "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai",
               "label": "活动背景与公告 ↗"

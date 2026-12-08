@@ -319,9 +319,6 @@ h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:norma
  .hero h1 em,.hero-priorities,.hero-purpose,.hero-photo .header-fundraiser,.hero-photo .header-local-action{color:var(--ink)}
 }
 
-/* Source flyers stay with their event; time variants are labelled separately. */
-.has-event-posters{grid-column:1/-1}.event-posters{margin-top:22px}.event-posters h5{font-size:15px;margin:0 0 14px;color:var(--green)}.event-posters-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}.event-posters figure{margin:0;min-width:0}.event-posters figure>a{display:block}.event-posters img{display:block;width:100%;height:auto;max-width:260px;border:1px solid var(--line);border-radius:3px}.event-posters figcaption{margin-top:10px;font-size:12px;line-height:1.7}.event-posters strong{display:block}.event-posters figcaption a{display:inline-block;margin-top:6px;font-weight:700;padding:5px 0}@media(max-width:600px){.event-posters-grid{grid-template-columns:1fr;gap:24px}.event-posters img{max-width:320px}.event-posters figcaption{font-size:13px}}
-
 /* One persistent language choice across all six pages. */
 .hero-topline{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px}
 .hero-compact .hero-topline .eyebrow{margin:0;min-width:0}
