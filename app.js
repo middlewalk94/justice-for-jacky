@@ -169,6 +169,7 @@
     const url=new URL(document.querySelector('link[rel="canonical"]').href);
     url.search='';url.searchParams.set('lang',locale);url.hash=button.dataset.copyCaseLink;
     const text=url.href;
+    const scrollPosition={left:window.scrollX,top:window.scrollY,behavior:'instant'};
     button.disabled=true;status.textContent='';fallback.hidden=true;
     let copied=false;
     const field=document.createElement('textarea');
@@ -179,7 +180,7 @@
     if(!copied)try {await navigator.clipboard.writeText(text);copied=true;} catch {}
     button.disabled=false;
     status.textContent=tr(copied?'链接已复制，可直接粘贴转发。':'未能自动复制，请复制下方链接。');
-    if(copied)button.focus({preventScroll:true});
+    if(copied){button.focus({preventScroll:true});window.scrollTo(scrollPosition);}
     else {fallback.value=text;fallback.hidden=false;fallback.focus({preventScroll:true});fallback.select();}
   }
 
