@@ -58,6 +58,12 @@ require(grouped == supporter_ids, 'Ungrouped supporter')
 activities = data['thanks']['activities']
 timestamp(activities['checked_at'], 'local activities')
 unique(activities['items'], 'local activities')
+city_labels = activities.get('city_labels', {})
+require(set(city_labels) == {a['city_id'] for a in activities['items']}, 'Activity city labels must match stable city IDs')
+for city_id, label in city_labels.items():
+    require(set(label) == {'zh', 'en'} and all(isinstance(value, str) and value.strip() for value in label.values()), city_id + ': bilingual city label required')
+require(len({label.get('en', '').casefold() for label in city_labels.values()}) == len(city_labels), 'Duplicate English activity city labels')
+require(len({label.get('zh', '') for label in city_labels.values()}) == len(city_labels), 'Duplicate Chinese activity city labels')
 for activity in activities['items']:
     aid = activity['id']
     require(activity.get('status') in ('scheduled', 'planning', 'completed', 'cancelled'), aid + ': invalid activity status')
