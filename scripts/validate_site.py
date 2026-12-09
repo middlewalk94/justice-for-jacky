@@ -149,6 +149,8 @@ for petition in petitions:
     require(bool(petition['category_ids']) and set(petition['category_ids']) <= petition_categories, pid + ': invalid categories')
     count = petition.get('signature_count')
     require(count is None or (type(count) is int and count >= 0), pid + ': invalid signature count')
+    goal = petition.get('signature_goal')
+    require(goal is None or (type(goal) is int and goal > 0), pid + ': invalid signature goal')
     timestamp(petition['signatures_checked_at'], pid)
     require(petition['status'] in ('open', 'closed'), pid + ': invalid petition status')
     relevance = petition.get('relevance', {})

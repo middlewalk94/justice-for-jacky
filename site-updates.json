@@ -238,7 +238,10 @@
       "https://www.change.org/p/demand-justice-for-jie-cai-liang-and-safety-for-asian-americans-in-nyc",
       "https://www.change.org/p/replace-the-brooklyn-judge-for-the-jacky-case",
       "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
-      "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim"
+      "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim",
+      "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+      "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+      "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
     ],
     "petition_queries": [
       "\"Jacky Liang\" petition change.org",
@@ -817,44 +820,19 @@
     },
     "petitions": {
       "status": "partial",
-      "checked_at": "2026-12-09T05:26:24.009842Z",
-      "note": "新增4份联署，更新11份既有实际人数并补全1份收件责任方；新增媒体责任筛选。15份均开放；3份候选仍缺完整出处信息。",
+      "checked_at": "2026-12-09T06:46:14.193608+00:00",
+      "note": "按用户提供的3份Everyone Lawyer原页新增卡片；核实正文、实际签名人数、目标与签名选项。回避信署名与落款已核，另两份未署名、三份最初发布日期未披露，已明确说明。仅核查这3项，其他联署计数与其他页面时间保持。",
       "checked_urls": [
-        "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
-        "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
-        "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
-        "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
-        "https://www.change.org/p/justice-for-liang",
-        "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
-        "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
-        "https://www.change.org/p/justice-for-jacky-liang-demand-adult-prosecution-for-all-three-suspects-and-a-hate-crime",
-        "https://www.change.org/p/change-the-law-to-charge-minors-as-adults-for-violent-crimes",
-        "https://www.change.org/p/demand-justice-for-jacky-liang-and-safer-subways",
-        "https://www.change.org/p/justice-for-jacky-liang-demand-accountability-for-all-and-juvenile-justice-reform-in-ny",
-        "https://www.change.org/p/demand-justice-for-jie-cai-liang-and-safety-for-asian-americans-in-nyc",
-        "https://www.change.org/p/replace-the-brooklyn-judge-for-the-jacky-case",
-        "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
-        "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim"
+        "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+        "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+        "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
       ],
       "added_ids": [
-        "change-491652495",
-        "change-491655398",
-        "change-491655071",
-        "change-491656119"
+        "el-walker-recusal-open-letter",
+        "el-liang-case-update-petition",
+        "el-judge-walker-has-authority-to-try-the-kids-as-adults"
       ],
-      "updated_ids": [
-        "change-491650712",
-        "change-491653365",
-        "change-491652336",
-        "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
-        "justice-for-liang",
-        "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
-        "urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
-        "change-491655005",
-        "change-491654946",
-        "change-491653090",
-        "change-491655537"
-      ]
+      "updated_ids": []
     },
     "media": {
       "status": "partial",
@@ -65724,6 +65702,88 @@
         "checked_at": "2026-12-09T05:29:46.482192Z",
         "added_timeline_id": "organizations-oca-investigation-prevention-20261208"
       }
+    },
+    "user_everyonelawyer_20261209_0642": {
+      "checked_at": "2026-12-09T06:46:14.193608+00:00",
+      "scope_tabs": [
+        "petitions"
+      ],
+      "requested_urls": [
+        "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+        "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+        "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
+      ],
+      "public_source_records": [
+        {
+          "slug": "walker-recusal-open-letter",
+          "url": "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+          "body": [
+            {
+              "title_en": "Demand Judge Walker's Recusal: An Open Letter from 10,000 Chinese Americans— Sign Your Name",
+              "title_zh": "美籍华裔万人要求法官Walker回避的公开信---请联名签署",
+              "subtitle_en": "Judge Walker, please Recuse Yourself from the Case of Liang Jie Cai",
+              "subtitle_zh": "Walker法官，请回避梁杰才案件",
+              "body_en": "Judge Walker:\nI write this open letter as one among Chinese Americans: please recuse yourself from the case of Liang Jie Cai.\nI. A judge must be free of favor\nHomer's epics record such a case. Three thousand years ago, during the Trojan War, the Greeks faced a dispute: their two bravest warriors — Achilles and Ajax — contended for the honor of being named the mightiest fighter of Greece. Who, in the end, was chosen to judge their dispute? Not a Greek commander. Not a friend or kinsman of either side. The judges were the Greeks' own enemies — Trojan prisoners of war.\nThis piece of judicial wisdom lays down a most fundamental truth: the one who judges must have no interest at stake with either side, and no partiality. The qualification of a judge lies not in how high his station is or how great his power, but in a heart free of bias and eyes that see only the facts.\nThree thousand years later, this principle has long been the foundation of justice all over the world: a judge who already favors one side — or who gives the public ample reason to believe that he does — must recuse himself. Asking a judge to recuse himself is no insult to him personally; it is how the justice system protects its own credibility. Justice must not only be done; it must be done in a way that everyone can see.\nII. Your own words show that you are not fit to preside over this case\nOn December 2, 2026, in your own courtroom — and just the night before, the prosecutor had told the court that Liang Jie Cai lay unconscious and paralyzed, his skull fractured, his brain bleeding, very likely to be declared brain-dead within two days — you said these words to the 17-year-old accused of beating him to the brink of death. Two days later, the dying man died:\n\"The charges here are very serious charges but again, they are just charges.\"\n\"I always say let's see what's the best paths going forward are and how we can hopefully bring the matter to what I would like to think is a positive cause.\"\n\"So while you're there at the facility, I do expect a lot.\"\nA living man of 42, savagely beaten, his head stomped until his skull fractured, lay in a hospital with his death already foreseeable — and you showed not a trace of pity. Instead, you actually spoke to the defendant of a \"positive direction,\" and declared in public, \"I do expect a lot of you.\" This is not impartial law enforcement. This is comfort, hope, and partiality. What ordinary person, hearing of a case so heaven-defying in its cruelty, so revolting to gods and men alike, could produce your kind of homey warmth and tenderness? At that moment, your warmth and tenderness were one more bestial, utterly inhuman stomping upon Liang Jie Cai as he lay dying with a fractured skull!\nOn December 14, you will preside over the hearing that decides whether this case stays in adult court. The tenderness, soft as water, that you displayed toward a beast — Trump's word — whose cruelty defies heaven and outrages gods and men — how could it persuade anyone that you will render your decision with impartial integrity? Even President Trump angrily called the youngest of these attackers an animal who should pay the price, whatever his age. If you still have morality and conscience, then recuse yourself from this hearing of your own accord.\nIII. Do not disappoint the admiration that Chinese Americans and Chinese people worldwide hold for American justice\nChinese Americans and Chinese people around the world have always admired American justice. We study American case law; we teach American procedural justice; we regard the neutrality of judges, the openness of proceedings, and a judiciary worthy of trust as the hallmarks of modern rule of law. Countless Chinese people came to America carrying precisely this admiration, seeing this country as a beacon of the rule of law. Today, the case of Liang Jie Cai weighs on the hearts of people all over the world — not only Chinese people, but people of every race. Hundreds of millions of eyes are fixed on this case: American justice must not disappoint the expectations placed in it by the Chinese community and by people around the world. On the everyonelawyer.com topic, more than 50,000 people have signed demanding a just trial; on change.org, more than 100,000 people have signed demanding a different judge.\nJudge Walker, recuse yourself. Your recusal will prove to the whole world that American justice deserves to be admired — because it can accept scrutiny, withstand questioning, and correct its own deviations.\nPlease recuse yourself from this case, voluntarily, before the hearing of December 14. It will be the most just decision you can make for this case and for the hundreds of millions of people watching it. It will also be the one contribution you can make to a segment of American society — toward improving it, and toward ensuring that such heaven-defying, monstrous crimes never happen again. Facing such a criminal, do not be tender as water from now on; be iron-faced and impartial. That is common sense.\nThis letter, together with the signatures, will be submitted to the New York State Commission on Judicial Conduct and made known to the whole world.\nHenrII, one of many Chinese Americans (former lawyer and law professor in China), together with fellow Chinese Americans\nDecember 8, 2026\n--- Sign before December 13: add your name below. The signatures will be submitted, together with this letter, to the New York State Commission on Judicial Conduct before the hearing. -",
+              "body_zh": "我作为华裔美国人的一份子，写这封公开信：请您回避梁杰才（Liang Jie Cai）案。\n一、裁判者，必须心中无私\n荷马史诗记载了这样一件事：三千年前特洛伊战争中，希腊的两位最勇敢的勇士——阿喀琉斯和阿贾克斯——争夺\"谁是希腊最勇猛的人\"这一荣誉。这场纠纷，最后由谁来裁判？不是希腊的将领，不是任何一方的亲友，而是希腊人的敌人——特洛伊的俘虏。\n这个司法智慧指出一条最根本的道理：裁判者必须与双方没有利害，没有偏私。裁判的资格，不在于地位多高、权力多大，而在于心中无私、眼里只有事实。\n三千年过去，这条原则早已成为全世界司法的根基：法官如果已经对一方心存偏爱，或者让公众有充分理由相信他心存偏爱，他就必须回避。要求一位法官回避，不是对他个人的冒犯，而是司法制度保护自身公信力的方式。正义不仅必须实现，还必须以所有人看得见的方式实现。\n二、您的言论，已经表明您不适合审理本案\n2026年12月2日，就在您的法庭上——而就在前一天晚上，检察官刚刚告知法庭：梁杰才已经昏迷、瘫痪、颅骨骨折、颅内出血，很可能在两天之内被宣告脑死亡——您对被控将他殴打至濒死的17岁被告，说了这样的话。两天之后濒死者死。\n\"The charges here are very serious charges but again, they are just charges.\"\n（这些指控确实非常严重，但是再说一遍，它们只是指控而已。）\n\"I always say let's see what's the best paths going forward are and how we can hopefully bring the matter to what I would like to think is a positive cause.\"\n（我总是说，让我们看看向前走最好的路有哪些，希望能把这件事带向一个我愿意认为积极的方向。）\n\"So while you're there at the facility, I do expect a lot.\"\n（所以，你在那个设施里待着的时候，我对你抱有很大的期望。）\n一个42岁的鲜活生命，被野蛮殴打、被踩踏头部颅骨骨折，躺在医院已经可以预测死亡，你没有表现出任何怜悯，反而竟然对被告谈\"积极方向\"，并公开表示\"我对你抱有很大的期望\"。这不是秉公执法，而是安慰，期许，和偏袒。就常人而言，听到这么逆天残暴、人神共愤的案件，谁会有你这么家长里短的温暖和柔情？你此时的温暖和柔情是对脑颅骨折濒死的梁杰才的又一次野兽般地毫无人性地踩踏！\n12月14日，您将主持听证，决定这个案子是否留在成人法庭审理。你面对逆天残暴、人神共愤的畜生（川普语）表现出来的柔情似水能够让任何人相信你会公正不阿地作出裁决？连美国总统特朗普都怒斥这伙袭击者中最年幼的一个是畜生，说他不管多少岁都应付出代价。如果你真有道德和良心，这场听证，请主动回避。\n三、请不要辜负美籍华裔和全球华人对美国司法的敬仰\n美籍华裔和全球华人一向敬仰美国司法。我们研读美国的判例，讲授美国的程序正义，把法官中立、程序公开、司法值得信任，看作现代法治的标杆。无数中国人正是怀着这份敬仰来到美国，把这里视为法治的灯塔。今天，梁杰才案牵动着全世界不仅是华人，而且是任何人种的心。亿万双眼睛都在紧盯着这个案件：美国司法不要辜负来自华人以及全世界群体的期许。everyonelawyer.com 专题已有五万多人签名要求公正审判；change.org 上另有十万多人签名要求更换法官。\nWalker 法官，请你回避，你的回避将向全世界证明美国司法值得敬仰——因为它容得下监督，经得起质疑，能够纠正自身的偏差。\n请您在12月14日听证之前，主动回避本案。这将是您为这个案件、为所有注视着它的亿万人，所能作出的最公正的决定。同时也是你对美国社会某个群体能够做出的以后改善并杜绝如此伤天害理罪恶滔天罪行再度发生的一点贡献。面对这样的罪犯，请你以后不要柔情似水，而是要铁面无私，这是常识。\n这封信将连同签名一并提交纽约州司法行为委员会并昭告天下。\n华裔美国人的一份子 HenrII（前中国律师、法学教授）及同仁\n2026年12月8日\n--- 请在12月13日之前签上您的名字，与这封信一起联署。签名将连同本信在听证前一并提交纽约州司法行为委员会。 ---",
+              "goal": 10000
+            }
+          ],
+          "signature_count": 2964,
+          "observed_at": "2026-12-09T06:44:15.600674+00:00"
+        },
+        {
+          "slug": "liang-case-update-petition",
+          "url": "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+          "body": [
+            {
+              "title_en": "No Truth, No Justice",
+              "title_zh": "第二阶段：没有真相就没有正义",
+              "subtitle_en": "Release the Video — Why Were the 15-Year-Old Killer's Charges Reduced, and Why Is the 12-Year-Old Killer's Sentence Capped at a Maximum of Only 18 Months?",
+              "subtitle_zh": "公开录像为何15岁凶手被减轻指控12岁凶手封顶刑期18个月？",
+              "body_en": "Where the case stands — December 7, 2026:\nThe 17-year-old killer: a Brooklyn grand jury has voted through the murder charges against him — second-degree murder, manslaughter, assault and related charges. On December 14 he will be arraigned in court, where Judge Craig S. Walker will decide whether he is tried as an adult. He faces 25 years to life in prison.\nThe 15-year-old girl: her charges have already been reduced — down to attempted assault, theft of services and menacing.\nThe 12-year-old boy (now 13): still handled as a juvenile in Family Court, with a maximum punishment of only 18 months in juvenile detention — the law gives the court no power to prosecute him as an adult.\nThere is a video of this murder. NYPD detectives wrote their criminal complaint after reviewing the surveillance video from the D train and Fort Hamilton Parkway station — in the video, Liang Jie Cai is struck again and again; as he lay on the concrete floor, his head was punched, and his head and face were stomped so savagely that (his brains spilled out?). This is not human — these are demons. District Attorney Eric Gonzalez has also said his office reviewed the video with audio from before the attack.\nThis video has never been released to the public. Now the prosecution has used this unreleased video to determine the charges the three killers will face. That is unreasonable. In this murder case that angers both man and God, the three killers are no ordinary kind-hearted people, and no teachable children who might still repent and turn over a new leaf — they are demons by nature. The law must not be mechanical, rigid, cold words on a page; it must be Lady Justice, meting out justice and punishment fitted to the specific case. Release the video — let all the American people see! Let justice and punishment be built on truth, and on seeing the truth clearly.\nWe, the undersigned, demand that the Brooklyn District Attorney and the NYPD release the entire surveillance video of the November 25, 2026 attack — on the train, on the platform, all of it — so that the public can see with its own eyes what Liang Jie Cai suffered.\nA judiciary that hides its evidence invites quiet deals: charges reduced in silence, cases let go without a word. We have already seen one defendant's charges reduced to attempted assault and menacing. Once the public has seen the video, none of the three cases can slip away quietly.\nA worker was beaten to death on his way home from work. The people have the right to see. Release the video. This is the most fundamental foundation for winning justice for Liang Jie Cai!\nRelevant links:\nCNN report (December 7, 2026: grand jury votes murder charges, the 15-year-old girl's charges reduced, the 12-year-old boy faces a maximum of 18 months): https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know?cid=external-feeds_iluminar_meta\nUSA Today report (December 7, 2026: the District Attorney's press conference; the 17-year-old will be arraigned on December 14): https://www.usatoday.com/story/news/crime/2026/12/07/teen-charged-murder-brooklyn-chef-attack/93133536007/\nWall Street Journal report (grand jury indicts the 17-year-old on murder): https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1\nThe topic page for this case (full timeline): https://everyonelawyer.com/topic.html?slug=chinese-lives-matter\nThe first petition (Judge Walker has the authority to keep the case in adult court): https://everyonelawyer.com/petition.html?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
+              "body_zh": "案情現狀——2026年12月7日：\n17歲兇手：布魯克林大民决团（Grand Jury)已表決通過對他的謀殺指控——二級謀殺、過失殺人、襲擊及相關罪名。12月14日他將到法庭接受傳訊，由 Craig S. Walker 法官決定是否以成人身份審判。他面臨25年至終身監禁。\n15歲女孩：她的指控已經被減輕——減到襲擊未遂、逃票和威脅。\n12歲男孩（現已13歲）：還在家庭法庭按少年處理，最高刑罰只有18個月少年關押——法律不給法庭以成人身份起訴他的權力。\n這場謀殺有錄像。NYPD 的警探是在看完 D 線列車和漢密爾頓堡公園站的監控錄像之後寫下刑事訴狀的——錄像裡，梁杰才被一次又一次擊打，倒在水泥地上時頭部挨拳，头脸被狠狠踩踏至（脑浆外溢？），这不是人类，这是魔鬼。地區檢察官 Eric Gonzalez 也說，他的辦公室看過案發前帶聲音的錄像。\n這段錄像從未向公眾公開。现在检方用未公开的录像确定了三个凶手将来面对的控罪，这是不合理的。这起人神共愤的凶杀案，三个凶手绝非等闲良善之辈，绝非还能悔过自新的孺子可教，而是天生恶魔。法律不应该是机械死板僵硬的冷冰冰的文字，而是针对具体案件施加匹配正义和刑罚的正义女神。公开录像，让全体美国人民看见！让正义和刑罚建立在真相和洞悉真相的基础上。\n我們下列簽名人要求：布魯克林地區檢察官和 NYPD 公開 2026 年 11 月 25 日襲擊的全部監控錄像——列車上的、站台上的，全部——讓公眾親眼看到梁杰才遭遇了什麼。\n把證據藏起來的司法，招來的就是悄悄的交易：指控在沉默中被減輕，案件一聲不吭地被放掉。我們已經看到一名被告的指控被減到襲擊未遂和威脅。當公眾看過錄像，三個案件誰也不能悄悄溜走。\n一個工人在下班回家的路上被活活打死。人民有權看到。公開錄像。这是给梁杰才伸张正义最根本的基础！\n相关信息链接：\nCNN 報道（2026年12月7日：大民决团通過謀殺指控、15歲女孩指控被減輕、12歲男孩最高18個月）：https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know?cid=external-feeds_iluminar_meta\nUSA Today 報道（2026年12月7日：檢察官發布會，17歲被告將於12月14日傳訊）：https://www.usatoday.com/story/news/crime/2026/12/07/teen-charged-murder-brooklyn-chef-attack/93133536007/\n《華爾街日報》報道（大民决团起訴17歲被告謀殺罪）：https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1\n本案專題頁（完整時間線）：https://everyonelawyer.com/topic.html?slug=chinese-lives-matter\n第一份請願書（Walker 法官有權把案件留在成人法庭）：https://everyonelawyer.com/petition.html?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
+              "goal": 10000
+            }
+          ],
+          "signature_count": 2185,
+          "observed_at": "2026-12-09T06:44:15.605232+00:00"
+        },
+        {
+          "slug": "judge-walker-has-authority-to-try-the-kids-as-adults",
+          "url": "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
+          "body": [
+            {
+              "title_en": "Judge Walker Has Authority to Try the Kids as Adults",
+              "title_zh": "Walker 法官有權將這三個孩子按成年人審判",
+              "subtitle_en": "1st stage: 17-year-old murderer hearing (Updated: A Brooklyn grand jury has now voted — second-degree murder, manslaughter, assault and related charges",
+              "subtitle_zh": "第一阶段：17岁凶手听证【更新：已经于12月7日被大民决团（grand jury）判定二級謀殺、過失殺人、襲擊及相關罪名】",
+              "body_en": "<p>Before the December 14 hearing, a smokescreen may come from the judge's side: the law requires the 17-year-old defendant in this case to be tried as a juvenile; Judge Craig S. Walker has no choice in the matter; and though public opinion bears down like a mountain and surges like a storm, he must hold fast to the bottom line of the law. That is not the truth. Under New York law (CPL 722.23), an adolescent offender's case can stay in adult court if the District Attorney proves \"extraordinary circumstances\" — and in February 2026, New York's highest court, the Court of Appeals, held in People v Guerrero that whether \"extraordinary circumstances\" exist is decided by the Youth Part judge exercising broad discretion, reviewed on appeal only for abuse of discretion. Statewide, roughly one in five violent-felony adolescent cases is not removed to Family Court. Keeping this case in adult court is a normal, lawful outcome. It is a decision — and the one who makes it is the judge himself.<br>Judge Walker himself has made that very decision. In People v W.H. (2020), he first recited the \"very high bar\" for retaining a case — the \"one in a thousand\" of the legislative history — and then found \"extraordinary circumstances\" anyway, and kept a 17-year-old's case in adult court. In People v J.W. (2019), he held that stab wounds causing internal bleeding and a three-day hospitalization were a \"significant physical injury,\" and the case could not be removed to Family Court. Mr. Liang Jie Cai did not survive. Measured by the standard Judge Walker set himself, this case goes far beyond the line he drew.<br>And when the law truly did impose mandatory requirements on him, he violated it. In People v Proffitt (2025), the Appellate Division vacated the sentences he had imposed, because he skipped the youthful-offender determination that the law requires in every eligible case. In People v Nathaniel (2026), the same court held his procedure for accepting a defendant's waiver of the right to appeal invalid, because he never explained to the defendant what an appeal is, or what was being given up. A judge who skips the law when it binds him has no right to hide behind the law when it gives him a choice.<br>On December 2, in this very case, Judge Walker said it himself: \"let's see what's the best paths going forward are.\" By his own words, he is choosing a path. If on December 14 he dresses himself up as a judge \"calmly following the law,\" untouched by the noise of public opinion, the record above is the answer: the law gave him a choice, his own decisions prove he knows it full well — and whatever he decides will be his decision, not the law's command.<br>So we call on everyone: search Judge Walker's record together. Find more of the rulings, orders, and judgments he made in violation of the law, and send them to us — post them in the community discussion: https://everyonelawyer.com/community.html?room=chinese-lives-matter — or on the topic page: https://everyonelawyer.com/topic.html?slug=chinese-lives-matter — We will compile what everyone finds and lay it before the court and the public.</p><p>=========================================================================================</p><p>Update — December 7, 2026</p><p>Since this petition was published, the case has moved. A Brooklyn grand jury has now voted murder charges against the 17-year-old — second-degree murder, manslaughter, assault and related charges. On December 14 he will be arraigned on those charges, and Judge Walker will decide whether the case stays in adult court. That decision is what this petition is about: the 17-year-old must be tried as an adult.</p><p>And the other two killers — the 15-year-old and the 12-year-old, now in Family Court — have not yet been dealt with: how their cases will be handled is still undecided, and all of us must keep watching, together, so that their cases are not quietly let go.</p><p>Sources<br>CPL 722.23 (removal of adolescent-offender cases; \"extraordinary circumstances,\" CPL 722.23[1][d]).<br>People v Guerrero, 2026 NY Slip Op 00826 (Court of Appeals, Feb. 17, 2026) — the \"extraordinary circumstances\" determination rests in the Youth Part judge's broad discretion: https://www.nycourts.gov/reporter/3dseries/2026/2026_00826.htm<br>People v W.H., 2020 NY Slip Op 20159, 69 Misc 3d 278 (Sup. Ct., Kings County, May 29, 2020) (Walker, J.) — \"one in a thousand\" bar recited; case retained: https://law.justia.com/cases/new-york/other-courts/2020/2020-ny-slip-op-20159.html<br>People v J.W., 2019 NY Slip Op 50458(U), 63 Misc 3d 1210(A) (Sup. Ct., Kings County, Apr. 2, 2019) (Walker, J.) — internal bleeding and three-day hospitalization held \"significant physical injury\"; removal denied: https://law.justia.com/cases/new-york/other-courts/2019/2019-ny-slip-op-50458-u.html<br>People v Proffitt, 2025 NY Slip Op 06079 (Appellate Division, Second Department, Nov. 5, 2025) — Walker's sentences vacated for failure to make the mandatory youthful-offender determination under CPL 720.20(1): https://law.justia.com/cases/new-york/appellate-division-second-department/2025/2023-05082.html<br>People v Nathaniel, 2026 NY Slip Op 01228 (Appellate Division, Second Department, Mar. 4, 2026) — Walker's appeal-waiver colloquy held invalid under People v Thomas, 34 NY3d 545 (the sentence itself was affirmed): https://hallapproved.com/ny/cases/appeals/2026/10803819/<br>Statewide removal rates: DCJS Raise the Age statistics, as published in New York State Assembly materials for A.4705 (2025–26 session): https://nyassembly.gov/leg/?default_fld=&amp;leg_video=&amp;bn=A04705&amp;term=&amp;Summary=Y&amp;Actions=Y&amp;Committee%26nbspVotes=Y&amp;Floor%26nbspVotes=Y&amp;Memo=Y&amp;Text=Y&amp;LFIN=Y&amp;Chamber%26nbspVideo%2FTranscript=Y ; NYC Criminal Justice Agency, \"The Third Year of Raise the Age\" (2023) — violent-felony adolescent cases, roughly one in five not removed.<br>Judge Walker's December 2, 2026 remarks in this case, as reported by the New York Post, Dec. 3, 2026: https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/</p>",
+              "body_zh": "<p>在 12 月 14 日開庭之前，法官那边可能会释放这样的烟雾弹：法律規定本案 17 歲的被告必須按未成年人審理，Craig S. Walker 法官也是身不由己，尽管舆论泰山压顶波涛汹涌，但他还是必须严守法律的底线。這不是事實。按照紐約州法律（CPL 722.23），只要地區檢察官證明存在「特別情事」（extraordinary circumstances），未成年被告的案件就可以留在成人法庭審理；而 2026 年 2 月，紐約州最高法院——上訴法院——在 People v Guerrero 一案中明確裁定：是否存在「特別情事」，由少年法庭法官行使廣泛的自由裁量權決定，上訴時只審查是否濫用裁量權。全州範圍內，暴力重罪的未成年被告案件，約有五分之一沒有被移送少年法庭。把本案留在成人法庭，是正常、合法的結果。這是一個決定——而作出決定的，是法官本人。<br>Walker 法官自己就作過這樣的決定。在 People v W.H.（2020 年）一案中，他先是引用了保留案件的「極高門檻」——立法史上所說的「千分之一」——然後照樣認定存在「特別情事」，把一名 17 歲被告的案件留在了成人法庭。在 People v J.W.（2019 年）一案中，他裁定：刀傷造成內出血、住院三天，構成「重大身體傷害」（significant physical injury），案件不得移送少年法庭。梁傑才先生沒有能活下來。用 Walker 法官自己定下的標準來量，本案遠遠越過了他自己劃的那條線。<br>而當法律真正對他有強制要求時，他卻違反了法律。在 People v Proffitt（2025 年）一案中，上訴庭撤銷了他作出的判決，因為他跳過了法律要求在每一個符合條件的案件中都必須作出的少年犯資格認定。在 People v Nathaniel（2026 年）一案中，同一個上訴庭裁定他接受被告放棄上訴權的程序無效，因為他從未向被告解釋什麼是上訴、放棄的又是什麼。一個在法律強制時跳過法律的法官，在法律給他選擇權時，沒有資格躲到法律背後。<br>12 月 2 日，就在本案的庭上，Walker 法官親口說：「let's see what's the best paths going forward are（讓我們看看往前走最好的路徑是什麼）。」按他自己的話，他是在選路。如果 12 月 14 日他把自己裝扮成一個在輿論喧囂之外「冷靜守法」的法官，上面這些記錄就是回答：法律給了他選擇權，他自己的判決證明他心知肚明——他作出什麼決定，那是他的決定，不是法律的命令。<br>因此，我們呼籲所有人：一起查 Walker 法官的記錄。找出更多他違反法律規定作出的裁決、命令和判決（ruling、order、judgment），發給我們——貼到社區討論區：https://everyonelawyer.com/community.html?room=chinese-lives-matter ——或專題頁面：https://everyonelawyer.com/topic.html?slug=chinese-lives-matter ——我們會把大家找到的材料匯總起來，交到法庭和公眾面前。<br>我們下列簽名人，請求 Walker 法官把本案留在成人法庭審理；我們會把本請願書及全部簽名交到法庭和地區檢察官手中。</p><p>=========================================================================================</p><p>更新——2026年12月7日</p><p>本請願書發布之後，案情有了新進展。布魯克林大陪審團已經表決通過對17歲兇手的謀殺指控——二級謀殺、過失殺人、襲擊及相關罪名。12月14日，他將就這些指控接受傳訊，Walker 法官將決定本案是否留在成人法庭。本請願書要爭取的正是這個決定：17歲的兇手必須以成年人身份受審。</p><p>另外兩個兇手——15歲和12歲的，現在在家庭法庭——還沒有定論：他們的案件將如何處理至今未定，我們所有人必須一起持續關注，不能讓他們的案件被悄悄放掉。</p><p>出處<br>CPL 722.23（未成年被告案件的移送規定；「特別情事」見 CPL 722.23[1][d]）。<br>People v Guerrero, 2026 NY Slip Op 00826（紐約州上訴法院，2026 年 2 月 17 日）——「特別情事」的認定屬於少年法庭法官的廣泛自由裁量權：https://www.nycourts.gov/reporter/3dseries/2026/2026_00826.htm<br>People v W.H., 2020 NY Slip Op 20159, 69 Misc 3d 278（紐約州高等法院金斯縣分院，2020 年 5 月 29 日）（Walker 法官）——引用「千分之一」門檻後仍將案件保留在成人法庭：https://law.justia.com/cases/new-york/other-courts/2020/2020-ny-slip-op-20159.html<br>People v J.W., 2019 NY Slip Op 50458(U), 63 Misc 3d 1210(A)（紐約州高等法院金斯縣分院，2019 年 4 月 2 日）（Walker 法官）——內出血加住院三天被認定為「重大身體傷害」，拒絕移送：https://law.justia.com/cases/new-york/other-courts/2019/2019-ny-slip-op-50458-u.html<br>People v Proffitt, 2025 NY Slip Op 06079（第二上訴庭，2025 年 11 月 5 日）——Walker 的判決因未作 CPL 720.20(1) 強制要求的少年犯資格認定而被撤銷：https://law.justia.com/cases/new-york/appellate-division-second-department/2025/2023-05082.html<br>People v Nathaniel, 2026 NY Slip Op 01228（第二上訴庭，2026 年 3 月 4 日）——Walker 接受放棄上訴權的程序依 People v Thomas, 34 NY3d 545 被認定無效（刑期本身被維持）：https://hallapproved.com/ny/cases/appeals/2026/10803819/<br>全州移送比例：DCJS「提高年齡」統計，見紐約州眾議院 A.4705 法案材料（2025–26 會期）：https://nyassembly.gov/leg/?default_fld=&amp;leg_video=&amp;bn=A04705&amp;term=&amp;Summary=Y&amp;Actions=Y&amp;Committee%26nbspVotes=Y&amp;Floor%26nbspVotes=Y&amp;Memo=Y&amp;Text=Y&amp;LFIN=Y&amp;Chamber%26nbspVideo%2FTranscript=Y ；紐約市刑事司法局《The Third Year of Raise the Age》（2023 年）——暴力重罪未成年案件移送比例約五分之一未被移送。<br>Walker 法官 2026 年 12 月 2 日在本案庭上的發言，據《紐約郵報》2026 年 12 月 3 日報道：https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/</p>",
+              "goal": 10000
+            }
+          ],
+          "signature_count": 18803,
+          "observed_at": "2026-12-09T06:44:15.606895+00:00"
+        }
+      ],
+      "access_method": "Original HTML + original published petition fields + exact aggregate HEAD count used by original JS; no signer records retrieved.",
+      "form_findings": {
+        "show_name_checked_by_default": true,
+        "can_hide_name_from_public_list": true,
+        "name_and_email_still_required": true,
+        "future_petition_authorization_separate_and_unchecked": true
+      },
+      "metadata_limits": "Recusal letter names HenrII and colleagues and is dated Dec8. Other two do not name an organizer; original first publication date absent for all. Explicitly disclosed rather than inferred.",
+      "verification_status": "content_counts_and_signature_options_verified_missing_metadata_disclosed",
+      "legal_sources": [
+        "https://cjc.ny.gov/FAQ.html",
+        "https://www.nycourts.gov/rules/part-100-judicial-conduct",
+        "https://www.nysenate.gov/legislation/laws/PBO/87",
+        "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+        "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+        "https://www.nysenate.gov/legislation/laws/CPL/722.23",
+        "https://www.nysenate.gov/legislation/laws/PEN/30.00"
+      ]
     }
   },
   "pending_claims": [
@@ -110877,6 +110937,25 @@
         "https://council.nyc.gov/inna-vernikov/"
       ],
       "note": "Targeted user request: surfaced Daniel Dae Kim’s existing mayor-directed question without a duplicate card or changing its government category. Added one verified Inna Vernikov judicial-accountability original. Added two short printable bilingual slogans: one explicit adaptation, one original excerpt; neither presented as a verified NYC march sign. Only these two post metrics were refreshed at their actual observation times; other tabs and prior full monitoring timestamps unchanged."
+    },
+    {
+      "at": "2026-12-09T06:46:14.193608+00:00",
+      "type": "add_user_requested_everyonelawyer_petitions",
+      "scope_tabs": [
+        "petitions"
+      ],
+      "added_record_ids": [
+        "el-walker-recusal-open-letter",
+        "el-liang-case-update-petition",
+        "el-judge-walker-has-authority-to-try-the-kids-as-adults"
+      ],
+      "source_checks_key": "user_everyonelawyer_20261209_0642",
+      "evidence_urls": [
+        "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+        "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+        "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
+      ],
+      "note": "Added three distinct petitions with verified public counts, separate 10,000-signature goals, optional public-name guidance and accurate procedural qualifications. No signatures or contacts submitted. Other tab timestamps and previous full-site check unchanged."
     }
   ],
   "run_archives": [

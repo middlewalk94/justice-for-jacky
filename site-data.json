@@ -24,7 +24,7 @@
     "share_post_count": 98,
     "community_post_count": 70,
     "latest_content_check_at": "2026-12-09T05:29:46.482192Z",
-    "petition_count": 15
+    "petition_count": 18
   },
   "navigation": [
     {
@@ -26925,6 +26925,146 @@
             "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/"
           ]
         }
+      },
+      {
+        "title": "要求Walker法官回避本案",
+        "organizer": "HenrII及同仁（公开信署名）",
+        "recipient": "Craig S. Walker法官；公开信拟另送纽约州司法行为委员会。",
+        "summary": "公开信质疑Walker对17岁被告的庭上言论，要求其主动回避，并拟将联名信提交司法行为委员会。信件落款为2026年12月8日，发起人请求12月13日前签名。",
+        "category_ids": [
+          "judicial"
+        ],
+        "document_date": "2026-12-08",
+        "document_date_kind": "dated_open_letter",
+        "id": "el-walker-recusal-open-letter",
+        "platform": "Everyone Lawyer 人人律师",
+        "url": "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+        "original_title": "美籍华裔万人要求法官Walker回避的公开信---请联名签署",
+        "original_title_en": "Demand Judge Walker's Recusal: An Open Letter from 10,000 Chinese Americans— Sign Your Name",
+        "signature_count": 2964,
+        "signature_goal": 10000,
+        "signatures_checked_at": "2026-12-09T06:44:15.600674+00:00",
+        "signature_as_of": "2026年12月9日01:44（纽约时间）",
+        "published_date": null,
+        "published_at": null,
+        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
+        "status": "open",
+        "status_label": "开放联署",
+        "source_verified_at": "2026-12-09T06:44:15.600674+00:00",
+        "evidence_urls": [
+          "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter"
+        ],
+        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
+        "signature_history": [
+          {
+            "count": 2964,
+            "observed_at": "2026-12-09T06:44:15.600674+00:00"
+          }
+        ],
+        "relevance": {
+          "label": "程序诉求｜回避尚待回应",
+          "detail": "回避诉求针对17岁被告的刑事程序。预计12月14日举行下一次听证，具体庭期以法院通知为准；目前未确认法院已作出回避决定。司法行为委员会可以审查失当行为，但不能直接改派案件或命令法官回避。",
+          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
+          "evidence_urls": [
+            "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
+            "https://cjc.ny.gov/FAQ.html",
+            "https://www.nycourts.gov/rules/part-100-judicial-conduct"
+          ]
+        },
+        "signing_note": "可取消勾选「在公开签名名单上显示我的名字」；仍需向平台填写姓名和邮箱。自动加入后续请愿是另一项可选授权。"
+      },
+      {
+        "title": "要求公开监控录像，说明指控与少年案件处理",
+        "organizer": "原文未署名（发布平台：Everyone Lawyer 人人律师）",
+        "recipient": "布鲁克林地区检察官 Eric Gonzalez、NYPD。",
+        "summary": "要求公开列车及站台的完整监控录像，并追问三名涉案者的指控差异、女孩减控原因及少年案件的处置规则，推动证据与程序透明。",
+        "category_ids": [
+          "judicial",
+          "youth"
+        ],
+        "id": "el-liang-case-update-petition",
+        "platform": "Everyone Lawyer 人人律师",
+        "url": "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+        "original_title": "第二阶段：没有真相就没有正义",
+        "original_title_en": "No Truth, No Justice",
+        "signature_count": 2185,
+        "signature_goal": 10000,
+        "signatures_checked_at": "2026-12-09T06:44:15.605232+00:00",
+        "signature_as_of": "2026年12月9日01:44（纽约时间）",
+        "published_date": null,
+        "published_at": null,
+        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
+        "status": "open",
+        "status_label": "开放联署",
+        "source_verified_at": "2026-12-09T06:44:15.605232+00:00",
+        "evidence_urls": [
+          "https://everyonelawyer.com/petition?slug=liang-case-update-petition"
+        ],
+        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
+        "signature_history": [
+          {
+            "count": 2185,
+            "observed_at": "2026-12-09T06:44:15.605232+00:00"
+          }
+        ],
+        "relevance": {
+          "label": "持续推动｜依法公开与说明",
+          "detail": "录像公开须遵守侦查、审判公平与隐私规则。15岁女孩仍面临其他指控，两宗家庭法院案件尚未审结；请愿所称“最高18个月”不能视作最终刑期上限，初始安置存在依法延长的程序。",
+          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
+          "evidence_urls": [
+            "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
+            "https://www.nysenate.gov/legislation/laws/PBO/87",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3"
+          ]
+        },
+        "signing_note": "可取消勾选「在公开签名名单上显示我的名字」；仍需向平台填写姓名和邮箱。自动加入后续请愿是另一项可选授权。"
+      },
+      {
+        "title": "要求17岁被告留在刑事法院审理",
+        "organizer": "原文未署名（发布平台：Everyone Lawyer 人人律师）",
+        "recipient": "Craig S. Walker法官、布鲁克林地区检察官。",
+        "summary": "请愿12月7日更新的重点是：将17岁被告的案件留在刑事法院，适用成年人刑事审判程序，并继续关注另外两宗家庭法院案件。签名已超过原定10,000人目标，仍可签署。",
+        "category_ids": [
+          "judicial",
+          "youth"
+        ],
+        "id": "el-judge-walker-has-authority-to-try-the-kids-as-adults",
+        "platform": "Everyone Lawyer 人人律师",
+        "url": "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
+        "original_title": "Walker 法官有權將這三個孩子按成年人審判",
+        "original_title_en": "Judge Walker Has Authority to Try the Kids as Adults",
+        "signature_count": 18803,
+        "signature_goal": 10000,
+        "signatures_checked_at": "2026-12-09T06:44:15.606895+00:00",
+        "signature_as_of": "2026年12月9日01:44（纽约时间）",
+        "published_date": null,
+        "published_at": null,
+        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
+        "status": "open",
+        "status_label": "开放联署",
+        "source_verified_at": "2026-12-09T06:44:15.606895+00:00",
+        "evidence_urls": [
+          "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
+        ],
+        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
+        "signature_history": [
+          {
+            "count": 18803,
+            "observed_at": "2026-12-09T06:44:15.606895+00:00"
+          }
+        ],
+        "relevance": {
+          "label": "仍可推动｜17岁被告留案待决",
+          "detail": "17岁被告已获谋杀起诉，是否留在刑事法院仍须适用法定条件并由法院裁定。原题涉及“三个孩子”，不能据此认定Walker有权将另外两宗家庭法院案件一并转为成人审判。",
+          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
+          "evidence_urls": [
+            "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
+            "https://www.nysenate.gov/legislation/laws/CPL/722.23",
+            "https://www.nysenate.gov/legislation/laws/PEN/30.00"
+          ]
+        },
+        "signing_note": "可取消勾选「在公开签名名单上显示我的名字」；仍需向平台填写姓名和邮箱。自动加入后续请愿是另一项可选授权。"
       }
     ],
     "contact_title": "向责任部门表达诉求",

@@ -79,6 +79,7 @@ h1 a{color:inherit;text-decoration:none}h1 em{color:var(--gold);font-style:norma
 .petition-card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px;min-width:0}
 .petition-card h3{font-size:21px;line-height:1.5;letter-spacing:-.015em;margin-bottom:10px}
 .petition-summary{font-size:15px;line-height:1.85;color:#3d524c;margin-bottom:20px}
+.petition-signing-note{font-size:12px;line-height:1.8;color:var(--muted);margin:0 0 16px}
 .petition-parties{margin:0;padding-top:15px;border-top:1px solid #edf2ec;font-size:13px;line-height:1.8}
 .petition-parties>div{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px}.petition-parties>div+div{margin-top:7px}
 .petition-parties dt{color:var(--muted)}.petition-parties dd{margin:0;overflow-wrap:anywhere}

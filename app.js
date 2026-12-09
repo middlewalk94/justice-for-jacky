@@ -369,7 +369,8 @@
           <dl class="petition-parties"><div><dt>${et("发起者")}</dt><dd>${esc(item.organizer)}</dd></div><div><dt>${et("诉求对象")}</dt><dd>${esc(item.recipient)}</dd></div></dl>
           ${item.relevance?`<div class="petition-relevance"><strong>${et(item.relevance.label)}</strong><p>${esc(item.relevance.detail)}</p><a href="timeline.html#demands-now">${et("案件进展与诉求变化 →")}</a></div>`:''}
           ${item.progress?`<div class="petition-progress"><p>${esc(item.progress.text)}</p>${sourceLink(item.progress.url,'查看发起人更新 ↗',item.id)}</div>`:''}
-          <div class="petition-support"><p>${hasCount?`<strong>${item.signature_count.toLocaleString(locale)}</strong> ${et('人签名')}`:et('签名数见请愿页')}</p>${time}</div>
+          <div class="petition-support"><p>${hasCount?`<strong>${item.signature_count.toLocaleString(locale)}</strong> ${et('人签名')}`:et('签名数见请愿页')}</p>${Number.isFinite(item.signature_goal)?`<p>${et('目标签名：{count}',{count:item.signature_goal.toLocaleString(locale)})}${hasCount&&item.signature_count>=item.signature_goal?` · ${et('已达签名目标')}`:''}</p>`:''}${time}</div>
+          ${item.signing_note?`<p class="petition-signing-note">${esc(item.signing_note)}</p>`:''}
           <div class="petition-footer"><p class="petition-status">${esc(item.platform)} · ${et(item.status_label)}${published?`<span>${et('发起于 {date}',{date:published})}</span>`:''}</p>${allowedSource(item.url)?`<a class="button button-green" href="${esc(item.url)}" target="_blank" rel="noopener" data-track="petition_click" data-item-id="${esc(item.id)}">${et(cta)}</a>`:''}</div>
         </article>`;
       };

@@ -2301,5 +2301,19 @@
     "ko": "필리핀계 커뮤니티",
     "ja": "フィリピン系コミュニティ",
     "vi": "Cộng đồng người Philippines"
+  },
+  "目标签名：{count}": {
+    "en": "Signature goal: {count}",
+    "zh-Hant": "目標簽名：{count}",
+    "ko": "목표 서명 수: {count}",
+    "ja": "目標署名数：{count}",
+    "vi": "Mục tiêu chữ ký: {count}"
+  },
+  "已达签名目标": {
+    "en": "Signature goal reached",
+    "zh-Hant": "已達簽名目標",
+    "ko": "서명 목표 달성",
+    "ja": "署名目標達成",
+    "vi": "Đã đạt mục tiêu chữ ký"
   }
 }
