@@ -54,7 +54,7 @@
     },
     {
       "id": "dignity",
-      "label": "反歧视与污蔑",
+      "label": "反歧视反污蔑",
       "href": "dignity.html"
     },
     {
@@ -28055,7 +28055,7 @@
     ]
   },
   "dignity": {
-    "title": "歧视与污蔑言论",
+    "title": "反歧视反污蔑",
     "subtitle": "概括歧视与污蔑内容，附原帖和精选反驳。",
     "note": "核对言论、回应与后续更正；不以辱骂或族群集体归罪回应歧视。",
     "cases": [
@@ -28266,7 +28266,18 @@
           "无依据指控",
           "族裔污名化"
         ],
-        "metrics_label": "2026年12月9日 02:30（纽约时间）"
+        "metrics_label": "2026年12月9日 02:30（纽约时间）",
+        "portrait": {
+          "src": "assets/portraits/azealia-banks-governors-ball-2013.jpg",
+          "source_url": "https://www.wmagazine.com/story/azealia-banks-never-releasing-music-again",
+          "image_url": "https://imgix.bustle.com/wmag/2019/06/22/5d0e442eb491a385080c4c3d_GettyImages-170197957.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+          "credit": "Ilya S. Savenok / Getty Images",
+          "caption": "2013 年演出照片",
+          "checked_at": "2026-12-09T08:11:33.775617+00:00",
+          "zoom": 2,
+          "focus": "55% 24%",
+          "verification_note": "W Magazine identifies Banks and the 2013 Governors Ball photograph, credited to Ilya S. Savenok/Getty Images. Image shown as a portrait, not evidence of current post context. Original image retained; display crops with CSS only."
+        }
       }
     ]
   }

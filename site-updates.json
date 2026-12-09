@@ -111259,6 +111259,20 @@
         "2130370581807923545"
       ],
       "note": "Added the two substantive sentences of the closest verified user-phrase match, with Chinese translation, exact source, published time and actual views. Current views sort places it before the previous excerpt. No invented followup or public-figure role."
+    },
+    {
+      "at": "2026-12-09T08:11:33.775617+00:00",
+      "type": "dignity_author_portraits_and_title",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "note": "Added genuine credited expressive performance portrait at top of criticized-post card; changed page/nav title to 反歧视反污蔑 and card prefix to 反歧视反污蔑：. Photo caption retains 2013 context; post and rebuttal source/metric timestamps unchanged.",
+      "image_sources": [
+        "https://www.wmagazine.com/story/azealia-banks-never-releasing-music-again"
+      ]
     }
   ],
   "run_archives": [

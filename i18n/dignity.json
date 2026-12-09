@@ -1,18 +1,4 @@
 {
-  "反歧视与污蔑": {
-    "en": "Countering discrimination & smears",
-    "zh-Hant": "反歧視與污衊",
-    "ko": "차별과 근거 없는 비방에 대응",
-    "ja": "差別と中傷への対応",
-    "vi": "Chống phân biệt đối xử và vu khống"
-  },
-  "反歧视与污蔑｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
-    "en": "Countering discrimination & smears | The New York march is over. The work is not finished. Change has yet to come.",
-    "zh-Hant": "反歧視與污衊｜紐約大遊行結束了，工作還沒有結束，改變還沒有到來。",
-    "ko": "차별과 근거 없는 비방에 대응 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고 변화는 아직 오지 않았습니다.",
-    "ja": "差別と中傷への対応｜ニューヨークの大行進は終わっても、取り組みはまだ終わらず、変化はまだ訪れていません。",
-    "vi": "Chống phân biệt đối xử và vu khống | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
-  },
   "核对针对梁杰才的歧视言论与无依据指控，保留原始出处、事实依据及后续回应。": {
     "en": "Examine discriminatory remarks and unsupported allegations about Jacky Liang, with original sources, factual evidence and subsequent responses.",
     "zh-Hant": "核對針對梁傑才的歧視言論與無依據指控，保留原始出處、事實依據及後續回應。",
@@ -411,5 +397,33 @@
     "ko": "X 사용자",
     "ja": "Xユーザー",
     "vi": "Người dùng X"
+  },
+  "反歧视反污蔑": {
+    "en": "Countering discrimination & smears",
+    "zh-Hant": "反歧視反污衊",
+    "ko": "차별과 근거 없는 비방에 대응",
+    "ja": "差別と中傷への対応",
+    "vi": "Chống phân biệt đối xử và vu khống"
+  },
+  "反歧视反污蔑｜纽约大游行结束了，工作还没有结束，改变还没有到来。": {
+    "en": "Countering discrimination & smears | The New York march is over. The work is not finished. Change has yet to come.",
+    "zh-Hant": "反歧視反污衊｜紐約大遊行結束了，工作還沒有結束，改變還沒有到來。",
+    "ko": "차별과 근거 없는 비방에 대응 | 뉴욕 대행진은 끝났지만, 해야 할 일은 끝나지 않았고 변화는 아직 오지 않았습니다.",
+    "ja": "差別と中傷への対応｜ニューヨークの大行進は終わっても、取り組みはまだ終わらず、変化はまだ訪れていません。",
+    "vi": "Chống phân biệt đối xử và vu khống | Cuộc tuần hành lớn tại New York đã kết thúc. Công việc vẫn chưa hoàn thành. Thay đổi vẫn chưa đến."
+  },
+  "反歧视反污蔑：{title}": {
+    "en": "Against discrimination and smears: {title}",
+    "zh-Hant": "反歧視反污衊：{title}",
+    "ko": "차별과 비방에 맞서: {title}",
+    "ja": "反差別・反中傷：{title}",
+    "vi": "Chống phân biệt đối xử và vu khống: {title}"
+  },
+  "2013 年演出照片": {
+    "en": "2013 performance photo",
+    "zh-Hant": "2013 年演出照片",
+    "ko": "2013년 공연 사진",
+    "ja": "2013年のライブ写真",
+    "vi": "Ảnh biểu diễn năm 2013"
   }
 }

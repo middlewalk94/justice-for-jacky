@@ -218,6 +218,10 @@ unique(cases, 'dignity cases')
 for case in cases:
     cid = case['id']
     require(all(case.get(key) for key in ('card_title', 'card_summary', 'tags')), 'Dignity post card lacks summary or tags: ' + cid)
+    portrait = case.get('portrait', {})
+    require(bool(portrait.get('src')) and (ROOT / portrait.get('src', '')).is_file(), 'Dignity portrait file missing: ' + cid)
+    require(portrait.get('source_url', '').startswith('https://') and bool(portrait.get('credit')) and bool(portrait.get('caption')), 'Dignity portrait lacks source, credit or context: ' + cid)
+    timestamp(portrait.get('checked_at'), cid + '/portrait')
     match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', case['url'])
     require(bool(match) and match.group(1).lower() == case['author_handle'].lower(), 'Dignity case author/URL mismatch: ' + cid)
     require(bool(match) and match.group(2) not in post_ids, 'Criticized post entered support feed: ' + cid)
