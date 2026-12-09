@@ -89,6 +89,7 @@
   const actionTemplates = new Map();
   const actionContacts = new Map();
   const activitySources = new Set();
+  const dignitySources = new Set();
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const et = (source, params = {}) => esc(tr(source, params));
   const observedTime = (value, fallback = '') => {
@@ -103,6 +104,7 @@
       if(page==='thanks'&&['https:','mailto:','tel:'].includes(link.protocol)&&activitySources.has(link.href))return true;
       if(page==='petitions'&&link.href==='mailto:DAAction@brooklynda.org')return true;
       if(link.protocol!=='https:')return false;
+      if(page==='dignity'&&dignitySources.has(link.href))return true;
       if(page==='media'||page==='timeline')return true;
       if(page==='petitions'&&petitionSources.has(link.href))return true;
       return ['gofundme.com','www.gofundme.com','gofund.me'].includes(link.hostname)||
@@ -114,6 +116,24 @@
   const intro = (title, subtitle='') => `<div class="section-intro"><h2>${et(title)}</h2>${subtitle?`<p>${et(subtitle)}</p>`:''}</div>`;
   const sources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
   const extraSources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
+
+  async function copyCaseResponse(button) {
+    const text=document.getElementById(button.dataset.copyDignity)?.textContent;
+    if(!text)return;
+    const status=button.closest('.dignity-response').querySelector('.copy-status');
+    button.disabled=true;
+    let copied=false;
+    try {await navigator.clipboard.writeText(text);copied=true;} catch {
+      const field=document.createElement('textarea');
+      field.value=text;field.readOnly=true;field.className='sr-only';
+      document.body.append(field);field.select();
+      try {copied=document.execCommand('copy');} catch {}
+      field.remove();
+    }
+    button.disabled=false;
+    button.focus({preventScroll:true});
+    status.textContent=copied?tr(button.dataset.language==='zh'?'已复制中文回应。':'已复制英文回应。'):tr('未能自动复制，请长按或选中文字复制。');
+  }
 
   async function copyThanks(button) {
     const text=document.getElementById(button.dataset.copyThanks)?.textContent;
@@ -212,6 +232,8 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
+    const responseButton=event.target.closest('[data-copy-dignity]');
+    if(responseButton){copyCaseResponse(responseButton);return;}
     const actionButton=event.target.closest('[data-copy-action],[data-copy-contact]');
     if(actionButton){copyAction(actionButton);return;}
     const copyButton=event.target.closest('[data-copy-thanks]');
@@ -227,6 +249,9 @@
   });
 
   function render(data) {
+    if(page==='dignity') {
+      data.dignity.cases.flatMap(c=>c.evidence_urls).forEach(url=>dignitySources.add(new URL(url).href));
+    }
     if(page==='thanks') {
       data.thanks.activities.items.flatMap(e=>[...e.links,...(e.participation?.links||[])]).forEach(l=>activitySources.add(new URL(l.url).href));
       if(data.thanks.activities.coordination_sheet?.url)activitySources.add(new URL(data.thanks.activities.coordination_sheet.url).href);
@@ -398,12 +423,24 @@
       return intro(l.title,l.subtitle)+`<nav class="action-parts" aria-label="${et("两类责任方")}"><a href="#public-responsibility" data-track="section_click" data-item-id="public-responsibility"><span>01</span><strong>${et("公共机构与民选官员")}</strong><small>${et("理解职责 · 提出要求 · 跟进落实")}</small></a><a href="#media-responsibility" data-track="section_click" data-item-id="media-responsibility"><span>02</span><strong>${et("媒体与其他相关机构")}</strong><small>${et("要求更正 · 持续报道 · 寻求协助")}</small></a></nav><p class="action-instructions">${et(l.action_instructions)}</p><nav class="literacy-directory" aria-label="${et("按诉求寻找责任方")}">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${et(ask)}</strong><span>${et(who)}</span></a>`).join('')}</nav><section class="responsibility-part" id="public-responsibility"><header class="responsibility-heading"><span>01</span><div><h2>${et("公共机构与民选官员")}</h2><p>${et("了解他们应当做什么，通过对应渠道要求明确答复和落实进度。")}</p></div></header>${groups(l.groups)}${districts}</section><section class="responsibility-part" id="media-responsibility"><header class="responsibility-heading"><span>02</span><div><h2>${et("媒体与其他相关机构")}</h2><p>${et("向具体编辑部追问报道，向相关服务机构寻求协助。")}</p></div></header>${groups(l.other_groups)}</section>`+appendix;
     }
 
+    function dignityPage() {
+      const d=data.dignity;
+      return intro(d.title,d.subtitle)+d.cases.map((c,index)=>`<article class="dignity-case" id="${esc(c.id)}" aria-labelledby="case-title-${esc(c.id)}">
+        <header class="dignity-case-header"><span class="case-number">${index===0?et('案例 01'):String(index+1).padStart(2,'0')}</span><h3 id="case-title-${esc(c.id)}">${et(c.title)}</h3><p class="dignity-author">${et(c.role)}</p><div class="dignity-dates"><p><strong>${et('原帖发布')}</strong><time datetime="${esc(c.published_at)}">${esc(observedTime(c.published_at,c.published_label))}</time></p><p><strong>${et('核对截至')}</strong><time datetime="${esc(c.checked_at)}">${esc(observedTime(c.checked_at,c.checked_label))}</time></p></div></header>
+        <section class="dignity-summary"><h4>${et('言论涉及什么')}</h4><p>${et(c.summary)}</p>${c.followup_summary?`<p>${et(c.followup_summary)}</p>`:''}${sources([{label:'争议原帖 ↗',url:c.url},...(c.followup?[{label:'作者本人跟帖 ↗',url:c.followup.url}]:[])])}</section>
+        <section aria-labelledby="facts-${esc(c.id)}"><h4 id="facts-${esc(c.id)}">${et('事实与证据')}</h4><div class="dignity-facts">${c.facts.map(f=>`<section class="dignity-fact"><h4>${et(f.title)}</h4><p>${et(f.detail)}</p>${sources(f.sources)}</section>`).join('')}</div></section>
+        <aside class="dignity-request"><h4>${et('可以提出的要求')}</h4><p>${et(c.request)}</p></aside>
+        <section class="dignity-responses" aria-labelledby="responses-${esc(c.id)}"><h4 id="responses-${esc(c.id)}">${et('针对性回应模板')}</h4><p class="dignity-response-hint">${et('引用原帖，要求证据与更正。复制后可自行调整并发布。')}</p><p class="dignity-original-url"><span>${et('原帖链接')}</span>${sourceLink(c.url,c.url,c.id)}</p><div class="dignity-response-grid">${[['zh','中文','复制中文回应'],['en','English','Copy English response']].map(([lang,label,copy])=>`<section class="dignity-response"><h5>${et(label)}</h5><p class="response-text" id="response-${esc(c.id)}-${lang}" lang="${lang==='zh'?'zh-Hans':'en'}">${esc(c.responses[lang])}</p><button type="button" class="copy-thanks" data-copy-dignity="response-${esc(c.id)}-${lang}" data-language="${lang}">${et(copy)}</button><p class="copy-status" role="status" aria-live="polite"></p></section>`).join('')}</div></section>
+        <section class="dignity-evidence"><h4>${et('原始材料与报道')}</h4>${sources(c.sources)}</section>
+      </article>`).join('')+`<p class="dignity-note">${et(d.note)}</p>`;
+    }
+
     function mediaPage() {
       const coverage=data.media_coverage,m=data.context_notes.media,c=m.procedure_correction;
       const correction=`<details class="context-details media-context"><summary>${et("CNN 程序表述：一项可核对的更正要求")}</summary><div><p>${esc(c.detail)}</p><p>${esc(c.ask)}</p>${sources(c.sources)}<p>${esc(m.evaluation)}</p></div></details>`;
       return intro(coverage.title,coverage.subtitle)+coverage.groups.map(g=>`<section class="coverage-group"><div class="group-title"><h3>${et(g.title)}</h3></div><div class="card-grid">${g.articles.map(a=>`<article class="coverage-card" id="${esc(a.id)}"><div class="coverage-meta"><strong>${esc(a.outlet)}</strong><span>${et(a.kind)}${a.date_label?' · '+esc(a.date_label):''}</span></div><h4>${et(a.title)}</h4><p>${esc(a.summary)}</p><div class="source-row">${sourceLink(a.url,a.kind==='评论'?'阅读评论':a.kind==='现场发言'?'观看现场录像':a.kind==='X 报道帖'?'查看报道原帖':'阅读报道',a.id)}</div></article>`).join('')}</div></section>`).join('')+correction+`<aside class="next-page"><h3>${et("对媒体的具体追问")}</h3><p>${et("围绕措辞、事实更正与编辑标准，选择值得转发的 X 帖子。")}</p><a class="button button-green" href="index.html#filter-media">${et("查看媒体问责帖子")}</a></aside>`;
     }
-    const renderPage={share:sharePage,thanks:thanksPage,petitions:petitionsPage,media:mediaPage,timeline:timelinePage,literacy:literacyPage};
+    const renderPage={share:sharePage,thanks:thanksPage,petitions:petitionsPage,media:mediaPage,timeline:timelinePage,literacy:literacyPage,dignity:dignityPage};
     document.getElementById('page-content').innerHTML=(renderPage[page]||sharePage)();
     if(page==='share') {
       const cards=[...document.querySelectorAll('#post-list > .post-card')];

@@ -11,7 +11,7 @@ TOKEN = re.compile(r'\{([A-Za-z][A-Za-z0-9_]*)\}')
 
 def build():
     merged = {}
-    for name in ('toolkit', 'app', 'contacts', 'header'):
+    for name in ('toolkit', 'app', 'contacts', 'header', 'dignity'):
         path = ROOT / 'i18n' / (name + '.json')
         catalog = json.loads(path.read_text())
         for source, values in catalog.items():

@@ -15,7 +15,7 @@
       "single_page": false,
       "shared_header": true,
       "navigation_mode": "pages",
-      "page_count": 6
+      "page_count": 7
     },
     "title_en": "The New York march is over. The work is not finished. Change is still to come.",
     "x_links_updated": "2026-12-08 21:26 PT",
@@ -51,6 +51,11 @@
       "id": "literacy",
       "label": "权利与责任",
       "href": "literacy.html"
+    },
+    {
+      "id": "dignity",
+      "label": "反歧视与污蔑",
+      "href": "dignity.html"
     },
     {
       "id": "media",
@@ -28046,6 +28051,136 @@
         "detail": "要求州政府回应严重少年暴力的法律改革与预防措施，并推动公共交通安全投入。",
         "url": "https://www.governor.ny.gov/content/governor-contact-form",
         "label": "给州长留言 ↗"
+      }
+    ]
+  },
+  "dignity": {
+    "title": "拒绝歧视，拒绝污名化受害者",
+    "subtitle": "逐项核对公开言论，以事实回应无依据指控，要求更正并尊重受害者。",
+    "note": "核对言论、回应与后续更正；不以辱骂或族群集体归罪回应歧视。",
+    "cases": [
+      {
+        "id": "azealia-banks-20261208",
+        "title": "Azealia Banks：针对梁杰才的无依据指控",
+        "author": "Azealia Banks",
+        "author_handle": "iiwasinthee212",
+        "role": "美国说唱歌手 · @iiwasinthee212",
+        "url": "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "published_at": "2026-12-08T03:26:50Z",
+        "published_label": "2026年12月7日 22:26（纽约时间）",
+        "checked_at": "2026-12-09T07:37:07Z",
+        "checked_label": "2026年12月9日 02:37（纽约时间）",
+        "summary": "Banks 在原帖中猜测梁杰才的移民身份、药物使用和车厢内行为，并将他的华人身份、工作时长及英文能力与违法活动联系起来。她未在帖中提供支持这些指控的证据。",
+        "followup_summary": "她随后在自己的跟帖中又提出洗钱、信用卡诈骗等指控，同样未附相关证据。这些是作者的说法，并非已确认案情。",
+        "followup": {
+          "url": "https://x.com/iiwasinthee212/status/2130149390589239671",
+          "published_at": "2026-12-08T03:56:05Z",
+          "author_handle": "iiwasinthee212",
+          "replying_to_status": "2130142028356874509"
+        },
+        "facts": [
+          {
+            "title": "移民身份不能靠职业与英文能力推断",
+            "detail": "原帖没有提供移民记录或其他可核实依据。工作时长、职业和英文能力不能证明非法居留或人口贩运；梁杰才的具体移民身份不在此作推定。",
+            "sources": [
+              {
+                "label": "争议原帖 ↗",
+                "url": "https://x.com/iiwasinthee212/status/2130142028356874509"
+              }
+            ]
+          },
+          {
+            "title": "吸毒指控没有附医学或调查依据",
+            "detail": "原帖没有提供毒理报告、医疗记录或调查材料。家属在 ABC7 采访中说他长时间工作、寄钱回家、不喝酒不抽烟；这属于家属陈述，不能替代毒理检验。",
+            "sources": [
+              {
+                "label": "ABC7：家属原始采访 ↗",
+                "url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
+              }
+            ]
+          },
+          {
+            "title": "关于车厢内行为的说法未提供证据",
+            "detail": "布鲁克林检察官 Eric Gonzalez 在 12 月 4 日 ABC7 采访中表示，涉案少年是主动攻击方，梁杰才是在自卫。这是检方对证据的判断，尚非最终判决；该采访不支持 Banks 对受害者行为的猜测。",
+            "sources": [
+              {
+                "label": "ABC7：检察官原始采访 ↗",
+                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+              }
+            ]
+          },
+          {
+            "title": "以族裔标签影射犯罪，需要明确反对",
+            "detail": "把华人身份或餐馆工作与人口贩运、吸毒、洗钱直接挂钩，是对个体与群体的污名化。讨论案件应以证据为依据，不能用未经支持的猜测为暴力开脱。",
+            "sources": []
+          }
+        ],
+        "request": "要求作者撤回无依据指控并公开更正；要求传播这些说法的平台与媒体保留出处、核对事实，避免把猜测当作案情扩散。",
+        "responses": {
+          "zh": "把偏见说得再笃定，也不会变成证据。长时间工作、英文不流利，不是违法或吸毒的证据。你对梁杰才的身份、涉毒和犯罪指控，没有提供可核实依据。布鲁克林检察官公开表示，他是在自卫。请撤回无依据指控，公开更正。死者无法为自己辩解，不等于你可以任意编排；公众影响力越大，越应对自己说出的话负责。",
+          "en": "Your stereotypes are not evidence. Long shifts and imperfect English do not prove a crime. You offered no proof for your claims about Jacky Liang. The Brooklyn DA said he acted in self-defense. Withdraw the claims. Correct the record. His dignity is not yours to destroy."
+        },
+        "sources": [
+          {
+            "label": "Indiatimes：本次争议报道 ↗",
+            "url": "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html"
+          }
+        ],
+        "identity_evidence_urls": [
+          "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
+          "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+        ],
+        "evidence_urls": [
+          "https://x.com/iiwasinthee212/status/2130142028356874509",
+          "https://x.com/iiwasinthee212/status/2130149390589239671",
+          "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
+          "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+          "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
+          "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+        ],
+        "verification": {
+          "method": "Exact original and author reply body/author/timestamps from public Fx post data; independently matched screenshot and article embeddings. Facts from original ABC7 interviews.",
+          "status": "verified_originals;unsupported_allegations_not_adopted",
+          "unconfirmed": [
+            "Specific immigration or green-card status",
+            "Any toxicology result",
+            "December 9 trending-rank claim",
+            "Any deletion/retraction beyond observed posts"
+          ],
+          "source_attachment": "C1A24144-5347-43FC-8A94-D6F780C2DB60/1-Photo-1.jpg",
+          "post_records": [
+            {
+              "url": "https://x.com/iiwasinthee212/status/2130142028356874509",
+              "retrieval_url": "https://api.fxtwitter.com/iiwasinthee212/status/2130142028356874509",
+              "checked_at": "2026-12-09T07:30:04.878794+00:00",
+              "text_sha256": "99e7e50537d9bee7fcc1f6cd099bf921313431b9ae2c7de10b70d6fb986fb753",
+              "characters": 2007
+            },
+            {
+              "url": "https://x.com/iiwasinthee212/status/2130149390589239671",
+              "retrieval_url": "https://api.fxtwitter.com/iiwasinthee212/status/2130149390589239671",
+              "checked_at": "2026-12-09T07:31:03.038170+00:00",
+              "text_sha256": "5e939f3c869e21d353c903589914c8a9169a22697473cc26a1725126fa66ee4b",
+              "characters": 458
+            }
+          ]
+        },
+        "metrics_snapshot": {
+          "views": 255304,
+          "likes": 471,
+          "reposts": 71,
+          "quotes": 225,
+          "replies": 2772,
+          "checked_at": "2026-12-09T07:30:04.878794Z"
+        },
+        "followup_metrics_snapshot": {
+          "views": 89809,
+          "likes": 69,
+          "reposts": 5,
+          "quotes": 9,
+          "replies": 468,
+          "checked_at": "2026-12-09T07:31:03.038170Z"
+        }
       }
     ]
   }

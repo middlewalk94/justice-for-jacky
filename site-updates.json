@@ -2,7 +2,7 @@
   "schema_version": 1,
   "automation_id": "jacky-liang",
   "interval_hours": 3,
-  "scope": "all_six_tabs",
+  "scope": "all_seven_tabs",
   "watchlist": {
     "query_terms": [
       "Jacky Liang",
@@ -285,6 +285,17 @@
       "site:lu.ma \"Jie Cai Liang\"",
       "site:luma.com \"梁杰才\"",
       "site:luma.com \"梁杰财\""
+    ],
+    "dignity_sources": [
+      {
+        "case_id": "azealia-banks-20261208",
+        "account": "iiwasinthee212",
+        "post_urls": [
+          "https://x.com/iiwasinthee212/status/2130142028356874509",
+          "https://x.com/iiwasinthee212/status/2130149390589239671"
+        ],
+        "purpose": "Monitor original claims, verified responses and corrections; never include criticized posts in support feed."
+      }
     ]
   },
   "tab_checks": {
@@ -674,6 +685,23 @@
       "updated_ids": [
         "cbs-dec8-patrol-long-term-safety"
       ]
+    },
+    "dignity": {
+      "status": "partial",
+      "checked_at": "2026-12-09T07:37:07Z",
+      "note": "新增反歧视与污蔑页及 Azealia Banks 案例。核实原帖与本人跟帖、两篇 ABC7 原采访和身份交叉来源；未确认具体移民身份、毒理报告或12月9日热搜排名。未刷新其他六页。",
+      "checked_urls": [
+        "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "https://x.com/iiwasinthee212/status/2130149390589239671",
+        "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
+        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
+        "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+      ],
+      "added_ids": [
+        "azealia-banks-20261208"
+      ],
+      "updated_ids": []
     }
   },
   "source_checks": {
@@ -65756,6 +65784,78 @@
         }
       ],
       "note": "All9suppliedimagesreviewed;Manhattanbilingualpostersdeduplicated;BayAreasubcitiesretainonepill. Addedtextcardsnotimages. NoeventpostersorpersonalQRcodespublished;noRSVP,outreach,donationorregistration. Reusedtownhalloriginaltimestampretained. Otherfive tabs and X metrics not checked or refreshed."
+    },
+    "user_dignity_case_20261209_0739": {
+      "checked_at": "2026-12-09T07:37:07Z",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "checked_urls": [
+        "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "https://x.com/iiwasinthee212/status/2130149390589239671",
+        "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
+        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
+        "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+      ],
+      "added_ids": [
+        "azealia-banks-20261208"
+      ],
+      "post_verification": {
+        "original_published_at": "2026-12-08T03:26:50Z",
+        "followup_published_at": "2026-12-08T03:56:05Z",
+        "handle": "iiwasinthee212",
+        "method": "Public Fx exact post metadata and full body; cross-checked independent article embedded links."
+      },
+      "uncompleted": [
+        "Specific immigration or green-card status",
+        "Any toxicology result",
+        "December 9 trending-rank claim",
+        "Any deletion/retraction beyond observed posts"
+      ],
+      "note": "No blanket false/legal-defamation finding. No claim that family statements are toxicology. Original publication is Dec7 NY/Dec8 Beijing, not Dec9. User-requested bilingual rebuttals copied locally only; no messages posted.",
+      "identity_checks": [
+        {
+          "source_url": "https://api.fxtwitter.com/iiwasinthee212",
+          "checked_at": "2026-12-09T07:30:05.517979+00:00",
+          "code": 200,
+          "screen_name": "iiwasinthee212",
+          "numeric_user_id": "1613057942508412928",
+          "display_name": "AZEALIA BANKS",
+          "verified": true,
+          "identity_limitation": "Account verification alone is not sufficient artist-identity evidence. Independent reporting links this account to the performer."
+        },
+        {
+          "source_url": "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/",
+          "checked_at": null,
+          "checked_date_utc": "2026-12-09",
+          "method": "Primary-site indexed article text returned by web search, including an exact iiwasinthee212 post link; direct web open subsequently returned Internal Error. No exact read timestamp recorded.",
+          "identity_evidence": "Music report identifies Azealia Banks and links https://x.com/iiwasinthee212/status/2128679720145289677."
+        },
+        {
+          "source_url": "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
+          "checked_at": null,
+          "checked_date_utc": "2026-12-09",
+          "method": "Web primary article text plus successful direct public HTML read extracting exact follow-up X embed. No exact article read timestamp recorded.",
+          "author": "Manjushree Das",
+          "published_label": "Dec 08, 2026, 23:47 IST",
+          "identity_evidence": "Article identifies Azealia Banks as author of this thread and embeds the verified follow-up post URL."
+        }
+      ],
+      "supplemental_checks": [
+        {
+          "url": "https://www.newsnationnow.com/crime/chef-jacky-liang-nyc-subway-hate-crime/",
+          "status": "read; no specific immigration status confirmation in text"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mjZYma7nBkw",
+          "status": "public metadata available; transcript empty; immigration claim unverified"
+        },
+        {
+          "url": "https://lamag.com/crimeinla/jacky-liangs-family-attorney-says-teen-thug-was-completely-emotionless-in-court/",
+          "status": "secondary attribution of lawful status; not independently verified from original video; not adopted"
+        }
+      ]
     }
   },
   "pending_claims": [
@@ -110961,6 +111061,19 @@
       ],
       "source_checks_key": "user_local_activity_posters_20261209_0704",
       "note": "8newactivitycards,12existingcardsupdated;historypreserved.Noeventpostergallery.PersonalQRsnotpublished.PublicZoomQRdecodedtoregistrationURL.Nootherpagefreshnesstimeschanged."
+    },
+    {
+      "at": "2026-12-09T07:37:07Z",
+      "type": "add_dignity_tab_and_bilingual_response",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "added_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "updated_record_ids": [],
+      "source_checks_key": "user_dignity_case_20261209_0739",
+      "note": "User explicitly added seventh tab. Media remains last; criticized originals excluded from sharing posts. Existing six page check times preserved."
     }
   ],
   "run_archives": [

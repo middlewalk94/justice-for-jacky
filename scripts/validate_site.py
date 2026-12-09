@@ -193,7 +193,7 @@ for contact in guide['contacts']:
     timestamp(contact['verified_at'], cid)
 
 pages = {item['id'] for item in data['navigation']}
-require(pages == {'share', 'thanks', 'petitions', 'timeline', 'literacy', 'media'}, 'Wrong tab set')
+require(pages == {'share', 'thanks', 'petitions', 'timeline', 'literacy', 'dignity', 'media'}, 'Wrong tab set')
 require(data['navigation'][-1]['id'] == 'media', 'Media must be last tab')
 require(data['meta']['layout']['page_count'] == len(pages), 'Wrong page count')
 versions = set()
@@ -212,6 +212,31 @@ require(len(updates['runs']) <= 20, 'Too many run logs')
 for run in updates['runs']:
     require(set(run['tabs']) == set(run.get('scope_tabs', pages)), 'Run lacks a tab from its recorded scope')
     timestamp(run['completed_at'], 'run')
+
+cases = data['dignity']['cases']
+unique(cases, 'dignity cases')
+for case in cases:
+    cid = case['id']
+    match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', case['url'])
+    require(bool(match) and match.group(1).lower() == case['author_handle'].lower(), 'Dignity case author/URL mismatch: ' + cid)
+    require(bool(match) and match.group(2) not in post_ids, 'Criticized post entered support feed: ' + cid)
+    timestamp(case.get('published_at'), cid + '/published')
+    timestamp(case.get('checked_at'), cid + '/checked')
+    evidence = set(case.get('evidence_urls', []))
+    require(case['url'] in evidence and len(case.get('identity_evidence_urls', [])) >= 1, 'Case lacks original or identity evidence: ' + cid)
+    require(all(url.startswith('https://') for url in evidence), 'Invalid case source protocol: ' + cid)
+    require(bool(case.get('facts')) and all(f.get('title') and f.get('detail') for f in case['facts']), 'Case lacks fact distinctions: ' + cid)
+    for fact in case['facts']:
+        require(all(source['url'] in evidence for source in fact.get('sources', [])), 'Case fact lacks registered evidence: ' + cid)
+    require(all(case.get('responses', {}).get(lang) for lang in ('zh', 'en')), 'Case lacks bilingual response: ' + cid)
+    followup = case.get('followup')
+    if followup:
+        follow_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', followup['url'])
+        require(bool(follow_match) and follow_match.group(1).lower() == case['author_handle'].lower(), 'Case follow-up author mismatch: ' + cid)
+        require(bool(match) and followup.get('replying_to_status') == match.group(2), 'Case follow-up thread mismatch: ' + cid)
+        require(bool(follow_match) and follow_match.group(2) not in post_ids, 'Criticized follow-up entered support feed: ' + cid)
+        require(followup['url'] in evidence, 'Case follow-up lacks evidence: ' + cid)
+        timestamp(followup.get('published_at'), cid + '/followup')
 
 toolkit = json.loads((ROOT / 'toolkit-data.json').read_text())
 printable_signs = toolkit['nyc_slogans'] + [p for group in toolkit['slogan_groups'] for p in group['pairs']]

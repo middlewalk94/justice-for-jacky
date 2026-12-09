@@ -38,7 +38,7 @@
       url=new URL('https://x.com/i/status/'+post[1]);
     }else if(link.dataset.track==='petition_click'&&link.dataset.itemId){
       name='petition_click';details.petition_id=link.dataset.itemId;
-    }else if(url.origin===location.origin&&link.closest('.page-nav')&&['share','thanks','petitions','timeline','literacy','media'].includes(link.dataset.destination)){
+    }else if(url.origin===location.origin&&link.closest('.page-nav')&&['share','thanks','petitions','timeline','literacy','dignity','media'].includes(link.dataset.destination)){
       name='tab_click';details.tab_id=link.dataset.destination;details.link_position='main_tabs';
     }else if(url.origin===location.origin&&['activities','community','toolkit'].includes(link.dataset.thanksView)){
       name='tab_click';details.tab_id=link.dataset.thanksView;details.link_position='community_tabs';
