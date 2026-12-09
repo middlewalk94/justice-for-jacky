@@ -23,7 +23,7 @@
     "post_ordering": "share_default_by_reach_and_intent; community_recorded_views_descending",
     "share_post_count": 105,
     "community_post_count": 82,
-    "latest_content_check_at": "2026-12-09T20:43:09.735820Z",
+    "latest_content_check_at": "2026-12-09T22:01:57.747234Z",
     "petition_count": 22
   },
   "navigation": [
@@ -37869,7 +37869,7 @@
   },
   "dignity": {
     "title": "反歧视反污蔑",
-    "subtitle": "原帖译文、作者后续言论与精选反驳。",
+    "subtitle": "梁案相关歧视言论，以及针对亚裔、华裔的其他公开歧视言论。",
     "note": "核对言论、回应与后续更正；不以辱骂或族群集体归罪回应歧视。",
     "cases": [
       {
@@ -37917,7 +37917,9 @@
           "https://x.com/iiwasinthee212/status/2130640362670612543",
           "https://x.com/iiwasinthee212/status/2130638220970819689",
           "https://x.com/iiwasinthee212/status/2130634992661250205",
-          "https://x.com/iiwasinthee212/status/2130677490544718026"
+          "https://x.com/iiwasinthee212/status/2130677490544718026",
+          "https://x.com/iiwasinthee212/status/2130677566440661220",
+          "https://x.com/ItalianFiesta/status/2130632265730494525"
         ],
         "verification": {
           "method": "Exact original and author reply body/author/timestamps from public Fx post data; independently matched screenshot and article embeddings. Facts from original ABC7 interviews.",
@@ -38613,8 +38615,128 @@
                 "checked_at": "2026-12-09T17:32:16.403686Z"
               }
             ]
+          },
+          {
+            "id": "2130677566440661220",
+            "url": "https://x.com/iiwasinthee212/status/2130677566440661220",
+            "author_handle": "iiwasinthee212",
+            "published_at": "2026-12-09T14:54:52Z",
+            "published_label": "2026年12月09日 09:54（纽约时间）",
+            "checked_at": "2026-12-09T21:56:47.989446+00:00",
+            "metrics_label": "2026年12月09日 16:56（纽约时间）",
+            "summary": "她用四个大笑表情引用 Coolee Bravo 关于“你们都会功夫”的帖子；这则引用帖没有直接提到梁杰才。",
+            "metrics_snapshot": {
+              "views": 32868,
+              "likes": 141,
+              "reposts": 8,
+              "quotes": 2,
+              "replies": 107,
+              "checked_at": "2026-12-09T21:56:47.989446+00:00"
+            },
+            "verification": {
+              "retrieval_url": "https://api.fxtwitter.com/iiwasinthee212/status/2130677566440661220",
+              "checked_at": "2026-12-09T21:56:47.989446+00:00",
+              "text_sha256": "c906c04e33eaa895704516556c35582334751eac1c8500ba60ebbf2dabe47925",
+              "quoted_status": "2130632265730494525",
+              "relation": "Same verified Banks account quotes the independently verified Coolee original. No direct reference to Liang in this quote post."
+            }
           }
         ]
+      },
+      {
+        "id": "coolee-bravo-20261209",
+        "title": "Coolee Bravo：用“功夫”刻板印象回应亚裔受暴讨论",
+        "card_title": "说唱歌手 Coolee Bravo 以“你们都会功夫”的刻板印象回应亚裔受袭讨论",
+        "author": "Coolee Bravo",
+        "author_handle": "ItalianFiesta",
+        "role": "说唱歌手 · @ItalianFiesta",
+        "url": "https://x.com/ItalianFiesta/status/2130632265730494525",
+        "published_at": "2026-12-09T11:54:52Z",
+        "published_label": "2026年12月09日 06:54（纽约时间）",
+        "checked_at": "2026-12-09T21:55:09.075279Z",
+        "checked_label": "2026年12月09日 16:55（纽约时间）",
+        "metrics_label": "2026年12月09日 16:55（纽约时间）",
+        "metrics_snapshot": {
+          "views": 128533,
+          "likes": 5564,
+          "reposts": 543,
+          "quotes": 36,
+          "replies": 170,
+          "checked_at": "2026-12-09T21:55:09.075279Z"
+        },
+        "summary": "他引用 Andy Ngo 关于反复遭遇殴打、抢劫和杀害的提问，写道：“我还以为你们都会功夫呢。”",
+        "card_summary": "在讨论亚裔遭受暴力时，他用“都会功夫”的族裔刻板印象作答。该帖未点名梁杰才。",
+        "quote_zh": "我还以为你们都会功夫呢。",
+        "quote_label": "原帖中文翻译",
+        "quote_scope": "完整中文翻译；原文未直接提及梁杰才。",
+        "context_note": "这条原帖没有直接提到梁杰才；收录的是针对亚裔受袭讨论的刻板印象言论。",
+        "tags": [
+          "族裔刻板印象"
+        ],
+        "rebuttals": [],
+        "author_followups": [
+          {
+            "id": "2130734943815028778",
+            "url": "https://x.com/ItalianFiesta/status/2130734943815028778",
+            "author_handle": "ItalianFiesta",
+            "published_at": "2026-12-09T18:42:52Z",
+            "published_label": "2026年12月09日 13:42（纽约时间）",
+            "checked_at": "2026-12-09T21:58:31.437336Z",
+            "metrics_label": "2026年12月09日 16:58（纽约时间）",
+            "metrics_snapshot": {
+              "views": 4186,
+              "likes": 173,
+              "reposts": 2,
+              "quotes": 0,
+              "replies": 4,
+              "checked_at": "2026-12-09T21:58:31.437336Z"
+            },
+            "summary": "他随后否认自己在发表种族主义言论，称他确实以为对方会功夫，并以“我们都会一点说唱”作类比。",
+            "verification": {
+              "retrieval_url": "https://api.fxtwitter.com/status/2130734943815028778",
+              "checked_at": "2026-12-09T21:58:31.437336Z",
+              "text_sha256": "2c74aa2072e973d16d4d274b11733d94ad874b323f62a160b22c1b5a8e09182e",
+              "replying_to_status": "2130725896516694150",
+              "relation": "Same account ID 1241434598317477888. Replies to HotepJesus 2130725896516694150, which directly replies to the original Coolee post 2130632265730494525. This is a denial/explanation, not an apology or retraction."
+            }
+          }
+        ],
+        "identity_evidence_urls": [
+          "https://x.com/ItalianFiesta",
+          "https://linktr.ee/cooleebravo",
+          "https://music.apple.com/us/artist/coolee-bravo/1245210112",
+          "https://www.hypefresh.com/rapper-coolee-bravo-admits-taking-drakes-150k-for-fake-info-on-kendrick-lamars-wife/"
+        ],
+        "evidence_urls": [
+          "https://x.com/ItalianFiesta/status/2130632265730494525",
+          "https://x.com/ItalianFiesta/status/2130734943815028778",
+          "https://x.com/MrAndyNgo/status/2129326275101643117",
+          "https://x.com/HotepJesus/status/2130725896516694150",
+          "https://x.com/ItalianFiesta",
+          "https://linktr.ee/cooleebravo",
+          "https://music.apple.com/us/artist/coolee-bravo/1245210112",
+          "https://www.hypefresh.com/rapper-coolee-bravo-admits-taking-drakes-150k-for-fake-info-on-kendrick-lamars-wife/"
+        ],
+        "verification": {
+          "retrieval_url": "https://api.fxtwitter.com/status/2130632265730494525",
+          "checked_at": "2026-12-09T21:55:09.075279Z",
+          "text_sha256": "c9f36f592cb660e9f7a7b4897a88f2d8530b4832d36f09b32258e21360bbf732",
+          "quoted_status": "2129326275101643117",
+          "relation": "Original exact post quotes Andy Ngo 2129326275101643117. Quoted text is a general question about being beaten, robbed and killed; it contains no media, no direct reply and no mention of Jacky Liang. Add only under newly authorized broader anti-Asian scope, not as a post directly about Liang.",
+          "identity_note": "Public X profile links to linktr.ee/cooleebravo, which links to the Coolee Bravo Apple Music artist. Hypefresh 2024 article names rapper Coolee Bravo and explicitly attributes the source video to @ITALIANFIESTA. Verified stage/public identity only; no race or legal-name inference."
+        },
+        "portrait": {
+          "source_url": "https://x.com/ItalianFiesta",
+          "image_url": "https://pbs.twimg.com/profile_images/2097085742946136064/l2sDuvM__400x400.jpg",
+          "credit": "Coolee Bravo / @ItalianFiesta",
+          "caption": "X 公开头像",
+          "checked_at": "2026-12-09T21:58:32.296625Z",
+          "verification_note": "400x400 public profile avatar URL from exact X author record; image inspected. Used as account avatar, not facial identification. Do not alter facial expression.",
+          "src": "assets/portraits/coolee-bravo-x-profile.jpg"
+        },
+        "case_relation": "broader_anti_asian_discrimination",
+        "quote_original": "I thought yall knew kung fu",
+        "rebuttal_status": "No substantive rebuttal from a verified eligible author obtained; no response invented."
       }
     ]
   }

@@ -308,11 +308,32 @@
         "account": "iiwasinthee212",
         "post_urls": [
           "https://x.com/iiwasinthee212/status/2130142028356874509",
-          "https://x.com/iiwasinthee212/status/2130149390589239671"
+          "https://x.com/iiwasinthee212/status/2130149390589239671",
+          "https://x.com/iiwasinthee212/status/2130677566440661220"
         ],
         "purpose": "Monitor original claims, verified responses and corrections; never include criticized posts in support feed."
+      },
+      {
+        "case_id": "coolee-bravo-20261209",
+        "account": "ItalianFiesta",
+        "post_urls": [
+          "https://x.com/ItalianFiesta/status/2130632265730494525",
+          "https://x.com/ItalianFiesta/status/2130734943815028778"
+        ],
+        "purpose": "Monitor this broader anti-Asian stereotype case and the author explanation/corrections; it does not directly name Liang."
       }
-    ]
+    ],
+    "dignity_queries": [
+      "\"Jacky Liang\" (racist OR racism OR slur OR \"Chinese immigrants\" OR \"kung fu\")",
+      "\"Jie Cai Liang\" (racist OR smear OR victim-blaming OR Chinese)",
+      "\"Jiecai Liang\" (racist OR discrimination OR allegations)",
+      "\"梁杰财\" (歧视 OR 污蔑 OR 辱华 OR 种族)",
+      "\"梁杰才\" (歧视 OR 污蔑 OR 华裔 OR 亚裔)",
+      "\"Jacky Liang\" (family OR vigil OR protest) (racist OR mock OR blame)",
+      "(\"anti-Asian\" OR \"anti-Chinese\") (post OR backlash OR slur) since:2026-12-07",
+      "(Asian OR Chinese) (\"kung fu\" OR \"go back\" OR \"fortune cookie\") since:2026-12-07"
+    ],
+    "dignity_discovery_note": "每三小时滚动检索最近48小时并补齐中断；优先直接提到Jacky Liang／梁杰财及其家属、遇害、纪念或司法诉求的歧视污蔑原帖，也发现其他有公共影响的反亚裔、反华裔歧视案例。日期限定随每轮实际时间更新。核实作者、原文、上下文与发布时间；政策争议或批评政府不自动归为族裔歧视。与梁案无直接关联者须公开注明，不据转述、截图或热门标签定性。"
   },
   "tab_checks": {
     "share": {
@@ -924,35 +945,40 @@
     },
     "dignity": {
       "status": "partial",
-      "checked_at": "2026-12-09T20:39:05.065176Z",
-      "note": "逐条核对原帖、本人跟帖、7条既有后续与2条反驳，共11条正文、作者及发布时间未变，实际计数已更新。观察到1条后续新增平台读者备注，仅留内部证据，不作为作者更正或已证实事实。未核实新的后续、独立案例、可信反驳或撤回道歉；完整回复排序与第三方线索仍待核。",
+      "checked_at": "2026-12-09T22:01:57.747234Z",
+      "note": "按用户扩大范围新增Coolee Bravo“功夫”刻板印象案例及本人解释，明确原帖未直接提到梁杰才；补入Banks对同一原帖的引用。尚未取得合适的可信反驳，不补写模板。Jasmin原视频、Sasha原帖及Ningning恶评原链仍待核；仅检查记录所列原帖、搜索结果及作者首屏。旧计数与其余六页核查时间保持不变。",
       "checked_urls": [
-        "https://x.com/iiwasinthee212/status/2130142028356874509",
-        "https://x.com/iiwasinthee212/status/2130149390589239671",
-        "https://x.com/iiwasinthee212/status/2130389925954478563",
-        "https://x.com/iiwasinthee212/status/2130382083550015972",
-        "https://x.com/iiwasinthee212/status/2130160395012714914",
-        "https://x.com/iiwasinthee212/status/2130640362670612543",
-        "https://x.com/iiwasinthee212/status/2130638220970819689",
-        "https://x.com/iiwasinthee212/status/2130634992661250205",
-        "https://x.com/iiwasinthee212/status/2130677490544718026",
-        "https://x.com/Unclestocknotes/status/2130370581807923545",
-        "https://x.com/ZhangZhangZhang/status/2130312146609136063"
+        "https://x.com/ItalianFiesta/status/2130632265730494525",
+        "https://x.com/ItalianFiesta/status/2130734943815028778",
+        "https://x.com/iiwasinthee212/status/2130677566440661220",
+        "https://x.com/DrewPavlou/status/2130503138717434151",
+        "https://api.fxtwitter.com/status/2130059960864432146",
+        "https://x.com/jokieliu/status/2130292423255560663",
+        "https://x.com/ZhangZhangZhang/status/2130388924463825246",
+        "https://imginn.com/unmaskedpoet/",
+        "https://www.instagram.com/unmaskedpoet/",
+        "https://www.tiktok.com/@unmaskedpoet",
+        "https://www.teapawt.net/unmaskedpoet",
+        "https://linktr.ee/cooleebravo",
+        "https://pbs.twimg.com/media/HZCpb3PXMAIrU2W.jpg?name=orig",
+        "https://pbs.twimg.com/amplify_video_thumb/2130502942549782528/img/AEJl9_gDwaV5GvCK.jpg",
+        "https://www.teapawt.net/Sasha_sofierce",
+        "https://www.teapawt.net/Sasha_sofierce/with_replies",
+        "https://www.instagram.com/unmaskedpoet/reels/",
+        "https://imginn.com/unmaskedpoet/?page=1",
+        "https://www.teapawt.net/ItalianFiesta/status/2130632265730494525",
+        "https://api.fxtwitter.com/status/2129326275101643117",
+        "https://api.fxtwitter.com/status/2129653361033019622",
+        "https://pbs.twimg.com/profile_images/2097085742946136064/l2sDuvM__400x400.jpg",
+        "https://x.com/HotepJesus/status/2130725896516694150"
       ],
-      "added_ids": [],
+      "added_ids": [
+        "coolee-bravo-20261209",
+        "2130734943815028778",
+        "2130677566440661220"
+      ],
       "updated_ids": [
-        "azealia-banks-20261208",
-        "2130142028356874509",
-        "2130149390589239671",
-        "2130389925954478563",
-        "2130382083550015972",
-        "2130160395012714914",
-        "2130640362670612543",
-        "2130638220970819689",
-        "2130634992661250205",
-        "2130677490544718026",
-        "2130370581807923545",
-        "2130312146609136063"
+        "azealia-banks-20261208"
       ]
     }
   },
@@ -126379,6 +126405,428 @@
           "2130683594901184542"
         ]
       }
+    },
+    "user_dignity_scope_20261209_2154": {
+      "started_at": "2026-12-09T21:54:13Z",
+      "completed_at": "2026-12-09T22:01:57.747234Z",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "status": "partial",
+      "lookback_start": "2026-12-07T21:54:00Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/status/2130503138717434151",
+          "checked_at": "2026-12-09T21:55:09.074748Z",
+          "status": "success",
+          "original_url": "https://x.com/DrewPavlou/status/2130503138717434151",
+          "author_handle": "DrewPavlou",
+          "published_at": "2026-12-09T03:21:45Z"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130632265730494525",
+          "checked_at": "2026-12-09T21:55:09.075279Z",
+          "status": "success",
+          "original_url": "https://x.com/ItalianFiesta/status/2130632265730494525",
+          "author_handle": "ItalianFiesta",
+          "published_at": "2026-12-09T11:54:52Z"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130059960864432146",
+          "checked_at": "2026-12-09T21:55:09.075406Z",
+          "status": "failed",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130292423255560663",
+          "checked_at": "2026-12-09T21:55:09.075514Z",
+          "status": "success",
+          "original_url": "https://x.com/jokieliu/status/2130292423255560663",
+          "author_handle": "jokieliu",
+          "published_at": "2026-12-08T13:24:27Z"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130388924463825246",
+          "checked_at": "2026-12-09T21:55:09.075610Z",
+          "status": "success",
+          "original_url": "https://x.com/ZhangZhangZhang/status/2130388924463825246",
+          "author_handle": "ZhangZhangZhang",
+          "published_at": "2026-12-08T19:47:54Z"
+        },
+        {
+          "url": "https://imginn.com/unmaskedpoet/",
+          "checked_at": "2026-12-09T21:55:32.328676Z",
+          "status": "failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.instagram.com/unmaskedpoet/",
+          "checked_at": "2026-12-09T21:55:32.328976Z",
+          "status": "success"
+        },
+        {
+          "url": "https://www.tiktok.com/@unmaskedpoet",
+          "checked_at": "2026-12-09T21:55:32.329120Z",
+          "status": "success"
+        },
+        {
+          "url": "https://www.teapawt.net/unmaskedpoet",
+          "checked_at": "2026-12-09T21:55:32.329244Z",
+          "status": "failed",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://linktr.ee/cooleebravo",
+          "checked_at": "2026-12-09T21:55:32.329362Z",
+          "status": "success"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZCpb3PXMAIrU2W.jpg?name=orig",
+          "checked_at": "2026-12-09T21:55:32.420328Z",
+          "status": "success"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130502942549782528/img/AEJl9_gDwaV5GvCK.jpg",
+          "checked_at": "2026-12-09T21:55:32.577503Z",
+          "status": "success"
+        },
+        {
+          "url": "https://www.teapawt.net/Sasha_sofierce",
+          "checked_at": "2026-12-09T21:56:01.847439Z",
+          "status": "failed",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.teapawt.net/Sasha_sofierce/with_replies",
+          "checked_at": "2026-12-09T21:56:01.847784Z",
+          "status": "failed",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.instagram.com/unmaskedpoet/reels/",
+          "checked_at": "2026-12-09T21:56:01.847916Z",
+          "status": "success"
+        },
+        {
+          "url": "https://imginn.com/unmaskedpoet/?page=1",
+          "checked_at": "2026-12-09T21:56:01.848037Z",
+          "status": "failed",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.teapawt.net/ItalianFiesta/status/2130632265730494525",
+          "checked_at": "2026-12-09T21:56:01.848159Z",
+          "status": "success"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2129326275101643117",
+          "checked_at": "2026-12-09T21:56:01.936758Z",
+          "status": "success"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130734943815028778",
+          "checked_at": "2026-12-09T21:58:31.437336Z",
+          "status": "success",
+          "original_url": "https://x.com/ItalianFiesta/status/2130734943815028778",
+          "author_handle": "ItalianFiesta",
+          "published_at": "2026-12-09T18:42:52Z"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2129653361033019622",
+          "checked_at": "2026-12-09T21:58:31.631605Z",
+          "status": "failed",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://pbs.twimg.com/profile_images/2097085742946136064/l2sDuvM__400x400.jpg",
+          "checked_at": "2026-12-09T21:58:32.296625Z",
+          "status": "success"
+        },
+        {
+          "url": "https://api.fxtwitter.com/status/2130725896516694150",
+          "checked_at": "2026-12-09T21:59:00.319218Z",
+          "status": "success",
+          "original_url": "https://x.com/HotepJesus/status/2130725896516694150",
+          "author_handle": "HotepJesus",
+          "published_at": "2026-12-09T18:06:55Z"
+        },
+        {
+          "url": "https://www.hypefresh.com/rapper-coolee-bravo-admits-taking-drakes-150k-for-fake-info-on-kendrick-lamars-wife/",
+          "result": "Opened full article. May14,2024 update identifies rapper Coolee Bravo and @ITALIANFIESTA, used only to corroborate stage identity; do not import unrelated allegations."
+        },
+        {
+          "url": "https://twitchy.com/brettt/2026/12/07/black-woman-calls-for-a-boycott-of-all-asian-owned-businesses-in-wake-of-subway-killing-n2435144",
+          "result": "Opened full article and clicked exact Sasha embedded original; directX inaccessible. Secondary article not treated as original."
+        },
+        {
+          "id": "2130591029849944528",
+          "source_url": "https://api.fxtwitter.com/status/2130591029849944528",
+          "attempted_at": "2026-12-09T21:56:40.190488+00:00",
+          "checked_at": "2026-12-09T21:56:40.425828+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130664215505715233",
+          "source_url": "https://api.fxtwitter.com/status/2130664215505715233",
+          "attempted_at": "2026-12-09T21:56:40.190835+00:00",
+          "checked_at": "2026-12-09T21:56:40.415079+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130636352001605890",
+          "source_url": "https://api.fxtwitter.com/status/2130636352001605890",
+          "attempted_at": "2026-12-09T21:56:40.190980+00:00",
+          "checked_at": "2026-12-09T21:56:40.391345+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130578226590126441",
+          "source_url": "https://api.fxtwitter.com/status/2130578226590126441",
+          "attempted_at": "2026-12-09T21:56:40.191118+00:00",
+          "checked_at": "2026-12-09T21:56:40.342616+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130726299874496687",
+          "source_url": "https://api.fxtwitter.com/status/2130726299874496687",
+          "attempted_at": "2026-12-09T21:56:40.191259+00:00",
+          "checked_at": "2026-12-09T21:56:40.428019+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130740473354682781",
+          "source_url": "https://api.fxtwitter.com/status/2130740473354682781",
+          "attempted_at": "2026-12-09T21:56:40.191371+00:00",
+          "checked_at": "2026-12-09T21:56:40.376522+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "id": "2130470375771505116",
+          "source_url": "https://api.fxtwitter.com/status/2130470375771505116",
+          "attempted_at": "2026-12-09T21:56:40.191482+00:00",
+          "checked_at": "2026-12-09T21:56:40.385109+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "url": "https://www.teapaw.org/tariqnasheed",
+          "attempted_at": "2026-12-09T21:56:01.019218+00:00",
+          "checked_at": "2026-12-09T21:56:02.237433+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "url": "https://www.koreaboo.com/news/aespa-ningning-immediately-claps-back-racist-comment/",
+          "attempted_at": "2026-12-09T21:56:01.019563+00:00",
+          "checked_at": "2026-12-09T21:56:01.368695+00:00",
+          "status": "failed",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.indiatimes.com/trending/aespa-accused-of-racism-after-ningnings-stop-asian-hate-post-following-chinese-chef-jacky-jie-cai-liangs-death-black-fans-divided/articleshow/136601921.html",
+          "attempted_at": "2026-12-09T21:56:01.019707+00:00",
+          "checked_at": "2026-12-09T21:56:01.163479+00:00",
+          "status": "ok",
+          "http_status": 200
+        },
+        {
+          "url": "https://www.reddit.com/r/kpoptrulyuncensored/comments/1ygomqb/ningning_responds_to_hateful_comment_about_jacky/",
+          "attempted_at": "2026-12-09T21:56:01.019810+00:00",
+          "checked_at": "2026-12-09T21:56:01.082545+00:00",
+          "status": "failed",
+          "error": "HTTP Error 403: Blocked"
+        },
+        {
+          "url": "https://kangmin-lee.com",
+          "attempted_at": "2026-12-09T21:56:58.090351+00:00",
+          "checked_at": "2026-12-09T21:56:59.054662+00:00",
+          "status": "ok"
+        }
+      ],
+      "queries": [
+        "Jasmin B Wells Asian protest original video",
+        "Jasmin B. Wells Jacky Liang instagram tiktok",
+        "Jasmin B Wells Liang",
+        "Jasmin B. Wells instagram",
+        "Jasmin B Wells twitter",
+        "Jasmin Wells poet",
+        "unmaskedpoet Asian",
+        "unmaskedpoet Liang",
+        "unmaskedpoet protesters",
+        "unmaskedpoet performative",
+        "unmaskedpoet Jacky",
+        "unmaskedpoet marching",
+        "unmaskedpoet Asian-American",
+        "Coolee Bravo ItalianFiesta rapper",
+        "Sasha_sofierce Asian boycott",
+        "\"Jacky Liang\" \"racist\" after:2026-12-07",
+        "\"Jacky Liang\" \"Chinese\" \"deserved\" after:2026-12-07",
+        "\"梁杰才\" \"种族歧视\" after:2026-12-07",
+        "\"Jacky Liang\" \"anti-Asian\" after:2026-12-07",
+        "site:x.com \"Jacky Liang\" \"chink\"",
+        "site:x.com \"Jacky Liang\" \"deserved\"",
+        "site:x.com \"Jacky Liang\" \"racist\" -azealia -jasmin -BWells",
+        "site:x.com \"Jacky Liang\" \"Chinese\" \"hate\" after:2026-12-07",
+        "\"Jacky Liang\" \"racist posts\" -Banks -Azealia",
+        "\"Jacky Liang\" \"deserved\" -reddit",
+        "\"Jacky Liang\" \"drug\" -Banks -Azealia",
+        "\"Jacky Liang\" \"Jasmin\"",
+        "\"梁杰才\" \"言论\" \"歧视\" -班克斯 -阿泽 -阿澤 -Azealia -Banks",
+        "\"Jacky Liang\" \"racism\" \"Ningning\"",
+        "\"Jacky Liang\" \"go back\" -Banks -Azealia",
+        "\"Jacky Liang\" \"Asian\" \"laugh\" -Banks -Azealia",
+        "\"Jacky Liang\" \"chinks\"",
+        "\"Jie Cai Liang\" \"chink\"",
+        "\"Jacky Liang\" \"Chinese people\" \"racist\" -Azealia -Banks -reddit",
+        "\"梁杰才\" \"日本\" \"活该\"",
+        "\"닝닝\" \"개소리\" \"연합뉴스\" \"2026\"",
+        "\"Ningning\" \"racist comment\" \"instagram.com/p\"",
+        "\"Jacky Liang\" \"Tariq\"",
+        "\"Jacky Liang\" \"Yvette\"",
+        "\"Ningning\" \"잘못된 건 맞는데\"",
+        "\"宁艺卓\" \"国家形象\" \"Instagram\"",
+        "\"Jacky Liang\" \"ching\"",
+        "\"Jacky Liang\" \"slant\"",
+        "site:instagram.com/p/ \"imnotningning\" \"STOP ASIAN HATE\"",
+        "\"Ningning\" \"Stop Asian Hate\" \"instagram.com\"",
+        "site:kangmin-lee.com \"Kangmin\"",
+        "\"닝닝\" \"국적\" site:yna.co.kr/view/AKR20261209"
+      ],
+      "profile_first_pages": [
+        {
+          "url": "https://www.teapawt.net/iiwasinthee212",
+          "checked_at": "2026-12-09T21:55:52.662331+00:00",
+          "status": "success",
+          "html_sha256": "fe77638422cff57dc1dbeccad1307b98410484b53e0557746263e138f5d86797"
+        },
+        {
+          "url": "https://www.teapawt.net/iiwasinthee212/with_replies",
+          "checked_at": "2026-12-09T21:55:52.662630+00:00",
+          "status": "success",
+          "html_sha256": "c310b59b754a55f17c768b58a998144719329439e214c1f7cb0ee5829f607ba0"
+        },
+        {
+          "url": "https://www.teapawt.net/ZhangZhangZhang/with_replies",
+          "checked_at": "2026-12-09T21:55:52.662790+00:00",
+          "status": "success",
+          "html_sha256": "ab5df4b2a1e282dec2b1fb36a8de78bc3d865ca46734a9bb8bbd92c2ff45f94f"
+        }
+      ],
+      "banks_new_followup": {
+        "url": "https://x.com/iiwasinthee212/status/2130677566440661220",
+        "checked_at": "2026-12-09T21:56:47.989446+00:00",
+        "retrieval_url": "https://api.fxtwitter.com/iiwasinthee212/status/2130677566440661220",
+        "published_at": "2026-12-09T14:54:52Z",
+        "text_sha256": "c906c04e33eaa895704516556c35582334751eac1c8500ba60ebbf2dabe47925"
+      },
+      "pending": [
+        {
+          "name": "Jasmin B. Wells",
+          "identity_url": "https://www.instagram.com/unmaskedpoet/",
+          "lead_urls": [
+            "https://x.com/DrewPavlou/status/2130503138717434151",
+            "https://x.com/vivilinsv/status/2130564803085341013",
+            "https://internewscast.com/news/poet-criticized-for-accusing-asians-of-seeking-attention-and-copying-black-community/"
+          ],
+          "finding": "Instagram public metadata identifies Jasmin B. Wells / @unmaskedpoet. Specific disputed original video/reel URL and original publication time not recovered. Drew Pavlou repost has the video but is secondary; cannot substitute it for the original author post. Instagram /reels public response contains no individual reel IDs; Imginn blocked403.",
+          "blocker": "Missing exact original author video URL/content/date. Do not infer deletion or publicly add a case from screenshot/repost alone.",
+          "identity_collision": "TikTok @unmaskedpoet is nickname JessBetros with different metadata, not evidence for Jasmin Wells."
+        },
+        {
+          "name": "Sasha Denise / @Sasha_sofierce",
+          "original_url": "https://x.com/Sasha_sofierce/status/2129653361033019622",
+          "lead_urls": [
+            "https://twitchy.com/brettt/2026/12/07/black-woman-calls-for-a-boycott-of-all-asian-owned-businesses-in-wake-of-subway-killing-n2435144",
+            "https://x.com/ZhangZhangZhang/status/2130388924463825246"
+          ],
+          "finding": "Exact original URL recovered from embedded link in December7 Twitchy article; screenshot/reports allege blanket boycott of Asian-owned businesses. Direct X open inaccessible; Fx exact original404; public profile mirrors404. Original body/time/account identity not independently recovered.",
+          "blocker": "Missing accessible original source and independent author identity. Do not use screenshot12M metric or presume deletion. Do not copy article inference of race from avatar.",
+          "outside_48h_note": "Reported original December6; valid new discovery lead but not new within48h."
+        },
+        {
+          "name": "outerspacetaste",
+          "original_url": "https://x.com/outerspacetaste/status/2130059960864432146",
+          "blocker": "Exact retrieval failed; original contents/context/identity unverified. No candidate added."
+        },
+        {
+          "name": "Unidentified anti-Asian video reposts",
+          "lead_urls": [
+            "https://townhall.com/news/mattvespa/2026/12/08/this-black-woman-had-a-message-to-the-asian-community-n2687683"
+          ],
+          "blocker": "Secondary videos and articles lack verified original author URL/time. Do not identify people from appearance or confuse different speakers with Wells."
+        },
+        {
+          "id": "ningning-country-image-comment-20261209",
+          "status": "original_comment_not_verified",
+          "summary": "12/9报道描述一名评论者把梁遇害与中国的国家形象联系起来，Ningning回应这是无关国籍的人类问题。该线索可能符合反华人偏见范围，但评论者身份、完整原文与精确原始评论URL未取得。",
+          "reported_date": "2026-12-09",
+          "original_url": null,
+          "original_author": null,
+          "original_published_at": null,
+          "actual_views": null,
+          "rebuttal_author": "Ningning / 宁艺卓（aespa）",
+          "rebuttal_original_url": null,
+          "primary_status": "未核到本人这条回复的独立原始URL，不能作为已核精选反驳引用。",
+          "source_urls": [
+            "https://www.indiatimes.com/trending/aespa-accused-of-racism-after-ningnings-stop-asian-hate-post-following-chinese-chef-jacky-jie-cai-liangs-death-black-fans-divided/articleshow/136601921.html",
+            "https://www.yna.co.kr/news/12"
+          ],
+          "note": "Yonhap页面仅支持本人反亚裔仇恨发声与悼念，并不独立核实该评论及回复。"
+        }
+      ],
+      "not_selected": [
+        {
+          "url": "https://x.com/PrincessKikiM98/status/2130591029849944528",
+          "reason": "原帖批评宁艺卓Stop Asian Hate表达的种族暗示；仅凭该意见不足以认定针对亚裔或华人的歧视，不公开定性、不作为歧视原帖案例。作者只是普通X用户，不因蓝标或浏览量提升身份。",
+          "checked_at": "2026-12-09T21:56:40.425828+00:00"
+        },
+        {
+          "url": "https://x.com/manonmamzel/status/2130636352001605890",
+          "reason": "批评艺人发声的一致性，并对案发动机作出未证实判断；原帖未出现可单独认定为反亚裔歧视的直接内容，不把不同看法或语气冒犯等同种族歧视。",
+          "checked_at": "2026-12-09T21:56:40.391345+00:00"
+        },
+        {
+          "url": "https://x.com/btsskzbpARI/status/2130578226590126441",
+          "reason": "对艺人以往行为提出未独立核实的指责，属于粉丝争议；不据此认定作者反亚裔，也不把其对艺人的指控当已证实事实。",
+          "checked_at": "2026-12-09T21:56:40.342616+00:00"
+        },
+        {
+          "url": "https://x.com/tariqnasheed/status/2130726299874496687",
+          "reason": "主要为对嫌疑人家庭族裔背景的推测，帖子标allegedly；不从家庭姓名或外貌推定族裔，不因讨论身份本身归类为反亚裔歧视。未核实相关家庭背景，不转载为事实。",
+          "checked_at": "2026-12-09T21:56:40.428019+00:00"
+        },
+        {
+          "url": "https://x.com/tariqnasheed/status/2130740473354682781",
+          "reason": "帖子正文为身份分类议题的视频链接，未核完整视频，不能凭标题判断为反亚裔歧视；不是可供发布的新案例。",
+          "checked_at": "2026-12-09T21:56:40.376522+00:00"
+        },
+        {
+          "url": "https://x.com/tariqnasheed/status/2130470375771505116",
+          "reason": "原帖强调嫌疑人的族裔归类；没有足够依据据此认定反亚裔歧视，亦不采用其族裔判断更新案情。",
+          "checked_at": "2026-12-09T21:56:40.385109+00:00"
+        }
+      ],
+      "rebuttal_review": {
+        "candidate": "coolee-bravo-20261209",
+        "verified_rebuttals": 0,
+        "coverage": "Exact public original and visible first reply page only; no complete engagement-ranked list. Replies found are mostly ordinary accounts, bare insults or unrelated racial attacks. No qualified substantive rebuttal verified; leave array empty, do not fabricate a placeholder or claim Top."
+      },
+      "limitations": [
+        "公开检索与一个作者首屏不是完整48小时帖子、回复或引用覆盖。",
+        "X域名限定检索未返回结果，后改用公开报道嵌入与镜像发现精确URL，再读公开原帖数据。",
+        "Ningning相关截图未能追到恶评作者及原始评论直链；不得用媒体发布日期或截图数字冒充原帖发布时间和浏览量。",
+        "未将搜索命中的一般政治、司法政策或艺人一致性争议自动判为反亚裔歧视。"
+      ],
+      "inaccessible_article_urls": [
+        "https://asamnews.com/2026/12/09/azealia-banks-racist-posts-jacky-liang-boycott-calls/",
+        "https://www.dimsumdaily.hk/azealia-banks-faces-fierce-criticism-over-baseless-claims-about-slain-chinese-chef-in-new-york/"
+      ]
     }
   },
   "pending_claims": [
@@ -127221,6 +127669,73 @@
       "url": "https://houniaohome.com/tracker/jacky-liang/",
       "status": "partial",
       "last_attempt_at": "2026-12-09T20:35:46.899397+00:00"
+    },
+    {
+      "name": "Jasmin B. Wells",
+      "identity_url": "https://www.instagram.com/unmaskedpoet/",
+      "lead_urls": [
+        "https://x.com/DrewPavlou/status/2130503138717434151",
+        "https://x.com/vivilinsv/status/2130564803085341013",
+        "https://internewscast.com/news/poet-criticized-for-accusing-asians-of-seeking-attention-and-copying-black-community/"
+      ],
+      "finding": "Instagram public metadata identifies Jasmin B. Wells / @unmaskedpoet. Specific disputed original video/reel URL and original publication time not recovered. Drew Pavlou repost has the video but is secondary; cannot substitute it for the original author post. Instagram /reels public response contains no individual reel IDs; Imginn blocked403.",
+      "blocker": "Missing exact original author video URL/content/date. Do not infer deletion or publicly add a case from screenshot/repost alone.",
+      "identity_collision": "TikTok @unmaskedpoet is nickname JessBetros with different metadata, not evidence for Jasmin Wells.",
+      "last_attempt_at": "2026-12-09T22:00:06.426066Z",
+      "scope_tab": "dignity",
+      "status": "pending_original_verification"
+    },
+    {
+      "name": "Sasha Denise / @Sasha_sofierce",
+      "original_url": "https://x.com/Sasha_sofierce/status/2129653361033019622",
+      "lead_urls": [
+        "https://twitchy.com/brettt/2026/12/07/black-woman-calls-for-a-boycott-of-all-asian-owned-businesses-in-wake-of-subway-killing-n2435144",
+        "https://x.com/ZhangZhangZhang/status/2130388924463825246"
+      ],
+      "finding": "Exact original URL recovered from embedded link in December7 Twitchy article; screenshot/reports allege blanket boycott of Asian-owned businesses. Direct X open inaccessible; Fx exact original404; public profile mirrors404. Original body/time/account identity not independently recovered.",
+      "blocker": "Missing accessible original source and independent author identity. Do not use screenshot12M metric or presume deletion. Do not copy article inference of race from avatar.",
+      "outside_48h_note": "Reported original December6; valid new discovery lead but not new within48h.",
+      "last_attempt_at": "2026-12-09T22:00:06.426066Z",
+      "scope_tab": "dignity",
+      "status": "pending_original_verification"
+    },
+    {
+      "name": "outerspacetaste",
+      "original_url": "https://x.com/outerspacetaste/status/2130059960864432146",
+      "blocker": "Exact retrieval failed; original contents/context/identity unverified. No candidate added.",
+      "last_attempt_at": "2026-12-09T22:00:06.426066Z",
+      "scope_tab": "dignity",
+      "status": "pending_original_verification"
+    },
+    {
+      "name": "Unidentified anti-Asian video reposts",
+      "lead_urls": [
+        "https://townhall.com/news/mattvespa/2026/12/08/this-black-woman-had-a-message-to-the-asian-community-n2687683"
+      ],
+      "blocker": "Secondary videos and articles lack verified original author URL/time. Do not identify people from appearance or confuse different speakers with Wells.",
+      "last_attempt_at": "2026-12-09T22:00:06.426066Z",
+      "scope_tab": "dignity",
+      "status": "pending_original_verification"
+    },
+    {
+      "id": "ningning-country-image-comment-20261209",
+      "status": "pending_original_verification",
+      "summary": "12/9报道描述一名评论者把梁遇害与中国的国家形象联系起来，Ningning回应这是无关国籍的人类问题。该线索可能符合反华人偏见范围，但评论者身份、完整原文与精确原始评论URL未取得。",
+      "reported_date": "2026-12-09",
+      "original_url": null,
+      "original_author": null,
+      "original_published_at": null,
+      "actual_views": null,
+      "rebuttal_author": "Ningning / 宁艺卓（aespa）",
+      "rebuttal_original_url": null,
+      "primary_status": "未核到本人这条回复的独立原始URL，不能作为已核精选反驳引用。",
+      "source_urls": [
+        "https://www.indiatimes.com/trending/aespa-accused-of-racism-after-ningnings-stop-asian-hate-post-following-chinese-chef-jacky-jie-cai-liangs-death-black-fans-divided/articleshow/136601921.html",
+        "https://www.yna.co.kr/news/12"
+      ],
+      "note": "Yonhap页面仅支持本人反亚裔仇恨发声与悼念，并不独立核实该评论及回复。",
+      "last_attempt_at": "2026-12-09T21:58:33.058093Z",
+      "scope_tab": "dignity"
     }
   ],
   "excluded_claims": [
@@ -127232,365 +127747,51 @@
         "https://x.com/SpeakerMenin/status/2128222979402219983",
         "https://x.com/NYCMayor/status/2128244404267995444"
       ]
+    },
+    {
+      "url": "https://x.com/PrincessKikiM98/status/2130591029849944528",
+      "id": "2130591029849944528",
+      "reason": "原帖批评宁艺卓Stop Asian Hate表达的种族暗示；仅凭该意见不足以认定针对亚裔或华人的歧视，不公开定性、不作为歧视原帖案例。作者只是普通X用户，不因蓝标或浏览量提升身份。",
+      "checked_at": "2026-12-09T21:56:40.425828+00:00",
+      "scope_tab": "dignity"
+    },
+    {
+      "url": "https://x.com/manonmamzel/status/2130636352001605890",
+      "id": "2130636352001605890",
+      "reason": "批评艺人发声的一致性，并对案发动机作出未证实判断；原帖未出现可单独认定为反亚裔歧视的直接内容，不把不同看法或语气冒犯等同种族歧视。",
+      "checked_at": "2026-12-09T21:56:40.391345+00:00",
+      "scope_tab": "dignity"
+    },
+    {
+      "url": "https://x.com/btsskzbpARI/status/2130578226590126441",
+      "id": "2130578226590126441",
+      "reason": "对艺人以往行为提出未独立核实的指责，属于粉丝争议；不据此认定作者反亚裔，也不把其对艺人的指控当已证实事实。",
+      "checked_at": "2026-12-09T21:56:40.342616+00:00",
+      "scope_tab": "dignity"
+    },
+    {
+      "url": "https://x.com/tariqnasheed/status/2130726299874496687",
+      "id": "2130726299874496687",
+      "reason": "主要为对嫌疑人家庭族裔背景的推测，帖子标allegedly；不从家庭姓名或外貌推定族裔，不因讨论身份本身归类为反亚裔歧视。未核实相关家庭背景，不转载为事实。",
+      "checked_at": "2026-12-09T21:56:40.428019+00:00",
+      "scope_tab": "dignity"
+    },
+    {
+      "url": "https://x.com/tariqnasheed/status/2130740473354682781",
+      "id": "2130740473354682781",
+      "reason": "帖子正文为身份分类议题的视频链接，未核完整视频，不能凭标题判断为反亚裔歧视；不是可供发布的新案例。",
+      "checked_at": "2026-12-09T21:56:40.376522+00:00",
+      "scope_tab": "dignity"
+    },
+    {
+      "url": "https://x.com/tariqnasheed/status/2130470375771505116",
+      "id": "2130470375771505116",
+      "reason": "原帖强调嫌疑人的族裔归类；没有足够依据据此认定反亚裔歧视，亦不采用其族裔判断更新案情。",
+      "checked_at": "2026-12-09T21:56:40.385109+00:00",
+      "scope_tab": "dignity"
     }
   ],
   "runs": [
-    {
-      "run_type": "user_requested_credible_original_posts",
-      "started_at": "2026-12-07T21:16:03Z",
-      "completed_at": "2026-12-07T21:23:34.275993Z",
-      "scope_tabs": [
-        "share",
-        "thanks",
-        "timeline",
-        "literacy"
-      ],
-      "tabs": {
-        "share": {
-          "status": "partial",
-          "checked_at": "2026-12-07T21:23:34.275993Z",
-          "added_ids": [
-            "2129694327370883512",
-            "2129347838047924438",
-            "2129774219688812555",
-            "2128904153137094901",
-            "2129497557080449366",
-            "2129396595510673485",
-            "2129178466863997276",
-            "2130035950168481881"
-          ],
-          "updated_ids": [
-            "2129975463137493174",
-            "2129418610687050187",
-            "2128961118282346500"
-          ],
-          "checked_urls": [
-            "https://x.com/CMSusanZhuang/status/2129694327370883512",
-            "https://x.com/CMSusanZhuang/status/2129347838047924438",
-            "https://x.com/NYCMayor/status/2129774219688812555",
-            "https://x.com/SenSchumer/status/2128904153137094901",
-            "https://x.com/pitdesi/status/2129497557080449366",
-            "https://x.com/CBSNews/status/2129396595510673485",
-            "https://x.com/annaschecter/status/2129178466863997276",
-            "https://x.com/EdforBoston/status/2129998640026406956",
-            "https://x.com/BrooklynDA/status/2130035950168481881",
-            "https://x.com/RepNicole/status/2130041110638571667",
-            "https://x.com/JeniferRajkumar/status/2129797114678923350",
-            "https://x.com/BillAckman/status/2129567587650719851"
-          ],
-          "note": "补入截图原帖及可信官方、记者、机构、投资人原帖共8条；2条既有主帖计数实测更新，保留可信同作者或公众人物后续。不是全量帖子计数刷新。"
-        },
-        "thanks": {
-          "status": "partial",
-          "checked_at": "2026-12-07T21:23:34.275993Z",
-          "added_ids": [
-            "EdforBoston"
-          ],
-          "updated_ids": [
-            "2129061719028781308"
-          ],
-          "checked_urls": [
-            "https://x.com/EdforBoston/status/2129998640026406956",
-            "https://x.com/JeniferRajkumar/status/2129797114678923350"
-          ],
-          "note": "新增波士顿议员反亚裔暴力委员会诉求；更新Rajkumar既有后续帖实际计数。未刷新其他社群原帖。"
-        },
-        "timeline": {
-          "status": "partial",
-          "checked_at": "2026-12-07T21:23:34.275993Z",
-          "added_ids": [],
-          "updated_ids": [
-            "justice-family-court-20261207"
-          ],
-          "checked_urls": [
-            "https://x.com/BrooklynDA/status/2130035950168481881",
-            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
-          ],
-          "note": "既有12/7司法节点加入检方当日谋杀起诉记者会原帖；保留13岁涉案者指控正在升级的区别。"
-        },
-        "literacy": {
-          "status": "partial",
-          "checked_at": "2026-12-07T21:23:34.275993Z",
-          "added_ids": [],
-          "updated_ids": [
-            "brooklyn-da"
-          ],
-          "checked_urls": [
-            "https://x.com/BrooklynDA/status/2130035950168481881",
-            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
-          ],
-          "note": "仅更新布鲁克林检方已公开的12/7发言与X依据；不刷新其他机构职责核查。"
-        }
-      },
-      "status": "partial",
-      "source_checks": [
-        {
-          "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
-          "api_url": "https://api.fxtwitter.com/CMSusanZhuang/status/2129694327370883512",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:17:08.835166Z",
-          "views_snapshot": 12681
-        },
-        {
-          "url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
-          "api_url": "https://api.fxtwitter.com/CMSusanZhuang/status/2129347838047924438",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:17:08.831245Z",
-          "views_snapshot": 25867
-        },
-        {
-          "url": "https://x.com/NYCMayor/status/2129774219688812555",
-          "api_url": "https://api.fxtwitter.com/NYCMayor/status/2129774219688812555",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:17:37.486162Z",
-          "views_snapshot": 15613088
-        },
-        {
-          "url": "https://x.com/SenSchumer/status/2128904153137094901",
-          "api_url": "https://api.fxtwitter.com/SenSchumer/status/2128904153137094901",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:17:37.483375Z",
-          "views_snapshot": 1500007
-        },
-        {
-          "url": "https://x.com/pitdesi/status/2129497557080449366",
-          "api_url": "https://api.fxtwitter.com/pitdesi/status/2129497557080449366",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:18:27.347246Z",
-          "views_snapshot": 289886
-        },
-        {
-          "url": "https://x.com/CBSNews/status/2129396595510673485",
-          "api_url": "https://api.fxtwitter.com/CBSNews/status/2129396595510673485",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:18:27.340712Z",
-          "views_snapshot": 62719
-        },
-        {
-          "url": "https://x.com/annaschecter/status/2129178466863997276",
-          "api_url": "https://api.fxtwitter.com/annaschecter/status/2129178466863997276",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:18:27.357082Z",
-          "views_snapshot": 18556
-        },
-        {
-          "url": "https://x.com/EdforBoston/status/2129998640026406956",
-          "api_url": "https://api.fxtwitter.com/EdforBoston/status/2129998640026406956",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:19:24.253616Z",
-          "views_snapshot": 1490
-        },
-        {
-          "url": "https://x.com/BrooklynDA/status/2130035950168481881",
-          "mirror_url": "https://www.teapaw.org/BrooklynDA/status/2130035950168481881",
-          "status": "verified",
-          "checked_at": "2026-12-07T21:20:56.368030Z",
-          "views_snapshot": 396,
-          "note": "Fx API500; exact original-post publicmirror verified caption, author, minute-level publication time and actualviews."
-        }
-      ],
-      "timeline_coverage": [
-        {
-          "handle": "garrytan",
-          "url": "https://teapaw.org/garrytan",
-          "checked_at": "2026-12-07T21:18:09.976868Z",
-          "status": "partial",
-          "items_reviewed": 21,
-          "date_examples": [
-            "Aug 11, 2023 · 3:16 PM UTC",
-            "Dec 7, 2026 · 3:10 AM UTC",
-            "Dec 6, 2026 · 5:30 AM UTC",
-            "Dec 6, 2026 · 6:36 PM UTC"
-          ]
-        },
-        {
-          "handle": "BillAckman",
-          "url": "https://teapaw.org/BillAckman",
-          "checked_at": "2026-12-07T21:18:10.071729Z",
-          "status": "partial",
-          "items_reviewed": 20,
-          "date_examples": [
-            "Dec 6, 2026 · 5:01 PM UTC",
-            "Dec 7, 2026 · 6:24 PM UTC",
-            "Dec 5, 2026 · 10:47 PM UTC",
-            "Dec 6, 2026 · 2:32 AM UTC"
-          ]
-        },
-        {
-          "handle": "elonmusk",
-          "url": "https://teapaw.org/elonmusk",
-          "checked_at": "2026-12-07T21:18:10.064943Z",
-          "status": "partial",
-          "items_reviewed": 21,
-          "date_examples": [
-            "Nov 26, 2026 · 3:43 AM UTC",
-            "Dec 7, 2026 · 7:56 PM UTC",
-            "Dec 7, 2026 · 5:33 PM UTC",
-            "Dec 7, 2026 · 5:10 AM UTC"
-          ]
-        },
-        {
-          "handle": "pitdesi",
-          "url": "https://teapaw.org/pitdesi",
-          "checked_at": "2026-12-07T21:18:10.094895Z",
-          "status": "partial",
-          "items_reviewed": 19,
-          "date_examples": [
-            "Dec 7, 2026 · 8:03 PM UTC",
-            "Dec 7, 2026 · 7:00 PM UTC",
-            "Dec 6, 2026 · 10:00 AM UTC",
-            "Dec 6, 2026 · 10:06 AM UTC"
-          ]
-        },
-        {
-          "handle": "CeFaanKim",
-          "url": "https://teapaw.org/CeFaanKim",
-          "checked_at": "2026-12-07T21:18:09.729821Z",
-          "status": "partial",
-          "items_reviewed": 21,
-          "date_examples": [
-            "Dec 12, 2022 · 9:43 PM UTC",
-            "Aug 20, 2026 · 11:43 AM UTC",
-            "May 30, 2026 · 4:47 AM UTC",
-            "May 29, 2026 · 4:33 AM UTC"
-          ]
-        },
-        {
-          "handle": "annaschecter",
-          "url": "https://teapaw.org/annaschecter",
-          "checked_at": "2026-12-07T21:18:10.766705Z",
-          "status": "partial",
-          "items_reviewed": 20,
-          "date_examples": [
-            "Dec 7, 2026 · 5:43 PM UTC",
-            "Dec 7, 2026 · 1:00 PM UTC",
-            "Dec 1, 2026 · 11:25 AM UTC",
-            "Nov 24, 2026 · 9:00 PM UTC"
-          ]
-        },
-        {
-          "handle": "MsMelChen",
-          "url": "https://teapaw.org/MsMelChen",
-          "checked_at": "2026-12-07T21:18:10.713138Z",
-          "status": "partial",
-          "items_reviewed": 17,
-          "date_examples": [
-            "Jan 25, 2024 · 6:13 PM UTC",
-            "Dec 7, 2026 · 5:41 PM UTC",
-            "Dec 5, 2026 · 4:01 AM UTC",
-            "Dec 5, 2026 · 4:04 AM UTC"
-          ]
-        },
-        {
-          "handle": "dgt10011",
-          "url": "https://teapaw.org/dgt10011",
-          "checked_at": "2026-12-07T21:18:10.988322Z",
-          "status": "partial",
-          "items_reviewed": 21,
-          "date_examples": [
-            "Nov 1, 2024 · 11:11 PM UTC",
-            "Dec 6, 2026 · 9:58 PM UTC",
-            "Dec 2, 2026 · 9:31 PM UTC",
-            "Dec 2, 2026 · 9:56 PM UTC"
-          ]
-        },
-        {
-          "handle": "danieldaekim",
-          "url": "https://teapaw.org/danieldaekim",
-          "checked_at": "2026-12-07T21:18:11.055699Z",
-          "status": "partial",
-          "items_reviewed": 19,
-          "date_examples": [
-            "Dec 4, 2026 · 9:03 PM UTC",
-            "Dec 5, 2026 · 8:36 PM UTC",
-            "Dec 5, 2025 · 2:52 PM UTC",
-            "Sep 7, 2025 · 4:33 PM UTC"
-          ]
-        },
-        {
-          "handle": "kenjeong",
-          "url": "https://teapaw.org/kenjeong",
-          "checked_at": "2026-12-07T21:18:11.069235Z",
-          "status": "partial",
-          "items_reviewed": 20,
-          "date_examples": [
-            "Dec 6, 2026 · 4:08 AM UTC",
-            "Dec 7, 2026 · 8:43 AM UTC",
-            "Nov 26, 2026 · 6:05 PM UTC",
-            "Nov 26, 2026 · 5:00 PM UTC"
-          ]
-        },
-        {
-          "handle": "PatrickKwan",
-          "url": "https://teapaw.org/PatrickKwan",
-          "checked_at": "2026-12-07T21:18:11.780289Z",
-          "status": "partial",
-          "items_reviewed": 21,
-          "date_examples": [
-            "Jul 2, 2024 · 9:57 PM UTC",
-            "Dec 7, 2026 · 6:25 PM UTC",
-            "Oct 20, 2026 · 9:13 PM UTC",
-            "Oct 20, 2026 · 2:48 PM UTC"
-          ]
-        },
-        {
-          "handle": "AAJA",
-          "url": "https://teapaw.org/AAJA",
-          "checked_at": "2026-12-07T21:18:11.478342Z",
-          "status": "partial",
-          "items_reviewed": 20,
-          "date_examples": [
-            "Aug 21, 2025 · 10:11 PM UTC",
-            "Jul 21, 2026 · 3:36 PM UTC",
-            "Jul 18, 2025 · 9:00 PM UTC",
-            "Jul 17, 2025 · 7:30 PM UTC"
-          ]
-        },
-        {
-          "handle": "DionLimTV",
-          "url": "https://teapaw.org/DionLimTV",
-          "checked_at": "2026-12-07T21:18:11.842540Z",
-          "status": "partial",
-          "items_reviewed": 19,
-          "date_examples": [
-            "Mar 20, 2020 · 11:35 PM UTC",
-            "Mar 12, 2026 · 3:26 PM UTC",
-            "Nov 5, 2024 · 5:18 PM UTC",
-            "Nov 3, 2024 · 4:47 AM UTC"
-          ]
-        },
-        {
-          "handle": "KirstenFleming",
-          "url": "https://teapaw.org/KirstenFleming",
-          "checked_at": "2026-12-07T21:18:11.566410Z",
-          "status": "partial",
-          "items_reviewed": 1,
-          "date_examples": [
-            "Apr 26, 2009 · 4:00 AM UTC",
-            "Apr 26, 2009 · 4:00 AM UTC"
-          ]
-        }
-      ],
-      "limitations": [
-        "Focused discovery, not exhaustiveall-source sweep. Counts retained forunretrievedoldposts.",
-        "Some publictimelines returnedstaleitems(CeFaanKim,AAJA,DionLimTV); KirstenFlemingprofile notverifiedjournalist. Elon onlycurrentfirstscreensearched; no claimnoresponse.",
-        "ExistingCMSusanZhuang2129657866214597084 andsusanzhuangnyc2129790440928932064 returnedAPI404; historicalrecordsretained, notdeclareddeleted.",
-        "SusanDec4statementimageHTTP403; preservedpriorverifiedhistoricalsummary ratherthanclaimingfreshimageverification.",
-        "DAcaption confirmsindictment, newfullindictment notobtained."
-      ],
-      "resolved_access_failures": [
-        {
-          "source": "https://x.com/BrooklynDA/status/2130035950168481881",
-          "failure": "FxAPI500",
-          "resolution": "Exactoriginalpostpublicmirror author,text,time,396viewsverified."
-        },
-        {
-          "source": "https://x.com/CMSusanZhuang/status/2129694327370883512",
-          "failure": "web.open inaccessible",
-          "resolution": "ExactFx originaldata andauthorpublictimeline matchuserscreenshot."
-        }
-      ]
-    },
     {
       "run_type": "scheduled_six_tab_monitor",
       "started_at": "2026-12-07T21:43:39.652Z",
@@ -145919,6 +146120,57 @@
       },
       "source_checks_key": "scheduled_monitor_20261209_2032",
       "note": "新增3条分享原帖、1条社群进展、1份请愿、0场活动、3篇报道及2条时间线事件；更新已核实计数、本人后续与活动安排。访问受限来源保留旧资料。"
+    },
+    {
+      "run_type": "user_requested_dignity_scope_expansion",
+      "started_at": "2026-12-09T21:54:13Z",
+      "completed_at": "2026-12-09T22:01:57.747234Z",
+      "status": "partial",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "tabs": {
+        "dignity": {
+          "status": "partial",
+          "checked_at": "2026-12-09T22:01:57.747234Z",
+          "note": "按用户扩大范围新增Coolee Bravo“功夫”刻板印象案例及本人解释，明确原帖未直接提到梁杰才；补入Banks对同一原帖的引用。尚未取得合适的可信反驳，不补写模板。Jasmin原视频、Sasha原帖及Ningning恶评原链仍待核；仅检查记录所列原帖、搜索结果及作者首屏。旧计数与其余六页核查时间保持不变。",
+          "checked_urls": [
+            "https://x.com/ItalianFiesta/status/2130632265730494525",
+            "https://x.com/ItalianFiesta/status/2130734943815028778",
+            "https://x.com/iiwasinthee212/status/2130677566440661220",
+            "https://x.com/DrewPavlou/status/2130503138717434151",
+            "https://api.fxtwitter.com/status/2130059960864432146",
+            "https://x.com/jokieliu/status/2130292423255560663",
+            "https://x.com/ZhangZhangZhang/status/2130388924463825246",
+            "https://imginn.com/unmaskedpoet/",
+            "https://www.instagram.com/unmaskedpoet/",
+            "https://www.tiktok.com/@unmaskedpoet",
+            "https://www.teapawt.net/unmaskedpoet",
+            "https://linktr.ee/cooleebravo",
+            "https://pbs.twimg.com/media/HZCpb3PXMAIrU2W.jpg?name=orig",
+            "https://pbs.twimg.com/amplify_video_thumb/2130502942549782528/img/AEJl9_gDwaV5GvCK.jpg",
+            "https://www.teapawt.net/Sasha_sofierce",
+            "https://www.teapawt.net/Sasha_sofierce/with_replies",
+            "https://www.instagram.com/unmaskedpoet/reels/",
+            "https://imginn.com/unmaskedpoet/?page=1",
+            "https://www.teapawt.net/ItalianFiesta/status/2130632265730494525",
+            "https://api.fxtwitter.com/status/2129326275101643117",
+            "https://api.fxtwitter.com/status/2129653361033019622",
+            "https://pbs.twimg.com/profile_images/2097085742946136064/l2sDuvM__400x400.jpg",
+            "https://x.com/HotepJesus/status/2130725896516694150"
+          ],
+          "added_ids": [
+            "coolee-bravo-20261209",
+            "2130734943815028778",
+            "2130677566440661220"
+          ],
+          "updated_ids": [
+            "azealia-banks-20261208"
+          ]
+        }
+      },
+      "source_checks_key": "user_dignity_scope_20261209_2154",
+      "note": "Expanded the existing three-hour heartbeat and MONITORING policy; no duplicate automation; frequency and stop time preserved. Only dignity researched in this user-requested run."
     }
   ],
   "retired_tabs": {
@@ -146000,10 +146252,10 @@
     }
   },
   "meta": {
-    "last_attempt_at": "2026-12-09T20:32:15.837Z",
-    "last_checked_at": "2026-12-09T20:43:09.735820Z",
+    "last_attempt_at": "2026-12-09T21:54:13Z",
+    "last_checked_at": "2026-12-09T22:01:57.747234Z",
     "status": "partial",
-    "coverage": "新增3条分享原帖、1条社群进展、1份请愿、0场活动、3篇报道及2条时间线事件；更新已核实计数、本人后续与活动安排。访问受限来源保留旧资料。",
+    "coverage": "本次用户请求仅扩展并核查反歧视页：新增1个案例及2条本人后续；其余六页保留原核查时间。",
     "stop_at": "2026-12-16T06:32:37Z",
     "last_petitions_check_at": "2026-12-09T20:39:16.491290Z",
     "last_literacy_check_at": "2026-12-09T20:39:16.491290Z",
@@ -147229,12 +147481,29 @@
         "nashua-memorial-20261213"
       ],
       "note": "Audited 59 activity records across 46 city/region IDs: no bilingual duplicate events found. Unified city filters and card city labels in Chinese and English, and combined bilingual venue/address text in each existing card. Retained distinct local events, source conflicts, all source links and original verification timestamps."
+    },
+    {
+      "at": "2026-12-09T22:01:57.747234Z",
+      "type": "expand_dignity_scope",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "added_ids": [
+        "coolee-bravo-20261209"
+      ],
+      "updated_ids": [
+        "azealia-banks-20261208"
+      ],
+      "automation_id": "jacky-liang",
+      "interval_hours": 3,
+      "stop_at": "2026-12-16T06:32:37Z",
+      "note": "Prioritize racist or defamatory original posts mentioning Jacky Liang; include other publicly consequential anti-Asian/anti-Chinese cases with explicit relationship context. No unsupported classification from policy disagreement."
     }
   ],
   "run_archives": [
     {
       "path": "archives/monitoring-runs-202612.json",
-      "runs": 12,
+      "runs": 13,
       "note": "Earlier run evidence retained outside the latest20run window."
     }
   ]

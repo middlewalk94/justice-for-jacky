@@ -236,7 +236,10 @@ for case in cases:
     evidence = set(case.get('evidence_urls', []))
     require(case['url'] in evidence and len(case.get('identity_evidence_urls', [])) >= 1, 'Case lacks original or identity evidence: ' + cid)
     require(all(url.startswith('https://') for url in evidence), 'Invalid case source protocol: ' + cid)
-    require(bool(case.get('rebuttals')), 'Case lacks attributed rebuttal: ' + cid)
+    require(isinstance(case.get('rebuttals'), list), 'Case rebuttals must be a list: ' + cid)
+    require(bool(case.get('quote_zh')), 'Case lacks original translation: ' + cid)
+    if case.get('case_relation') == 'broader_anti_asian_discrimination':
+        require(bool(case.get('context_note')), 'Broader case lacks relationship context: ' + cid)
     unique(case['rebuttals'], cid + '/rebuttals')
     for rebuttal in case['rebuttals']:
         rid = rebuttal['id']

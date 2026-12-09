@@ -437,7 +437,8 @@
         <header class="dignity-author"><span class="dignity-avatar" style="--portrait-zoom:${c.portrait.zoom||1};--portrait-focus:${esc(c.portrait.focus||'50% 50%')}"><img src="${esc(c.portrait.src)}" alt="${esc(c.author)}" width="112" height="112" loading="lazy"></span><div><p class="poster-name">${esc(c.author)}</p><p class="poster-role">${et(c.role)}</p><p class="dignity-photo-credit">${et(c.portrait.caption)}<br><a href="${esc(c.portrait.source_url)}" target="_blank" rel="noopener noreferrer">${esc(c.portrait.credit)}</a></p></div></header>
         <div class="post-categories">${c.tags.map(tag=>`<span class="post-category">${et(tag)}</span>`).join('')}</div>
         <h3 class="ask" id="case-title-${esc(c.id)}">${et('反歧视反污蔑：{title}',{title:tr(c.card_title)})}</h3>
-        <div class="dignity-translation"><p class="dignity-quote-attribution">${et('原帖中文翻译（截图节选）')}</p><blockquote class="dignity-original-quote" lang="zh-Hans" cite="${esc(c.url)}">${esc(c.quote_zh)}</blockquote></div>
+        <div class="dignity-translation"><p class="dignity-quote-attribution">${et(c.quote_label||'原帖中文翻译（截图节选）')}</p><blockquote class="dignity-original-quote" lang="zh-Hans" cite="${esc(c.url)}">${esc(c.quote_zh)}</blockquote></div>
+        ${c.context_note?`<p>${et(c.context_note)}</p>`:''}
         <p class="dignity-published">${et('发布于')} <time datetime="${esc(c.published_at)}">${esc(observedTime(c.published_at,c.published_label))}</time></p>
         <div class="post-meta"><span class="views">${c.metrics_snapshot.views!==null?et('约 {count} 浏览',{count:c.metrics_snapshot.views.toLocaleString()}):''}</span><div class="card-actions">${sourceLink(c.url,'争议原帖 ↗',c.id)}</div></div>
         ${c.metrics_snapshot.views!==null?`<p class="dignity-count-time">${et('浏览量截至')} <time datetime="${esc(c.metrics_snapshot.checked_at)}">${esc(observedTime(c.metrics_snapshot.checked_at,c.metrics_label))}</time></p>`:''}

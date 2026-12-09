@@ -69032,6 +69032,362 @@
           "resolution": "Retried; all20 intersections returned district values. Initial errors preserved with successful results in internal evidence."
         }
       ]
+    },
+    {
+      "run_type": "user_requested_credible_original_posts",
+      "started_at": "2026-12-07T21:16:03Z",
+      "completed_at": "2026-12-07T21:23:34.275993Z",
+      "scope_tabs": [
+        "share",
+        "thanks",
+        "timeline",
+        "literacy"
+      ],
+      "tabs": {
+        "share": {
+          "status": "partial",
+          "checked_at": "2026-12-07T21:23:34.275993Z",
+          "added_ids": [
+            "2129694327370883512",
+            "2129347838047924438",
+            "2129774219688812555",
+            "2128904153137094901",
+            "2129497557080449366",
+            "2129396595510673485",
+            "2129178466863997276",
+            "2130035950168481881"
+          ],
+          "updated_ids": [
+            "2129975463137493174",
+            "2129418610687050187",
+            "2128961118282346500"
+          ],
+          "checked_urls": [
+            "https://x.com/CMSusanZhuang/status/2129694327370883512",
+            "https://x.com/CMSusanZhuang/status/2129347838047924438",
+            "https://x.com/NYCMayor/status/2129774219688812555",
+            "https://x.com/SenSchumer/status/2128904153137094901",
+            "https://x.com/pitdesi/status/2129497557080449366",
+            "https://x.com/CBSNews/status/2129396595510673485",
+            "https://x.com/annaschecter/status/2129178466863997276",
+            "https://x.com/EdforBoston/status/2129998640026406956",
+            "https://x.com/BrooklynDA/status/2130035950168481881",
+            "https://x.com/RepNicole/status/2130041110638571667",
+            "https://x.com/JeniferRajkumar/status/2129797114678923350",
+            "https://x.com/BillAckman/status/2129567587650719851"
+          ],
+          "note": "补入截图原帖及可信官方、记者、机构、投资人原帖共8条；2条既有主帖计数实测更新，保留可信同作者或公众人物后续。不是全量帖子计数刷新。"
+        },
+        "thanks": {
+          "status": "partial",
+          "checked_at": "2026-12-07T21:23:34.275993Z",
+          "added_ids": [
+            "EdforBoston"
+          ],
+          "updated_ids": [
+            "2129061719028781308"
+          ],
+          "checked_urls": [
+            "https://x.com/EdforBoston/status/2129998640026406956",
+            "https://x.com/JeniferRajkumar/status/2129797114678923350"
+          ],
+          "note": "新增波士顿议员反亚裔暴力委员会诉求；更新Rajkumar既有后续帖实际计数。未刷新其他社群原帖。"
+        },
+        "timeline": {
+          "status": "partial",
+          "checked_at": "2026-12-07T21:23:34.275993Z",
+          "added_ids": [],
+          "updated_ids": [
+            "justice-family-court-20261207"
+          ],
+          "checked_urls": [
+            "https://x.com/BrooklynDA/status/2130035950168481881",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+          ],
+          "note": "既有12/7司法节点加入检方当日谋杀起诉记者会原帖；保留13岁涉案者指控正在升级的区别。"
+        },
+        "literacy": {
+          "status": "partial",
+          "checked_at": "2026-12-07T21:23:34.275993Z",
+          "added_ids": [],
+          "updated_ids": [
+            "brooklyn-da"
+          ],
+          "checked_urls": [
+            "https://x.com/BrooklynDA/status/2130035950168481881",
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+          ],
+          "note": "仅更新布鲁克林检方已公开的12/7发言与X依据；不刷新其他机构职责核查。"
+        }
+      },
+      "status": "partial",
+      "source_checks": [
+        {
+          "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+          "api_url": "https://api.fxtwitter.com/CMSusanZhuang/status/2129694327370883512",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:17:08.835166Z",
+          "views_snapshot": 12681
+        },
+        {
+          "url": "https://x.com/CMSusanZhuang/status/2129347838047924438",
+          "api_url": "https://api.fxtwitter.com/CMSusanZhuang/status/2129347838047924438",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:17:08.831245Z",
+          "views_snapshot": 25867
+        },
+        {
+          "url": "https://x.com/NYCMayor/status/2129774219688812555",
+          "api_url": "https://api.fxtwitter.com/NYCMayor/status/2129774219688812555",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:17:37.486162Z",
+          "views_snapshot": 15613088
+        },
+        {
+          "url": "https://x.com/SenSchumer/status/2128904153137094901",
+          "api_url": "https://api.fxtwitter.com/SenSchumer/status/2128904153137094901",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:17:37.483375Z",
+          "views_snapshot": 1500007
+        },
+        {
+          "url": "https://x.com/pitdesi/status/2129497557080449366",
+          "api_url": "https://api.fxtwitter.com/pitdesi/status/2129497557080449366",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:18:27.347246Z",
+          "views_snapshot": 289886
+        },
+        {
+          "url": "https://x.com/CBSNews/status/2129396595510673485",
+          "api_url": "https://api.fxtwitter.com/CBSNews/status/2129396595510673485",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:18:27.340712Z",
+          "views_snapshot": 62719
+        },
+        {
+          "url": "https://x.com/annaschecter/status/2129178466863997276",
+          "api_url": "https://api.fxtwitter.com/annaschecter/status/2129178466863997276",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:18:27.357082Z",
+          "views_snapshot": 18556
+        },
+        {
+          "url": "https://x.com/EdforBoston/status/2129998640026406956",
+          "api_url": "https://api.fxtwitter.com/EdforBoston/status/2129998640026406956",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:19:24.253616Z",
+          "views_snapshot": 1490
+        },
+        {
+          "url": "https://x.com/BrooklynDA/status/2130035950168481881",
+          "mirror_url": "https://www.teapaw.org/BrooklynDA/status/2130035950168481881",
+          "status": "verified",
+          "checked_at": "2026-12-07T21:20:56.368030Z",
+          "views_snapshot": 396,
+          "note": "Fx API500; exact original-post publicmirror verified caption, author, minute-level publication time and actualviews."
+        }
+      ],
+      "timeline_coverage": [
+        {
+          "handle": "garrytan",
+          "url": "https://teapaw.org/garrytan",
+          "checked_at": "2026-12-07T21:18:09.976868Z",
+          "status": "partial",
+          "items_reviewed": 21,
+          "date_examples": [
+            "Aug 11, 2023 · 3:16 PM UTC",
+            "Dec 7, 2026 · 3:10 AM UTC",
+            "Dec 6, 2026 · 5:30 AM UTC",
+            "Dec 6, 2026 · 6:36 PM UTC"
+          ]
+        },
+        {
+          "handle": "BillAckman",
+          "url": "https://teapaw.org/BillAckman",
+          "checked_at": "2026-12-07T21:18:10.071729Z",
+          "status": "partial",
+          "items_reviewed": 20,
+          "date_examples": [
+            "Dec 6, 2026 · 5:01 PM UTC",
+            "Dec 7, 2026 · 6:24 PM UTC",
+            "Dec 5, 2026 · 10:47 PM UTC",
+            "Dec 6, 2026 · 2:32 AM UTC"
+          ]
+        },
+        {
+          "handle": "elonmusk",
+          "url": "https://teapaw.org/elonmusk",
+          "checked_at": "2026-12-07T21:18:10.064943Z",
+          "status": "partial",
+          "items_reviewed": 21,
+          "date_examples": [
+            "Nov 26, 2026 · 3:43 AM UTC",
+            "Dec 7, 2026 · 7:56 PM UTC",
+            "Dec 7, 2026 · 5:33 PM UTC",
+            "Dec 7, 2026 · 5:10 AM UTC"
+          ]
+        },
+        {
+          "handle": "pitdesi",
+          "url": "https://teapaw.org/pitdesi",
+          "checked_at": "2026-12-07T21:18:10.094895Z",
+          "status": "partial",
+          "items_reviewed": 19,
+          "date_examples": [
+            "Dec 7, 2026 · 8:03 PM UTC",
+            "Dec 7, 2026 · 7:00 PM UTC",
+            "Dec 6, 2026 · 10:00 AM UTC",
+            "Dec 6, 2026 · 10:06 AM UTC"
+          ]
+        },
+        {
+          "handle": "CeFaanKim",
+          "url": "https://teapaw.org/CeFaanKim",
+          "checked_at": "2026-12-07T21:18:09.729821Z",
+          "status": "partial",
+          "items_reviewed": 21,
+          "date_examples": [
+            "Dec 12, 2022 · 9:43 PM UTC",
+            "Aug 20, 2026 · 11:43 AM UTC",
+            "May 30, 2026 · 4:47 AM UTC",
+            "May 29, 2026 · 4:33 AM UTC"
+          ]
+        },
+        {
+          "handle": "annaschecter",
+          "url": "https://teapaw.org/annaschecter",
+          "checked_at": "2026-12-07T21:18:10.766705Z",
+          "status": "partial",
+          "items_reviewed": 20,
+          "date_examples": [
+            "Dec 7, 2026 · 5:43 PM UTC",
+            "Dec 7, 2026 · 1:00 PM UTC",
+            "Dec 1, 2026 · 11:25 AM UTC",
+            "Nov 24, 2026 · 9:00 PM UTC"
+          ]
+        },
+        {
+          "handle": "MsMelChen",
+          "url": "https://teapaw.org/MsMelChen",
+          "checked_at": "2026-12-07T21:18:10.713138Z",
+          "status": "partial",
+          "items_reviewed": 17,
+          "date_examples": [
+            "Jan 25, 2024 · 6:13 PM UTC",
+            "Dec 7, 2026 · 5:41 PM UTC",
+            "Dec 5, 2026 · 4:01 AM UTC",
+            "Dec 5, 2026 · 4:04 AM UTC"
+          ]
+        },
+        {
+          "handle": "dgt10011",
+          "url": "https://teapaw.org/dgt10011",
+          "checked_at": "2026-12-07T21:18:10.988322Z",
+          "status": "partial",
+          "items_reviewed": 21,
+          "date_examples": [
+            "Nov 1, 2024 · 11:11 PM UTC",
+            "Dec 6, 2026 · 9:58 PM UTC",
+            "Dec 2, 2026 · 9:31 PM UTC",
+            "Dec 2, 2026 · 9:56 PM UTC"
+          ]
+        },
+        {
+          "handle": "danieldaekim",
+          "url": "https://teapaw.org/danieldaekim",
+          "checked_at": "2026-12-07T21:18:11.055699Z",
+          "status": "partial",
+          "items_reviewed": 19,
+          "date_examples": [
+            "Dec 4, 2026 · 9:03 PM UTC",
+            "Dec 5, 2026 · 8:36 PM UTC",
+            "Dec 5, 2025 · 2:52 PM UTC",
+            "Sep 7, 2025 · 4:33 PM UTC"
+          ]
+        },
+        {
+          "handle": "kenjeong",
+          "url": "https://teapaw.org/kenjeong",
+          "checked_at": "2026-12-07T21:18:11.069235Z",
+          "status": "partial",
+          "items_reviewed": 20,
+          "date_examples": [
+            "Dec 6, 2026 · 4:08 AM UTC",
+            "Dec 7, 2026 · 8:43 AM UTC",
+            "Nov 26, 2026 · 6:05 PM UTC",
+            "Nov 26, 2026 · 5:00 PM UTC"
+          ]
+        },
+        {
+          "handle": "PatrickKwan",
+          "url": "https://teapaw.org/PatrickKwan",
+          "checked_at": "2026-12-07T21:18:11.780289Z",
+          "status": "partial",
+          "items_reviewed": 21,
+          "date_examples": [
+            "Jul 2, 2024 · 9:57 PM UTC",
+            "Dec 7, 2026 · 6:25 PM UTC",
+            "Oct 20, 2026 · 9:13 PM UTC",
+            "Oct 20, 2026 · 2:48 PM UTC"
+          ]
+        },
+        {
+          "handle": "AAJA",
+          "url": "https://teapaw.org/AAJA",
+          "checked_at": "2026-12-07T21:18:11.478342Z",
+          "status": "partial",
+          "items_reviewed": 20,
+          "date_examples": [
+            "Aug 21, 2025 · 10:11 PM UTC",
+            "Jul 21, 2026 · 3:36 PM UTC",
+            "Jul 18, 2025 · 9:00 PM UTC",
+            "Jul 17, 2025 · 7:30 PM UTC"
+          ]
+        },
+        {
+          "handle": "DionLimTV",
+          "url": "https://teapaw.org/DionLimTV",
+          "checked_at": "2026-12-07T21:18:11.842540Z",
+          "status": "partial",
+          "items_reviewed": 19,
+          "date_examples": [
+            "Mar 20, 2020 · 11:35 PM UTC",
+            "Mar 12, 2026 · 3:26 PM UTC",
+            "Nov 5, 2024 · 5:18 PM UTC",
+            "Nov 3, 2024 · 4:47 AM UTC"
+          ]
+        },
+        {
+          "handle": "KirstenFleming",
+          "url": "https://teapaw.org/KirstenFleming",
+          "checked_at": "2026-12-07T21:18:11.566410Z",
+          "status": "partial",
+          "items_reviewed": 1,
+          "date_examples": [
+            "Apr 26, 2009 · 4:00 AM UTC",
+            "Apr 26, 2009 · 4:00 AM UTC"
+          ]
+        }
+      ],
+      "limitations": [
+        "Focused discovery, not exhaustiveall-source sweep. Counts retained forunretrievedoldposts.",
+        "Some publictimelines returnedstaleitems(CeFaanKim,AAJA,DionLimTV); KirstenFlemingprofile notverifiedjournalist. Elon onlycurrentfirstscreensearched; no claimnoresponse.",
+        "ExistingCMSusanZhuang2129657866214597084 andsusanzhuangnyc2129790440928932064 returnedAPI404; historicalrecordsretained, notdeclareddeleted.",
+        "SusanDec4statementimageHTTP403; preservedpriorverifiedhistoricalsummary ratherthanclaimingfreshimageverification.",
+        "DAcaption confirmsindictment, newfullindictment notobtained."
+      ],
+      "resolved_access_failures": [
+        {
+          "source": "https://x.com/BrooklynDA/status/2130035950168481881",
+          "failure": "FxAPI500",
+          "resolution": "Exactoriginalpostpublicmirror author,text,time,396viewsverified."
+        },
+        {
+          "source": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+          "failure": "web.open inaccessible",
+          "resolution": "ExactFx originaldata andauthorpublictimeline matchuserscreenshot."
+        }
+      ]
     }
   ]
 }
