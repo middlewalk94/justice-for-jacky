@@ -328,13 +328,6 @@
     "ja": "差別的発言と中傷",
     "vi": "Phát ngôn phân biệt đối xử và bôi nhọ"
   },
-  "概括歧视与污蔑内容，附原帖和精选反驳。": {
-    "en": "Summaries of discriminatory remarks and smears, with original posts and selected rebuttals.",
-    "zh-Hant": "概括歧視與污衊內容，附原帖和精選反駁。",
-    "ko": "차별적 발언과 비방의 내용을 요약하고 원문과 주요 반박을 함께 소개합니다.",
-    "ja": "差別的発言と中傷の内容を要約し、原投稿と選んだ反論を掲載します。",
-    "vi": "Tóm tắt các nội dung phân biệt đối xử và bôi nhọ, kèm bài đăng gốc và những lời phản bác chọn lọc."
-  },
   "无依据指控": {
     "en": "Unsupported allegations",
     "zh-Hant": "無依據指控",
@@ -425,5 +418,47 @@
     "ko": "미국 유명 래퍼 아질리아 뱅크스가 근거 없는 약물 의혹 등으로 재키 량을 비방하고 중국인 차별 발언을 게시",
     "ja": "米国の著名ラッパー、アジーリア・バンクスが根拠のない薬物疑惑などでジャッキー・リャンを中傷し、中国人への差別発言を投稿",
     "vi": "Rapper nổi tiếng người Mỹ Azealia Banks bôi nhọ Jacky Liang bằng cáo buộc ma túy thiếu căn cứ và phát ngôn kỳ thị người Hoa"
+  },
+  "原帖中文翻译（截图节选）": {
+    "en": "Chinese translation of the original post (screenshot excerpt)",
+    "zh-Hant": "原帖中文翻譯（截圖節選）",
+    "ko": "원문 중국어 번역 (스크린샷 발췌)",
+    "ja": "原投稿の中国語訳（スクリーンショット抜粋）",
+    "vi": "Bản dịch tiếng Trung của bài gốc (trích ảnh chụp màn hình)"
+  },
+  "同一原帖中的其他指控": {
+    "en": "Other allegations in the same post",
+    "zh-Hant": "同一原帖中的其他指控",
+    "ko": "같은 게시물의 다른 의혹 제기",
+    "ja": "同じ投稿にあるその他の主張",
+    "vi": "Những cáo buộc khác trong cùng bài đăng"
+  },
+  "作者本人跟帖": {
+    "en": "The author’s own follow-up",
+    "zh-Hant": "作者本人跟帖",
+    "ko": "작성자 본인의 후속 게시물",
+    "ja": "投稿者本人の追記",
+    "vi": "Bài tiếp theo của chính tác giả"
+  },
+  "她还质疑妻子的病情、医疗费用与家属叙述，要求调查家属、餐馆及退伍军人表亲，猜测少年被用于运毒，并质疑撤除生命支持和器官捐献。": {
+    "en": "She also questioned the wife’s illness, medical costs and family accounts; called for investigations into the family, restaurant and military-veteran cousin; speculated that teenagers were being used to transport drugs; and questioned the withdrawal of life support and organ donation.",
+    "zh-Hant": "她還質疑妻子的病情、醫療費用與家屬敘述，要求調查家屬、餐館及退伍軍人表親，猜測少年被用於運毒，並質疑撤除生命支持和器官捐獻。",
+    "ko": "그녀는 아내의 질병, 의료비, 가족의 설명에도 의문을 제기하고 가족·식당·퇴역군인인 친척에 대한 조사를 요구했습니다. 또 청소년들이 마약 운반에 이용됐다고 추측하고 생명 유지 장치 중단과 장기 기증에 의문을 제기했습니다.",
+    "ja": "妻の病気や医療費、家族の説明にも疑いを向け、家族・飲食店・退役軍人のいとこの調査を要求。少年が薬物運搬に利用されたと推測し、生命維持装置の停止と臓器提供にも疑問を呈しました。",
+    "vi": "Bà còn nghi ngờ bệnh tình của người vợ, chi phí y tế và lời kể của gia đình; đòi điều tra gia đình, nhà hàng và người anh em họ từng phục vụ trong quân đội; suy đoán thanh thiếu niên bị dùng để vận chuyển ma túy và nghi ngờ việc ngừng hỗ trợ sự sống và hiến tạng."
+  },
+  "在本人跟帖中，她又将案件与礼品卡／信用卡诈骗、人口贩运、毒品走私和洗钱相联系，声称有人利用未成年人量刑较轻，招募他们刷复制的信用卡；还指称梁杰才借餐馆洗钱，涉案少年为该团伙工作。": {
+    "en": "In her own follow-up, she linked the case to gift-card and credit-card fraud, human trafficking, drug smuggling and money laundering. She alleged that scammers recruit minors to use cloned credit cards because they face lighter sentences, and accused Liang of laundering money through the restaurant and the teenagers of working for the group.",
+    "zh-Hant": "在本人跟帖中，她又將案件與禮品卡／信用卡詐騙、人口販運、毒品走私和洗錢相聯繫，聲稱有人利用未成年人量刑較輕，招募他們刷複製的信用卡；還指稱梁傑才藉餐館洗錢，涉案少年為該團夥工作。",
+    "ko": "본인 후속 게시물에서는 사건을 기프트카드·신용카드 사기, 인신매매, 마약 밀수, 자금 세탁과 연결했습니다. 미성년자가 가벼운 처벌을 받는 점을 이용해 복제 신용카드를 쓰도록 모집한다고 주장했으며, 량이 식당을 통해 돈을 세탁하고 사건 관련 청소년들이 그 조직을 위해 일했다고 주장했습니다.",
+    "ja": "本人の追記では、事件をギフトカード・クレジットカード詐欺、人身売買、薬物密輸、資金洗浄に結びつけました。未成年者の刑が軽いことを利用して複製クレジットカードの使用に勧誘すると主張し、リャンが飲食店を通じて資金洗浄し、関与した少年らがその組織のために働いていたと述べました。",
+    "vi": "Trong bài tiếp theo, bà liên hệ vụ việc với gian lận thẻ quà tặng và thẻ tín dụng, buôn người, buôn lậu ma túy và rửa tiền. Bà cáo buộc kẻ gian tuyển người chưa thành niên sử dụng thẻ tín dụng bị sao chép vì hình phạt nhẹ hơn, đồng thời cáo buộc Liang rửa tiền qua nhà hàng và các thiếu niên liên quan làm việc cho nhóm này."
+  },
+  "原帖译文、作者后续言论与精选反驳。": {
+    "en": "Original-post translations, the author’s later remarks and selected rebuttals.",
+    "zh-Hant": "原帖譯文、作者後續言論與精選反駁。",
+    "ko": "원문 번역, 작성자의 후속 발언과 주요 반박.",
+    "ja": "原投稿の翻訳、投稿者の追加発言、選んだ反論。",
+    "vi": "Bản dịch bài gốc, những phát ngôn tiếp theo của tác giả và lời phản bác chọn lọc."
   }
 }

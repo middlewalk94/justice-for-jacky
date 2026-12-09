@@ -28056,7 +28056,7 @@
   },
   "dignity": {
     "title": "反歧视反污蔑",
-    "subtitle": "概括歧视与污蔑内容，附原帖和精选反驳。",
+    "subtitle": "原帖译文、作者后续言论与精选反驳。",
     "note": "核对言论、回应与后续更正；不以辱骂或族群集体归罪回应歧视。",
     "cases": [
       {
@@ -28071,7 +28071,7 @@
         "checked_at": "2026-12-09T07:37:07Z",
         "checked_label": "2026年12月9日 02:37（纽约时间）",
         "summary": "Banks 在原帖中猜测梁杰才的移民身份、药物使用和车厢内行为，并将他的华人身份、工作时长及英文能力与违法活动联系起来。她未在帖中提供支持这些指控的证据。",
-        "followup_summary": "她随后在自己的跟帖中又提出洗钱、信用卡诈骗等指控，同样未附相关证据。这些是作者的说法，并非已确认案情。",
+        "followup_summary": "在本人跟帖中，她又将案件与礼品卡／信用卡诈骗、人口贩运、毒品走私和洗钱相联系，声称有人利用未成年人量刑较轻，招募他们刷复制的信用卡；还指称梁杰才借餐馆洗钱，涉案少年为该团伙工作。",
         "followup": {
           "url": "https://x.com/iiwasinthee212/status/2130149390589239671",
           "published_at": "2026-12-08T03:56:05Z",
@@ -28277,7 +28277,8 @@
           "zoom": 2,
           "focus": "55% 24%",
           "verification_note": "W Magazine identifies Banks and the 2013 Governors Ball photograph, credited to Ilya S. Savenok/Getty Images. Image shown as a portrait, not evidence of current post context. Original image retained; display crops with CSS only."
-        }
+        },
+        "later_original_summary": "她还质疑妻子的病情、医疗费用与家属叙述，要求调查家属、餐馆及退伍军人表亲，猜测少年被用于运毒，并质疑撤除生命支持和器官捐献。"
       }
     ]
   }

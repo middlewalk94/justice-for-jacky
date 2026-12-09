@@ -111284,6 +111284,17 @@
         "azealia-banks-20261208"
       ],
       "note": "Expanded card title with author public identity and concise summary of unsupported allegations and anti-Chinese remarks, per user request. Six-language title updated. No new factual claims, post metrics or source check times."
+    },
+    {
+      "at": "2026-12-09T08:18:13.043946+00:00",
+      "type": "restore_visible_screenshot_translation_and_author_allegations",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "note": "Removed visible card summary per user request; screenshot Chinese translation now displayed directly. Added attributed paraphrase of same original post later portion and expanded separate author followup paraphrase from previously verified saved source texts. Original/followup timestamps and metrics unchanged; new descriptive title retained."
     }
   ],
   "run_archives": [

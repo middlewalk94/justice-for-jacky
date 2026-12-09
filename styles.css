@@ -374,7 +374,7 @@ html:not([lang^="zh"]) .community-views strong{line-height:1.4}
 .dignity-rebuttals{border-top:1px solid var(--line);padding-top:18px;margin-top:22px}.dignity-rebuttals>h4{font-size:14px;color:var(--green);margin-bottom:12px}
 .dignity-rebuttal{background:#f2f5ef;border-left:3px solid var(--green);padding:17px 18px;margin:12px 0 0}.dignity-rebuttal h5{font-size:14px;margin:0 0 3px}.dignity-rebuttal header p,.dignity-rebuttal-meta{color:var(--muted);font-size:11px;line-height:1.8}
 .dignity-rebuttal blockquote{font-size:18px;font-weight:650;line-height:1.65;margin:13px 0 10px;color:var(--ink)}.dignity-excerpt-original{font-size:12px;line-height:1.7;color:var(--muted)}.dignity-rebuttal-meta{margin-top:12px}.dignity-rebuttal .source-row{margin-top:10px}
-.dignity-translation>div{padding:8px 14px 16px}.dignity-quote-attribution{color:var(--muted);font-size:12px}.dignity-original-quote{white-space:pre-line;margin:13px 0;font-size:14px;line-height:1.9}
+.dignity-translation{margin:20px 0}.dignity-quote-attribution{color:var(--muted);font-size:12px}.dignity-original-quote{white-space:pre-line;margin:13px 0;padding-left:15px;border-left:3px solid var(--line);font-size:14px;line-height:1.9}
 @media(max-width:700px){
  .page-nav-inner{grid-template-columns:repeat(6,minmax(0,1fr))}.page-nav-inner>a{grid-column:span 2}.page-nav-inner>a:nth-child(n+4){grid-column:span 3}
  html{scroll-padding-top:170px}
