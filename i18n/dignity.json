@@ -264,5 +264,26 @@
     "ko": "원문 링크",
     "ja": "原投稿へのリンク",
     "vi": "Liên kết bài đăng gốc"
+  },
+  "原帖中文直译（截图部分）": {
+    "en": "Direct Chinese translation of the original post (screenshot excerpt)",
+    "zh-Hant": "原帖中文直譯（截圖部分）",
+    "ko": "원문 중국어 직역 (스크린샷에 나온 부분)",
+    "ja": "原投稿の中国語直訳（スクリーンショット部分）",
+    "vi": "Bản dịch sát nghĩa sang tiếng Trung của bài gốc (phần trong ảnh chụp)"
+  },
+  "以下为 Azealia Banks 原话的中文翻译，含侮辱性和未经证实的指控。": {
+    "en": "The following is a Chinese translation of Azealia Banks’s own words. It contains insults and unverified allegations.",
+    "zh-Hant": "以下為 Azealia Banks 原話的中文翻譯，含侮辱性和未經證實的指控。",
+    "ko": "다음은 아질리아 뱅크스가 직접 쓴 말을 중국어로 번역한 것으로, 모욕적 표현과 확인되지 않은 의혹이 포함되어 있습니다.",
+    "ja": "以下はアジーリア・バンクス自身の発言の中国語訳です。侮辱的な表現と未確認の主張が含まれています。",
+    "vi": "Dưới đây là bản dịch sang tiếng Trung lời của chính Azealia Banks, có nội dung xúc phạm và những cáo buộc chưa được xác minh."
+  },
+  "Azealia Banks：以无依据指控污蔑梁杰才": {
+    "en": "Azealia Banks: smearing Jacky Liang with unsupported allegations",
+    "zh-Hant": "Azealia Banks：以無依據指控污衊梁傑才",
+    "ko": "아질리아 뱅크스: 근거 없는 의혹으로 재키 량을 비방하다",
+    "ja": "アジーリア・バンクス：根拠のない主張によるジャッキー・リャンへの中傷",
+    "vi": "Azealia Banks: bôi nhọ Jacky Liang bằng những cáo buộc thiếu căn cứ"
   }
 }

@@ -386,3 +386,6 @@ html:not([lang^="zh"]) .community-views strong{line-height:1.4}
  html{scroll-padding-top:170px}
  .dignity-case{padding:20px}.dignity-case-header h3{font-size:23px}.dignity-facts,.dignity-response-grid{grid-template-columns:1fr}.dignity-fact,.dignity-response{padding:18px}.dignity-dates{display:block}.dignity-dates p+p{margin-top:6px}
 }
+
+.dignity-quote-attribution{color:var(--muted);font-size:13px}.dignity-original-quote{white-space:pre-line;margin:17px 0 22px;padding:20px 24px;border-left:4px solid var(--green);background:var(--paper);font-size:15px;line-height:1.9}
+@media(max-width:700px){.dignity-original-quote{padding:16px 18px}}

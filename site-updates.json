@@ -111074,6 +111074,18 @@
       "updated_record_ids": [],
       "source_checks_key": "user_dignity_case_20261209_0739",
       "note": "User explicitly added seventh tab. Media remains last; criticized originals excluded from sharing posts. Existing six page check times preserved."
+    },
+    {
+      "at": "2026-12-09T07:43:36Z",
+      "type": "add_user_requested_direct_chinese_excerpt",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "source_attachment": "C1A24144-5347-43FC-8A94-D6F780C2DB60/1-Photo-1.jpg",
+      "note": "User requested direct Chinese translation of screenshot. Added attributed excerpt ending at green-card/13-hour cash-pay question; full-post remainder not represented as screenshot. Original verification and metric timestamps unchanged."
     }
   ],
   "run_archives": [
