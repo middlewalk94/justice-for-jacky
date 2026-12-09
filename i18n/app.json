@@ -2315,5 +2315,75 @@
     "ko": "서명 목표 달성",
     "ja": "署名目標達成",
     "vi": "Đã đạt mục tiêu chữ ký"
+  },
+  "萨克拉门托": {
+    "en": "Sacramento",
+    "zh-Hant": "薩克拉門托",
+    "ko": "새크라멘토",
+    "ja": "サクラメント",
+    "vi": "Sacramento"
+  },
+  "尔湾／橙县": {
+    "en": "Irvine / Orange County",
+    "zh-Hant": "爾灣／橙縣",
+    "ko": "어바인 / 오렌지 카운티",
+    "ja": "アーバイン／オレンジ郡",
+    "vi": "Irvine / Quận Cam"
+  },
+  "多伦多": {
+    "en": "Toronto",
+    "zh-Hant": "多倫多",
+    "ko": "토론토",
+    "ja": "トロント",
+    "vi": "Toronto"
+  },
+  "纳舒厄": {
+    "en": "Nashua",
+    "zh-Hant": "納舒厄",
+    "ko": "내슈아",
+    "ja": "ナシュア",
+    "vi": "Nashua"
+  },
+  "线上": {
+    "en": "Online",
+    "zh-Hant": "線上",
+    "ko": "온라인",
+    "ja": "オンライン",
+    "vi": "Trực tuyến"
+  },
+  "报名线上动员会 ↗": {
+    "en": "Register for the online meeting ↗",
+    "zh-Hant": "報名線上動員會 ↗",
+    "ko": "온라인 모임 등록 ↗",
+    "ja": "オンライン集会に登録 ↗",
+    "vi": "Đăng ký cuộc họp trực tuyến ↗"
+  },
+  "免费报名 / 联系主办方 ↗": {
+    "en": "Free registration / Contact the host ↗",
+    "zh-Hant": "免費報名 / 聯繫主辦方 ↗",
+    "ko": "무료 등록 / 주최자 문의 ↗",
+    "ja": "無料登録／主催者に連絡 ↗",
+    "vi": "Đăng ký miễn phí / Liên hệ ban tổ chức ↗"
+  },
+  "Luma 活动详情 ↗": {
+    "en": "Event details on Luma ↗",
+    "zh-Hant": "Luma 活動詳情 ↗",
+    "ko": "Luma 행사 안내 ↗",
+    "ja": "Luma イベント詳細 ↗",
+    "vi": "Chi tiết sự kiện trên Luma ↗"
+  },
+  "UCA 官方活动公告 ↗": {
+    "en": "UCA official announcement ↗",
+    "zh-Hant": "UCA 官方活動公告 ↗",
+    "ko": "UCA 공식 행사 공지 ↗",
+    "ja": "UCA 公式告知 ↗",
+    "vi": "Thông báo chính thức của UCA ↗"
+  },
+  "活动以各卡片所列公告为准；部分场次的时刻、集合点仍待确认，请出发前查看主办方更新。": {
+    "en": "Follow the announcements linked on each card. Some times and meeting points still need confirmation; check organizer updates before leaving.",
+    "zh-Hant": "活動以各卡片所列公告為準；部分場次的時刻、集合點仍待確認，請出發前查看主辦方更新。",
+    "ko": "각 카드에 연결된 공지를 확인하세요. 일부 시간과 집결 장소는 확정되지 않았으니 출발 전 주최 측의 최신 안내를 확인하세요.",
+    "ja": "各カードに掲載された告知をご確認ください。一部の時間・集合場所は未確定のため、出発前に主催者の最新情報をご確認ください。",
+    "vi": "Xem thông báo được liên kết trong từng thẻ. Một số giờ và điểm tập trung vẫn cần xác nhận; hãy xem cập nhật của ban tổ chức trước khi đi."
   }
 }
