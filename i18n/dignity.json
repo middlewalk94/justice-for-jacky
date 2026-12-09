@@ -495,5 +495,33 @@
     "ko": "공유 링크",
     "ja": "共有リンク",
     "vi": "Liên kết chia sẻ"
+  },
+  "作者后续原帖": {
+    "en": "Subsequent posts by the author",
+    "zh-Hant": "作者後續原帖",
+    "ko": "작성자의 후속 게시물",
+    "ja": "本人による後続投稿",
+    "vi": "Các bài đăng tiếp theo của tác giả"
+  },
+  "作者后续原帖 ↗": {
+    "en": "Subsequent author post ↗",
+    "zh-Hant": "作者後續原帖 ↗",
+    "ko": "작성자의 후속 게시물 ↗",
+    "ja": "本人による後続投稿 ↗",
+    "vi": "Bài đăng tiếp theo của tác giả ↗"
+  },
+  "她在另一则引用帖中再次无依据地指称梁杰才在列车上吸毒打瞌睡，并以“野蛮的移民”称呼他，将暴力归咎于受害者。": {
+    "en": "In another quote post, she again alleged without evidence that Liang was dozing on the train after taking drugs, called him a “savage immigrant,” and blamed the victim for the violence.",
+    "zh-Hant": "她在另一則引用帖中再次無依據地指稱梁傑才在列車上吸毒打瞌睡，並以「野蠻的移民」稱呼他，將暴力歸咎於受害者。",
+    "ko": "또 다른 인용 게시물에서 그녀는 량이 약물을 복용한 뒤 열차에서 졸고 있었다고 근거 없이 다시 주장하고, 그를 “야만적인 이민자”라고 부르며 폭력의 책임을 피해자에게 돌렸습니다.",
+    "ja": "別の引用投稿でも、梁さんが薬物を摂取して電車内で居眠りしていたと根拠なく主張し、「野蛮な移民」と呼んで暴力の責任を被害者に転嫁しました。",
+    "vi": "Trong một bài trích dẫn khác, cô tiếp tục cáo buộc vô căn cứ rằng Lương dùng ma túy rồi ngủ gật trên tàu, gọi anh là “người nhập cư man rợ” và đổ lỗi cho nạn nhân về vụ bạo lực."
+  },
+  "她还拿致命袭击开玩笑，称这些少年动作利落，调侃应让他们加入以色列国家安全局并把他们送去加沙。": {
+    "en": "She also joked about the fatal attack, praising how efficiently the youths acted and suggesting they be recruited by Israel’s Shin Bet and sent to Gaza.",
+    "zh-Hant": "她還拿致命襲擊開玩笑，稱這些少年動作俐落，調侃應讓他們加入以色列國家安全局並把他們送去加薩。",
+    "ko": "그녀는 치명적인 폭행을 두고 농담하며 소년들의 행동이 능숙했다고 칭찬하고, 이들을 이스라엘 신베트에 채용해 가자로 보내자는 말을 했습니다.",
+    "ja": "さらに致命的な暴行を冗談にし、少年たちの手際を褒め、イスラエルの治安機関シンベトに採用してガザへ送るべきだと述べました。",
+    "vi": "Cô còn đem vụ tấn công chết người ra đùa, khen các thiếu niên hành động nhanh gọn và nói đùa rằng nên tuyển họ vào cơ quan an ninh Shin Bet của Israel rồi đưa sang Gaza."
   }
 }

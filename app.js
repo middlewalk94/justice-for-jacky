@@ -442,6 +442,7 @@
         ${c.metrics_snapshot.views!==null?`<p class="dignity-count-time">${et('浏览量截至')} <time datetime="${esc(c.metrics_snapshot.checked_at)}">${esc(observedTime(c.metrics_snapshot.checked_at,c.metrics_label))}</time></p>`:''}
         ${c.later_original_summary?`<div class="dignity-followup"><strong>${et('同一原帖中的其他指控')}</strong><p>${et(c.later_original_summary)}</p>${sources([{label:'争议原帖 ↗',url:c.url}])}</div>`:''}
         ${c.followup?`<div class="dignity-followup"><strong>${et('作者本人跟帖')}</strong><p>${et(c.followup_summary)}</p>${sources([{label:'作者本人跟帖 ↗',url:c.followup.url}])}</div>`:''}
+        ${c.author_followups?.length?`<section class="dignity-followup"><h4>${et('作者后续原帖')}</h4>${[...c.author_followups].sort(byViews).map(f=>`<div class="dignity-rebuttal"><p>${et(f.summary)}</p><p>${et('发布于')} <time datetime="${esc(f.published_at)}">${esc(observedTime(f.published_at,f.published_label))}</time></p>${Number.isFinite(f.metrics_snapshot?.views)?`<p>${et('约 {count} 浏览',{count:f.metrics_snapshot.views.toLocaleString()})} · ${et('截至 {time}',{time:observedTime(f.metrics_snapshot.checked_at,f.metrics_label)})}</p>`:''}${sources([{label:'作者后续原帖 ↗',url:f.url}])}</div>`).join('')}</section>`:''}
         ${rebuttals(c)}
       </article>`).join('');
       return intro(d.title,d.subtitle)+`<div class="post-tools"><p class="post-count">${et('显示全部 {count} 条帖子',{count:d.cases.length})}</p><span class="post-count">${et('浏览量优先')}</span></div><div class="card-grid dignity-grid">${cards}</div>`;

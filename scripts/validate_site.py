@@ -256,6 +256,18 @@ for case in cases:
         require(bool(follow_match) and follow_match.group(2) not in post_ids, 'Criticized follow-up entered support feed: ' + cid)
         require(followup['url'] in evidence, 'Case follow-up lacks evidence: ' + cid)
         timestamp(followup.get('published_at'), cid + '/followup')
+    unique(case.get('author_followups', []), cid + '/author_followups')
+    for followup in case.get('author_followups', []):
+        fid = followup['id']
+        follow_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', followup['url'])
+        require(bool(follow_match) and follow_match.group(1).lower() == case['author_handle'].lower() and follow_match.group(2) == fid, 'Author follow-up identity mismatch: ' + fid)
+        require(fid not in post_ids and followup['url'] in evidence, 'Author follow-up lacks evidence or entered support feed: ' + fid)
+        require(bool(followup.get('summary')), 'Author follow-up lacks summary: ' + fid)
+        timestamp(followup.get('published_at'), fid + '/published')
+        timestamp(followup.get('checked_at'), fid + '/checked')
+        metrics = followup['metrics_snapshot']
+        require(metrics['views'] is None or isinstance(metrics['views'], int) and metrics['views'] >= 0, 'Invalid follow-up views: ' + fid)
+        timestamp(metrics.get('checked_at'), fid + '/metrics')
 
 toolkit = json.loads((ROOT / 'toolkit-data.json').read_text())
 printable_signs = toolkit['nyc_slogans'] + [p for group in toolkit['slogan_groups'] for p in group['pairs']]
