@@ -574,6 +574,17 @@
         "credit_text": "照片：Jimmy Wu / ABC"
       },
       {
+        "id": "jacky-kitchen",
+        "title_zh": "梁杰才在厨房工作",
+        "src": "assets/toolkit/jacky-kitchen.jpg",
+        "width": 1200,
+        "height": 800,
+        "origin": "user_supplied",
+        "added_at": "2026-12-09T10:00:36.360663Z",
+        "source_filename": "Jacky_Liang_kitchen_media_crop.jpg",
+        "sha256": "501b890af181894a380de424a822bb0da27a63d83d9a2ac5b7d477e3b39fa7dc"
+      },
+      {
         "id": "jacky-hospital",
         "title_zh": "住院照片",
         "src": "assets/hospital.jpg",
