@@ -28056,7 +28056,7 @@
   },
   "dignity": {
     "title": "拒绝歧视，拒绝污名化受害者",
-    "subtitle": "逐项核对公开言论，以事实回应无依据指控，要求更正并尊重受害者。",
+    "subtitle": "摘录公开反驳，保留作者与原帖，拒绝对受害者的污蔑。",
     "note": "核对言论、回应与后续更正；不以辱骂或族群集体归罪回应歧视。",
     "cases": [
       {
@@ -28078,48 +28078,6 @@
           "author_handle": "iiwasinthee212",
           "replying_to_status": "2130142028356874509"
         },
-        "facts": [
-          {
-            "title": "移民身份不能靠职业与英文能力推断",
-            "detail": "原帖没有提供移民记录或其他可核实依据。工作时长、职业和英文能力不能证明非法居留或人口贩运；梁杰才的具体移民身份不在此作推定。",
-            "sources": [
-              {
-                "label": "争议原帖 ↗",
-                "url": "https://x.com/iiwasinthee212/status/2130142028356874509"
-              }
-            ]
-          },
-          {
-            "title": "吸毒指控没有附医学或调查依据",
-            "detail": "原帖没有提供毒理报告、医疗记录或调查材料。家属在 ABC7 采访中说他长时间工作、寄钱回家、不喝酒不抽烟；这属于家属陈述，不能替代毒理检验。",
-            "sources": [
-              {
-                "label": "ABC7：家属原始采访 ↗",
-                "url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
-              }
-            ]
-          },
-          {
-            "title": "关于车厢内行为的说法未提供证据",
-            "detail": "布鲁克林检察官 Eric Gonzalez 在 12 月 4 日 ABC7 采访中表示，涉案少年是主动攻击方，梁杰才是在自卫。这是检方对证据的判断，尚非最终判决；该采访不支持 Banks 对受害者行为的猜测。",
-            "sources": [
-              {
-                "label": "ABC7：检察官原始采访 ↗",
-                "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
-              }
-            ]
-          },
-          {
-            "title": "以族裔标签影射犯罪，需要明确反对",
-            "detail": "把华人身份或餐馆工作与人口贩运、吸毒、洗钱直接挂钩，是对个体与群体的污名化。讨论案件应以证据为依据，不能用未经支持的猜测为暴力开脱。",
-            "sources": []
-          }
-        ],
-        "request": "要求作者撤回无依据指控并公开更正；要求传播这些说法的平台与媒体保留出处、核对事实，避免把猜测当作案情扩散。",
-        "responses": {
-          "zh": "把偏见说得再笃定，也不会变成证据。长时间工作、英文不流利，不是违法或吸毒的证据。你对梁杰才的身份、涉毒和犯罪指控，没有提供可核实依据。布鲁克林检察官公开表示，他是在自卫。请撤回无依据指控，公开更正。死者无法为自己辩解，不等于你可以任意编排；公众影响力越大，越应对自己说出的话负责。",
-          "en": "Your stereotypes are not evidence. Long shifts and imperfect English do not prove a crime. You offered no proof for your claims about Jacky Liang. The Brooklyn DA said he acted in self-defense. Withdraw the claims. Correct the record. His dignity is not yours to destroy."
-        },
         "sources": [
           {
             "label": "Indiatimes：本次争议报道 ↗",
@@ -28136,7 +28094,9 @@
           "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
           "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
           "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
-          "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+          "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/",
+          "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+          "https://zhangomusiq.org/zhangomusiq/"
         ],
         "verification": {
           "method": "Exact original and author reply body/author/timestamps from public Fx post data; independently matched screenshot and article embeddings. Facts from original ABC7 interviews.",
@@ -28182,7 +28142,88 @@
           "checked_at": "2026-12-09T07:31:03.038170Z"
         },
         "quote_zh": "“华人厨师”，他肯定就是那种由华人自己贩运进来的非法中国劳工，让他们睡在合住的房间里，再承诺“把钱寄回家”。\n\n为了在中餐馆干那些奴隶般的长工时，他吸了冰毒，或者他平时用来撑过那些工时的什么其他毒品——在那趟列车上嗨得他妈的神志不清，可能开始当着那些孩子的面摸自己的私处，然后他们就他妈的把他暴揍了一顿……\n\n他的岳母和表亲说他不会说英语，接着那个表亲又说，他床边放着英语书和笔记，正在积极准备入籍美国？？？\n\n哪个在美国持有有效绿卡的人，会在中餐馆当炒锅工，一班干13个小时、领现金工资？",
-        "quote_scope": "Chinese translation of the user-supplied screenshot excerpt only, ending at the green-card / 13-hour cash-pay question; not a translation of the full 2007-character X post."
+        "quote_scope": "Chinese translation of the user-supplied screenshot excerpt only, ending at the green-card / 13-hour cash-pay question; not a translation of the full 2007-character X post.",
+        "archived_editorial_content": {
+          "facts": [
+            {
+              "title": "移民身份不能靠职业与英文能力推断",
+              "detail": "原帖没有提供移民记录或其他可核实依据。工作时长、职业和英文能力不能证明非法居留或人口贩运；梁杰才的具体移民身份不在此作推定。",
+              "sources": [
+                {
+                  "label": "争议原帖 ↗",
+                  "url": "https://x.com/iiwasinthee212/status/2130142028356874509"
+                }
+              ]
+            },
+            {
+              "title": "吸毒指控没有附医学或调查依据",
+              "detail": "原帖没有提供毒理报告、医疗记录或调查材料。家属在 ABC7 采访中说他长时间工作、寄钱回家、不喝酒不抽烟；这属于家属陈述，不能替代毒理检验。",
+              "sources": [
+                {
+                  "label": "ABC7：家属原始采访 ↗",
+                  "url": "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/"
+                }
+              ]
+            },
+            {
+              "title": "关于车厢内行为的说法未提供证据",
+              "detail": "布鲁克林检察官 Eric Gonzalez 在 12 月 4 日 ABC7 采访中表示，涉案少年是主动攻击方，梁杰才是在自卫。这是检方对证据的判断，尚非最终判决；该采访不支持 Banks 对受害者行为的猜测。",
+              "sources": [
+                {
+                  "label": "ABC7：检察官原始采访 ↗",
+                  "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+                }
+              ]
+            },
+            {
+              "title": "以族裔标签影射犯罪，需要明确反对",
+              "detail": "把华人身份或餐馆工作与人口贩运、吸毒、洗钱直接挂钩，是对个体与群体的污名化。讨论案件应以证据为依据，不能用未经支持的猜测为暴力开脱。",
+              "sources": []
+            }
+          ],
+          "request": "要求作者撤回无依据指控并公开更正；要求传播这些说法的平台与媒体保留出处、核对事实，避免把猜测当作案情扩散。",
+          "responses": {
+            "zh": "把偏见说得再笃定，也不会变成证据。长时间工作、英文不流利，不是违法或吸毒的证据。你对梁杰才的身份、涉毒和犯罪指控，没有提供可核实依据。布鲁克林检察官公开表示，他是在自卫。请撤回无依据指控，公开更正。死者无法为自己辩解，不等于你可以任意编排；公众影响力越大，越应对自己说出的话负责。",
+            "en": "Your stereotypes are not evidence. Long shifts and imperfect English do not prove a crime. You offered no proof for your claims about Jacky Liang. The Brooklyn DA said he acted in self-defense. Withdraw the claims. Correct the record. His dignity is not yours to destroy."
+          }
+        },
+        "rebuttals": [
+          {
+            "id": "2130312146609136063",
+            "url": "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+            "author": "ZhangZhang",
+            "author_label": "张张 · Zhang Zhang",
+            "author_handle": "ZhangZhangZhang",
+            "role": "小提琴家 · Zhangomusiq 创办人",
+            "published_at": "2026-12-08T14:42:49Z",
+            "published_label": "2026年12月8日 09:42（纽约时间）",
+            "original_language": "fr",
+            "excerpt_original": "Elle est même allée jusqu’à inventer des mensonges pour discréditer la victime",
+            "excerpt_zh": "她甚至编造谎言，抹黑受害者。",
+            "quoted_status": "2130142028356874509",
+            "identity_evidence_urls": [
+              "https://zhangomusiq.org/zhangomusiq/"
+            ],
+            "metrics_snapshot": {
+              "views": 2852,
+              "likes": 132,
+              "replies": 3,
+              "quotes": 2,
+              "checked_at": "2026-12-09T07:50:23.145132+00:00",
+              "reposts": 28
+            },
+            "metrics_label": "2026年12月9日 02:50（纽约时间）",
+            "verification": {
+              "retrieval_url": "https://api.fxtwitter.com/ZhangZhangZhang/status/2130312146609136063",
+              "checked_at": "2026-12-09T07:50:23.145132+00:00",
+              "text_sha256": "c99a2dbef38ae2db8d4bdc683a2dd1945afa22e2ba5f695329cb7ad65db2a14f",
+              "excerpt_verified_in_source": true,
+              "identity_checked_at": "2026-12-09T07:51:16.952323+00:00",
+              "identity_method": "Author official site names Zhang Zhang and links directly to twitter.com/ZhangZhangZhang; not inferred from blue check."
+            }
+          }
+        ],
+        "rebuttals_checked_at": "2026-12-09T07:51:16.952323+00:00"
       }
     ]
   }

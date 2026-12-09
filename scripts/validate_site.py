@@ -225,10 +225,21 @@ for case in cases:
     evidence = set(case.get('evidence_urls', []))
     require(case['url'] in evidence and len(case.get('identity_evidence_urls', [])) >= 1, 'Case lacks original or identity evidence: ' + cid)
     require(all(url.startswith('https://') for url in evidence), 'Invalid case source protocol: ' + cid)
-    require(bool(case.get('facts')) and all(f.get('title') and f.get('detail') for f in case['facts']), 'Case lacks fact distinctions: ' + cid)
-    for fact in case['facts']:
-        require(all(source['url'] in evidence for source in fact.get('sources', [])), 'Case fact lacks registered evidence: ' + cid)
-    require(all(case.get('responses', {}).get(lang) for lang in ('zh', 'en')), 'Case lacks bilingual response: ' + cid)
+    require(bool(case.get('rebuttals')), 'Case lacks attributed rebuttal: ' + cid)
+    unique(case['rebuttals'], cid + '/rebuttals')
+    for rebuttal in case['rebuttals']:
+        rid = rebuttal['id']
+        response_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', rebuttal['url'])
+        require(bool(response_match) and response_match.group(1).lower() == rebuttal['author_handle'].lower(), 'Rebuttal author/URL mismatch: ' + rid)
+        require(rebuttal.get('quoted_status') == match.group(2), 'Rebuttal does not quote the case original: ' + rid)
+        require(rebuttal['url'] in evidence and bool(rebuttal.get('identity_evidence_urls')), 'Rebuttal lacks original/identity evidence: ' + rid)
+        require(all(url in evidence for url in rebuttal['identity_evidence_urls']), 'Unregistered rebuttal identity source: ' + rid)
+        require(bool(rebuttal.get('excerpt_zh')) and bool(rebuttal.get('excerpt_original')), 'Rebuttal lacks attributed excerpt: ' + rid)
+        require(len(rebuttal['excerpt_original'].split()) <= 25, 'Rebuttal excerpt too long: ' + rid)
+        timestamp(rebuttal.get('published_at'), rid + '/published')
+        metrics = rebuttal['metrics_snapshot']
+        require(metrics['views'] is None or isinstance(metrics['views'], int) and metrics['views'] >= 0, 'Invalid rebuttal views: ' + rid)
+        timestamp(metrics.get('checked_at'), rid + '/metrics')
     followup = case.get('followup')
     if followup:
         follow_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', followup['url'])

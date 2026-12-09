@@ -688,20 +688,19 @@
     },
     "dignity": {
       "status": "partial",
-      "checked_at": "2026-12-09T07:37:07Z",
-      "note": "新增反歧视与污蔑页及 Azealia Banks 案例。核实原帖与本人跟帖、两篇 ABC7 原采访和身份交叉来源；未确认具体移民身份、毒理报告或12月9日热搜排名。未刷新其他六页。",
+      "checked_at": "2026-12-09T07:51:16.952323+00:00",
+      "note": "核实张张对 Banks 原帖的直接引用反驳及官网账号绑定，新增1条摘录。完整 X 回复和引用排序需登录，未确认最高热度排名。其余六页与原指控的事实核查时间未刷新。",
       "checked_urls": [
-        "https://x.com/iiwasinthee212/status/2130142028356874509",
-        "https://x.com/iiwasinthee212/status/2130149390589239671",
-        "https://abc7ny.com/post/brooklyn-subway-attack-video-shows-lead-beating-jacky-jie-cai-liang/20116071/",
-        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
-        "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
-        "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/"
+        "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+        "https://zhangomusiq.org/zhangomusiq/",
+        "https://x.com/iiwasinthee212/status/2130142028356874509"
       ],
       "added_ids": [
-        "azealia-banks-20261208"
+        "2130312146609136063"
       ],
-      "updated_ids": []
+      "updated_ids": [
+        "azealia-banks-20261208"
+      ]
     }
   },
   "source_checks": {
@@ -65856,6 +65855,78 @@
           "status": "secondary attribution of lawful status; not independently verified from original video; not adopted"
         }
       ]
+    },
+    "user_dignity_rebuttals_20261209_0751": {
+      "checked_at": "2026-12-09T07:51:16.952323+00:00",
+      "status": "partial",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "checked_urls": [
+        "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+        "https://zhangomusiq.org/zhangomusiq/",
+        "https://x.com/iiwasinthee212/status/2130142028356874509"
+      ],
+      "added_ids": [
+        "2130312146609136063"
+      ],
+      "post_records": [
+        {
+          "url": "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+          "published_at": "2026-12-08T14:42:49Z",
+          "identity_evidence_urls": [
+            "https://zhangomusiq.org/zhangomusiq/"
+          ],
+          "metrics_snapshot": {
+            "views": 2852,
+            "likes": 132,
+            "replies": 3,
+            "quotes": 2,
+            "checked_at": "2026-12-09T07:50:23.145132+00:00",
+            "reposts": 28
+          },
+          "verification": {
+            "retrieval_url": "https://api.fxtwitter.com/ZhangZhangZhang/status/2130312146609136063",
+            "checked_at": "2026-12-09T07:50:23.145132+00:00",
+            "text_sha256": "c99a2dbef38ae2db8d4bdc683a2dd1945afa22e2ba5f695329cb7ad65db2a14f",
+            "excerpt_verified_in_source": true,
+            "identity_checked_at": "2026-12-09T07:51:16.952323+00:00",
+            "identity_method": "Author official site names Zhang Zhang and links directly to twitter.com/ZhangZhangZhang; not inferred from blue check."
+          }
+        }
+      ],
+      "coverage": {
+        "x_original": "Public X thread body and counts visible. Only one anonymous reply plus author followup available; all replies require login. Anonymous insult excluded.",
+        "search": "Direct Banks/Jacky Liang rebuttal searches; media/Chinese recaps from Indiatimes, HK01, SingTao and Townhall. Only Zhang Zhang independently identified as a credible direct X respondent.",
+        "excluded": [
+          {
+            "handle": "LogicNonse",
+            "display_name": "大low狗",
+            "mirror": "https://nitter.gq/nishangyuyi",
+            "observed_index_views": 303599,
+            "reason": "Pseudonymous account; independent identity not established, not eligible under existing user rule."
+          },
+          {
+            "handle": "DD_Henney",
+            "reason": "No established actor identity; reply contains racial insults, excluded."
+          },
+          {
+            "handle": "_ST_KM_S_",
+            "reason": "Reply contains slurs and no reliable public identity; excluded."
+          }
+        ],
+        "limitations": [
+          "Only one independently identified credible author found; cannot supply 2–4 high-reach public figures without weakening identity criteria.",
+          "No inference that no other credible responses exist; web indexes have incomplete X replies and quote coverage.",
+          "No live logged-in X reply ranking inspected in this subtask.",
+          "Other news stories mostly refer generically to critics or Community Notes and do not name a verified top respondent.",
+          "Do not reuse general Liang support by public figures as a direct response to Banks."
+        ]
+      },
+      "other_checked_urls": [
+        "https://x.com/ZhangZhangZhang/status/2130312146609136063",
+        "https://x.com/ZhangZhangZhang/status/2130308288231158253"
+      ]
     }
   },
   "pending_claims": [
@@ -111097,6 +111168,20 @@
         "azealia-banks-20261208"
       ],
       "note": "Removed the user-disliked 事实与证据 heading and its translations. Individual explanations and source links preserved; factual verification timestamps unchanged."
+    },
+    {
+      "at": "2026-12-09T07:53:17.496237Z",
+      "type": "replace_editorial_explanations_with_attributed_rebuttal",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "added_ids": [
+        "2130312146609136063"
+      ],
+      "note": "User requested top rebuttal excerpts only. Display one verified direct response with author, original quote, Chinese translation, exact link, publication time and actual views. No unsupported top ranking. Previous editorial facts/request/generated templates retained as non-rendered archive."
     }
   ],
   "run_archives": [

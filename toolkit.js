@@ -79,7 +79,7 @@
     if(mountPromises.has(content))return mountPromises.get(content);
     ensureUI();
     content.innerHTML=`<p class="loading" role="status">${esc(t('正在载入工具包…'))}</p>`;
-    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261209-dignity-heading-0746').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
+    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261209-dignity-rebuttal-0757').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
     const pending=dataPromise.then(data=>{
       render(data,content);mounted.add(content);return true;
     }).catch(()=>{

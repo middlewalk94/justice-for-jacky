@@ -278,5 +278,75 @@
     "ko": "아질리아 뱅크스: 근거 없는 의혹으로 재키 량을 비방하다",
     "ja": "アジーリア・バンクス：根拠のない主張によるジャッキー・リャンへの中傷",
     "vi": "Azealia Banks: bôi nhọ Jacky Liang bằng những cáo buộc thiếu căn cứ"
+  },
+  "摘录公开反驳，保留作者与原帖，拒绝对受害者的污蔑。": {
+    "en": "Excerpts from public rebuttals, with authors and original posts, rejecting smears against the victim.",
+    "zh-Hant": "摘錄公開反駁，保留作者與原帖，拒絕對受害者的污衊。",
+    "ko": "공개 반박 발언을 작성자와 원문 출처와 함께 소개하며 피해자에 대한 비방에 반대합니다.",
+    "ja": "公の反論を投稿者と原投稿へのリンクとともに紹介し、被害者への中傷に反対します。",
+    "vi": "Trích dẫn những lời phản bác công khai, ghi rõ tác giả và bài đăng gốc, phản đối việc bôi nhọ nạn nhân."
+  },
+  "反驳摘录": {
+    "en": "Rebuttal excerpts",
+    "zh-Hant": "反駁摘錄",
+    "ko": "반박 발언 발췌",
+    "ja": "反論の抜粋",
+    "vi": "Trích dẫn phản bác"
+  },
+  "张张 · Zhang Zhang": {
+    "en": "Zhang Zhang",
+    "zh-Hant": "張張 · Zhang Zhang",
+    "ko": "장장 · Zhang Zhang",
+    "ja": "張張 · Zhang Zhang",
+    "vi": "Zhang Zhang"
+  },
+  "小提琴家 · Zhangomusiq 创办人": {
+    "en": "Violinist · Founder of Zhangomusiq",
+    "zh-Hant": "小提琴家 · Zhangomusiq 創辦人",
+    "ko": "바이올리니스트 · Zhangomusiq 설립자",
+    "ja": "バイオリニスト · Zhangomusiq創設者",
+    "vi": "Nghệ sĩ vĩ cầm · Người sáng lập Zhangomusiq"
+  },
+  "她甚至编造谎言，抹黑受害者。": {
+    "en": "She even went so far as to invent lies to discredit the victim.",
+    "zh-Hant": "她甚至編造謊言，抹黑受害者。",
+    "ko": "그녀는 심지어 피해자의 명예를 훼손하려고 거짓말까지 지어냈다.",
+    "ja": "彼女は被害者の信用を傷つけるため、嘘をでっち上げることまでした。",
+    "vi": "Cô ấy thậm chí còn bịa ra những lời dối trá để làm mất uy tín của nạn nhân."
+  },
+  "法语原文": {
+    "en": "French original",
+    "zh-Hant": "法語原文",
+    "ko": "프랑스어 원문",
+    "ja": "フランス語原文",
+    "vi": "Nguyên văn tiếng Pháp"
+  },
+  "反驳原帖 ↗": {
+    "en": "Original rebuttal post ↗",
+    "zh-Hant": "反駁原帖 ↗",
+    "ko": "반박 원문 ↗",
+    "ja": "反論の原投稿 ↗",
+    "vi": "Bài phản bác gốc ↗"
+  },
+  "发布于": {
+    "en": "Published",
+    "zh-Hant": "發布於",
+    "ko": "게시 시각",
+    "ja": "公開日時",
+    "vi": "Đăng lúc"
+  },
+  "浏览量截至": {
+    "en": "View count as of",
+    "zh-Hant": "瀏覽量截至",
+    "ko": "조회 수 집계 시각",
+    "ja": "閲覧数の確認時点",
+    "vi": "Lượt xem tính đến"
+  },
+  "摘录为作者原话；中文为译文。": {
+    "en": "Excerpts quote the author’s own words; the Chinese text is a translation.",
+    "zh-Hant": "摘錄為作者原話；中文為譯文。",
+    "ko": "발췌문은 작성자의 원문이며, 중국어 문장은 번역입니다.",
+    "ja": "抜粋は投稿者本人の言葉で、中国語はその翻訳です。",
+    "vi": "Đoạn trích là lời của chính tác giả; phần tiếng Trung là bản dịch."
   }
 }
