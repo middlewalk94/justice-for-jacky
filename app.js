@@ -117,24 +117,6 @@
   const sources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="source-row">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
   const extraSources = items => items?.some(x=>allowedSource(x.url)) ? `<div class="extra-sources">${items.map(x=>sourceLink(x.url,x.label)).join('')}</div>` : '';
 
-  async function copyCaseResponse(button) {
-    const text=document.getElementById(button.dataset.copyDignity)?.textContent;
-    if(!text)return;
-    const status=button.closest('.dignity-response').querySelector('.copy-status');
-    button.disabled=true;
-    let copied=false;
-    try {await navigator.clipboard.writeText(text);copied=true;} catch {
-      const field=document.createElement('textarea');
-      field.value=text;field.readOnly=true;field.className='sr-only';
-      document.body.append(field);field.select();
-      try {copied=document.execCommand('copy');} catch {}
-      field.remove();
-    }
-    button.disabled=false;
-    button.focus({preventScroll:true});
-    status.textContent=copied?tr(button.dataset.language==='zh'?'已复制中文回应。':'已复制英文回应。'):tr('未能自动复制，请长按或选中文字复制。');
-  }
-
   async function copyThanks(button) {
     const text=document.getElementById(button.dataset.copyThanks)?.textContent;
     if(!text)return;
@@ -232,8 +214,6 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
-    const responseButton=event.target.closest('[data-copy-dignity]');
-    if(responseButton){copyCaseResponse(responseButton);return;}
     const actionButton=event.target.closest('[data-copy-action],[data-copy-contact]');
     if(actionButton){copyAction(actionButton);return;}
     const copyButton=event.target.closest('[data-copy-thanks]');
@@ -425,13 +405,20 @@
 
     function dignityPage() {
       const d=data.dignity;
-      const rebuttals=c=>`<section class="dignity-rebuttals" aria-labelledby="rebuttals-${esc(c.id)}"><h4 id="rebuttals-${esc(c.id)}">${et('反驳摘录')}</h4>${[...c.rebuttals].sort((a,b)=>(b.metrics_snapshot.views??-1)-(a.metrics_snapshot.views??-1)).map(r=>`<article class="dignity-rebuttal"><header><h5>${et(r.author_label)}</h5><p>${et(r.role)} · @${esc(r.author_handle)}</p></header><blockquote lang="zh-Hans" cite="${esc(r.url)}">${esc(r.excerpt_zh)}</blockquote><p class="dignity-excerpt-original"><span>${et('法语原文')}</span><q lang="${esc(r.original_language)}">${esc(r.excerpt_original)}</q></p><div class="dignity-rebuttal-meta"><p>${et('发布于')} <time datetime="${esc(r.published_at)}">${esc(observedTime(r.published_at,r.published_label))}</time></p>${r.metrics_snapshot.views!==null?`<p>${et('约 {count} 浏览',{count:r.metrics_snapshot.views.toLocaleString()})} · ${et('浏览量截至')} <time datetime="${esc(r.metrics_snapshot.checked_at)}">${esc(observedTime(r.metrics_snapshot.checked_at,r.metrics_label))}</time></p>`:''}</div>${sources([{label:'反驳原帖 ↗',url:r.url}])}</article>`).join('')}<p class="dignity-response-hint">${et('摘录为作者原话；中文为译文。')}</p></section>`;
-      return intro(d.title,d.subtitle)+d.cases.map((c,index)=>`<article class="dignity-case" id="${esc(c.id)}" aria-labelledby="case-title-${esc(c.id)}">
-        <header class="dignity-case-header"><span class="case-number">${index===0?et('案例 01'):String(index+1).padStart(2,'0')}</span><h3 id="case-title-${esc(c.id)}">${et(c.title)}</h3><p class="dignity-author">${et(c.role)}</p><div class="dignity-dates"><p><strong>${et('原帖发布')}</strong><time datetime="${esc(c.published_at)}">${esc(observedTime(c.published_at,c.published_label))}</time></p><p><strong>${et('核对截至')}</strong><time datetime="${esc(c.checked_at)}">${esc(observedTime(c.checked_at,c.checked_label))}</time></p></div></header>
+      const byViews=(a,b)=>(b.metrics_snapshot?.views??-1)-(a.metrics_snapshot?.views??-1);
+      const rebuttals=c=>c.rebuttals?.length?`<section class="dignity-rebuttals" aria-labelledby="rebuttals-${esc(c.id)}"><h4 id="rebuttals-${esc(c.id)}">${et('精选反驳')}</h4>${[...c.rebuttals].sort(byViews).map(r=>`<article class="dignity-rebuttal"><header><h5>${et(r.author_label)}</h5><p>${et(r.role)}</p></header><blockquote lang="zh-Hans" cite="${esc(r.url)}">${esc(r.excerpt_zh)}</blockquote><p class="dignity-excerpt-original"><q lang="${esc(r.original_language)}">${esc(r.excerpt_original)}</q></p><div class="dignity-rebuttal-meta"><p>${et('发布于')} <time datetime="${esc(r.published_at)}">${esc(observedTime(r.published_at,r.published_label))}</time></p>${r.metrics_snapshot.views!==null?`<p>${et('约 {count} 浏览',{count:r.metrics_snapshot.views.toLocaleString()})} · ${et('截至 {time}',{time:observedTime(r.metrics_snapshot.checked_at,r.metrics_label)})}</p>`:''}</div>${sources([{label:'反驳原帖 ↗',url:r.url}])}</article>`).join('')}</section>`:'';
+      const cards=[...d.cases].sort(byViews).map(c=>`<article class="post-card dignity-post" id="${esc(c.id)}" aria-labelledby="case-title-${esc(c.id)}">
+        <div class="post-categories">${c.tags.map(tag=>`<span class="post-category">${et(tag)}</span>`).join('')}</div>
+        <h3 class="ask" id="case-title-${esc(c.id)}">${et(c.card_title)}</h3>
+        <p class="post-detail">${et(c.card_summary)}</p>
+        <div class="poster"><p class="poster-name">${esc(c.author)}</p><p class="poster-role">${et(c.role)}</p><p class="dignity-published">${et('发布于')} <time datetime="${esc(c.published_at)}">${esc(observedTime(c.published_at,c.published_label))}</time></p></div>
+        <div class="post-meta"><span class="views">${c.metrics_snapshot.views!==null?et('约 {count} 浏览',{count:c.metrics_snapshot.views.toLocaleString()}):''}</span><div class="card-actions">${sourceLink(c.url,'争议原帖 ↗',c.id)}</div></div>
+        ${c.metrics_snapshot.views!==null?`<p class="dignity-count-time">${et('浏览量截至')} <time datetime="${esc(c.metrics_snapshot.checked_at)}">${esc(observedTime(c.metrics_snapshot.checked_at,c.metrics_label))}</time></p>`:''}
+        ${c.followup?`<div class="dignity-followup"><strong>${et('作者后续指控')}</strong><p>${et(c.followup_summary)}</p>${sources([{label:'作者本人跟帖 ↗',url:c.followup.url}])}</div>`:''}
         ${rebuttals(c)}
-        <section class="dignity-summary">${c.quote_zh?`<h4>${et('原帖中文直译（截图部分）')}</h4><p class="dignity-quote-attribution">${et('以下为 Azealia Banks 原话的中文翻译，含侮辱性和未经证实的指控。')}</p><blockquote class="dignity-original-quote" lang="zh-Hans" cite="${esc(c.url)}">${esc(c.quote_zh)}</blockquote>`:`<h4>${et('言论涉及什么')}</h4><p>${et(c.summary)}</p>`}${c.followup_summary?`<p>${et(c.followup_summary)}</p>`:''}${sources([{label:'争议原帖 ↗',url:c.url},...(c.followup?[{label:'作者本人跟帖 ↗',url:c.followup.url}]:[])])}</section>
-        <section class="dignity-evidence"><h4>${et('原始材料与报道')}</h4>${sources(c.sources)}</section>
-      </article>`).join('')+`<p class="dignity-note">${et(d.note)}</p>`;
+        ${c.quote_zh?`<div class="card-expanders"><details class="dignity-translation"><summary>${et('查看中文直译')}</summary><div><p class="dignity-quote-attribution">${et('以下为 Azealia Banks 原话的中文翻译，含侮辱性和未经证实的指控。')}</p><blockquote class="dignity-original-quote" lang="zh-Hans" cite="${esc(c.url)}">${esc(c.quote_zh)}</blockquote>${sourceLink(c.url,'争议原帖 ↗',c.id)}</div></details></div>`:''}
+      </article>`).join('');
+      return intro(d.title,d.subtitle)+`<div class="post-tools"><p class="post-count">${et('显示全部 {count} 条帖子',{count:d.cases.length})}</p><span class="post-count">${et('浏览量优先')}</span></div><div class="card-grid dignity-grid">${cards}</div>`;
     }
 
     function mediaPage() {

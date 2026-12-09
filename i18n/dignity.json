@@ -209,13 +209,6 @@
     "ja": "発言、反応、その後の訂正を確認します。差別に対して、侮辱や民族集団全体への責任転嫁で応じないようにしましょう。",
     "vi": "Kiểm chứng phát ngôn, phản hồi và các đính chính tiếp theo; không đáp lại phân biệt đối xử bằng lời lăng mạ hay quy trách nhiệm cho cả một nhóm sắc tộc."
   },
-  "针对性回应模板": {
-    "en": "Focused response templates",
-    "zh-Hant": "針對性回應範本",
-    "ko": "주장에 대응하는 답글 예시",
-    "ja": "具体的な反論の文例",
-    "vi": "Mẫu phản hồi trực tiếp"
-  },
   "复制中文回应": {
     "en": "Copy Chinese response",
     "zh-Hant": "複製中文回應",
@@ -243,13 +236,6 @@
     "ko": "영어 답글을 복사했습니다.",
     "ja": "英語の返信をコピーしました。",
     "vi": "Đã sao chép phản hồi tiếng Anh."
-  },
-  "引用原帖，要求证据与更正。复制后可自行调整并发布。": {
-    "en": "Quote the original post and ask for evidence and a correction. Copy, adapt and publish the response yourself.",
-    "zh-Hant": "引用原帖，要求證據與更正。複製後可自行調整並發布。",
-    "ko": "원문을 인용하고 증거 제시와 정정을 요구하세요. 복사한 뒤 직접 수정하여 게시할 수 있습니다.",
-    "ja": "原投稿を引用し、証拠の提示と訂正を求めます。コピーした文面は、ご自身で調整して投稿できます。",
-    "vi": "Trích dẫn bài gốc, yêu cầu bằng chứng và đính chính. Sau khi sao chép, bạn có thể tự điều chỉnh và đăng phản hồi."
   },
   "原帖链接": {
     "en": "Original post link",
@@ -348,5 +334,75 @@
     "ko": "발췌문은 작성자의 원문이며, 중국어 문장은 번역입니다.",
     "ja": "抜粋は投稿者本人の言葉で、中国語はその翻訳です。",
     "vi": "Đoạn trích là lời của chính tác giả; phần tiếng Trung là bản dịch."
+  },
+  "歧视与污蔑言论": {
+    "en": "Discriminatory remarks and smears",
+    "zh-Hant": "歧視與污衊言論",
+    "ko": "차별적 발언과 비방",
+    "ja": "差別的発言と中傷",
+    "vi": "Phát ngôn phân biệt đối xử và bôi nhọ"
+  },
+  "概括歧视与污蔑内容，附原帖和精选反驳。": {
+    "en": "Summaries of discriminatory remarks and smears, with original posts and selected rebuttals.",
+    "zh-Hant": "概括歧視與污衊內容，附原帖和精選反駁。",
+    "ko": "차별적 발언과 비방의 내용을 요약하고 원문과 주요 반박을 함께 소개합니다.",
+    "ja": "差別的発言と中傷の内容を要約し、原投稿と選んだ反論を掲載します。",
+    "vi": "Tóm tắt các nội dung phân biệt đối xử và bôi nhọ, kèm bài đăng gốc và những lời phản bác chọn lọc."
+  },
+  "无依据指控": {
+    "en": "Unsupported allegations",
+    "zh-Hant": "無依據指控",
+    "ko": "근거 없는 의혹 제기",
+    "ja": "根拠のない主張",
+    "vi": "Cáo buộc thiếu căn cứ"
+  },
+  "族裔污名化": {
+    "en": "Ethnic stigmatization",
+    "zh-Hant": "族裔污名化",
+    "ko": "인종·민족적 낙인찍기",
+    "ja": "民族的背景への偏見",
+    "vi": "Kỳ thị sắc tộc"
+  },
+  "以移民、涉毒与性行为猜测污蔑受害者": {
+    "en": "Smearing the victim through speculation about immigration, drugs and sexual conduct",
+    "zh-Hant": "以移民、涉毒與性行為猜測污衊受害者",
+    "ko": "이민 신분·약물·성적 행동에 관한 추측으로 피해자를 비방",
+    "ja": "在留資格・薬物・性的行為への憶測による被害者への中傷",
+    "vi": "Bôi nhọ nạn nhân bằng suy đoán về nhập cư, ma túy và hành vi tình dục"
+  },
+  "Banks 将梁杰才的华人身份、餐馆工作和英文能力与非法居留、吸毒及不当性行为相联系，未在帖中提供相关证据。": {
+    "en": "Banks linked Jacky Liang’s Chinese identity, restaurant work and English proficiency to unlawful residence, drug use and inappropriate sexual conduct, without providing supporting evidence in the post.",
+    "zh-Hant": "Banks 將梁傑才的華人身分、餐館工作和英文能力與非法居留、吸毒及不當性行為相聯繫，未在帖中提供相關證據。",
+    "ko": "뱅크스는 재키 량의 중국계 정체성, 식당 근무, 영어 능력을 불법 체류와 약물 사용, 부적절한 성적 행동에 연결했지만, 게시물에서 관련 증거를 제시하지 않았습니다.",
+    "ja": "バンクスは、ジャッキー・リャンが中国系であること、飲食店で働いていたこと、英語力を、不法滞在、薬物使用、不適切な性的行為と結び付けましたが、投稿には裏付けとなる証拠を示していません。",
+    "vi": "Banks liên hệ gốc Hoa, công việc nhà hàng và khả năng tiếng Anh của Jacky Liang với việc cư trú trái phép, sử dụng ma túy và hành vi tình dục không phù hợp, nhưng không đưa ra bằng chứng liên quan trong bài đăng."
+  },
+  "作者后续指控": {
+    "en": "Further allegations by the author",
+    "zh-Hant": "作者後續指控",
+    "ko": "작성자의 후속 의혹 제기",
+    "ja": "投稿者による追加の主張",
+    "vi": "Các cáo buộc tiếp theo của tác giả"
+  },
+  "查看中文直译": {
+    "en": "View the direct Chinese translation",
+    "zh-Hant": "查看中文直譯",
+    "ko": "중국어 직역 보기",
+    "ja": "中国語の直訳を見る",
+    "vi": "Xem bản dịch sát nghĩa tiếng Trung"
+  },
+  "精选反驳": {
+    "en": "Selected rebuttals",
+    "zh-Hant": "精選反駁",
+    "ko": "주요 반박",
+    "ja": "選んだ反論",
+    "vi": "Phản bác chọn lọc"
+  },
+  "反驳原文": {
+    "en": "Original rebuttal text",
+    "zh-Hant": "反駁原文",
+    "ko": "반박 원문",
+    "ja": "反論の原文",
+    "vi": "Nguyên văn lời phản bác"
   }
 }

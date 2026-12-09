@@ -111182,6 +111182,17 @@
         "2130312146609136063"
       ],
       "note": "User requested top rebuttal excerpts only. Display one verified direct response with author, original quote, Chinese translation, exact link, publication time and actual views. No unsupported top ranking. Previous editorial facts/request/generated templates retained as non-rendered archive."
+    },
+    {
+      "at": "2026-12-09T07:57:51.318078Z",
+      "type": "dignity_post_cards_with_attached_rebuttals",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "note": "User requested share-style post cards with concise allegation summary, exact original and selected public rebuttals. Reused verified original/followup and Zhang Zhang excerpt. Removed template UI remnants; screenshot translation available on demand. No source or metric timestamps refreshed; no new source claims."
     }
   ],
   "run_archives": [

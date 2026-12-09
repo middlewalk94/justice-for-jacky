@@ -217,6 +217,7 @@ cases = data['dignity']['cases']
 unique(cases, 'dignity cases')
 for case in cases:
     cid = case['id']
+    require(all(case.get(key) for key in ('card_title', 'card_summary', 'tags')), 'Dignity post card lacks summary or tags: ' + cid)
     match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', case['url'])
     require(bool(match) and match.group(1).lower() == case['author_handle'].lower(), 'Dignity case author/URL mismatch: ' + cid)
     require(bool(match) and match.group(2) not in post_ids, 'Criticized post entered support feed: ' + cid)
