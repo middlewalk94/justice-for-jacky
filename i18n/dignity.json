@@ -349,13 +349,6 @@
     "ja": "民族的背景への偏見",
     "vi": "Kỳ thị sắc tộc"
   },
-  "以移民、涉毒与性行为猜测污蔑受害者": {
-    "en": "Smearing the victim through speculation about immigration, drugs and sexual conduct",
-    "zh-Hant": "以移民、涉毒與性行為猜測污衊受害者",
-    "ko": "이민 신분·약물·성적 행동에 관한 추측으로 피해자를 비방",
-    "ja": "在留資格・薬物・性的行為への憶測による被害者への中傷",
-    "vi": "Bôi nhọ nạn nhân bằng suy đoán về nhập cư, ma túy và hành vi tình dục"
-  },
   "Banks 将梁杰才的华人身份、餐馆工作和英文能力与非法居留、吸毒及不当性行为相联系，未在帖中提供相关证据。": {
     "en": "Banks linked Jacky Liang’s Chinese identity, restaurant work and English proficiency to unlawful residence, drug use and inappropriate sexual conduct, without providing supporting evidence in the post.",
     "zh-Hant": "Banks 將梁傑才的華人身分、餐館工作和英文能力與非法居留、吸毒及不當性行為相聯繫，未在帖中提供相關證據。",
@@ -425,5 +418,12 @@
     "ko": "2013년 공연 사진",
     "ja": "2013年のライブ写真",
     "vi": "Ảnh biểu diễn năm 2013"
+  },
+  "美国知名说唱歌手 Azealia Banks 以未经证实的涉毒指控污蔑梁杰才，并发表歧视华人的言论": {
+    "en": "Well-known US rapper Azealia Banks smears Jacky Liang with unsubstantiated drug allegations and anti-Chinese remarks",
+    "zh-Hant": "美國知名饒舌歌手 Azealia Banks 以未經證實的涉毒指控污衊梁傑才，並發表歧視華人的言論",
+    "ko": "미국 유명 래퍼 아질리아 뱅크스가 근거 없는 약물 의혹 등으로 재키 량을 비방하고 중국인 차별 발언을 게시",
+    "ja": "米国の著名ラッパー、アジーリア・バンクスが根拠のない薬物疑惑などでジャッキー・リャンを中傷し、中国人への差別発言を投稿",
+    "vi": "Rapper nổi tiếng người Mỹ Azealia Banks bôi nhọ Jacky Liang bằng cáo buộc ma túy thiếu căn cứ và phát ngôn kỳ thị người Hoa"
   }
 }
