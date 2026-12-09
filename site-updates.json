@@ -688,15 +688,15 @@
     },
     "dignity": {
       "status": "partial",
-      "checked_at": "2026-12-09T07:51:16.952323+00:00",
-      "note": "核实张张对 Banks 原帖的直接引用反驳及官网账号绑定，新增1条摘录。完整 X 回复和引用排序需登录，未确认最高热度排名。其余六页与原指控的事实核查时间未刷新。",
+      "checked_at": "2026-12-09T08:03:04.698728+00:00",
+      "note": "按用户给出的 how pathetic are you 线索找到并核实 @Unclestocknotes 直接回复原帖，原句为 How Pathetic you are，下一句针对人口贩运与涉毒指控。新增1条反驳；未取得另有作者长线程或完整热度排名。其余页面和旧计数时间保持。",
       "checked_urls": [
-        "https://x.com/ZhangZhangZhang/status/2130312146609136063",
-        "https://zhangomusiq.org/zhangomusiq/",
-        "https://x.com/iiwasinthee212/status/2130142028356874509"
+        "https://x.com/Unclestocknotes/status/2130370581807923545",
+        "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "https://x.com/iiwasinthee212/status/2130149390589239671"
       ],
       "added_ids": [
-        "2130312146609136063"
+        "2130370581807923545"
       ],
       "updated_ids": [
         "azealia-banks-20261208"
@@ -65927,6 +65927,58 @@
         "https://x.com/ZhangZhangZhang/status/2130312146609136063",
         "https://x.com/ZhangZhangZhang/status/2130308288231158253"
       ]
+    },
+    "user_rebuttal_phrase_20261209_0803": {
+      "checked_at": "2026-12-09T08:03:04.698728+00:00",
+      "status": "partial",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "requested_phrase": "how pathetic are you",
+      "matched_phrase": "How Pathetic you are.",
+      "checked_urls": [
+        "https://x.com/Unclestocknotes/status/2130370581807923545",
+        "https://api.fxtwitter.com/Unclestocknotes/status/2130370581807923545",
+        "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "https://x.com/iiwasinthee212/status/2130149390589239671"
+      ],
+      "added_ids": [
+        "2130370581807923545"
+      ],
+      "replying_to_status": "2130142028356874509",
+      "metrics_snapshot": {
+        "views": 6115,
+        "likes": 28,
+        "replies": 0,
+        "quotes": 0,
+        "checked_at": "2026-12-09T08:03:04.698728+00:00",
+        "reposts": 0
+      },
+      "verification": {
+        "retrieval_url": "https://api.fxtwitter.com/Unclestocknotes/status/2130370581807923545",
+        "checked_at": "2026-12-09T08:03:04.698728+00:00",
+        "text_sha256": "407b4536dfcf1742c05ebbecc6f0e23d4a2a37bed8e432e74fddde5d888776b9",
+        "excerpt_verified_in_source": true,
+        "identity_status": "Account handle and displayed name from exact public post; no independently verified public-person identity asserted.",
+        "followup_status": "No separate author followup obtained; observed reply count zero. Full substantive reply is the two quoted sentences; mentions omitted."
+      },
+      "coverage": {
+        "web_search": "Exact phrase and variants combined with Banks, iiwasinthee212, Liang and Chinese chef did not directly locate the reply.",
+        "public_mirror_reply_pages": [
+          {
+            "parent_url": "https://www.teapawt.net/iiwasinthee212/status/2130142028356874509",
+            "pages": 2,
+            "entries": 71
+          },
+          {
+            "parent_url": "https://www.teapawt.net/iiwasinthee212/status/2130149390589239671",
+            "pages": 8,
+            "entries": 157
+          }
+        ],
+        "source_status": "Specific candidate located in public mirror reply results and verified by exact Fx public post data. Public X web thread requires login for full reply list.",
+        "limits": "Matched user wording approximately; no separate long followup located. Profile self-description and blue check not treated as verification of public role."
+      }
     }
   },
   "pending_claims": [
@@ -111193,6 +111245,20 @@
         "azealia-banks-20261208"
       ],
       "note": "User requested share-style post cards with concise allegation summary, exact original and selected public rebuttals. Reused verified original/followup and Zhang Zhang excerpt. Removed template UI remnants; screenshot translation available on demand. No source or metric timestamps refreshed; no new source claims."
+    },
+    {
+      "at": "2026-12-09T08:04:54.417228Z",
+      "type": "add_requested_pathetic_rebuttal",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "added_ids": [
+        "2130370581807923545"
+      ],
+      "note": "Added the two substantive sentences of the closest verified user-phrase match, with Chinese translation, exact source, published time and actual views. Current views sort places it before the previous excerpt. No invented followup or public-figure role."
     }
   ],
   "run_archives": [

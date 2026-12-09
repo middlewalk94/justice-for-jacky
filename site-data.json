@@ -28096,7 +28096,8 @@
           "https://www.indiatimes.com/trending/american-rapper-azealia-banks-faces-backlash-for-accusing-chinese-chef-liang-jiecai-of-links-to-human-trafficking-after-fatal-new-york-subway-attack/articleshow/136570382.html",
           "https://allhiphop.com/news/azealia-banks-raises-palestinian-flag-after-icelandic-dj-quits-her-show/",
           "https://x.com/ZhangZhangZhang/status/2130312146609136063",
-          "https://zhangomusiq.org/zhangomusiq/"
+          "https://zhangomusiq.org/zhangomusiq/",
+          "https://x.com/Unclestocknotes/status/2130370581807923545"
         ],
         "verification": {
           "method": "Exact original and author reply body/author/timestamps from public Fx post data; independently matched screenshot and article embeddings. Facts from original ABC7 interviews.",
@@ -28189,6 +28190,41 @@
         },
         "rebuttals": [
           {
+            "id": "2130370581807923545",
+            "url": "https://x.com/Unclestocknotes/status/2130370581807923545",
+            "author": "Unclestocknotes",
+            "author_label": "Unclestocknotes",
+            "author_handle": "Unclestocknotes",
+            "role": "X 用户",
+            "published_at": "2026-12-08T18:35:01Z",
+            "published_label": "2026年12月8日 13:35（纽约时间）",
+            "original_language": "en",
+            "excerpt_original": "How Pathetic you are. No evidence supports trafficking and drug.",
+            "excerpt_zh": "你真可悲。没有证据支持人口贩运和涉毒指控。",
+            "replying_to_status": "2130142028356874509",
+            "identity_evidence_urls": [],
+            "selection_basis": "user_requested_phrase_match",
+            "requested_phrase": "how pathetic are you",
+            "selection_note": "Closest verified match to the wording requested by the user; real-name or public-role identity not established.",
+            "metrics_snapshot": {
+              "views": 6115,
+              "likes": 28,
+              "replies": 0,
+              "quotes": 0,
+              "checked_at": "2026-12-09T08:03:04.698728+00:00",
+              "reposts": 0
+            },
+            "metrics_label": "2026年12月9日 03:03（纽约时间）",
+            "verification": {
+              "retrieval_url": "https://api.fxtwitter.com/Unclestocknotes/status/2130370581807923545",
+              "checked_at": "2026-12-09T08:03:04.698728+00:00",
+              "text_sha256": "407b4536dfcf1742c05ebbecc6f0e23d4a2a37bed8e432e74fddde5d888776b9",
+              "excerpt_verified_in_source": true,
+              "identity_status": "Account handle and displayed name from exact public post; no independently verified public-person identity asserted.",
+              "followup_status": "No separate author followup obtained; observed reply count zero. Full substantive reply is the two quoted sentences; mentions omitted."
+            }
+          },
+          {
             "id": "2130312146609136063",
             "url": "https://x.com/ZhangZhangZhang/status/2130312146609136063",
             "author": "ZhangZhang",
@@ -28223,7 +28259,7 @@
             }
           }
         ],
-        "rebuttals_checked_at": "2026-12-09T07:51:16.952323+00:00",
+        "rebuttals_checked_at": "2026-12-09T08:03:04.698728+00:00",
         "card_title": "以移民、涉毒与性行为猜测污蔑受害者",
         "card_summary": "Banks 将梁杰才的华人身份、餐馆工作和英文能力与非法居留、吸毒及不当性行为相联系，未在帖中提供相关证据。",
         "tags": [

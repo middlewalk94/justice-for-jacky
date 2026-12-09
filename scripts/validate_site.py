@@ -232,9 +232,12 @@ for case in cases:
         rid = rebuttal['id']
         response_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', rebuttal['url'])
         require(bool(response_match) and response_match.group(1).lower() == rebuttal['author_handle'].lower(), 'Rebuttal author/URL mismatch: ' + rid)
-        require(rebuttal.get('quoted_status') == match.group(2), 'Rebuttal does not quote the case original: ' + rid)
-        require(rebuttal['url'] in evidence and bool(rebuttal.get('identity_evidence_urls')), 'Rebuttal lacks original/identity evidence: ' + rid)
-        require(all(url in evidence for url in rebuttal['identity_evidence_urls']), 'Unregistered rebuttal identity source: ' + rid)
+        require(match.group(2) in (rebuttal.get('quoted_status'), rebuttal.get('replying_to_status')), 'Rebuttal lacks a direct reply/quote relationship: ' + rid)
+        selected_reply = rebuttal.get('selection_basis') == 'user_requested_phrase_match'
+        require(rebuttal['url'] in evidence and (bool(rebuttal.get('identity_evidence_urls')) or selected_reply), 'Rebuttal lacks original/identity evidence: ' + rid)
+        require(all(url in evidence for url in rebuttal.get('identity_evidence_urls', [])), 'Unregistered rebuttal identity source: ' + rid)
+        if selected_reply:
+            require(bool(rebuttal.get('requested_phrase')) and rebuttal.get('role') == 'X 用户', 'Selected reply must not imply an unverified public identity: ' + rid)
         require(bool(rebuttal.get('excerpt_zh')) and bool(rebuttal.get('excerpt_original')), 'Rebuttal lacks attributed excerpt: ' + rid)
         require(len(rebuttal['excerpt_original'].split()) <= 25, 'Rebuttal excerpt too long: ' + rid)
         timestamp(rebuttal.get('published_at'), rid + '/published')

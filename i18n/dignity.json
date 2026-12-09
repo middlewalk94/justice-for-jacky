@@ -404,5 +404,12 @@
     "ko": "반박 원문",
     "ja": "反論の原文",
     "vi": "Nguyên văn lời phản bác"
+  },
+  "X 用户": {
+    "en": "X user",
+    "zh-Hant": "X 用戶",
+    "ko": "X 사용자",
+    "ja": "Xユーザー",
+    "vi": "Người dùng X"
   }
 }
