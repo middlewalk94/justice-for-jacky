@@ -111086,6 +111086,17 @@
       ],
       "source_attachment": "C1A24144-5347-43FC-8A94-D6F780C2DB60/1-Photo-1.jpg",
       "note": "User requested direct Chinese translation of screenshot. Added attributed excerpt ending at green-card/13-hour cash-pay question; full-post remainder not represented as screenshot. Original verification and metric timestamps unchanged."
+    },
+    {
+      "at": "2026-12-09T07:46:11Z",
+      "type": "remove_dignity_facts_section_heading",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "note": "Removed the user-disliked 事实与证据 heading and its translations. Individual explanations and source links preserved; factual verification timestamps unchanged."
     }
   ],
   "run_archives": [
