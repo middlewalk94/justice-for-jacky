@@ -162,6 +162,27 @@
     if(copied)track(contact?'copy_contact':'copy_action',{item_id:button.dataset.copyContact||button.dataset.copyAction,language:language||'',part:contact?'contact':part});
   }
 
+  async function copyCaseLink(button) {
+    const container=button.closest('.dignity-share');
+    const status=container.querySelector('.copy-status');
+    const fallback=container.querySelector('.share-link-fallback');
+    const url=new URL(document.querySelector('link[rel="canonical"]').href);
+    url.search='';url.searchParams.set('lang',locale);url.hash=button.dataset.copyCaseLink;
+    const text=url.href;
+    button.disabled=true;status.textContent='';fallback.hidden=true;
+    let copied=false;
+    const field=document.createElement('textarea');
+    field.value=text;field.readOnly=true;field.className='sr-only';field.style.position='fixed';
+    document.body.append(field);field.focus({preventScroll:true});field.select();field.setSelectionRange(0,text.length);
+    try {copied=document.execCommand('copy');} catch {}
+    field.remove();
+    if(!copied)try {await navigator.clipboard.writeText(text);copied=true;} catch {}
+    button.disabled=false;
+    status.textContent=tr(copied?'链接已复制，可直接粘贴转发。':'未能自动复制，请复制下方链接。');
+    if(copied)button.focus({preventScroll:true});
+    else {fallback.value=text;fallback.hidden=false;fallback.focus({preventScroll:true});fallback.select();}
+  }
+
   let widgetPromise;
   function getWidgets() {
     if (window.twttr?.widgets?.createTweet) return Promise.resolve(window.twttr.widgets);
@@ -214,6 +235,8 @@
     if(box.matches('.post-preview')){track('post_preview',{post_id:box.dataset.postId});showPreview(box);}
   },true);
   document.addEventListener('click',event=>{
+    const caseLinkButton=event.target.closest('[data-copy-case-link]');
+    if(caseLinkButton){copyCaseLink(caseLinkButton);return;}
     const actionButton=event.target.closest('[data-copy-action],[data-copy-contact]');
     if(actionButton){copyAction(actionButton);return;}
     const copyButton=event.target.closest('[data-copy-thanks]');
@@ -408,6 +431,7 @@
       const byViews=(a,b)=>(b.metrics_snapshot?.views??-1)-(a.metrics_snapshot?.views??-1);
       const rebuttals=c=>c.rebuttals?.length?`<section class="dignity-rebuttals" aria-labelledby="rebuttals-${esc(c.id)}"><h4 id="rebuttals-${esc(c.id)}">${et('精选反驳')}</h4>${[...c.rebuttals].sort(byViews).map(r=>`<article class="dignity-rebuttal"><header><h5>${et(r.author_label)}</h5><p>${et(r.role)}</p></header><blockquote lang="zh-Hans" cite="${esc(r.url)}">${esc(r.excerpt_zh)}</blockquote><p class="dignity-excerpt-original"><q lang="${esc(r.original_language)}">${esc(r.excerpt_original)}</q></p><div class="dignity-rebuttal-meta"><p>${et('发布于')} <time datetime="${esc(r.published_at)}">${esc(observedTime(r.published_at,r.published_label))}</time></p>${r.metrics_snapshot.views!==null?`<p>${et('约 {count} 浏览',{count:r.metrics_snapshot.views.toLocaleString()})} · ${et('截至 {time}',{time:observedTime(r.metrics_snapshot.checked_at,r.metrics_label)})}</p>`:''}</div>${sources([{label:'反驳原帖 ↗',url:r.url}])}</article>`).join('')}</section>`:'';
       const cards=[...d.cases].sort(byViews).map(c=>`<article class="post-card dignity-post" id="${esc(c.id)}" aria-labelledby="case-title-${esc(c.id)}">
+        <div class="dignity-share"><button type="button" class="button button-green copy-case-link" data-copy-case-link="${esc(c.id)}" aria-label="${et('复制{author}这条内容的链接',{author:c.author})}">${et('复制链接转发')}</button><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p><input class="share-link-fallback" type="text" readonly hidden aria-label="${et('分享链接')}"></div>
         <header class="dignity-author"><span class="dignity-avatar" style="--portrait-zoom:${c.portrait.zoom||1};--portrait-focus:${esc(c.portrait.focus||'50% 50%')}"><img src="${esc(c.portrait.src)}" alt="${esc(c.author)}" width="112" height="112" loading="lazy"></span><div><p class="poster-name">${esc(c.author)}</p><p class="poster-role">${et(c.role)}</p><p class="dignity-photo-credit">${et(c.portrait.caption)}<br><a href="${esc(c.portrait.source_url)}" target="_blank" rel="noopener noreferrer">${esc(c.portrait.credit)}</a></p></div></header>
         <div class="post-categories">${c.tags.map(tag=>`<span class="post-category">${et(tag)}</span>`).join('')}</div>
         <h3 class="ask" id="case-title-${esc(c.id)}">${et('反歧视反污蔑：{title}',{title:tr(c.card_title)})}</h3>

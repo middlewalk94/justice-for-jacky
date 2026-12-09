@@ -111295,6 +111295,17 @@
         "azealia-banks-20261208"
       ],
       "note": "Removed visible card summary per user request; screenshot Chinese translation now displayed directly. Added attributed paraphrase of same original post later portion and expanded separate author followup paraphrase from previously verified saved source texts. Original/followup timestamps and metrics unchanged; new descriptive title retained."
+    },
+    {
+      "at": "2026-12-09T08:22:02.372624+00:00",
+      "type": "copy_dignity_case_link",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "updated_record_ids": [
+        "azealia-banks-20261208"
+      ],
+      "note": "Added one-click canonical case permalink copying with selected interface language, success feedback and selectable fallback. Existing post/rebuttal contents and observed timestamps unchanged; no new analytics events."
     }
   ],
   "run_archives": [

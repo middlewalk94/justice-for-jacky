@@ -460,5 +460,40 @@
     "ko": "원문 번역, 작성자의 후속 발언과 주요 반박.",
     "ja": "原投稿の翻訳、投稿者の追加発言、選んだ反論。",
     "vi": "Bản dịch bài gốc, những phát ngôn tiếp theo của tác giả và lời phản bác chọn lọc."
+  },
+  "复制链接转发": {
+    "en": "Copy link to share",
+    "zh-Hant": "複製連結轉發",
+    "ko": "공유 링크 복사",
+    "ja": "共有リンクをコピー",
+    "vi": "Sao chép liên kết để chia sẻ"
+  },
+  "复制{author}这条内容的链接": {
+    "en": "Copy the link to this item about {author}",
+    "zh-Hant": "複製{author}這條內容的連結",
+    "ko": "{author} 관련 항목 링크 복사",
+    "ja": "{author}に関する項目のリンクをコピー",
+    "vi": "Sao chép liên kết đến mục về {author}"
+  },
+  "链接已复制，可直接粘贴转发。": {
+    "en": "Link copied. Paste it to share.",
+    "zh-Hant": "連結已複製，可直接貼上轉發。",
+    "ko": "링크를 복사했습니다. 붙여넣어 공유하세요.",
+    "ja": "リンクをコピーしました。貼り付けて共有できます。",
+    "vi": "Đã sao chép liên kết. Dán để chia sẻ."
+  },
+  "未能自动复制，请复制下方链接。": {
+    "en": "Could not copy automatically. Copy the link below.",
+    "zh-Hant": "未能自動複製，請複製下方連結。",
+    "ko": "자동 복사에 실패했습니다. 아래 링크를 복사하세요.",
+    "ja": "自動コピーできませんでした。下のリンクをコピーしてください。",
+    "vi": "Không thể tự động sao chép. Hãy sao chép liên kết bên dưới."
+  },
+  "分享链接": {
+    "en": "Share link",
+    "zh-Hant": "分享連結",
+    "ko": "공유 링크",
+    "ja": "共有リンク",
+    "vi": "Liên kết chia sẻ"
   }
 }
