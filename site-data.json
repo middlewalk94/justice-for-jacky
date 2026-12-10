@@ -8,8 +8,8 @@
     "as_of_date": "2026-12-09",
     "metrics_checked": "浏览量截至各帖所标时间，未取得新计数的保留原快照。",
     "metrics_note": "浏览量截至各帖所标时间，非实时数字。",
-    "post_count": 187,
-    "timeline_event_count": 75,
+    "post_count": 188,
+    "timeline_event_count": 77,
     "milestone_count": 7,
     "layout": {
       "single_page": false,
@@ -18,12 +18,12 @@
       "page_count": 7
     },
     "title_en": "The New York march is over. The work is not finished. Change is still to come.",
-    "x_links_updated": "2026-12-09 12:37 PT",
+    "x_links_updated": "2026-12-09 20:31 PT",
     "share_layout": "single_feed_with_optional_pill_filters",
     "post_ordering": "share_default_by_reach_and_intent; community_recorded_views_descending",
     "share_post_count": 105,
-    "community_post_count": 82,
-    "latest_content_check_at": "2026-12-09T22:01:57.747234Z",
+    "community_post_count": 83,
+    "latest_content_check_at": "2026-12-10T04:31:01.960678+00:00",
     "petition_count": 22
   },
   "navigation": [
@@ -20864,8 +20864,8 @@
       "handle": "CBSNews",
       "name": "CBS News",
       "role": "美国 CBS 新闻 · 媒体官方账号",
-      "title": "市长称将会见30多个亚裔组织：安全承诺待落实",
-      "detail": "CBS News发布Mamdani的12月9日讲话：市长称梁案震动纽约和全国，表示亚裔纽约人属于这座城市，不应因出现在公共场所而恐惧，并称将会见30多个亚裔组织的负责人。会面与具体措施仍待后续确认。",
+      "title": "市长会见亚裔领袖后，安全承诺仍待落实",
+      "detail": "CBS News发布Mamdani的12月9日讲话：市长称梁案震动纽约和全国，表示亚裔纽约人属于这座城市，不应因出现在公共场所而恐惧，并称将会见30多个亚裔组织的负责人。ABC7当日晚间引述市府发言人确认会面已举行，并称市长承诺每季度继续沟通；具体安全措施仍须跟进。",
       "target": "纽约市长／市政府",
       "url": "https://x.com/CBSNews/status/2130747313341501934",
       "profile": "https://x.com/CBSNews",
@@ -20883,7 +20883,8 @@
       "metrics_source_url": "https://api.fxtwitter.com/status/2130747313341501934",
       "additional_sources": [],
       "evidence_urls": [
-        "https://x.com/CBSNews/status/2130747313341501934"
+        "https://x.com/CBSNews/status/2130747313341501934",
+        "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
       ],
       "metrics_history": [
         {
@@ -20895,7 +20896,15 @@
       "metrics_checked_at": "2026-12-09T20:36:39.487674Z",
       "views": "14,033",
       "x_views_display": "14,033",
-      "metrics_checked": "2026-12-09 12:36 PT"
+      "metrics_checked": "2026-12-09 12:36 PT",
+      "content_history": [
+        {
+          "title": "市长称将会见30多个亚裔组织：安全承诺待落实",
+          "detail": "CBS News发布Mamdani的12月9日讲话：市长称梁案震动纽约和全国，表示亚裔纽约人属于这座城市，不应因出现在公共场所而恐惧，并称将会见30多个亚裔组织的负责人。会面与具体措施仍待后续确认。",
+          "source_verified_at": "2026-12-09T20:36:39.487674Z"
+        }
+      ],
+      "content_updated_at": "2026-12-09T23:39:10.869442+00:00"
     },
     {
       "id": "2130736539072102828",
@@ -20937,6 +20946,50 @@
       "views": "687",
       "x_views_display": "687",
       "metrics_checked": "2026-12-09 12:36 PT"
+    },
+    {
+      "id": "2130559745094476225",
+      "handle": "justinsuntron",
+      "name": "Justin Sun 孙宇晨",
+      "role": "TRON创始人 · 本人账号",
+      "title": "联系Tony Moon，协助协调12/12纪念活动",
+      "detail": "孙宇晨表示，团队已与Tony Moon（@RoofKorean7）取得联系，并正与当地组织和志愿者协调12月12日纪念活动安排；最终行程将在确认后公布。",
+      "target": "当地组织与志愿者",
+      "url": "https://x.com/justinsuntron/status/2130559745094476225",
+      "profile": "https://x.com/justinsuntron",
+      "published_at": "2026-12-09T07:06:41Z",
+      "posted_date": "2026-12-09",
+      "category_id": "thanks",
+      "category_ids": [
+        "thanks"
+      ],
+      "sharing_intent": "update",
+      "destination": "thanks",
+      "source_verified_at": "2026-12-10T04:31:01.960678+00:00",
+      "verified_at": "2026-12-10T04:31:01.960678+00:00",
+      "metrics_source_url": "https://api.fxtwitter.com/justinsuntron/status/2130559745094476225",
+      "additional_sources": [],
+      "evidence_urls": [
+        "https://x.com/justinsuntron/status/2130559745094476225",
+        "https://api.fxtwitter.com/justinsuntron/status/2130559745094476225",
+        "https://linktr.ee/tron_dao"
+      ],
+      "identity_url": "https://linktr.ee/tron_dao",
+      "identity_basis": "沿用已核实的TRON创始人身份与本人账号；按公开活动协调内容归入公众与民选代表，不推断族裔。",
+      "supporter_id": "justinsuntron-coordination-20261209",
+      "community_group": "public",
+      "views_snapshot": 223053,
+      "views": "223,053",
+      "x_views_display": "223,053",
+      "metrics_checked_at": "2026-12-10T04:31:01.960678+00:00",
+      "metrics_checked": "2026-12-09 20:31 PT",
+      "metrics_history": [
+        {
+          "views": 223053,
+          "observed_at": "2026-12-10T04:31:01.960678+00:00"
+        }
+      ],
+      "verification_note": "本人原帖确认正在协调，未公布最终行程；被引用普通账号的Princeton时间不作为已确认活动安排。"
     }
   ],
   "headline_demands": [
@@ -21762,6 +21815,21 @@
               "https://x.com/EdforBoston/status/2130736539072102828"
             ],
             "status": "statement_published"
+          },
+          {
+            "id": "official-mayor-asian-leaders-roundtable-20261209",
+            "sort_date": "2026-12-09",
+            "date_label": "12/9",
+            "heading": "12/9 · 市长与亚裔领袖会面，承诺每季度继续沟通",
+            "title": "市长与亚裔领袖会面，承诺每季度继续沟通",
+            "detail": "ABC7引述市府发言人报道，Mamdani于12月9日下午在市政厅与亚裔社群领袖会面，讨论梁案及近期暴力事件，并承诺与固定的社群领袖小组每季度会面。后续可跟进下次会期及具体安全措施的落实。",
+            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+            "source_label": "ABC7 会面后续报道 ↗",
+            "source_verified_at": "2026-12-09T23:39:10.869442+00:00",
+            "evidence_urls": [
+              "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+            ],
+            "verification_note": "实际会面与未来季度沟通承诺分开。报道本轮从将会面更新为已会面；未取得独立会议记录或准确开始结束时刻，不虚构参加人数、代表名单或已落实措施。"
           }
         ]
       },
@@ -22455,6 +22523,26 @@
               "https://wangleehom.com/?lang=en"
             ],
             "verification_note": "本人微博原文与官网账号链接已由accountability代理直接核实，证据/tmp/jacky-leehom-1730.json。声明为未来捐赠承诺；不写已到账、全部票房收入、分配比例或捐款金额。"
+          },
+          {
+            "id": "support-fundraiser-10m-20261209",
+            "sort_date": "2026-12-09",
+            "date_label": "12/9",
+            "heading": "12/9 · 家属募款超过1000万美元",
+            "title": "家属募款超过1000万美元",
+            "detail": "截至2026年12月9日18:39（纽约时间），家属募款已筹得10,191,238美元，共135,735笔捐款。募款由梁杰才的表亲Jiming Wu发起，用于支持家属生活、照护与赴美安排。",
+            "source_url": "https://gofund.me/af64698d4",
+            "source_label": "家属GoFundMe ↗",
+            "source_verified_at": "2026-12-09T23:39:10.330402+00:00",
+            "amount_usd": 10191238,
+            "donation_count": 135735,
+            "observed_at": "2026-12-09T23:39:10.330402+00:00",
+            "evidence_urls": [
+              "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+            ],
+            "status": "observed_snapshot",
+            "is_historical_snapshot": true,
+            "evidence_note": "本轮首次直接观察到超过1000万美元，18:39是观察时间，不是已确认跨线时间。保留当日900万节点及其历史；1215万为募款目标，不是实筹。"
           }
         ]
       }
@@ -26932,6 +27020,19 @@
         "identity_basis": "波士顿市政府官方议员名录确认其第2选区市议员职务；按公职及公开行动归入公众与民选代表。",
         "statement_date": "2026-12-09",
         "additional_sources": []
+      },
+      {
+        "id": "justinsuntron-coordination-20261209",
+        "post_id": "2130559745094476225",
+        "name": "Justin Sun 孙宇晨",
+        "role": "TRON创始人 · 本人账号",
+        "summary": "孙宇晨表示，团队已与Tony Moon（@RoofKorean7）取得联系，并正与当地组织和志愿者协调12月12日纪念活动安排；最终行程将在确认后公布。",
+        "source_kind": "x_post",
+        "source_url": "https://x.com/justinsuntron/status/2130559745094476225",
+        "profile_url": "https://x.com/justinsuntron",
+        "identity_url": "https://linktr.ee/tron_dao",
+        "content_updated_at": "2026-12-10T04:31:01.960678+00:00",
+        "additional_sources": []
       }
     ],
     "groups": [
@@ -27058,7 +27159,8 @@
           "JacksonWang852",
           "marktuan",
           "CAgovernor",
-          "EdforBoston-resolution-20261209"
+          "EdforBoston-resolution-20261209",
+          "justinsuntron-coordination-20261209"
         ]
       }
     ],
@@ -27165,7 +27267,8 @@
       "CAgovernor",
       "BridgebuildNYC",
       "JewishMajority",
-      "EdforBoston-resolution-20261209"
+      "EdforBoston-resolution-20261209",
+      "justinsuntron-coordination-20261209"
     ],
     "activities": {
       "title": "各地游行与集会",
@@ -29464,9 +29567,9 @@
           "time_label": "13:00–约15:00 MST（美山）",
           "timezone": "America/Denver",
           "title": "Denver 纪念集会与游行",
-          "location": "科罗拉多州议会大厦广场集合，游行至库尔斯球场 / Meet at Colorado State Capitol Plaza; march to Coors Field",
+          "location": "科罗拉多州议会大厦西台阶 / West Steps, Colorado State Capitol，200 E Colfax Ave, Denver, CO 80203；原公告另列游行至Coors Field",
           "organizer": "响应 UCA 全国纪念行动；本地组织者未单独列明",
-          "detail": "13:00在州议会大厦广场集会与发言，13:30穿过市中心前往Coors Field，14:00在终点继续发言，约15:00结束。上述安排依据活动海报；请向协调方确认临近活动的更新。",
+          "detail": "UCA目录确认13:00–15:00，并列州议会大厦西台阶集合。此前海报另列13:30出发前往Coors Field、14:00终点发言；请向组织者确认最终路线与安排。",
           "status": "scheduled",
           "links": [
             {
@@ -29477,19 +29580,21 @@
           "evidence_urls": [
             "https://ucausa.org/national-rally"
           ],
-          "checked_at": "2026-12-09T07:11:55.475814Z",
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
           "schedule_evidence": {
-            "source_kind": "user_supplied_announcement_and_public_sources",
+            "source_kind": "official_national_coordinator_directory",
             "source_attachments": [
               "4C0A7A29-3652-4B12-9002-AA86D75F2192/5-Photo-5.jpg"
             ],
             "source_urls": [
               "https://ucausa.org/national-rally"
             ],
-            "checked_at": "2026-12-09T07:11:55.475814Z",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
             "confirmed_date": "2026-12-12",
-            "time_status": "source_specific_schedule",
-            "note": "Exact timetable from supplied poster5; UCA verifies city participation only and still says details coming soon."
+            "time_status": "published",
+            "note": "Exact timetable from supplied poster5; UCA verifies city participation only and still says details coming soon.",
+            "source_url": "https://ucausa.org/national-rally#rally-denver",
+            "location_status": "published"
           },
           "schedule_history": [
             {
@@ -29524,7 +29629,45 @@
               "superseded_at": "2026-12-09T07:11:55.475814Z"
             }
           ],
-          "date": "2026-12-12"
+          "date": "2026-12-12",
+          "history": [
+            {
+              "id": "denver-planning-20261212",
+              "city_id": "denver",
+              "city": "Denver · Colorado",
+              "time_label": "13:00–约15:00 MST（美山）",
+              "timezone": "America/Denver",
+              "title": "Denver 纪念集会与游行",
+              "location": "科罗拉多州议会大厦广场集合，游行至库尔斯球场 / Meet at Colorado State Capitol Plaza; march to Coors Field",
+              "organizer": "响应 UCA 全国纪念行动；本地组织者未单独列明",
+              "detail": "13:00在州议会大厦广场集会与发言，13:30穿过市中心前往Coors Field，14:00在终点继续发言，约15:00结束。上述安排依据活动海报；请向协调方确认临近活动的更新。",
+              "status": "scheduled",
+              "links": [
+                {
+                  "url": "https://ucausa.org/national-rally",
+                  "label": "UCA 全国协调联系 ↗"
+                }
+              ],
+              "evidence_urls": [
+                "https://ucausa.org/national-rally"
+              ],
+              "checked_at": "2026-12-09T07:11:55.475814Z",
+              "schedule_evidence": {
+                "source_kind": "user_supplied_announcement_and_public_sources",
+                "source_attachments": [
+                  "4C0A7A29-3652-4B12-9002-AA86D75F2192/5-Photo-5.jpg"
+                ],
+                "source_urls": [
+                  "https://ucausa.org/national-rally"
+                ],
+                "checked_at": "2026-12-09T07:11:55.475814Z",
+                "confirmed_date": "2026-12-12",
+                "time_status": "source_specific_schedule",
+                "note": "Exact timetable from supplied poster5; UCA verifies city participation only and still says details coming soon."
+              },
+              "date": "2026-12-12"
+            }
+          ]
         },
         {
           "id": "miami-planning-20261212",
@@ -29606,13 +29749,13 @@
           "id": "grand-rapids-planning-20261212",
           "city_id": "grand-rapids",
           "city": "Grand Rapids · Michigan",
-          "time_label": "待公布 · 组织中",
+          "time_label": "13:15 集合；13:30–14:45纪念与步行 EST（美东）",
           "timezone": "America/Detroit",
-          "title": "12/12 社区声援活动筹备",
-          "location": "集合地点待公布 / Location to be announced",
-          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
-          "detail": "UCA全国活动页已列此城市，预计12月12日参与纪念与声援行动。具体时刻、集合点与当地主办安排仍待公布。",
-          "status": "planning",
+          "title": "Grand Rapids 纪念集会与步行",
+          "location": "卡尔德广场 Calder Plaza，300 Monroe Ave NW, Grand Rapids, MI 49503",
+          "organizer": "Chinese Association of West Michigan、West Michigan Asian American Association、大溪城华语基督教会、大溪城中文学校、Chinese American Association of Greater Kalamazoo、India Link（UCA所列）",
+          "detail": "12月12日13:15集合，13:30–14:45举行纪念活动与步行。集合地点为Calder Plaza，具体参与安排请向组织者确认。",
+          "status": "scheduled",
           "links": [
             {
               "url": "https://ucausa.org/national-rally",
@@ -29622,15 +29765,48 @@
           "evidence_urls": [
             "https://ucausa.org/national-rally"
           ],
-          "checked_at": "2026-12-09T05:19:14.767794+00:00",
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
           "schedule_evidence": {
-            "source_url": "https://ucausa.org/national-rally",
-            "checked_at": "2026-12-09T05:19:14.767794+00:00",
-            "confirmed_date": null,
-            "time_status": "tentative",
-            "location_status": "tentative"
+            "source_url": "https://ucausa.org/national-rally#rally-grand-rapids",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published",
+            "source_kind": "official_national_coordinator_directory"
           },
-          "expected_date": "2026-12-12"
+          "history": [
+            {
+              "id": "grand-rapids-planning-20261212",
+              "city_id": "grand-rapids",
+              "city": "Grand Rapids · Michigan",
+              "time_label": "待公布 · 组织中",
+              "timezone": "America/Detroit",
+              "title": "12/12 社区声援活动筹备",
+              "location": "集合地点待公布 / Location to be announced",
+              "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+              "detail": "UCA全国活动页已列此城市，预计12月12日参与纪念与声援行动。具体时刻、集合点与当地主办安排仍待公布。",
+              "status": "planning",
+              "links": [
+                {
+                  "url": "https://ucausa.org/national-rally",
+                  "label": "主办方活动公告 / 联系入口 ↗"
+                }
+              ],
+              "evidence_urls": [
+                "https://ucausa.org/national-rally"
+              ],
+              "checked_at": "2026-12-09T05:19:14.767794+00:00",
+              "schedule_evidence": {
+                "source_url": "https://ucausa.org/national-rally",
+                "checked_at": "2026-12-09T05:19:14.767794+00:00",
+                "confirmed_date": null,
+                "time_status": "tentative",
+                "location_status": "tentative"
+              },
+              "expected_date": "2026-12-12"
+            }
+          ],
+          "date": "2026-12-12"
         },
         {
           "id": "twin-cities-planning-20261212",
@@ -30382,9 +30558,9 @@
           "date": "2026-12-12",
           "time_label": "11:00–12:30 PST（美西）",
           "timezone": "America/Los_Angeles",
-          "location": "加利福尼亚州议会大厦 California State Capitol，1315 10th St, Sacramento, CA 95814",
-          "organizer": "活动公告未列主办方",
-          "detail": "集会呼吁司法公正、依法追责、反对暴力与种族歧视，并改善公共交通及社区安全。时间地点依据活动海报；本场报名与本地联系入口尚未公布。",
+          "location": "加利福尼亚州议会大厦西台阶 / West Steps, California State Capitol，1315 10th St, Sacramento, CA 95814",
+          "organizer": "OCA Sacramento、APAPA、Asian American Unity Coalition、Asian Resources, Inc.、AAGG PAC、Sacramento Chinese Culture Foundation（UCA所列）",
+          "detail": "12月12日11:00–12:30在州议会大厦西台阶举行。可使用本场报名表登记参加，支持司法公正、反对暴力与种族歧视。",
           "links": [
             {
               "url": "https://ucausa.org/national-rally",
@@ -30392,21 +30568,78 @@
             }
           ],
           "evidence_urls": [
-            "https://ucausa.org/national-rally"
+            "https://ucausa.org/national-rally",
+            "https://docs.google.com/forms/d/e/1FAIpQLSeqA_CpMJcW5ZuoLbPxb1KeXmO_oimYCzv9JQfi5HbxXhIMhA/viewform?usp=preview"
           ],
-          "checked_at": "2026-12-09T07:11:55.475814Z",
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
           "schedule_evidence": {
-            "source_kind": "user_supplied_announcement_and_public_sources",
+            "source_kind": "official_national_coordinator_directory",
             "source_attachments": [
               "4C0A7A29-3652-4B12-9002-AA86D75F2192/1-Photo-1.jpg"
             ],
             "source_urls": [
               "https://ucausa.org/national-rally"
             ],
-            "checked_at": "2026-12-09T07:11:55.475814Z",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
             "confirmed_date": "2026-12-12",
-            "time_status": "listed_in_supplied_announcement",
-            "note": "Schedule transcribed from supplied Sacramento poster. UCA directory/contact page is a general coordination link only and does not list Sacramento or verify this event. Exact public event URL not found."
+            "time_status": "published",
+            "note": "UCA全国目录与本场报名表均确认12/12 11:00–12:30在州议会大厦西台阶举行；此前用户海报的时间地点保留在历史记录。",
+            "source_url": "https://ucausa.org/national-rally#rally-sub-5a898150",
+            "location_status": "published"
+          },
+          "history": [
+            {
+              "id": "sacramento-rally-20261212",
+              "city_id": "sacramento",
+              "city": "萨克拉门托 · California",
+              "title": "Sacramento 和平纪念集会",
+              "status": "scheduled",
+              "date": "2026-12-12",
+              "time_label": "11:00–12:30 PST（美西）",
+              "timezone": "America/Los_Angeles",
+              "location": "加利福尼亚州议会大厦 California State Capitol，1315 10th St, Sacramento, CA 95814",
+              "organizer": "活动公告未列主办方",
+              "detail": "集会呼吁司法公正、依法追责、反对暴力与种族歧视，并改善公共交通及社区安全。时间地点依据活动海报；本场报名与本地联系入口尚未公布。",
+              "links": [
+                {
+                  "url": "https://ucausa.org/national-rally",
+                  "label": "全国活动协调信息（UCA）↗"
+                }
+              ],
+              "evidence_urls": [
+                "https://ucausa.org/national-rally"
+              ],
+              "checked_at": "2026-12-09T07:11:55.475814Z",
+              "schedule_evidence": {
+                "source_kind": "user_supplied_announcement_and_public_sources",
+                "source_attachments": [
+                  "4C0A7A29-3652-4B12-9002-AA86D75F2192/1-Photo-1.jpg"
+                ],
+                "source_urls": [
+                  "https://ucausa.org/national-rally"
+                ],
+                "checked_at": "2026-12-09T07:11:55.475814Z",
+                "confirmed_date": "2026-12-12",
+                "time_status": "listed_in_supplied_announcement",
+                "note": "Schedule transcribed from supplied Sacramento poster. UCA directory/contact page is a general coordination link only and does not list Sacramento or verify this event. Exact public event URL not found."
+              }
+            }
+          ],
+          "participation": {
+            "note": "可通过本场报名表登记参加。",
+            "links": [
+              {
+                "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqA_CpMJcW5ZuoLbPxb1KeXmO_oimYCzv9JQfi5HbxXhIMhA/viewform?usp=preview",
+                "label": "Sacramento 本场活动报名 ↗",
+                "kind": "registration",
+                "scope": "本场活动报名表，时间地点已与UCA目录核对",
+                "evidence_urls": [
+                  "https://ucausa.org/national-rally",
+                  "https://docs.google.com/forms/d/e/1FAIpQLSeqA_CpMJcW5ZuoLbPxb1KeXmO_oimYCzv9JQfi5HbxXhIMhA/viewform?usp=preview"
+                ],
+                "verified_at": "2026-12-09T23:40:41.613290+00:00"
+              }
+            ]
           }
         },
         {
@@ -30419,7 +30652,7 @@
           "time_label": "10:30 开始 PST（美西；结束时间待确认）",
           "timezone": "America/Los_Angeles",
           "location": "尔湾市政厅旁草坪 / Lawn beside Irvine City Hall，1 Civic Center Plaza, Irvine, CA 92606",
-          "organizer": "CAAOC、StarFish International Foundation、微尔湾 WeIrvine、Orange County Chinese Community Service、尔湾万能群、南加中科大校友会",
+          "organizer": "CAAOC、StarFish International Foundation、微尔湾 WeIrvine、Orange County Chinese Community Service、尔湾万能群、南加中科大校友会、United Chinese Americans Orange County Chapter",
           "detail": "免费报名开放。活动海报和 Luma 日历列至12:00，Luma英文说明写至13:00；请向主办方确认结束时间，并留意活动页更新。",
           "links": [
             {
@@ -30430,7 +30663,7 @@
           "evidence_urls": [
             "https://luma.com/vosfhzft"
           ],
-          "checked_at": "2026-12-09T07:11:55.475814Z",
+          "checked_at": "2026-12-09T23:39:10.621634+00:00",
           "schedule_evidence": {
             "source_kind": "user_supplied_announcement_and_public_sources",
             "source_attachments": [
@@ -30458,7 +30691,61 @@
                 "verified_at": "2026-12-09T07:11:55.475814Z"
               }
             ]
-          }
+          },
+          "history": [
+            {
+              "id": "irvine-rally-20261212",
+              "city_id": "orange-county",
+              "city": "尔湾／橙县 · California",
+              "title": "Orange County 纪念与社区行动集会",
+              "status": "scheduled",
+              "date": "2026-12-12",
+              "time_label": "10:30 开始 PST（美西；结束时间待确认）",
+              "timezone": "America/Los_Angeles",
+              "location": "尔湾市政厅旁草坪 / Lawn beside Irvine City Hall，1 Civic Center Plaza, Irvine, CA 92606",
+              "organizer": "CAAOC、StarFish International Foundation、微尔湾 WeIrvine、Orange County Chinese Community Service、尔湾万能群、南加中科大校友会",
+              "detail": "免费报名开放。活动海报和 Luma 日历列至12:00，Luma英文说明写至13:00；请向主办方确认结束时间，并留意活动页更新。",
+              "links": [
+                {
+                  "url": "https://luma.com/vosfhzft",
+                  "label": "Luma 活动详情 ↗"
+                }
+              ],
+              "evidence_urls": [
+                "https://luma.com/vosfhzft"
+              ],
+              "checked_at": "2026-12-09T07:11:55.475814Z",
+              "schedule_evidence": {
+                "source_kind": "user_supplied_announcement_and_public_sources",
+                "source_attachments": [
+                  "4C0A7A29-3652-4B12-9002-AA86D75F2192/3-Photo-3.jpg"
+                ],
+                "source_urls": [
+                  "https://luma.com/vosfhzft"
+                ],
+                "checked_at": "2026-12-09T07:11:55.475814Z",
+                "confirmed_date": "2026-12-12",
+                "time_status": "listed_in_supplied_announcement",
+                "note": "Luma verified 2026-12-09T07:07:41Z: calendar/endDate 12:00 but English body 13:00; no end time selected silently."
+              },
+              "participation": {
+                "note": "可通过活动页报名、接收更新，或使用 Contact the Host 联系主办方。",
+                "links": [
+                  {
+                    "url": "https://luma.com/vosfhzft",
+                    "label": "免费报名 / 联系主办方 ↗",
+                    "scope": "本场 Luma 报名与主办方联系入口",
+                    "kind": "registration",
+                    "evidence_urls": [
+                      "https://luma.com/vosfhzft"
+                    ],
+                    "verified_at": "2026-12-09T07:11:55.475814Z"
+                  }
+                ]
+              }
+            }
+          ],
+          "organizer_checked_at": "2026-12-09T23:39:10.621634+00:00"
         },
         {
           "id": "toronto-rally-20261212",
@@ -30533,14 +30820,19 @@
             {
               "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5",
               "label": "纽约活动群与协调信息（表内定位）↗"
+            },
+            {
+              "url": "https://ucausa.org/national-rally#rally-sub-2fe76c0d",
+              "label": "UCA 本场活动公告 ↗"
             }
           ],
           "evidence_urls": [
-            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5"
+            "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5",
+            "https://ucausa.org/national-rally"
           ],
-          "checked_at": "2026-12-09T07:11:55.475814Z",
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
           "schedule_evidence": {
-            "source_kind": "user_supplied_announcement_and_public_sources",
+            "source_kind": "official_national_coordinator_directory",
             "source_attachments": [
               "4C0A7A29-3652-4B12-9002-AA86D75F2192/6-Photo-6.jpg",
               "4C0A7A29-3652-4B12-9002-AA86D75F2192/7-Photo-7.jpg"
@@ -30548,11 +30840,52 @@
             "source_urls": [
               "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5"
             ],
-            "checked_at": "2026-12-09T07:11:55.475814Z",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
             "confirmed_date": "2026-12-12",
-            "time_status": "listed_in_supplied_announcement",
-            "note": "One event deduplicated across supplied English and Chinese posters. Exact public event announcement URL not found. Existing city coordination sheet is a general local coordination link, not proof of organizer or schedule."
-          }
+            "time_status": "published",
+            "note": "One event deduplicated across supplied English and Chinese posters. Exact public event announcement URL not found. Existing city coordination sheet is a general local coordination link, not proof of organizer or schedule.",
+            "source_url": "https://ucausa.org/national-rally#rally-sub-2fe76c0d",
+            "location_status": "published"
+          },
+          "history": [
+            {
+              "id": "manhattan-memorial-20261212",
+              "city_id": "new-york",
+              "city": "纽约 · New York",
+              "title": "曼哈顿市政厅外纪念集会",
+              "status": "scheduled",
+              "date": "2026-12-12",
+              "time_label": "12:00–15:00 EST（美东）",
+              "timezone": "America/New_York",
+              "location": "曼哈顿市政厅外围人行道，Broadway 沿线、市政厅公园西侧 / Manhattan City Hall outer sidewalk on Broadway, west side of City Hall Park",
+              "organizer": "International Culture Exchange Center（ICEC）",
+              "detail": "纪念梁杰才，为正义发声、反对暴力。本场在曼哈顿举行，与16:00开始的布鲁克林集会分开举行。",
+              "links": [
+                {
+                  "url": "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5",
+                  "label": "纽约活动群与协调信息（表内定位）↗"
+                }
+              ],
+              "evidence_urls": [
+                "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5"
+              ],
+              "checked_at": "2026-12-09T07:11:55.475814Z",
+              "schedule_evidence": {
+                "source_kind": "user_supplied_announcement_and_public_sources",
+                "source_attachments": [
+                  "4C0A7A29-3652-4B12-9002-AA86D75F2192/6-Photo-6.jpg",
+                  "4C0A7A29-3652-4B12-9002-AA86D75F2192/7-Photo-7.jpg"
+                ],
+                "source_urls": [
+                  "https://docs.google.com/spreadsheets/d/1JGoSpTpZaDBiaAP-ARHuxOw7a9WjksNo1444_Gbk1b8/edit#gid=1734390007&range=A4:E5"
+                ],
+                "checked_at": "2026-12-09T07:11:55.475814Z",
+                "confirmed_date": "2026-12-12",
+                "time_status": "listed_in_supplied_announcement",
+                "note": "One event deduplicated across supplied English and Chinese posters. Exact public event announcement URL not found. Existing city coordination sheet is a general local coordination link, not proof of organizer or schedule."
+              }
+            }
+          ]
         },
         {
           "id": "sf-walk-for-jacky-20261212",
@@ -30962,6 +31295,378 @@
             "location_status": "published",
             "note": "UCA文字10–11EST，附图10–11未写时区；本地为America/Chicago。不能静默将EST改CST或把数字换算；显示时区待确认。海报组织者可读，未推定UCA为当地唯一主办。"
           }
+        },
+        {
+          "id": "tallahassee-vigil-20261212",
+          "city_id": "tallahassee",
+          "city": "塔拉哈西 Tallahassee · Florida",
+          "date": "2026-12-12",
+          "time_label": "10:00–12:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "塔拉哈西州议会旧址前广场纪念集会",
+          "location": "佛罗里达历史州议会博物馆前广场 / Front Plaza, Florida Historic Capitol Museum，400 S Monroe St, Tallahassee, FL",
+          "organizer": "Florida Asian American Justice Alliance（FAAJA）North Chapter、Chinese American Association of Tallahassee",
+          "detail": "12月12日举行纪念与声援活动。时间、地点及所列主办方见UCA活动目录，具体参与安排请出发前确认。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-r-68308dad",
+              "label": "UCA 活动公告与协调入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-r-68308dad",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published"
+          }
+        },
+        {
+          "id": "warren-vigil-20261212",
+          "city_id": "warren",
+          "city": "沃伦 Warren · New Jersey",
+          "date": "2026-12-12",
+          "time_label": "10:30–12:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "Warren 社区纪念集会",
+          "location": "沃伦市政公园 Warren Municipal Park，46 Mountain Blvd, Warren, NJ 07059",
+          "organizer": "当地组织者未列明；可通过UCA全国协调入口查询",
+          "detail": "12月12日举行纪念与声援活动。时间、地点及所列主办方见UCA活动目录，具体参与安排请出发前确认。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-r-a958df02",
+              "label": "UCA 活动公告与协调入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-r-a958df02",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published"
+          }
+        },
+        {
+          "id": "great-neck-vigil-20261212",
+          "city_id": "great-neck",
+          "city": "大颈 Great Neck · New York",
+          "date": "2026-12-12",
+          "time_label": "16:30–18:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "Great Neck 社区纪念集会",
+          "location": "大颈消防员公园 Firefighters Park，30 Grace Ave, Great Neck, NY",
+          "organizer": "Councilwoman Christine Liu、Legislator-Elect Juleigh Chin，以及Great Neck、East Williston、Port Washington、Roslyn、Herricks、Manhasset、New Hyde Park等社区组织（UCA所列）",
+          "detail": "12月12日举行纪念与声援活动。时间、地点及所列主办方见UCA活动目录，具体参与安排请出发前确认。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-r-bf4f4feb",
+              "label": "UCA 活动公告与协调入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-r-bf4f4feb",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published"
+          }
+        },
+        {
+          "id": "mineola-vigil-20261212",
+          "city_id": "mineola",
+          "city": "米尼奥拉 Mineola · New York",
+          "date": "2026-12-12",
+          "time_label": "12:00 EST（美东；结束时间未公布）",
+          "timezone": "America/New_York",
+          "title": "Mineola 社区纪念集会",
+          "location": "西奥多·罗斯福行政与立法大楼 Theodore Roosevelt Executive & Legislative Building，1550 Franklin Avenue, Mineola, NY",
+          "organizer": "Nassau County Executive Bruce A. Blakeman（UCA目录所列）",
+          "detail": "12月12日举行纪念与声援活动。时间、地点及所列主办方见UCA活动目录，具体参与安排请出发前确认。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-r-db3dc0c6",
+              "label": "UCA 活动公告与协调入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-r-db3dc0c6",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published"
+          }
+        },
+        {
+          "id": "burlington-vigil-20261212",
+          "city_id": "burlington",
+          "city": "伯灵顿 Burlington · Vermont",
+          "date": "2026-12-12",
+          "time_label": "10:00–12:00 EST（美东）",
+          "timezone": "America/New_York",
+          "title": "Burlington 市政厅纪念集会",
+          "location": "伯灵顿市政厅 Burlington City Hall，149 Church St, Burlington, VT 05401",
+          "organizer": "当地组织者未列明；可通过UCA全国协调入口查询",
+          "detail": "12月12日举行纪念与声援活动。时间、地点及所列主办方见UCA活动目录，具体参与安排请出发前确认。",
+          "status": "scheduled",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-sub-185e6bbd",
+              "label": "UCA 活动公告与协调入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-sub-185e6bbd",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": "2026-12-12",
+            "time_status": "published",
+            "location_status": "published"
+          }
+        },
+        {
+          "id": "phoenix-planning-20261212",
+          "city_id": "phoenix",
+          "city": "凤凰城 Phoenix · Arizona",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/Phoenix",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-phoenix",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-phoenix",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "tampa-planning-20261212",
+          "city_id": "tampa",
+          "city": "坦帕 Tampa · Florida",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/New_York",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-tampa",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-tampa",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "hawaii-planning-20261212",
+          "city_id": "hawaii",
+          "city": "夏威夷 Hawaii · Hawaii",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "Pacific/Honolulu",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-hawaii",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-hawaii",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "des-moines-planning-20261212",
+          "city_id": "des-moines",
+          "city": "得梅因 Des Moines · Iowa",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/Chicago",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-des-moines",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-des-moines",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "indianapolis-planning-20261212",
+          "city_id": "indianapolis",
+          "city": "印第安纳波利斯 Indianapolis · Indiana",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/Indiana/Indianapolis",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-indianapolis",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-indianapolis",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "wichita-planning-20261212",
+          "city_id": "wichita",
+          "city": "威奇托 Wichita · Kansas",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/Chicago",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-wichita",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-wichita",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
+        },
+        {
+          "id": "westchester-planning-20261212",
+          "city_id": "westchester",
+          "city": "韦斯特切斯特 Westchester · New York",
+          "expected_date": "2026-12-12",
+          "time_label": "预计12/12 · 组织中，时间待公布",
+          "timezone": "America/New_York",
+          "title": "12/12 社区声援活动筹备",
+          "location": "集合地点待公布 / Location to be announced",
+          "organizer": "当地组织者待公布；可通过UCA全国协调入口查询",
+          "detail": "UCA全国活动目录已列此地区，预计参与12月12日纪念行动。具体时刻、集合地点与当地组织者仍待公布。",
+          "status": "planning",
+          "links": [
+            {
+              "url": "https://ucausa.org/national-rally#rally-westchester",
+              "label": "UCA 全国活动目录 / 联系入口 ↗"
+            }
+          ],
+          "evidence_urls": [
+            "https://ucausa.org/national-rally"
+          ],
+          "checked_at": "2026-12-09T23:39:10.726617+00:00",
+          "schedule_evidence": {
+            "source_url": "https://ucausa.org/national-rally#rally-westchester",
+            "checked_at": "2026-12-09T23:39:10.726617+00:00",
+            "source_kind": "official_national_coordinator_directory",
+            "confirmed_date": null,
+            "time_status": "tentative",
+            "location_status": "tentative"
+          }
         }
       ],
       "coordination_sheet": {
@@ -31185,6 +31890,54 @@
         "st-louis": {
           "zh": "圣路易斯地区",
           "en": "St. Louis area"
+        },
+        "tallahassee": {
+          "zh": "塔拉哈西",
+          "en": "Tallahassee"
+        },
+        "warren": {
+          "zh": "沃伦",
+          "en": "Warren"
+        },
+        "great-neck": {
+          "zh": "大颈",
+          "en": "Great Neck"
+        },
+        "mineola": {
+          "zh": "米尼奥拉",
+          "en": "Mineola"
+        },
+        "burlington": {
+          "zh": "伯灵顿",
+          "en": "Burlington"
+        },
+        "phoenix": {
+          "zh": "凤凰城",
+          "en": "Phoenix"
+        },
+        "tampa": {
+          "zh": "坦帕",
+          "en": "Tampa"
+        },
+        "hawaii": {
+          "zh": "夏威夷",
+          "en": "Hawaii"
+        },
+        "des-moines": {
+          "zh": "得梅因",
+          "en": "Des Moines"
+        },
+        "indianapolis": {
+          "zh": "印第安纳波利斯",
+          "en": "Indianapolis"
+        },
+        "wichita": {
+          "zh": "威奇托",
+          "en": "Wichita"
+        },
+        "westchester": {
+          "zh": "韦斯特切斯特",
+          "en": "Westchester"
         }
       }
     }
@@ -34933,20 +35686,40 @@
           {
             "id": "abc7-dec9-teen-prior-arrests-intervention",
             "outlet": "ABC7 New York",
-            "title": "追查两名男孩此前涉案记录与暴力干预",
-            "summary": "ABC7梳理两名男孩此前的逮捕与涉案记录，讨论反复暴力行为的预警和干预，并报道地铁增派警力。相关指控不等于已获定罪。",
+            "title": "既往涉案记录追问与市长会面后续",
+            "summary": "ABC7梳理两名男孩此前涉案记录，并跟进市长与亚裔领袖会面：据市府发言人，市长承诺每季度继续会面。此前逮捕和指控不等于定罪。",
             "url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
             "date_label": "12/9",
             "sort_date": "2026-12-09",
             "published_at": "2026-12-09T15:51:00Z",
-            "updated_at": "2026-12-09T20:29:16Z",
+            "updated_at": "2026-12-09T23:32:13Z",
             "byline": "ABC7 New York；视频记者 Brian Shlonsky",
             "kind": "跟进报道",
-            "checked_at": "2026-12-09T20:40:28.701410+00:00",
+            "checked_at": "2026-12-09T23:39:10.869442+00:00",
             "evidence_urls": [
               "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
             ],
-            "verification_note": "原站HTTP200完整正文、canonical和NewsArticle JSON-LD已读。页面正文无个人署名，视频说明署Brian Shlonsky；不将视频记者冒充整篇作者。文章称13岁者有six arrests or interactions且记录封存，并非六次定罪；摘要不抄具体既往指控或把警方统计当本案裁定。市长当日下午会面仍为预告，不新增已完成会面事件。"
+            "verification_note": "本轮原站HTTP200完整更新正文；新视频上传23:31:03Z、文章更新23:32:13Z。市府发言人确认周三下午会面已发生，并称市长承诺quarterly meetings with a standing table of Asian community leaders。不要写每季机制已实际执行，不把此前逮捕等同定罪。",
+            "history": [
+              {
+                "id": "abc7-dec9-teen-prior-arrests-intervention",
+                "outlet": "ABC7 New York",
+                "title": "追查两名男孩此前涉案记录与暴力干预",
+                "summary": "ABC7梳理两名男孩此前的逮捕与涉案记录，讨论反复暴力行为的预警和干预，并报道地铁增派警力。相关指控不等于已获定罪。",
+                "url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+                "date_label": "12/9",
+                "sort_date": "2026-12-09",
+                "published_at": "2026-12-09T15:51:00Z",
+                "updated_at": "2026-12-09T20:29:16Z",
+                "byline": "ABC7 New York；视频记者 Brian Shlonsky",
+                "kind": "跟进报道",
+                "checked_at": "2026-12-09T20:40:28.701410+00:00",
+                "evidence_urls": [
+                  "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+                ],
+                "verification_note": "原站HTTP200完整正文、canonical和NewsArticle JSON-LD已读。页面正文无个人署名，视频说明署Brian Shlonsky；不将视频记者冒充整篇作者。文章称13岁者有six arrests or interactions且记录封存，并非六次定罪；摘要不抄具体既往指控或把警方统计当本案裁定。市长当日下午会面仍为预告，不新增已完成会面事件。"
+              }
+            ]
           }
         ]
       },
@@ -35687,6 +36460,21 @@
               "https://static.cdsb.com/micropub/Articles/202612/befdfc313289f19793cfde37d43b4893.html"
             ],
             "verification_note": "CDSB原页HTTP200全文，页面显示九派新闻、2026-12-09 15:59，页尾来源为综合九派新闻微博。明确作为转载，不冒称红星新闻原创采访。未核到家属个人原帖精确URL及其原始发布时间，故不新建已确定时间的家属发帖时间线；日期标签为中文媒体刊发日期。原页附旧筹款金额不采入网站数字。"
+          },
+          {
+            "id": "patch-dec8-millburn-vigil-preview",
+            "outlet": "Patch · Millburn",
+            "title": "Millburn主办方邀请社区参与12月12日悼念会",
+            "summary": "Dani Sepe根据Millburn Short Hills Chinese Association提供的公告报道，12月12日16:00在Taylor Park举行悼念与声援活动，邀请公众关注家属、司法公正与社区安全。",
+            "url": "https://patch.com/new-jersey/millburn/millburn-community-honor-jacky-liang-memorial-rally",
+            "date_label": "12/8",
+            "sort_date": "2026-12-08",
+            "byline": "Dani Sepe",
+            "kind": "活动预告",
+            "published_at": "2026-12-08T17:12:41Z",
+            "checked_at": "2026-12-09T23:43:01.700026+00:00",
+            "verification_note": "原站HTTP200及web.open完整正文，署Dani Sepe，文章元数据首发/更新12/8 17:12:41Z。按组织提供新闻稿报道，不冒称现场报道或采访；活动已在库，仅新增媒体预告。",
+            "updated_at": "2026-12-08T17:12:41Z"
           }
         ]
       },
@@ -36220,6 +37008,42 @@
               "https://www.youtube.com/watch?v=KtAyeF3su0k"
             ],
             "verification_note": "官方节目页HTTP200，显示Dec8、44min、受访者AALDEF执行主任Bethany Li与节目介绍。摘要仅据官方节目简介，未宣称完整听审44分钟录音；不采用简介笼统三名未成年袭击说法更新个别被告角色。官方YouTube对应视频标题已核，原音频与视频按一个节目去重。"
+          },
+          {
+            "id": "joysauce-dec9-accountability-without-collective-blame",
+            "outlet": "JoySauce",
+            "title": "要求追责，也拒绝族群集体归罪",
+            "summary": "主编Samantha Pak从亚裔安全焦虑出发，要求为梁杰才追责、认真审视偏见因素，同时反对把个案责任归咎于整个族群，呼吁以跨社群团结推动改变。",
+            "url": "https://joysauce.com/remembering-jacky-jie-cai-liang-and-demanding-answers/",
+            "date_label": "12/9",
+            "sort_date": "2026-12-09",
+            "byline": "Samantha Pak",
+            "kind": "观点文章",
+            "published_at": "2026-12-09T14:00:35Z",
+            "updated_at": "2026-12-09T23:05:40Z",
+            "checked_at": "2026-12-09T23:40:41.707479+00:00",
+            "evidence_urls": [
+              "https://joysauce.com/remembering-jacky-jie-cai-liang-and-demanding-answers/"
+            ],
+            "verification_note": "原站HTTP200全文与文章级published/modified元数据已读，署Samantha Pak。只概括作者观点；不采其将17岁成人审理说成既定、称未调查仇恨犯罪及凭外貌推断涉案者族裔等表述作本站司法或身份事实。"
+          },
+          {
+            "id": "thegrio-dec9-race-accountability-discussion",
+            "outlet": "theGrio",
+            "title": "讨论追责、儿童干预与族群集体归罪",
+            "summary": "Kay Wicker梳理梁案引发的族群争议，反对把个案责任归咎于整个社群，并追问家庭、学校及其他机构在预防青少年暴力中的责任。",
+            "url": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
+            "date_label": "12/9",
+            "sort_date": "2026-12-09",
+            "byline": "Kay Wicker",
+            "kind": "观点与社会讨论",
+            "published_at": "2026-12-09T19:59:42Z",
+            "updated_at": "2026-12-09T19:59:49Z",
+            "checked_at": "2026-12-09T23:43:01.575798+00:00",
+            "evidence_urls": [
+              "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/"
+            ],
+            "verification_note": "原站HTTP200全文与文章级日期/作者元数据已核。作者对种族讨论及机构责任的判断作为观点归属；未成年姓名、司法、既往逮捕及其他案件细节均不据本篇转述新增本站事实。"
           }
         ]
       }
