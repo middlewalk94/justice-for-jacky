@@ -69516,6 +69516,86 @@
         "Goldman一般联系页读取失败；仅展示已核实办公电话。",
         "动态表单以官方入口与公开说明核实，未填写、提交或测试个人信息。"
       ]
+    },
+    {
+      "run_type": "user_requested_case_progress",
+      "attempted_at": "2026-12-07T22:24:00Z",
+      "completed_at": "2026-12-07T22:32:47.210334Z",
+      "status": "partial",
+      "scope_tabs": [
+        "timeline",
+        "petitions"
+      ],
+      "tabs": {
+        "timeline": {
+          "status": "partial",
+          "checked_at": "2026-12-07T22:32:47.210334Z",
+          "added_ids": [],
+          "updated_ids": [
+            "justice-family-court-20261207",
+            "justice-04",
+            "timeline-follow-up"
+          ],
+          "checked_urls": [
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+            "https://cjc.ny.gov/FAQ.html"
+          ],
+          "note": "用户请求重构为后续进展：新增2个已公布节点、3案状态、4组诉求适用说明；未来庭期移出已发生历史，历史倒序。核实12/7为指控/羁押听证，未审结。两案后续日期待确认；12/14获官方旧公告及CNN/ABC7/CBS支持，ABC News12/17差异尚无法院新通知解释。其他历史事件与计数沿用原观察时间。"
+        },
+        "petitions": {
+          "status": "partial",
+          "checked_at": "2026-12-07T22:32:47.210334Z",
+          "added_ids": [],
+          "updated_ids": [
+            "change-491650712",
+            "change-491653365",
+            "change-491652336",
+            "remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "justice-for-liang",
+            "amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "urge-doj-to-pursue-justice-for-jackie-liang-s-murder"
+          ],
+          "checked_urls": [
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+            "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+            "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+            "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "https://www.change.org/p/justice-for-liang",
+            "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+            "https://cjc.ny.gov/FAQ.html",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency"
+          ],
+          "note": "逐项核对7份请愿诉求适用性，独立于开放状态显示阶段说明；未改变签名人数及其时间。部分发起人更新详情/模块无法读取，缓存计数不覆盖较新历史快照。"
+        }
+      },
+      "note": "无新增历史事件或联署。重构下一节点与3案程序；7份联署新增当前适用性，保持其他四页事实核查时间。",
+      "source_checks": {
+        "court_reporting": {
+          "urls": [
+            "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+            "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://home4.nyc.gov/site/familycourtdivision/juvenile-delinquency/general-stages-of-the-family-court-process.page",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+            "https://cjc.ny.gov/FAQ.html"
+          ],
+          "result": "Direct current reporting and official process/placement law verified; no final Family Court disposition or next date confirmed."
+        },
+        "petition_updates": {
+          "result": "Seven original petition demands inspected. Some organizer update modules unavailable; counts and original metrics timestamps retained."
+        }
+      }
     }
   ]
 }
