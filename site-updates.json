@@ -144403,6 +144403,113 @@
         "没有全网穷尽性、全部回复排序或全部跟进已核声明。"
       ],
       "completed_at": "2026-12-10T05:55:25.129090Z"
+    },
+    "user_dignity_material_20261210_0717": {
+      "started_at": "2026-12-10T07:17:59.591244Z",
+      "completed_at": "2026-12-10T07:24:32.765822Z",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "status": "partial",
+      "trigger_url": "https://x.com/JohnSmith6a6i7/status/2130588791014371652",
+      "sources": [
+        {
+          "url": "https://x.com/JohnSmith6a6i7/status/2130588791014371652",
+          "id": "2130588791014371652",
+          "author": "Last Knight",
+          "author_handle": "JohnSmith6a6i7",
+          "published_at": "2026-12-09T09:02:06Z",
+          "checked_at": "2026-12-10T07:17:59.591244Z",
+          "text_sha256": "14268b7a8c72985131f72f619c68d9c454cb1258fc6e9a43f167d78189062d35",
+          "metrics_snapshot": {
+            "views": 648490,
+            "likes": 2624,
+            "reposts": 222,
+            "replies": 737,
+            "quotes": 68,
+            "checked_at": "2026-12-10T07:17:59.591244Z"
+          },
+          "status": "secondary_post_verified",
+          "retrieval_url": "https://api.fxtwitter.com/status/2130588791014371652",
+          "relationship": "Chinese repost/commentary quoting Drew Pavlou; not Jasmin Wells original post.",
+          "quoted_url": "https://x.com/DrewPavlou/status/2130503138717434151",
+          "editorial_note": "Separate the quoted video translation from Last Knight own remarks. Do not attribute his commentary to Wells. Do not feature his group-directed insults as a rebuttal; public identity not independently established."
+        },
+        {
+          "url": "https://x.com/DrewPavlou/status/2130503138717434151",
+          "id": "2130503138717434151",
+          "author": "Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼",
+          "author_handle": "DrewPavlou",
+          "published_at": "2026-12-09T03:21:45Z",
+          "checked_at": "2026-12-10T07:17:59.591244Z",
+          "text_sha256": "2a524ae5f021c4dc524e7d7b98d366e2c7f0845bd45eafa6d3308130d2e6a3cb",
+          "metrics_snapshot": {
+            "views": 540204,
+            "likes": 1054,
+            "reposts": 110,
+            "replies": 809,
+            "quotes": 64,
+            "checked_at": "2026-12-10T07:17:59.591244Z"
+          },
+          "status": "secondary_post_verified",
+          "retrieval_url": "https://api.fxtwitter.com/status/2130588791014371652",
+          "relationship": "Quoted tweet embedded in the retrieved user-supplied tweet; 50.233-second video repost, not the original Instagram publication."
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgp5keGx26c/",
+          "checked_at": "2026-12-10T07:18:53.035682Z",
+          "status": "partial",
+          "http_status": 200,
+          "result": "Original HTML identifies owner_id 37517812 / unmaskedpoet, but contains no complete video, transcript or original publication timestamp."
+        },
+        {
+          "url": "https://www.instagram.com/unmaskedpoet/",
+          "checked_at": "2026-12-10T07:18:53.036305Z",
+          "status": "partial",
+          "result": "Public profile metadata identifies Jasmin B. Wells / @unmaskedpoet; biography self-describes Slam Poet & Veteran. Biography is not independent verification of military service."
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgp5keGx26c/",
+          "observation_window_start": "2026-12-10T07:19:51Z",
+          "observation_window_end": "2026-12-10T07:21:43Z",
+          "method": "browser_visible_page",
+          "status": "access_restricted",
+          "visible_text": "This profile is private. Follow unmaskedpoet to see their photos and videos.",
+          "result": "Cannot inspect original video/body/time. Private-profile notice does not establish deletion or when privacy settings changed."
+        },
+        {
+          "url": "https://www.dailymail.com/news/article-16356655/Poet-accuses-Asians-attention-seeking-copying-black-community-protesting-Chinese-chef-stomped-death-children-NYC-subway.html",
+          "checked_at": "2026-12-10T07:20:43.928159Z",
+          "status": "success",
+          "http_status": 200,
+          "author": "Nina Joudeh",
+          "article_published_at": "2026-12-09T17:57:52Z",
+          "article_modified_at": "2026-12-09T18:31:23Z",
+          "html_sha256": "9960c05c16e90a1603519bc5368e6687029964405fbd4ad8b744ed36db151aa7",
+          "result": "Article directly links the disputed video to Instagram /p/Dgp5keGx26c/?hl=en. Article timestamps are not original-post timestamps; article is not a complete video transcript."
+        },
+        {
+          "url": "https://www.instagram.com/p/DgtPFestOLG/",
+          "checked_at": "2026-12-10T07:19:20.169727Z",
+          "status": "pending_original_verification",
+          "http_status": 200,
+          "result": "JavaScript shell. Search-index caption discusses genuine grievances and selective outrage with a five-apples analogy, without naming Jacky. Relationship to this dispute remains an inference; full original content and timezone not verified."
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2130502942549782528/vid/avc1/320x568/lWQ8d-oC2VK7LUau.mp4?tag=29",
+          "observation_window_start": "2026-12-10T07:19:51Z",
+          "observation_window_end": "2026-12-10T07:21:43Z",
+          "status": "failed",
+          "http_status": 403,
+          "result": "Public repost video download blocked; no video transcription claimed."
+        }
+      ],
+      "public_changes": {
+        "cases_added": 0,
+        "cases_updated": 0,
+        "rebuttals_added": 0
+      },
+      "result": "User-supplied material attached to existing Jasmin pending lead. Exact original link and account association supported; complete original video and publication time remain unavailable. Other tabs and existing case freshness were not changed."
     }
   },
   "pending_claims": [
@@ -145288,12 +145395,16 @@
       "lead_urls": [
         "https://x.com/DrewPavlou/status/2130503138717434151",
         "https://x.com/vivilinsv/status/2130564803085341013",
-        "https://internewscast.com/news/poet-criticized-for-accusing-asians-of-seeking-attention-and-copying-black-community/"
+        "https://internewscast.com/news/poet-criticized-for-accusing-asians-of-seeking-attention-and-copying-black-community/",
+        "https://x.com/JohnSmith6a6i7/status/2130588791014371652",
+        "https://www.instagram.com/p/Dgp5keGx26c/",
+        "https://www.dailymail.com/news/article-16356655/Poet-accuses-Asians-attention-seeking-copying-black-community-protesting-Chinese-chef-stomped-death-children-NYC-subway.html",
+        "https://www.instagram.com/p/DgtPFestOLG/"
       ],
-      "finding": "Instagram public metadata identifies Jasmin B. Wells / @unmaskedpoet. Specific disputed original video/reel URL and original publication time not recovered. Drew Pavlou repost has the video but is secondary; cannot substitute it for the original author post. Instagram /reels public response contains no individual reel IDs; Imginn blocked403.",
-      "blocker": "Missing exact original author video URL/content/date. Do not infer deletion or publicly add a case from screenshot/repost alone.",
+      "finding": "Jasmin B. Wells / @unmaskedpoet and original video permalink /p/Dgp5keGx26c/ are supported by original HTML/profile metadata and the article direct link. Full original video and publication timestamp remain unverified; browser currently shows a private profile.",
+      "blocker": "Missing complete original video/context and original publication time; private-profile access restriction. Do not substitute repost/article timestamps, infer deletion or add an unverified public case.",
       "identity_collision": "TikTok @unmaskedpoet is nickname JessBetros with different metadata, not evidence for Jasmin Wells.",
-      "last_attempt_at": "2026-12-09T23:41:37Z",
+      "last_attempt_at": "2026-12-10T07:24:32.765822Z",
       "scope_tab": "dignity",
       "status": "pending_original_verification",
       "verification_history": [
@@ -145309,8 +145420,17 @@
           "evidence_url": "https://imginn.com/p/DgqTH68uh7M/",
           "finding": "Search index now gives a specific December7 Instagram post caption criticizing an Asian-American podcast host. This is not the previously reported performative-protest video. Instagram and Imginn direct opens failed; full attached image/video and publication-time timezone not established.",
           "next_step": "Find exact original protest-video URL; inspect full content before considering classification. Criticism of Jimmy Wong is not automatically anti-Asian discrimination."
+        },
+        {
+          "source_checks_key": "user_dignity_material_20261210_0717",
+          "checked_at": "2026-12-10T07:24:32.765822Z",
+          "original_url": "https://www.instagram.com/p/Dgp5keGx26c/",
+          "user_supplied_url": "https://x.com/JohnSmith6a6i7/status/2130588791014371652",
+          "status": "pending_original_content_and_time",
+          "finding": "Direct article link and original HTML establish the Instagram permalink/account association. Browser shows private profile. Repost content and metrics verified as secondary material only."
         }
-      ]
+      ],
+      "original_url": "https://www.instagram.com/p/Dgp5keGx26c/"
     },
     {
       "name": "Sasha Denise / @Sasha_sofierce",
@@ -145593,7 +145713,7 @@
     },
     {
       "url": "https://www.instagram.com/p/Dgp5keGx26c/",
-      "status": "exact_permalink_discovered_original_body_unverified",
+      "status": "original_permalink_confirmed_private_content_time_unverified",
       "checked_at": "2026-12-10T05:36:31.577944Z",
       "author_lead": "Jasmin B. Wells / unmaskedpoet",
       "retrievals": [
@@ -145616,7 +145736,15 @@
       "discovery_note": "搜索索引给出问为何游行及Anti-Blackness/Visibility选项的片段，显示12/7 4:53pm但时区不明；原视频全文未核。不把索引片段或截图当已核原文。",
       "scope_tab": "dignity",
       "source_checks_key": "scheduled_monitor_20261210_0530",
-      "last_attempt_at": "2026-12-10T05:36:31.577944Z"
+      "last_attempt_at": "2026-12-10T07:24:32.765822Z",
+      "verification_history": [
+        {
+          "source_checks_key": "user_dignity_material_20261210_0717",
+          "checked_at": "2026-12-10T07:24:32.765822Z",
+          "result": "Account association and article direct link verified. Original browser page shows private profile; complete content and original timestamp remain unavailable.",
+          "secondary_user_source": "https://x.com/JohnSmith6a6i7/status/2130588791014371652"
+        }
+      ]
     },
     {
       "id": "2130024597064196264",
