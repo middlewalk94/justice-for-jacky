@@ -6,6 +6,34 @@
     "ja": "デモのプラカード",
     "vi": "Biểu ngữ tuần hành"
   },
+  "SF 默认标语": {
+    "en": "SF standard signs",
+    "zh-Hant": "SF 預設標語",
+    "ko": "SF 기본 피켓",
+    "ja": "SFの標準プラカード",
+    "vi": "Biểu ngữ tiêu chuẩn tại SF"
+  },
+  "以下三款标语由组织方在 SF City Hall 现场提供。": {
+    "en": "Organizers will provide these three sign designs on site at SF City Hall.",
+    "zh-Hant": "以下三款標語將由主辦方在 SF City Hall 現場提供。",
+    "ko": "주최 측에서 아래 세 가지 피켓을 SF City Hall 현장에서 제공할 예정입니다.",
+    "ja": "以下の3種類のプラカードは、主催者がSF City Hallの会場で配布する予定です。",
+    "vi": "Ban tổ chức sẽ cung cấp ba mẫu biểu ngữ dưới đây tại SF City Hall."
+  },
+  "SF City Hall 现场提供": {
+    "en": "Available on site at SF City Hall",
+    "zh-Hant": "SF City Hall 現場提供",
+    "ko": "SF City Hall 현장에서 제공",
+    "ja": "SF City Hallの会場で配布",
+    "vi": "Được cung cấp tại SF City Hall"
+  },
+  "浏览游行标语、SF 现场默认标语与纽约现场标语，下载图片与打印素材。": {
+    "en": "Browse march signs, standard signs available on site in SF, and signs from the New York march. Download images and print materials.",
+    "zh-Hant": "瀏覽遊行標語、SF 現場預設標語與紐約現場標語，下載圖片與列印素材。",
+    "ko": "행진 피켓, SF 현장에서 제공되는 기본 피켓, 뉴욕 행진에서 사용된 피켓을 둘러보고 이미지와 인쇄 자료를 다운로드하세요.",
+    "ja": "デモのプラカード、SFの会場で配布される標準プラカード、ニューヨークの行進で使われたプラカードをご覧いただき、画像や印刷素材をダウンロードできます。",
+    "vi": "Xem các biểu ngữ tuần hành, biểu ngữ tiêu chuẩn được cung cấp tại SF và biểu ngữ tại cuộc tuần hành ở New York. Tải ảnh và tài liệu in."
+  },
   "按编号 1–6 浏览标语，点击图片查看原图，也可下载使用。": {
     "en": "Browse signs 1–6. Click an image to view the original, or download it to use.",
     "zh-Hant": "按編號 1–6 瀏覽標語，點擊圖片查看原圖，也可下載使用。",

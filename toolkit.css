@@ -40,6 +40,11 @@
 .embedded-toolkit .rally-sign-preview img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
 .embedded-toolkit .rally-sign-actions{display:flex;flex-wrap:wrap;gap:10px;padding:16px 18px;border-top:1px solid var(--line)}
 .embedded-toolkit .rally-sign-actions a{min-height:44px;font-size:14px}
+.embedded-toolkit .sf-sign-grid{align-items:start}
+.embedded-toolkit .sf-sign-grid .rally-sign-card:first-child{grid-row:span 2}
+.embedded-toolkit .sf-sign-grid .rally-sign-preview img{aspect-ratio:auto}
+.embedded-toolkit .sf-sign-provided{padding:9px 18px;background:#edf2ec;color:var(--green);font-size:14px;font-weight:650}
+@media(max-width:650px){.embedded-toolkit .sf-sign-grid .rally-sign-card:first-child{grid-row:auto}}
 @media(max-width:650px){.embedded-toolkit .rally-sign-grid{grid-template-columns:1fr;gap:18px}.embedded-toolkit .rally-sign-preview img{aspect-ratio:auto}}
 @media print{.embedded-toolkit .rally-sign-actions{display:none}}
 .embedded-toolkit .evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}

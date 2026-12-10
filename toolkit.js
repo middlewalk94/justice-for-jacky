@@ -25,29 +25,33 @@
   function render(data,content){
     const photos=Array.isArray(data.photos)?data.photos:[];
     const photoMap=new Map(photos.map(p=>[String(p.id),p]));
-    const rallySigns=(data.rally_signs||[]).map((sign,i)=>{
-      const number=i+1,src=esc(safeUrl(sign.src)),label=esc(t('标语 {number}',{number}));
-      return `<li class="rally-sign-card"><h3>${label}</h3><a class="rally-sign-preview" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="rally-sign-${number}-preview"><img src="${src}" width="${Number(sign.width)}" height="${Number(sign.height)}" alt="${esc(sign.description)}" lang="en" loading="lazy" decoding="async"></a><div class="rally-sign-actions"><a class="small-button" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="rally-sign-${number}-open" aria-label="${label}: ${esc(t('查看原图'))}">${esc(t('查看原图'))}</a><a class="download-button" href="${src}" download="jacky-liang-sign-${number}.jpg" data-toolkit-track="source_click" data-item-id="rally-sign-${number}-download" aria-label="${label}: ${esc(t('下载原图'))}">${esc(t('下载原图'))}</a></div></li>`;
-    }).join('');
+    function signCard(sign,i,provided=false){
+      const number=i+1,id=(provided?'sf-sign-':'rally-sign-')+number,src=esc(safeUrl(sign.src));
+      const label=provided?esc(sign.title):esc(t('标语 {number}',{number}));
+      return `<li class="rally-sign-card"><h3${provided?' lang="en"':''}>${label}</h3>${provided?`<p class="sf-sign-provided">${esc(t('SF City Hall 现场提供'))}</p>`:''}<a class="rally-sign-preview" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-preview"><img src="${src}" width="${Number(sign.width)}" height="${Number(sign.height)}" alt="${esc(sign.description)}" lang="en" loading="lazy" decoding="async"></a><div class="rally-sign-actions"><a class="small-button" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-open" aria-label="${label}: ${esc(t('查看原图'))}">${esc(t('查看原图'))}</a><a class="download-button" href="${src}" download="jacky-liang-${provided?'sf-sign-':'sign-'}${number}.jpg" data-toolkit-track="source_click" data-item-id="${id}-download" aria-label="${label}: ${esc(t('下载原图'))}">${esc(t('下载原图'))}</a></div></li>`;
+    }
+    const rallySigns=(data.rally_signs||[]).map((sign,i)=>signCard(sign,i)).join('');
     const rallySignsSection=rallySigns?section('rally-signs','01','游行标语','按编号 1–6 浏览标语，点击图片查看原图，也可下载使用。',`<ol class="rally-sign-grid" role="list">${rallySigns}</ol>`):'';
+    const sfSigns=(data.sf_default_signs||[]).map((sign,i)=>signCard(sign,i,true)).join('');
+    const sfSection=sfSigns?section('sf-signs','02','SF 默认标语','以下三款标语由组织方在 SF City Hall 现场提供。',`<ul class="rally-sign-grid sf-sign-grid" role="list">${sfSigns}</ul>`):'';
     function evidenceCard(s,id,label,priority=false){
       const photo=photoMap.get(String(s.photo_id));
       return `<article class="evidence-card">${photo?`<a class="evidence-photo" href="${esc(safeUrl(photo.download_url||photo.src))}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${esc(id)}-photo">${photoImage(photo,priority)}</a>`:''}<div class="evidence-copy"><span class="evidence-label">${esc(t(label))}</span><h3 class="sign-text" lang="en">${esc(s.text)}</h3><p class="sign-translation" lang="zh-Hans">${esc(s.translation)}</p>${buttons(id,s.translation,s.text,s.print_url)}${photo?credit(photo):''}${s.source_url&&(!photo||s.source_url!==photo.source_url)?`<p class="photo-credit">${link(s.source_url,'查看现场来源 ↗','',id+'-source')}</p>`:''}</div></article>`;
     }
     const nyc=(data.nyc_slogans||[]).map((s,i)=>evidenceCard(s,'nyc-'+i,'纽约游行现场 · 12 月 5 日',i<2)).join('');
     const appendices=(data.city_slogan_appendices||[]).filter(group=>group.slogans?.length).map(group=>`<section class="city-slogan-appendix" aria-labelledby="city-signs-${esc(group.id)}"><h3 id="city-signs-${esc(group.id)}">${esc(t('附录 · {city}现场标语',{city:t(group.city)}))}</h3><div class="evidence-grid">${group.slogans.map(s=>evidenceCard(s,'city-'+group.id+'-'+s.id,t(group.city)+' · '+group.event_date)).join('')}</div></section>`).join('');
-    const nycSection=section('nyc-signs','02','纽约现场用过的标语','12 月 5 日纽约游行的真实标牌与横幅。英文为现场原文，中文为译意。',`<div class="evidence-grid">${nyc}</div>${appendices}<p class="section-tail"><a href="#media-reference">${esc(t('查看各地游行报道'))} ↓</a></p>`);
+    const nycSection=section('nyc-signs','03','纽约现场用过的标语','12 月 5 日纽约游行的真实标牌与横幅。英文为现场原文，中文为译意。',`<div class="evidence-grid">${nyc}</div>${appendices}<p class="section-tail"><a href="#media-reference">${esc(t('查看各地游行报道'))} ↓</a></p>`);
     const poster=data.poster||{};
     const posterHtml=(poster.pdf||poster.png)?`<aside class="poster-resource-links"><strong>${esc(t('整合页二维码海报'))}</strong>${link(poster.pdf,'A4 PDF ↗','','toolkit-poster-pdf')}${link(poster.png,'海报图片 ↗','','toolkit-poster-png')}</aside>`:'';
     const materials=data.print_materials||{};
     const materialCard=p=>`<article class="photo-card material-card" data-material-id="${esc(p.id)}"><a class="material-preview" href="${esc(safeUrl(p.src))}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="material-preview-${esc(p.id)}">${photoImage(p)}</a><div class="photo-card-body"><h4>${esc(t(p.title_zh))}</h4><p class="photo-dimensions">${Number(p.width)} × ${Number(p.height)} px${p.format_note?' · '+esc(t(p.format_note)):''}</p><a class="download-button" href="${esc(safeUrl(p.src))}" download data-toolkit-track="source_click" data-item-id="material-download-${esc(p.id)}">${esc(t('下载原图'))} ↓</a>${p.source_url?`<p class="photo-credit">${link(p.source_url,p.source_label||'查看出处 ↗','','material-source-'+p.id)}</p>`:''}${p.alternate?`<p class="photo-credit"><a href="${esc(safeUrl(p.alternate.src))}" download data-toolkit-track="source_click" data-item-id="material-alternate-${esc(p.id)}">${esc(t(p.alternate.label))} ↓</a></p>`:''}${p.credit_text?`<p class="photo-credit">${esc(t(p.credit_text))}</p>`:''}</div></article>`;
     const photoGroups=`<section class="material-group"><h3>${esc(t('纪念与声援海报'))}</h3><div class="photo-grid memorial-grid">${(materials.posters||[]).map(materialCard).join('')}</div></section><section class="material-group"><h3>${esc(t('受害者与袭击现场照片'))}</h3><div class="photo-grid victim-photo-grid">${(materials.victim_photos||[]).map(materialCard).join('')}</div></section>`;
     const groups=(data.slogan_groups||[]).map((g,gi)=>`<section class="slogan-group" aria-labelledby="slogan-group-${gi}"><h4 id="slogan-group-${gi}">${esc(t(g.title))}</h4><div class="slogan-grid">${(g.pairs||[]).map((p,pi)=>`<article class="slogan-card"><p class="slogan-en" lang="en">${esc(p.en)}</p><p class="slogan-zh" lang="zh-Hans">${esc(p.zh)}</p><p class="slogan-source">${link(p.source_url,t(p.source_label||'来源')+' ↗','','slogan-source-'+gi+'-'+pi)}</p>${buttons('slogan-'+gi+'-'+pi,p.zh,p.en,p.print_url)}</article>`).join('')}</div></section>`).join('');
-    const printSection=section('print-materials','03','打印素材与中英口号','下载照片与海报，复制中英口号；英文打印版一条一页、白底大字。',photoGroups+`<section class="material-group slogan-collection" id="slogans" aria-labelledby="slogans-title"><h3 id="slogans-title">${esc(t('中英标语与口号'))}</h3>${groups}</section>`+posterHtml);
+    const printSection=section('print-materials','04','打印素材与中英口号','下载照片与海报，复制中英口号；英文打印版一条一页、白底大字。',photoGroups+`<section class="material-group slogan-collection" id="slogans" aria-labelledby="slogans-title"><h3 id="slogans-title">${esc(t('中英标语与口号'))}</h3>${groups}</section>`+posterHtml);
     const reports=[...(data.rally_reports||[])].sort((a,b)=>(b.date||'').localeCompare(a.date||''));
     const reportRows=reports.map(p=>`<article class="rally-report-row"><div class="rally-report-meta"><span class="rally-city">${esc(t(p.city))}</span><time datetime="${esc(p.date)}">${esc(p.date)} ${esc(t(p.date_kind==='event'?'活动':'发布'))}</time></div><div class="rally-report-copy"><p class="rally-report-byline">${esc(p.publisher)} · ${esc(t(p.format))}</p><h3>${link(p.url,p.title_zh+' ↗','',p.id)}</h3>${p.highlights?.length?`<div class="report-highlights">${p.highlights.map((h,i)=>link(h.url,h.title+' ↗','',p.id+'-highlight-'+i)).join('')}</div>`:''}</div></article>`).join('');
-    const mediaSection=section('media-reference','04','各地游行报道','游行、守夜与纪念集会的新闻报道、视频及现场原帖。',`<div class="rally-report-list">${reportRows}</div>`);
-    content.innerHTML=rallySignsSection+nycSection+printSection+mediaSection;
+    const mediaSection=section('media-reference','05','各地游行报道','游行、守夜与纪念集会的新闻报道、视频及现场原帖。',`<div class="rally-report-list">${reportRows}</div>`);
+    content.innerHTML=rallySignsSection+sfSection+nycSection+printSection+mediaSection;
   }
   function ensureUI(){
     let ui=document.getElementById('civic-toolkit-ui');
@@ -84,7 +88,7 @@
     if(mountPromises.has(content))return mountPromises.get(content);
     ensureUI();
     content.innerHTML=`<p class="loading" role="status">${esc(t('正在载入工具包…'))}</p>`;
-    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261210-rally-signs').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
+    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261210-sf-signs').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
     const pending=dataPromise.then(data=>{
       render(data,content);mounted.add(content);return true;
     }).catch(()=>{

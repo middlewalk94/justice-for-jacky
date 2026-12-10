@@ -1,4 +1,30 @@
 {
+  "sf_default_signs": [
+    {
+      "id": "sf-sign-1",
+      "src": "assets/toolkit/sf-default-signs/sign-1.jpg",
+      "width": 853,
+      "height": 1280,
+      "title": "United — We are all Jacky",
+      "description": "United — We are all Jacky."
+    },
+    {
+      "id": "sf-sign-2",
+      "src": "assets/toolkit/sf-default-signs/sign-2.jpg",
+      "width": 1280,
+      "height": 853,
+      "title": "No More Silence for Asians",
+      "description": "No More Silence for Asians."
+    },
+    {
+      "id": "sf-sign-3",
+      "src": "assets/toolkit/sf-default-signs/sign-3.jpg",
+      "width": 1280,
+      "height": 853,
+      "title": "Safety is a right, not a privilege",
+      "description": "Safety is a right, not a privilege."
+    }
+  ],
   "rally_signs": [
     {
       "id": "rally-sign-1",
