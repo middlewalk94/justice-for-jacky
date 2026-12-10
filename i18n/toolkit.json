@@ -1,4 +1,32 @@
 {
+  "游行标语": {
+    "en": "March signs",
+    "zh-Hant": "遊行標語",
+    "ko": "행진 피켓",
+    "ja": "デモのプラカード",
+    "vi": "Biểu ngữ tuần hành"
+  },
+  "按编号 1–6 浏览标语，点击图片查看原图，也可下载使用。": {
+    "en": "Browse signs 1–6. Click an image to view the original, or download it to use.",
+    "zh-Hant": "按編號 1–6 瀏覽標語，點擊圖片查看原圖，也可下載使用。",
+    "ko": "1–6번 피켓을 둘러보세요. 이미지를 클릭하면 원본을 볼 수 있으며, 다운로드하여 사용할 수도 있습니다.",
+    "ja": "1〜6番のプラカードをご覧いただけます。画像をクリックすると元の画像が表示され、ダウンロードして使用することもできます。",
+    "vi": "Xem các biểu ngữ từ số 1 đến số 6. Nhấp vào ảnh để xem ảnh gốc hoặc tải xuống để sử dụng."
+  },
+  "标语 {number}": {
+    "en": "Sign {number}",
+    "zh-Hant": "標語 {number}",
+    "ko": "피켓 {number}",
+    "ja": "プラカード {number}",
+    "vi": "Biểu ngữ {number}"
+  },
+  "查看原图": {
+    "en": "View original image",
+    "zh-Hant": "查看原圖",
+    "ko": "원본 이미지 보기",
+    "ja": "元の画像を見る",
+    "vi": "Xem ảnh gốc"
+  },
   "复制中文": {
     "en": "Copy Chinese",
     "zh-Hant": "複製中文",

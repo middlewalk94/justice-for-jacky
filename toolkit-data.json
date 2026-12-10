@@ -1,4 +1,48 @@
 {
+  "rally_signs": [
+    {
+      "id": "rally-sign-1",
+      "src": "assets/toolkit/rally-signs/sign-1.jpg",
+      "width": 1280,
+      "height": 825,
+      "description": "Jacky’s Law — In honor of Jacky Liang. Transit safety: night patrols at transit stations; tougher transit assault penalties; shove or strike onto tracks: Class A-I felony. Adult crime, adult trial: keep murder cases in criminal court; secure placement: prevent escape and reoffending; stop repeat violence at schools."
+    },
+    {
+      "id": "rally-sign-2",
+      "src": "assets/toolkit/rally-signs/sign-2.jpg",
+      "width": 1280,
+      "height": 829,
+      "description": "Soft on crime. Paid in blood. Repeated violence. Stop catch and release. Hold killers accountable. Who’s the next victim?"
+    },
+    {
+      "id": "rally-sign-3",
+      "src": "assets/toolkit/rally-signs/sign-3.jpg",
+      "width": 1280,
+      "height": 960,
+      "description": "To the silent politicians: Compassion for killers. Silence for victims. Silence is complicity."
+    },
+    {
+      "id": "rally-sign-4",
+      "src": "assets/toolkit/rally-signs/sign-4.jpg",
+      "width": 960,
+      "height": 1280,
+      "description": "Adult crime. Adult time. Keep murder cases in criminal court. Hold killers accountable."
+    },
+    {
+      "id": "rally-sign-5",
+      "src": "assets/toolkit/rally-signs/sign-5.jpg",
+      "width": 1280,
+      "height": 960,
+      "description": "To the silent politicians: Would you speak up if this were the story instead? Two illustrative scenes show an assault with the participants’ racial roles reversed."
+    },
+    {
+      "id": "rally-sign-6",
+      "src": "assets/toolkit/rally-signs/sign-6.jpg",
+      "width": 959,
+      "height": 1280,
+      "description": "Old enough to kill, old enough to jail."
+    }
+  ],
   "event": "2026年12月5日纽约游行",
   "nyc_slogans": [
     {
