@@ -67,6 +67,41 @@
       "width": 959,
       "height": 1280,
       "description": "Old enough to kill, old enough to jail."
+    },
+    {
+      "id": "rally-sign-7",
+      "src": "assets/toolkit/rally-signs/sign-7.jpg",
+      "width": 1280,
+      "height": 828,
+      "description": "Victims’ lives matter."
+    },
+    {
+      "id": "rally-sign-8",
+      "src": "assets/toolkit/rally-signs/sign-8.jpg",
+      "width": 1254,
+      "height": 1254,
+      "description": "A poster with portraits and a kneeling group: Politicians kneeling. For Jacky, where are they? Does justice have a skin color?"
+    },
+    {
+      "id": "rally-sign-9",
+      "src": "assets/toolkit/rally-signs/sign-9.jpg",
+      "width": 1280,
+      "height": 828,
+      "description": "Victims’ lives matter. Silence is complicity."
+    },
+    {
+      "id": "rally-sign-10",
+      "src": "assets/toolkit/rally-signs/sign-10.jpg",
+      "width": 1280,
+      "height": 828,
+      "description": "A red handprint beside the words: Victims’ lives matter. Silence is complicity."
+    },
+    {
+      "id": "rally-sign-11",
+      "src": "assets/toolkit/rally-signs/sign-11.jpg",
+      "width": 1280,
+      "height": 853,
+      "description": "New York leaders: Public safety is your responsibility. Loud for votes. Silent on violence. Equal voice. Equal justice. Jacky: Rest in power."
     }
   ],
   "event": "2026年12月5日纽约游行",

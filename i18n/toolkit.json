@@ -34,12 +34,12 @@
     "ja": "デモのプラカード、SFの会場で配布される標準プラカード、ニューヨークの行進で使われたプラカードをご覧いただき、画像や印刷素材をダウンロードできます。",
     "vi": "Xem các biểu ngữ tuần hành, biểu ngữ tiêu chuẩn được cung cấp tại SF và biểu ngữ tại cuộc tuần hành ở New York. Tải ảnh và tài liệu in."
   },
-  "按编号 1–6 浏览标语，点击图片查看原图，也可下载使用。": {
-    "en": "Browse signs 1–6. Click an image to view the original, or download it to use.",
-    "zh-Hant": "按編號 1–6 瀏覽標語，點擊圖片查看原圖，也可下載使用。",
-    "ko": "1–6번 피켓을 둘러보세요. 이미지를 클릭하면 원본을 볼 수 있으며, 다운로드하여 사용할 수도 있습니다.",
-    "ja": "1〜6番のプラカードをご覧いただけます。画像をクリックすると元の画像が表示され、ダウンロードして使用することもできます。",
-    "vi": "Xem các biểu ngữ từ số 1 đến số 6. Nhấp vào ảnh để xem ảnh gốc hoặc tải xuống để sử dụng."
+  "按编号浏览标语，点击图片查看原图，也可下载使用。": {
+    "en": "Browse signs by number. Click an image to view the original, or download it to use.",
+    "zh-Hant": "按編號瀏覽標語，點擊圖片查看原圖，也可下載使用。",
+    "ko": "번호순으로 피켓을 둘러보세요. 이미지를 클릭하면 원본을 볼 수 있으며, 다운로드하여 사용할 수도 있습니다.",
+    "ja": "番号順にプラカードをご覧いただけます。画像をクリックすると元の画像が表示され、ダウンロードして使用することもできます。",
+    "vi": "Xem các biểu ngữ theo số thứ tự. Nhấp vào ảnh để xem ảnh gốc hoặc tải xuống để sử dụng."
   },
   "标语 {number}": {
     "en": "Sign {number}",

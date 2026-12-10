@@ -25,15 +25,16 @@
   function render(data,content){
     const photos=Array.isArray(data.photos)?data.photos:[];
     const photoMap=new Map(photos.map(p=>[String(p.id),p]));
-    function signCard(sign,i,provided=false){
-      const number=i+1,id=(provided?'sf-sign-':'rally-sign-')+number,src=esc(safeUrl(sign.src));
-      const label=provided?esc(sign.title):esc(t('标语 {number}',{number}));
-      return `<li class="rally-sign-card"><h3${provided?' lang="en"':''}>${label}</h3>${provided?`<p class="sf-sign-provided">${esc(t('SF City Hall 现场提供'))}</p>`:''}<a class="rally-sign-preview" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-preview"><img src="${src}" width="${Number(sign.width)}" height="${Number(sign.height)}" alt="${esc(sign.description)}" lang="en" loading="lazy" decoding="async"></a><div class="rally-sign-actions"><a class="small-button" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-open" aria-label="${label}: ${esc(t('查看原图'))}">${esc(t('查看原图'))}</a><a class="download-button" href="${src}" download="jacky-liang-${provided?'sf-sign-':'sign-'}${number}.jpg" data-toolkit-track="source_click" data-item-id="${id}-download" aria-label="${label}: ${esc(t('下载原图'))}">${esc(t('下载原图'))}</a></div></li>`;
+    function signCard(sign,number,provided=false){
+      const id=esc(sign.id),src=esc(safeUrl(sign.src));
+      const label=esc(t('标语 {number}',{number}));
+      return `<li class="rally-sign-card"><h3>${label}${provided?`<span class="rally-sign-title" lang="en">${esc(sign.title)}</span>`:''}</h3>${provided?`<p class="sf-sign-provided">${esc(t('SF City Hall 现场提供'))}</p>`:''}<a class="rally-sign-preview" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-preview"><img src="${src}" width="${Number(sign.width)}" height="${Number(sign.height)}" alt="${esc(sign.description)}" lang="en" loading="lazy" decoding="async"></a><div class="rally-sign-actions"><a class="small-button" href="${src}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${id}-open" aria-label="${label}: ${esc(t('查看原图'))}">${esc(t('查看原图'))}</a><a class="download-button" href="${src}" download="jacky-liang-${provided?'sf-sign-':'sign-'}${number}.jpg" data-toolkit-track="source_click" data-item-id="${id}-download" aria-label="${label}: ${esc(t('下载原图'))}">${esc(t('下载原图'))}</a></div></li>`;
     }
-    const rallySigns=(data.rally_signs||[]).map((sign,i)=>signCard(sign,i)).join('');
-    const rallySignsSection=rallySigns?section('rally-signs','01','游行标语','按编号 1–6 浏览标语，点击图片查看原图，也可下载使用。',`<ol class="rally-sign-grid" role="list">${rallySigns}</ol>`):'';
-    const sfSigns=(data.sf_default_signs||[]).map((sign,i)=>signCard(sign,i,true)).join('');
-    const sfSection=sfSigns?section('sf-signs','02','SF 默认标语','以下三款标语由组织方在 SF City Hall 现场提供。',`<ul class="rally-sign-grid sf-sign-grid" role="list">${sfSigns}</ul>`):'';
+    const rallySignList=data.rally_signs||[];
+    const rallySigns=rallySignList.map((sign,i)=>signCard(sign,i+1)).join('');
+    const rallySignsSection=rallySigns?section('rally-signs','01','游行标语','按编号浏览标语，点击图片查看原图，也可下载使用。',`<ol class="rally-sign-grid" role="list">${rallySigns}</ol>`):'';
+    const sfSigns=(data.sf_default_signs||[]).map((sign,i)=>signCard(sign,rallySignList.length+i+1,true)).join('');
+    const sfSection=sfSigns?section('sf-signs','02','SF 默认标语','以下三款标语由组织方在 SF City Hall 现场提供。',`<ol class="rally-sign-grid sf-sign-grid" start="${rallySignList.length+1}" role="list">${sfSigns}</ol>`):'';
     function evidenceCard(s,id,label,priority=false){
       const photo=photoMap.get(String(s.photo_id));
       return `<article class="evidence-card">${photo?`<a class="evidence-photo" href="${esc(safeUrl(photo.download_url||photo.src))}" target="_blank" rel="noopener" data-toolkit-track="source_click" data-item-id="${esc(id)}-photo">${photoImage(photo,priority)}</a>`:''}<div class="evidence-copy"><span class="evidence-label">${esc(t(label))}</span><h3 class="sign-text" lang="en">${esc(s.text)}</h3><p class="sign-translation" lang="zh-Hans">${esc(s.translation)}</p>${buttons(id,s.translation,s.text,s.print_url)}${photo?credit(photo):''}${s.source_url&&(!photo||s.source_url!==photo.source_url)?`<p class="photo-credit">${link(s.source_url,'查看现场来源 ↗','',id+'-source')}</p>`:''}</div></article>`;
@@ -88,7 +89,7 @@
     if(mountPromises.has(content))return mountPromises.get(content);
     ensureUI();
     content.innerHTML=`<p class="loading" role="status">${esc(t('正在载入工具包…'))}</p>`;
-    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261210-sf-signs').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
+    if(!dataPromise)dataPromise=fetch('toolkit-data.json?v=20261210-signs-14').then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).catch(error=>{dataPromise=undefined;throw error;});
     const pending=dataPromise.then(data=>{
       render(data,content);mounted.add(content);return true;
     }).catch(()=>{

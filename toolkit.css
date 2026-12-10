@@ -36,6 +36,7 @@
 .embedded-toolkit .rally-sign-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none}
 .embedded-toolkit .rally-sign-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;break-inside:avoid}
 .embedded-toolkit .rally-sign-card h3{padding:14px 18px;border-bottom:1px solid var(--line);font-size:18px;color:var(--deep-green)}
+.embedded-toolkit .rally-sign-title{display:block;margin-top:4px;font-size:15px;font-weight:500;line-height:1.4}
 .embedded-toolkit .rally-sign-preview{display:block;background:#fff}
 .embedded-toolkit .rally-sign-preview img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
 .embedded-toolkit .rally-sign-actions{display:flex;flex-wrap:wrap;gap:10px;padding:16px 18px;border-top:1px solid var(--line)}
