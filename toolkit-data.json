@@ -1330,6 +1330,21 @@
       "source_records": [
         "site-data.json:posts:2131381290762973407"
       ]
+    },
+    {
+      "id": "qns-queens-vigil-20261210",
+      "city": "纽约 · Queens",
+      "publisher": "QNS",
+      "title_zh": "Diversity Plaza跨社群守夜：现场照片与组织者访谈",
+      "url": "https://qns.com/2026/12/jacky-liang-jackson-heights-vigil/",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-10",
+      "format": "现场照片与采访",
+      "checked_at": "2026-12-11T20:53:43.048415+00:00",
+      "source_records": [
+        "organizations-jackson-heights-vigil-20261210"
+      ]
     }
   ]
 }

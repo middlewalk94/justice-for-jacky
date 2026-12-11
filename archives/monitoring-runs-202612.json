@@ -69751,6 +69751,33 @@
         }
       },
       "note": "仅维护活动参与入口和公开机构联系，不代表全站新一轮监测。无报名、发送邮件、电话或表单提交。"
+    },
+    {
+      "run_type": "user_requested_luma_activity",
+      "attempted_at": "2026-12-07T23:30:38.688001Z",
+      "completed_at": "2026-12-07T23:31:19.865478Z",
+      "status": "partial",
+      "scope_tabs": [
+        "thanks"
+      ],
+      "tabs": {
+        "thanks": {
+          "status": "checked",
+          "checked_at": "2026-12-07T23:31:19.865478Z",
+          "added_ids": [
+            "silicon-valley-vigil-20261212",
+            "brooklyn-vigil-20261212"
+          ],
+          "updated_ids": [],
+          "checked_urls": [
+            "https://luma.com/Liang1212SV",
+            "https://queenoftheclick.com/wp-content/uploads/2026/12/image-51.png",
+            "https://thenewsren.com/assets/story-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai"
+          ],
+          "note": "新增 Luma 硅谷12/12活动及布鲁克林12/12守夜。硅谷日期确定，免费报名开放；正文明确时间和集合地点待公布，可见 Register 与 Contact the Host 入口。布鲁克林海报与媒体报道确认16–17时、44th/Fort Hamilton；未列具名主办方或联系。Luma/lu.ma相关关键词检索未发现更多可核实活动，不等于其他活动不存在。未刷新旧活动及X计数。"
+        }
+      },
+      "note": "局部活动更新：新增硅谷Luma报名及纽约12/12公告。扩展Luma搜索未发现其他可核实活动。NYC12/11及12/19第三方目录线索未确认主办原公告，不收录。未替用户报名或联系任何人。"
     }
   ]
 }
