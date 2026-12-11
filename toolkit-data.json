@@ -1285,6 +1285,21 @@
       "source_records": [
         "site-data.json:thanks.activities:princeton-campus-vigil-20261209"
       ]
+    },
+    {
+      "id": "ksby-san-luis-obispo-vigil-20261209",
+      "city": "圣路易斯奥比斯波 · California",
+      "publisher": "KSBY",
+      "title_zh": "圣路易斯奥比斯波烛光守夜现场",
+      "url": "https://www.ksby.com/san-luis-obispo/san-luis-obispo-community-holds-vigil-honoring-new-york-chef-killed-on-subway",
+      "date": "2026-12-10",
+      "date_kind": "published",
+      "event_date": "2026-12-09",
+      "format": "新闻报道与视频",
+      "checked_at": "2026-12-11T14:53:54.841323+00:00",
+      "source_records": [
+        "site-data.json:timeline:support-san-luis-obispo-vigil-20261209"
+      ]
     }
   ]
 }

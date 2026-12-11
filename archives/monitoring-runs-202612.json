@@ -69682,6 +69682,35 @@
           "result": "NYC Dec11/12 and LA Dec12 details or original announcements insufficiently verified; not published."
         }
       }
+    },
+    {
+      "run_type": "user_requested_activity_links",
+      "attempted_at": "2026-12-07T23:13:08.683358Z",
+      "completed_at": "2026-12-07T23:13:08.683358Z",
+      "status": "partial",
+      "scope_tabs": [
+        "thanks"
+      ],
+      "tabs": {
+        "thanks": {
+          "status": "partial",
+          "checked_at": "2026-12-07T23:13:08.683358Z",
+          "added_ids": [],
+          "updated_ids": [
+            "chicago-rally-20261205",
+            "montclair-vigil-20261215"
+          ],
+          "checked_urls": [
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://www.mobilize.us/aapinewjersey/event/1084396/",
+            "https://chicagochinesetimes.com/2026/12/05/华人怒吼：我们只想平安回家！纽约华裔厨师梁杰/",
+            "https://www.bostonorange.com/2026/12/blog-post_07.html",
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/"
+          ],
+          "note": "补芝加哥公开报道链接；活动链接全部上移标题下；增加即将举行与已举行直接入口，已举行深链接自动展开。新泽西官方报名页200及结构化UTC时间确认12/15 19:30–21:00 EST，替换为组织canonical报名链接并消除旧时间冲突提示。Boston/Bellevue/Chicago原页HTTP 200且正文对应活动，其他旧活动事实与帖子计数不刷新。"
+        }
+      },
+      "note": "8场活动均有公开链接；纠正缺失链接、入口不明显和新泽西时间冲突。仅核查相关活动入口，未执行全站监测。"
     }
   ]
 }
