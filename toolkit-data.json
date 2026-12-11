@@ -1255,6 +1255,36 @@
       "published_at": "2026-12-08T10:53:52Z",
       "views_snapshot": 4287,
       "metrics_checked_at": "2026-12-08T11:09:06.487600+00:00"
+    },
+    {
+      "id": "cbs-city-hall-vigil-20261210",
+      "city": "纽约 · New York",
+      "publisher": "CBS News",
+      "title_zh": "纽约市政厅烛光守夜",
+      "url": "https://www.cbsnews.com/newyork/news/jacky-liang-subway-attack-teen-suspects-court/",
+      "date": "2026-12-10",
+      "date_kind": "published",
+      "event_date": "2026-12-10",
+      "format": "新闻报道",
+      "checked_at": "2026-12-11T08:51:11.244016+00:00",
+      "source_records": [
+        "site-data.json:thanks.activities:manhattan-yecao-vigil-20261210"
+      ]
+    },
+    {
+      "id": "dailyprincetonian-campus-vigil-20261209",
+      "city": "普林斯顿 · New Jersey",
+      "publisher": "The Daily Princetonian",
+      "title_zh": "普林斯顿校园守夜现场报道",
+      "url": "https://www.dailyprincetonian.com/article/2026/12/princeton-news-stlife-asian-american-student-association-chinese-chef-killed-nyc",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-09",
+      "format": "新闻报道",
+      "checked_at": "2026-12-11T11:46:48.636026+00:00",
+      "source_records": [
+        "site-data.json:thanks.activities:princeton-campus-vigil-20261209"
+      ]
     }
   ]
 }

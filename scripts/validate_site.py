@@ -157,7 +157,11 @@ for petition in petitions:
     require(count is None or (type(count) is int and count >= 0), pid + ': invalid signature count')
     goal = petition.get('signature_goal')
     require(goal is None or (type(goal) is int and goal > 0), pid + ': invalid signature goal')
-    timestamp(petition['signatures_checked_at'], pid)
+    if count is None:
+        require(petition.get('signatures_checked_at') is None, pid + ': unknown count has an observation timestamp')
+        timestamp(petition.get('source_verified_at'), pid + ': source verification')
+    else:
+        timestamp(petition['signatures_checked_at'], pid)
     require(petition['status'] in ('open', 'closed'), pid + ': invalid petition status')
     relevance = petition.get('relevance', {})
     require(bool(relevance.get('label')) and bool(relevance.get('detail')) and bool(relevance.get('evidence_urls')), pid + ': missing current demand relevance')
@@ -245,7 +249,16 @@ for case in cases:
         rid = rebuttal['id']
         response_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', rebuttal['url'])
         require(bool(response_match) and response_match.group(1).lower() == rebuttal['author_handle'].lower(), 'Rebuttal author/URL mismatch: ' + rid)
-        require(match.group(2) in (rebuttal.get('quoted_status'), rebuttal.get('replying_to_status')), 'Rebuttal lacks a direct reply/quote relationship: ' + rid)
+        direct_response = match.group(2) in (rebuttal.get('quoted_status'), rebuttal.get('replying_to_status'))
+        explicit_case_response = (
+            rebuttal.get('relationship_type') == 'explicit_case_response'
+            and rebuttal.get('related_case_id') == cid
+            and rebuttal.get('selection_basis') == 'verified_public_official_explicitly_addresses_case'
+            and bool(rebuttal.get('identity_evidence_urls'))
+            and bool(rebuttal.get('verification', {}).get('relationship_method'))
+            and bool(rebuttal.get('verification', {}).get('text_sha256'))
+        )
+        require(direct_response or explicit_case_response, 'Rebuttal lacks a verified relationship to the case: ' + rid)
         selected_reply = rebuttal.get('selection_basis') == 'user_requested_phrase_match'
         require(rebuttal['url'] in evidence and (bool(rebuttal.get('identity_evidence_urls')) or selected_reply), 'Rebuttal lacks original/identity evidence: ' + rid)
         require(all(url in evidence for url in rebuttal.get('identity_evidence_urls', [])), 'Unregistered rebuttal identity source: ' + rid)

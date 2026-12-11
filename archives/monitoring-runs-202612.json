@@ -69596,6 +69596,92 @@
           "result": "Seven original petition demands inspected. Some organizer update modules unavailable; counts and original metrics timestamps retained."
         }
       }
+    },
+    {
+      "run_type": "user_requested_local_actions",
+      "attempted_at": "2026-12-07T22:42:00Z",
+      "completed_at": "2026-12-07T22:55:09.020820Z",
+      "status": "partial",
+      "scope_tabs": [
+        "thanks"
+      ],
+      "tabs": {
+        "thanks": {
+          "status": "partial",
+          "checked_at": "2026-12-07T22:55:09.020820Z",
+          "added_ids": [
+            "boston-vigil-20261212",
+            "bellevue-rally-20261212",
+            "montclair-vigil-20261215",
+            "monterey-march-20261206",
+            "monterey-memorial-20261206",
+            "sf-vigil-20261205",
+            "nyc-march-20261205",
+            "chicago-rally-20261205"
+          ],
+          "updated_ids": [],
+          "checked_urls": [
+            "https://www.bostonorange.com/2026/12/blog-post_07.html",
+            "https://www.cacaboston.org/us/history/",
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://aapinewjersey.org/events-cal/category/advocacy/list/",
+            "https://www.protestusa.com/events/245913",
+            "https://x.com/cunzhuzheng/status/2129824498539237778",
+            "https://bsky.app/profile/alfredtwu.com/post/3n3vu47pdes25",
+            "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
+            "https://x.com/bett_yu/status/2129627840480158167",
+            "https://www.pixnoy.com/profile/cmsusanzhuang/",
+            "https://c-r-n.com/News/2/65245.html",
+            "https://x.com/ycinnewyork/status/2129297460233408865",
+            "https://chicagochinesetimes.com/2026/12/05/华人怒吼：我们只想平安回家！纽约华裔厨师梁杰/",
+            "https://www.azchinesenews1.com/static/content/XW/2026-12-05/1579002274642173952.html"
+          ],
+          "note": "用户要求新增各地活动目录：3项已公布活动、5场已举行活动，7城市；新增城市筛选、当地时区、组织者与公告入口。NJ官方详情与日历时间冲突，显示报名确认；Boston主办海报由Boston Orange转载，未取得精确Facebook原帖；Bellevue为当地电台公告，公园内集合点未列。没有刷新跨社群帖文和计数。"
+        }
+      },
+      "note": "新增各地游行与集会目录；海报同步增加功能说明。其他五页事实与计数保持原观察时间。",
+      "source_checks": {
+        "verified_past": {
+          "urls": [
+            "https://www.bostonorange.com/2026/12/blog-post_07.html",
+            "https://www.cacaboston.org/us/history/",
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://aapinewjersey.org/events-cal/category/advocacy/list/",
+            "https://www.protestusa.com/events/245913",
+            "https://x.com/cunzhuzheng/status/2129824498539237778",
+            "https://bsky.app/profile/alfredtwu.com/post/3n3vu47pdes25",
+            "https://asamnews.com/2026/12/06/new-york-and-san-francisco-gather-to-honor-brooklyn-chef-and-call-for-safer-communities/",
+            "https://x.com/bett_yu/status/2129627840480158167",
+            "https://www.pixnoy.com/profile/cmsusanzhuang/",
+            "https://c-r-n.com/News/2/65245.html",
+            "https://x.com/ycinnewyork/status/2129297460233408865",
+            "https://chicagochinesetimes.com/2026/12/05/华人怒吼：我们只想平安回家！纽约华裔厨师梁杰/",
+            "https://www.azchinesenews1.com/static/content/XW/2026-12-05/1579002274642173952.html"
+          ],
+          "result": "NYC/SF/Chicago/Monterey Park date, time, location and actual occurrence verified; Monterey memorial and march kept separate."
+        },
+        "upcoming": {
+          "urls": [
+            "https://www.bostonorange.com/2026/12/blog-post_07.html",
+            "https://www.cacaboston.org/us/history/",
+            "https://chineseradioseattle.com/2026/12/07/jacky-liang-jiecai-subway-attack-protest/",
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://aapinewjersey.org/events-cal/category/advocacy/list/",
+            "https://www.protestusa.com/events/245913",
+            "https://x.com/cunzhuzheng/status/2129824498539237778"
+          ],
+          "result": "NJ indexed official announcement verified but time conflict unresolved. Boston organizer flyer inspected in named local report. Bellevue local radio announcement read; original organizer page not located."
+        },
+        "pending": {
+          "urls": [
+            "https://www.instagram.com/comrademohammed/p/Dgpir0IThcP/",
+            "https://thenewsren.com/assets/story-zh-our-lives-matter-too-ten-thousand-rally-in-new-york-to-demand-justice-for-the-slain-liang-jiecai"
+          ],
+          "result": "NYC Dec11/12 and LA Dec12 details or original announcements insufficiently verified; not published."
+        }
+      }
     }
   ]
 }
