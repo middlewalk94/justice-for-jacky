@@ -69711,6 +69711,46 @@
         }
       },
       "note": "8场活动均有公开链接；纠正缺失链接、入口不明显和新泽西时间冲突。仅核查相关活动入口，未执行全站监测。"
+    },
+    {
+      "run_type": "user_requested_activity_contacts",
+      "attempted_at": "2026-12-07T23:15:00Z",
+      "completed_at": "2026-12-07T23:19:30.749885Z",
+      "status": "partial",
+      "scope_tabs": [
+        "thanks"
+      ],
+      "tabs": {
+        "thanks": {
+          "status": "partial",
+          "checked_at": "2026-12-07T23:19:30.749885Z",
+          "added_ids": [],
+          "updated_ids": [
+            "boston-vigil-20261212",
+            "bellevue-rally-20261212",
+            "montclair-vigil-20261215",
+            "sf-vigil-20261205",
+            "nyc-march-20261205",
+            "chicago-rally-20261205"
+          ],
+          "checked_urls": [
+            "https://www.cahf.us/contact",
+            "https://www.uhub.ngo/about-us",
+            "https://ucawa.org/contact-us",
+            "https://www.mobilize.us/aapinewjersey/event/1084396/",
+            "https://aapinewjersey.org/event/vigil-and-upstander-training-in-memory-of-jacky-jie-cai-liang/",
+            "https://aapinewjersey.org/about-us/contact-us/",
+            "https://www.youtube.com/watch?v=l_-4CXLfjO4",
+            "https://www.savecantonese.org/about",
+            "https://council.nyc.gov/susan-zhuang/",
+            "https://ucausa.org/contact/",
+            "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzg1EI1rEiTbtkz4KtfCWphD94Fzi0eMMMQwFSqtoWuWGS7jsxfNU73kgc5Mwglj35EPM63kYD-050Ze2TQ-gAwYMhD_ZwOLSgjzn2wOMQ7sNhTcrvPOIrYGKQtcD9a1jM2THFndai2-wZPj1MKRo-3tCRegTXYd5ErQwu2ZM05r37v7kltari/s1600/Jacky%20Liang%20Candelight%20Vigil%202.jpg",
+            "https://www.bostonorange.com/2026/12/blog-post_07.html"
+          ],
+          "note": "为6场活动新增参与/联系区，共14个入口（含原报名入口重新分组）；报名、通用咨询和社群动态分开标注。Boston更新版海报改15:00并保留旧安排。Monterey两场无具名可核实组织者；CACA官网406、Save Cantonese占位表单未使用，Instagram身份由机构自发YouTube链接确认但未确认私信功能。未刷新其他活动和X计数。"
+        }
+      },
+      "note": "仅维护活动参与入口和公开机构联系，不代表全站新一轮监测。无报名、发送邮件、电话或表单提交。"
     }
   ]
 }

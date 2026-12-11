@@ -1300,6 +1300,36 @@
       "source_records": [
         "site-data.json:timeline:support-san-luis-obispo-vigil-20261209"
       ]
+    },
+    {
+      "id": "qiaobao-queens-diversity-vigil-20261210",
+      "city": "纽约皇后区 · New York",
+      "publisher": "侨报",
+      "title_zh": "杰克逊高地多族裔烛光悼念现场",
+      "url": "https://www.qiaobaous.com/article/219894.html",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-10",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-11T17:51:12.476663+00:00",
+      "source_records": [
+        "site-data.json:timeline:organizations-jackson-heights-vigil-20261210"
+      ]
+    },
+    {
+      "id": "phil-wong-queens-vigil-20261211",
+      "city": "纽约皇后区 · New York",
+      "publisher": "Phil Wong",
+      "title_zh": "Phil Wong记录杰克逊高地悼念现场",
+      "url": "https://x.com/PhilWongNYC/status/2131381290762973407",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-10",
+      "format": "X现场原帖与照片",
+      "checked_at": "2026-12-11T17:52:47.522128+00:00",
+      "source_records": [
+        "site-data.json:posts:2131381290762973407"
+      ]
     }
   ]
 }
