@@ -1502,18 +1502,87 @@
     },
     {
       "id": "abc7-harlem-unity-20261212",
-      "city": "纽约 · Harlem",
+      "city": "纽约 · Harlem／曼哈顿",
       "publisher": "ABC7 / WABC",
-      "title_zh": "Harlem跨社群纪念活动报道",
+      "title_zh": "Harlem与曼哈顿纪念活动报道",
       "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
       "date": "2026-12-12",
       "date_kind": "published",
       "event_date": "2026-12-12",
       "format": "新闻报道",
-      "checked_at": "2026-12-12T17:59:35.533432+00:00",
+      "checked_at": "2026-12-12T21:01:39.506789+00:00",
       "source_records": [
         "harlem-nan-unity-20261212",
-        "organizations-harlem-nan-unity-20261212"
+        "organizations-harlem-nan-unity-20261212",
+        "organizations-manhattan-cityhall-memorial-20261212",
+        "manhattan-memorial-20261212"
+      ],
+      "history": [
+        {
+          "id": "abc7-harlem-unity-20261212",
+          "city": "纽约 · Harlem",
+          "publisher": "ABC7 / WABC",
+          "title_zh": "Harlem跨社群纪念活动报道",
+          "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+          "date": "2026-12-12",
+          "date_kind": "published",
+          "event_date": "2026-12-12",
+          "format": "新闻报道",
+          "checked_at": "2026-12-12T17:59:35.533432+00:00",
+          "source_records": [
+            "harlem-nan-unity-20261212",
+            "organizations-harlem-nan-unity-20261212"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wcvb-boston-memorial-20261212",
+      "city": "波士顿",
+      "publisher": "WCVB",
+      "title_zh": "波士顿公园纪念集会报道",
+      "url": "https://www.wcvb.com/article/jacky-liang-boston-common-vigil-march-saturday/74684231",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-12T21:01:39.603366+00:00",
+      "source_records": [
+        "organizations-boston-memorial-20261212",
+        "boston-vigil-20261212"
+      ]
+    },
+    {
+      "id": "sfchronicle-ccba-union-square-20261212",
+      "city": "旧金山",
+      "publisher": "San Francisco Chronicle / Yahoo",
+      "title_zh": "中华总会馆至联合广场纪念行动",
+      "url": "https://www.yahoo.com/news/videos/f-protesters-rally-honor-jacky-191806898.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场视频",
+      "checked_at": "2026-12-12T21:02:44.169583+00:00",
+      "source_records": [
+        "organizations-sf-ccba-union-square-20261212",
+        "sf-ccba-union-square-march-20261212"
+      ]
+    },
+    {
+      "id": "citynews-montreal-two-memorials-20261212",
+      "city": "蒙特利尔",
+      "publisher": "CityNews Montreal",
+      "title_zh": "蒙特利尔两场纪念活动现场采访",
+      "url": "https://montreal.citynews.ca/2026/12/12/montreal-memorials-chinese-immigrant-attacked-nyc/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-12T21:03:25.575003+00:00",
+      "source_records": [
+        "organizations-montreal-two-memorials-20261212",
+        "montreal-chinatown-memorial-20261212",
+        "montreal-bethune-memorial-20261212"
       ]
     }
   ]
