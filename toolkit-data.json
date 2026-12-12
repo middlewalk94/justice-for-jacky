@@ -1345,6 +1345,21 @@
       "source_records": [
         "organizations-jackson-heights-vigil-20261210"
       ]
+    },
+    {
+      "id": "abc7-family-court-supporters-20261211",
+      "city": "纽约 · Brooklyn",
+      "publisher": "ABC7 / WABC",
+      "title_zh": "12月11日家庭法院外声援：现场报道与标语",
+      "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-11",
+      "format": "现场视频与采访",
+      "checked_at": "2026-12-11T23:50:25.082721+00:00",
+      "source_records": [
+        "justice-family-court-20261211"
+      ]
     }
   ]
 }
