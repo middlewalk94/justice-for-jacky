@@ -2392,5 +2392,82 @@
     "ko": "서명 수 비공개",
     "ja": "署名数は非公開",
     "vi": "Số chữ ký chưa được công bố"
+  },
+  "活动公告 / 参与信息 ↗": {
+    "en": "Event announcement / Participation details ↗",
+    "zh-Hant": "活動公告 / 參與資訊 ↗",
+    "ko": "행사 공지 / 참여 안내 ↗",
+    "ja": "イベント告知 / 参加案内 ↗",
+    "vi": "Thông báo sự kiện / Thông tin tham gia ↗"
+  },
+  "NAN 活动原帖 ↗": {
+    "en": "NAN original event post ↗",
+    "zh-Hant": "NAN 活動原帖 ↗",
+    "ko": "NAN 행사 원문 게시물 ↗",
+    "ja": "NAN イベント告知の元の投稿 ↗",
+    "vi": "Bài đăng gốc về sự kiện của NAN ↗"
+  },
+  "NAN 官方活动说明 ↗": {
+    "en": "NAN official event information ↗",
+    "zh-Hant": "NAN 官方活動說明 ↗",
+    "ko": "NAN 공식 행사 안내 ↗",
+    "ja": "NAN 公式イベント案内 ↗",
+    "vi": "Thông tin sự kiện chính thức của NAN ↗"
+  },
+  "发布者活动原帖 ↗": {
+    "en": "Original event announcement ↗",
+    "zh-Hant": "發布者活動原帖 ↗",
+    "ko": "게시자의 행사 원문 게시물 ↗",
+    "ja": "発信者によるイベント告知の元の投稿 ↗",
+    "vi": "Bài đăng gốc thông báo sự kiện ↗"
+  },
+  "NYCInFocus 现场报道 ↗": {
+    "en": "NYCInFocus on-site report ↗",
+    "zh-Hant": "NYCInFocus 現場報導 ↗",
+    "ko": "NYCInFocus 현장 보도 ↗",
+    "ja": "NYCInFocus 現地報道 ↗",
+    "vi": "Bản tin tại hiện trường của NYCInFocus ↗"
+  },
+  "联合主办方最新流程与路线 ↗": {
+    "en": "Co-organizer’s latest schedule and route ↗",
+    "zh-Hant": "聯合主辦方最新流程與路線 ↗",
+    "ko": "공동 주최 측의 최신 일정 및 경로 ↗",
+    "ja": "共同主催者による最新の予定とルート ↗",
+    "vi": "Lịch trình và tuyến đường mới nhất từ đơn vị đồng tổ chức ↗"
+  },
+  "ACLU Hawaiʻi 活动说明 ↗": {
+    "en": "ACLU Hawaiʻi event information ↗",
+    "zh-Hant": "ACLU Hawaiʻi 活動說明 ↗",
+    "ko": "ACLU Hawaiʻi 행사 안내 ↗",
+    "ja": "ACLU Hawaiʻi イベント案内 ↗",
+    "vi": "Thông tin sự kiện của ACLU Hawaiʻi ↗"
+  },
+  "ABC7 现场采访与共同乘车报道 ↗": {
+    "en": "ABC7 interviews and solidarity transit ride report ↗",
+    "zh-Hant": "ABC7 現場採訪與共同乘車報導 ↗",
+    "ko": "ABC7 현장 인터뷰 및 연대 지하철 탑승 보도 ↗",
+    "ja": "ABC7 現地インタビューと連帯の地下鉄乗車の報道 ↗",
+    "vi": "Phỏng vấn và bản tin của ABC7 về chuyến đi tàu thể hiện đoàn kết ↗"
+  },
+  "现场报道与影像": {
+    "en": "On-site reporting and footage",
+    "zh-Hant": "現場報導與影像",
+    "ko": "현장 보도 및 영상",
+    "ja": "現地報道と映像",
+    "vi": "Bản tin và hình ảnh tại hiện trường"
+  },
+  "庭审报道（美联社及NBC现场报道）": {
+    "en": "Court coverage (AP and NBC on-site reporting)",
+    "zh-Hant": "庭審報導（美聯社及NBC現場報導）",
+    "ko": "법정 보도(AP 및 NBC 현장 취재)",
+    "ja": "審理の報道（AP通信・NBC現地取材）",
+    "vi": "Tin phiên tòa (AP và NBC đưa tin tại hiện trường)"
+  },
+  "视频事实核查（附文字摘要）": {
+    "en": "Video fact-check (with text summary)",
+    "zh-Hant": "影片事實查核（附文字摘要）",
+    "ko": "영상 팩트체크(텍스트 요약 포함)",
+    "ja": "動画のファクトチェック（文章要約付き）",
+    "vi": "Kiểm chứng thông tin bằng video (kèm tóm tắt bằng văn bản)"
   }
 }

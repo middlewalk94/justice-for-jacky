@@ -1391,6 +1391,38 @@
         "organizations-philadelphia-safety-vigil-20261211",
         "philadelphia-community-vigil-20261211"
       ]
+    },
+    {
+      "id": "nycinfocus-brooklyn-vigil-20261211",
+      "city": "纽约／布鲁克林",
+      "publisher": "NYCInFocus",
+      "title_zh": "布鲁克林邻里烛光守夜，纪念梁杰才",
+      "url": "https://nycinfocus.com/2026/12/11/brooklyn-remembers-jacky-liang-candlelight-vigil-december-11-2026/",
+      "date": "2026-12-11",
+      "date_kind": "event",
+      "event_date": "2026-12-11",
+      "format": "现场报道与影像",
+      "checked_at": "2026-12-12T09:01:46.174214+00:00",
+      "source_records": [
+        "organizations-brooklyn-neighborhood-vigil-20261211",
+        "brooklyn-immigrant-children-vigil-20261211"
+      ]
+    },
+    {
+      "id": "abc7la-unity-train-20261211",
+      "city": "洛杉矶",
+      "publisher": "ABC7 Los Angeles / KABC",
+      "title_zh": "洛杉矶跨社群领袖共同搭乘地铁，呼吁安全与团结",
+      "url": "https://abc7.com/post/deadly-subway-attack-nyc-chef-jacky-liang-sparks-calls-unity-among-los-angeles-community-leaders/20149452/",
+      "date": "2026-12-11",
+      "date_kind": "event",
+      "event_date": "2026-12-11",
+      "format": "现场报道与影像",
+      "checked_at": "2026-12-12T09:04:13.200918+00:00",
+      "source_records": [
+        "organizations-la-black-asian-unity-20261211",
+        "la-black-asian-unity-20261211"
+      ]
     }
   ]
 }
