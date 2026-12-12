@@ -253,7 +253,10 @@ for case in cases:
         explicit_case_response = (
             rebuttal.get('relationship_type') == 'explicit_case_response'
             and rebuttal.get('related_case_id') == cid
-            and rebuttal.get('selection_basis') == 'verified_public_official_explicitly_addresses_case'
+            and rebuttal.get('selection_basis') in {
+                'verified_public_official_explicitly_addresses_case',
+                'verified_public_figure_explicitly_addresses_case',
+            }
             and bool(rebuttal.get('identity_evidence_urls'))
             and bool(rebuttal.get('verification', {}).get('relationship_method'))
             and bool(rebuttal.get('verification', {}).get('text_sha256'))

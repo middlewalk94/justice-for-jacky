@@ -1375,6 +1375,22 @@
       "source_records": [
         "organizations-la-black-asian-unity-20261211"
       ]
+    },
+    {
+      "id": "6abc-philadelphia-vigil-20261211",
+      "city": "费城",
+      "publisher": "6abc / WPVI",
+      "title_zh": "费城安全会议与烛光守夜现场",
+      "url": "https://6abc.com/post/community-safety-meeting-held-philadelphias-chinatown-wake-deadly-nyc-subway-beating-jie-cai-jackie-liang/20147811/",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-11",
+      "format": "现场视频与采访",
+      "checked_at": "2026-12-12T06:01:10.323776+00:00",
+      "source_records": [
+        "organizations-philadelphia-safety-vigil-20261211",
+        "philadelphia-community-vigil-20261211"
+      ]
     }
   ]
 }
