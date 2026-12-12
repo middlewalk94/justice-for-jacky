@@ -1499,6 +1499,22 @@
         "organizations-princeton-aasa-vigil-20261209",
         "princeton-campus-vigil-20261209"
       ]
+    },
+    {
+      "id": "abc7-harlem-unity-20261212",
+      "city": "纽约 · Harlem",
+      "publisher": "ABC7 / WABC",
+      "title_zh": "Harlem跨社群纪念活动报道",
+      "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-12T17:59:35.533432+00:00",
+      "source_records": [
+        "harlem-nan-unity-20261212",
+        "organizations-harlem-nan-unity-20261212"
+      ]
     }
   ]
 }
