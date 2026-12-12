@@ -1360,6 +1360,21 @@
       "source_records": [
         "justice-family-court-20261211"
       ]
+    },
+    {
+      "id": "nbcla-unity-gathering-20261211",
+      "city": "洛杉矶",
+      "publisher": "NBC Los Angeles",
+      "title_zh": "黑人与亚裔共同声援：现场视频与采访",
+      "url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-asian-black/3981951/",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-11",
+      "format": "现场视频与采访",
+      "checked_at": "2026-12-12T02:58:01.374796+00:00",
+      "source_records": [
+        "organizations-la-black-asian-unity-20261211"
+      ]
     }
   ]
 }
