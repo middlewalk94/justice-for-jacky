@@ -27,6 +27,66 @@
   ],
   "rally_signs": [
     {
+      "id": "rally-sign-12",
+      "src": "assets/toolkit/rally-signs/sign-12.jpg",
+      "width": 905,
+      "height": 1280,
+      "description": "Soft on crime. Hard on victims. The road to lawlessness.",
+      "origin": "user_supplied",
+      "source_filename": "Photo 1.jpg",
+      "sha256": "52b2bd0184e95c9fedc04fa706caaf481c650624efaeeca3bc6e89459c06b7b9"
+    },
+    {
+      "id": "rally-sign-13",
+      "src": "assets/toolkit/rally-signs/sign-13.jpg",
+      "width": 905,
+      "height": 1280,
+      "description": "Mercy to the guilty. Who’s the next victim? You? Your family?",
+      "origin": "user_supplied",
+      "source_filename": "Photo 2.jpg",
+      "sha256": "b4b46a5ff7741318b1af9d3ac76b4b0f5fb5a201c88deb4f4e595d705003aba4"
+    },
+    {
+      "id": "rally-sign-14",
+      "src": "assets/toolkit/rally-signs/sign-14.jpg",
+      "width": 905,
+      "height": 1280,
+      "description": "Catch and release. Who’s the next victim? You? Your family?",
+      "origin": "user_supplied",
+      "source_filename": "Photo 3.jpg",
+      "sha256": "83f27159e63adf7d8d6b83074147dfa31cfcb2a6e3e195c309627ee1deda4b06"
+    },
+    {
+      "id": "rally-sign-15",
+      "src": "assets/toolkit/rally-signs/sign-15.jpg",
+      "width": 1280,
+      "height": 853,
+      "description": "Jacky’s Law — In honor of Jacky Liang. Transit safety: night patrols at transit stations; tougher penalties for transit assaults. Adult crime, adult trial: keep murder cases in criminal court; secure custody to prevent reoffending. No catch & release for repeat violent offenders; let judges weigh public safety in bail decisions. Stop school violence: serious school assaults — expulsion & prosecution; protect students & teachers.",
+      "origin": "user_supplied",
+      "source_filename": "Photo 4.jpg",
+      "sha256": "fed22ab78b86e2ea3ba8377ebce4490ef07f8d4723230d9fae3a3545272c3375"
+    },
+    {
+      "id": "rally-sign-16",
+      "src": "assets/toolkit/rally-signs/sign-16.jpg",
+      "width": 1280,
+      "height": 853,
+      "description": "Murder is never a minor offense.",
+      "origin": "user_supplied",
+      "source_filename": "Photo 5.jpg",
+      "sha256": "7f8561d6315dd494580d5ca2fc952716d1ae303009763057c15280f58cb53608"
+    },
+    {
+      "id": "rally-sign-17",
+      "src": "assets/toolkit/rally-signs/sign-17.jpg",
+      "width": 1280,
+      "height": 964,
+      "description": "This is who you voted for. Compassion for killers. Silence for victims. Does justice have a skin color?",
+      "origin": "user_supplied",
+      "source_filename": "Photo 6.jpg",
+      "sha256": "63f5f42d858a3c481b0cfde5eb5f68f25726866d7adf92de489c8c3c70b5cb03"
+    },
+    {
       "id": "rally-sign-1",
       "src": "assets/toolkit/rally-signs/sign-1.jpg",
       "width": 1280,
