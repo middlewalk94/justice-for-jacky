@@ -2469,5 +2469,19 @@
     "ko": "영상 팩트체크(텍스트 요약 포함)",
     "ja": "動画のファクトチェック（文章要約付き）",
     "vi": "Kiểm chứng thông tin bằng video (kèm tóm tắt bằng văn bản)"
+  },
+  "主办方路线与流程 ↗": {
+    "en": "Organizer’s route and program ↗",
+    "zh-Hant": "主辦方路線與流程 ↗",
+    "ko": "주최 측 경로·진행 안내 ↗",
+    "ja": "主催者のルート・進行案内 ↗",
+    "vi": "Lộ trình và chương trình từ ban tổ chức ↗"
+  },
+  "主办方报名 / 最新流程 ↗": {
+    "en": "Organizer registration / Latest program ↗",
+    "zh-Hant": "主辦方報名 / 最新流程 ↗",
+    "ko": "주최 측 등록 / 최신 진행 안내 ↗",
+    "ja": "主催者の参加登録／最新の進行案内 ↗",
+    "vi": "Đăng ký với ban tổ chức / Chương trình mới nhất ↗"
   }
 }

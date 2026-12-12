@@ -1483,6 +1483,22 @@
         "organizations-la-black-asian-unity-20261211",
         "la-black-asian-unity-20261211"
       ]
+    },
+    {
+      "id": "paw-princeton-vigil-20261209",
+      "city": "普林斯顿",
+      "publisher": "Princeton Alumni Weekly",
+      "title_zh": "普林斯顿校园守夜：现场照片与采访",
+      "url": "https://paw.princeton.edu/article/vigil-jacky-liang-brings-together-princetons-asian-american-students",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-09",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-12T12:03:56.858432+00:00",
+      "source_records": [
+        "organizations-princeton-aasa-vigil-20261209",
+        "princeton-campus-vigil-20261209"
+      ]
     }
   ]
 }
