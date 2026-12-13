@@ -2369,6 +2369,126 @@
       "source_records": [
         "site-data.json:media_coverage:wsoc-dec12-charlotte-community-vigil"
       ]
+    },
+    {
+      "id": "rally-bostoncom-dec13-boston-memorial-field",
+      "city": "波士顿",
+      "publisher": "Boston.com",
+      "title_zh": "波士顿集会以默哀与游行纪念梁杰才",
+      "url": "https://www.boston.com/news/local-news/2026/12/13/demonstrators-gather-downtown-to-mourn-chinese-chef-fatally-attacked-on-new-york-subway/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:04:22.991343Z",
+      "source_records": [
+        "site-data.json:media_coverage:bostoncom-dec13-boston-memorial-field"
+      ]
+    },
+    {
+      "id": "rally-wbur-dec13-boston-vigil-field",
+      "city": "波士顿",
+      "publisher": "WBUR",
+      "title_zh": "波士顿民众：把悲伤化为行动",
+      "url": "https://www.wbur.org/news/2026/12/13/jacky-liang-boston-rally-vigil-memorial",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:05:11.072521Z",
+      "source_records": [
+        "site-data.json:media_coverage:wbur-dec13-boston-vigil-field"
+      ]
+    },
+    {
+      "id": "rally-wunc-dec13-raleigh-cary-vigils",
+      "city": "罗利／凯瑞",
+      "publisher": "WUNC",
+      "title_zh": "罗利与凯瑞纪念活动：追责、安全与跨社群团结",
+      "url": "https://www.wunc.org/triangle/2026-12-13/jacky-liang-rally-raleigh-vigil-cary",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:05:11.572854Z",
+      "source_records": [
+        "site-data.json:media_coverage:wunc-dec13-raleigh-cary-vigils"
+      ]
+    },
+    {
+      "id": "rally-cqcb-dec13-brooklyn-memorial-interview",
+      "city": "纽约",
+      "publisher": "上游新闻",
+      "title_zh": "布鲁克林追思会：参与者讲述鲜花、合唱与跨族裔声援",
+      "url": "https://www.cqcb.com/news/16/2026-12-13/6273812.html",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:05:11.618904Z",
+      "source_records": [
+        "site-data.json:media_coverage:cqcb-dec13-brooklyn-memorial-interview"
+      ]
+    },
+    {
+      "id": "rally-fox13seattle-dec12-bellevue-seattle-rallies",
+      "city": "西雅图／贝尔维尤",
+      "publisher": "FOX 13 Seattle",
+      "title_zh": "贝尔维尤与西雅图集会呼吁安全与跨社群支持",
+      "url": "https://www.fox13seattle.com/news/rally-bellevue-seattle-jacky-liang",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:09:13.514539Z",
+      "source_records": [
+        "site-data.json:media_coverage:fox13seattle-dec12-bellevue-seattle-rallies"
+      ]
+    },
+    {
+      "id": "rally-ksl-dec12-salt-lake-vigil-field",
+      "city": "盐湖城",
+      "publisher": "KSL",
+      "title_zh": "盐湖城市立图书馆外举行纪念集会",
+      "url": "https://www.ksl.com/article/51651629/crowd-gathers-outside-of-salt-lake-library-to-rally-in-honor-of-chinese-chef-killed-in-new-york",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:10:32.136814Z",
+      "source_records": [
+        "site-data.json:media_coverage:ksl-dec12-salt-lake-vigil-field"
+      ]
+    },
+    {
+      "id": "rally-cbscolorado-dec12-denver-memorial-video",
+      "city": "丹佛",
+      "publisher": "CBS Colorado",
+      "title_zh": "丹佛民众在州议会集会纪念梁杰才",
+      "url": "https://www.cbsnews.com/colorado/video/denver-residents-gather-to-call-for-justice-after-deadly-attack-on-new-york-subway/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "视频报道",
+      "checked_at": "2026-12-13T18:09:13.567612Z",
+      "source_records": [
+        "site-data.json:media_coverage:cbscolorado-dec12-denver-memorial-video"
+      ]
+    },
+    {
+      "id": "rally-ctnewsjunkie-dec12-hartford-rally-field",
+      "city": "哈特福德",
+      "publisher": "CT News Junkie",
+      "title_zh": "哈特福德集会后游行至宪法广场",
+      "url": "https://ctnewsjunkie.com/2026/12/12/hartford-protesters-demand-justice-for-chinese-chef-jacky-liang/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T18:11:56.794803Z",
+      "source_records": [
+        "site-data.json:media_coverage:ctnewsjunkie-dec12-hartford-rally-field"
+      ]
     }
   ]
 }
