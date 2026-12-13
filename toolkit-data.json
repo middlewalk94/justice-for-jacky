@@ -1833,6 +1833,150 @@
       "source_records": [
         "nbcla-dec12-socal-rallies-held"
       ]
+    },
+    {
+      "id": "citynews-toronto-rally-20261212",
+      "city": "多伦多",
+      "publisher": "CityNews Toronto",
+      "title_zh": "多伦多纪念集会与参与者采访",
+      "url": "https://toronto.citynews.ca/2026/12/12/hundreds-gather-in-toronto-to-remember-jacky-liang-chinese-chef-killed-in-new-york-subway-attack/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与视频",
+      "checked_at": "2026-12-13T06:06:58.159619+00:00",
+      "source_records": [
+        "organizations-toronto-rally-20261212",
+        "toronto-rally-20261212"
+      ]
+    },
+    {
+      "id": "gsm-san-diego-rally-20261212",
+      "city": "圣地亚哥",
+      "publisher": "GSM Global",
+      "title_zh": "圣地亚哥海滨公园纪念集会照片",
+      "url": "https://gsmglobalnews.com/article/d20261212-liangsandiego1.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:06:58.470746+00:00",
+      "source_records": [
+        "organizations-san-diego-rally-20261212",
+        "san-diego-planning-20261212"
+      ]
+    },
+    {
+      "id": "cbc-winnipeg-memorial-20261212",
+      "city": "温尼伯",
+      "publisher": "CBC News",
+      "title_zh": "温尼伯社区中心纪念集会与摄影",
+      "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-chinese-community-rallies-nyc-subway-attack-9.7459195",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:09:30.041821+00:00",
+      "source_records": [
+        "organizations-winnipeg-rally-20261212",
+        "winnipeg-memorial-20261212"
+      ]
+    },
+    {
+      "id": "citynews-winnipeg-memorial-20261212",
+      "city": "温尼伯",
+      "publisher": "CityNews Winnipeg",
+      "title_zh": "温尼伯居民献花留言与现场采访",
+      "url": "https://winnipeg.citynews.ca/2026/12/12/winnipeg-chinese-community-comes-together-to-honour-and-remember-jacky-liang-killed-in-new-york/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:09:31.322914+00:00",
+      "source_records": [
+        "organizations-winnipeg-rally-20261212",
+        "winnipeg-memorial-20261212"
+      ]
+    },
+    {
+      "id": "houstonchronicle-rally-20261212",
+      "city": "休斯顿",
+      "publisher": "Houston Chronicle",
+      "title_zh": "休斯顿Galleria附近纪念集会摄影与采访",
+      "url": "https://www.houstonchronicle.com/news/houston-texas/trending/article/jacky-liang-death-houston-protests-rally-22578238.php",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:09:30.230259+00:00",
+      "source_records": [
+        "organizations-houston-rally-20261212",
+        "houston-vigil-20261212"
+      ]
+    },
+    {
+      "id": "ottnews-kanata-walk-run-20261212",
+      "city": "渥太华",
+      "publisher": "渥太华新闻网 Ottnews",
+      "title_zh": "Kanata纪念健走与跑步现场",
+      "url": "https://ottnews.ca/2026/12/12/kanata-jacky-liang-memorial-walk-run-dec-2026/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:10:13.257285+00:00",
+      "source_records": [
+        "organizations-kanata-walk-run-20261212",
+        "ottawa-kanata-walk-run-20261212"
+      ]
+    },
+    {
+      "id": "cna-sf-civic-participation-20261212",
+      "city": "旧金山",
+      "publisher": "中央社 CNA",
+      "title_zh": "旧金山现场：安全与公共参与诉求",
+      "url": "https://www.cna.com.tw/news/aopl/202612130030.aspx",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T06:09:30.733306+00:00",
+      "source_records": [
+        "organizations-sf-cityhall-embarcadero-20261212",
+        "silicon-valley-vigil-20261212"
+      ]
+    },
+    {
+      "id": "abc7sf-cityhall-march-20261212",
+      "city": "旧金山",
+      "publisher": "ABC7 Bay Area / KGO",
+      "title_zh": "旧金山市政厅集会与Market Street游行",
+      "url": "https://abc7news.com/story/thousands-march-san-francisco-demanding-justice-brooklyn-new-york-chef-jacky-liang/20154343/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与视频",
+      "checked_at": "2026-12-13T06:10:13.343782+00:00",
+      "source_records": [
+        "organizations-sf-cityhall-embarcadero-20261212",
+        "silicon-valley-vigil-20261212"
+      ]
+    },
+    {
+      "id": "conor-warren-rally-20261212",
+      "city": "沃伦 Warren",
+      "publisher": "Conor Sweeney",
+      "title_zh": "Warren纪念集会主持人现场照片",
+      "url": "https://x.com/conorsweeneynj/status/2131870625899962657",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "本人现场原帖与照片",
+      "checked_at": "2026-12-13T06:10:05.678058Z",
+      "source_records": [
+        "organizations-warren-rally-20261212",
+        "warren-vigil-20261212"
+      ]
     }
   ]
 }
