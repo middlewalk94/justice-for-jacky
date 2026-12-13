@@ -1502,20 +1502,24 @@
     },
     {
       "id": "abc7-harlem-unity-20261212",
-      "city": "纽约 · Harlem／曼哈顿",
+      "city": "纽约／长岛",
       "publisher": "ABC7 / WABC",
-      "title_zh": "Harlem与曼哈顿纪念活动报道",
+      "title_zh": "纽约及长岛多场纪念行动",
       "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
       "date": "2026-12-12",
       "date_kind": "published",
       "event_date": "2026-12-12",
       "format": "新闻报道",
-      "checked_at": "2026-12-12T21:01:39.506789+00:00",
+      "checked_at": "2026-12-13T00:09:09.651827+00:00",
       "source_records": [
         "harlem-nan-unity-20261212",
         "organizations-harlem-nan-unity-20261212",
         "organizations-manhattan-cityhall-memorial-20261212",
-        "manhattan-memorial-20261212"
+        "manhattan-memorial-20261212",
+        "organizations-brooklyn-family-vigil-20261212",
+        "brooklyn-vigil-20261212",
+        "mineola-vigil-20261212",
+        "great-neck-vigil-20261212"
       ],
       "history": [
         {
@@ -1533,6 +1537,24 @@
             "harlem-nan-unity-20261212",
             "organizations-harlem-nan-unity-20261212"
           ]
+        },
+        {
+          "id": "abc7-harlem-unity-20261212",
+          "city": "纽约 · Harlem／曼哈顿",
+          "publisher": "ABC7 / WABC",
+          "title_zh": "Harlem与曼哈顿纪念活动报道",
+          "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+          "date": "2026-12-12",
+          "date_kind": "published",
+          "event_date": "2026-12-12",
+          "format": "新闻报道",
+          "checked_at": "2026-12-12T21:01:39.506789+00:00",
+          "source_records": [
+            "harlem-nan-unity-20261212",
+            "organizations-harlem-nan-unity-20261212",
+            "organizations-manhattan-cityhall-memorial-20261212",
+            "manhattan-memorial-20261212"
+          ]
         }
       ]
     },
@@ -1540,16 +1562,34 @@
       "id": "wcvb-boston-memorial-20261212",
       "city": "波士顿",
       "publisher": "WCVB",
-      "title_zh": "波士顿公园纪念集会报道",
+      "title_zh": "波士顿纪念集会现场采访",
       "url": "https://www.wcvb.com/article/jacky-liang-boston-common-vigil-march-saturday/74684231",
       "date": "2026-12-12",
       "date_kind": "published",
       "event_date": "2026-12-12",
       "format": "现场报道与照片",
-      "checked_at": "2026-12-12T21:01:39.603366+00:00",
+      "checked_at": "2026-12-13T00:09:09.643403+00:00",
       "source_records": [
         "organizations-boston-memorial-20261212",
         "boston-vigil-20261212"
+      ],
+      "history": [
+        {
+          "id": "wcvb-boston-memorial-20261212",
+          "city": "波士顿",
+          "publisher": "WCVB",
+          "title_zh": "波士顿公园纪念集会报道",
+          "url": "https://www.wcvb.com/article/jacky-liang-boston-common-vigil-march-saturday/74684231",
+          "date": "2026-12-12",
+          "date_kind": "published",
+          "event_date": "2026-12-12",
+          "format": "现场报道与照片",
+          "checked_at": "2026-12-12T21:01:39.603366+00:00",
+          "source_records": [
+            "organizations-boston-memorial-20261212",
+            "boston-vigil-20261212"
+          ]
+        }
       ]
     },
     {
@@ -1583,6 +1623,71 @@
         "organizations-montreal-two-memorials-20261212",
         "montreal-chinatown-memorial-20261212",
         "montreal-bethune-memorial-20261212"
+      ]
+    },
+    {
+      "id": "kut-austin-memorial-20261212",
+      "city": "奥斯汀",
+      "publisher": "KUT",
+      "title_zh": "奥斯汀献花与跨社群声援",
+      "url": "https://www.kut.org/crime-justice/2026-12-12/austin-tx-jacky-liang-asian-american-community-remembrance",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T00:09:09.720908+00:00",
+      "source_records": [
+        "organizations-austin-memorial-20261212",
+        "austin-vigil-20261212"
+      ]
+    },
+    {
+      "id": "cbs-philadelphia-march-20261212",
+      "city": "费城",
+      "publisher": "CBS Philadelphia",
+      "title_zh": "费城纪念游行",
+      "url": "https://www.cbsnews.com/philadelphia/news/philadelphia-rally-jacky-liang-chinatown-city-hall/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T00:11:18.357681+00:00",
+      "source_records": [
+        "organizations-philadelphia-march-20261212",
+        "philadelphia-planning-20261212"
+      ]
+    },
+    {
+      "id": "abc7-brooklyn-family-vigil-20261212",
+      "city": "纽约 · 布鲁克林",
+      "publisher": "ABC7 / WABC",
+      "title_zh": "家属参加布鲁克林守夜",
+      "url": "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T00:12:41.161402+00:00",
+      "source_records": [
+        "organizations-brooklyn-family-vigil-20261212",
+        "brooklyn-vigil-20261212"
+      ]
+    },
+    {
+      "id": "gsm-california-photos-20261212",
+      "city": "洛杉矶／尔湾／旧金山",
+      "publisher": "GSM Global",
+      "title_zh": "加州多地纪念集会照片",
+      "url": "https://gsmglobalnews.com/article/d20261212-liangphotos1.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T00:09:09.821863+00:00",
+      "source_records": [
+        "organizations-la-irvine-memorials-20261212",
+        "los-angeles-planning-20261212",
+        "irvine-rally-20261212"
       ]
     }
   ]
