@@ -72196,7 +72196,7 @@
         "petitions": {
           "status": "partial",
           "checked_at": "2026-12-08T17:18:36.403355Z",
-          "note": "7份联署原页元数据、开放状态及真实签名人数更新。2份EveryoneLawyer取到正文与人数但发起人、发布日期不明，另1候选无canonical，均暂不收录。",
+          "note": "7份联署原页元数据、开放状态及真实签名人数更新。另1候选无canonical，暂不收录。",
           "checked_urls": [
             "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
             "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
@@ -73945,9 +73945,6 @@
             "https://www.change.org/p/replace-the-brooklyn-judge-for-the-jacky-case",
             "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
             "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim",
-            "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-            "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
-            "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
             "https://www.change.org/p/demand-justice-for-jackie-liang-and-the-asian-community",
             "https://www.change.org/p/stop-crime-make-new-york-city-safe-again"
           ],
@@ -73970,10 +73967,7 @@
             "change-491652495",
             "change-491655398",
             "change-491655071",
-            "change-491656119",
-            "el-walker-recusal-open-letter",
-            "el-liang-case-update-petition",
-            "el-judge-walker-has-authority-to-try-the-kids-as-adults"
+            "change-491656119"
           ]
         },
         "media": {
@@ -74549,10 +74543,7 @@
             "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
             "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim",
             "https://www.change.org/p/demand-justice-for-jackie-liang-and-the-asian-community",
-            "https://www.change.org/p/stop-crime-make-new-york-city-safe-again",
-            "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-            "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
-            "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
+            "https://www.change.org/p/stop-crime-make-new-york-city-safe-again"
           ],
           "added_ids": [],
           "updated_ids": [
@@ -74572,10 +74563,7 @@
             "change-491655071",
             "change-491656119",
             "change-491655656",
-            "change-491655172",
-            "el-walker-recusal-open-letter",
-            "el-liang-case-update-petition",
-            "el-judge-walker-has-authority-to-try-the-kids-as-adults"
+            "change-491655172"
           ]
         },
         "media": {
@@ -75159,10 +75147,7 @@
             "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
             "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim",
             "https://www.change.org/p/demand-justice-for-jackie-liang-and-the-asian-community",
-            "https://www.change.org/p/stop-crime-make-new-york-city-safe-again",
-            "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-            "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
-            "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
+            "https://www.change.org/p/stop-crime-make-new-york-city-safe-again"
           ],
           "added_ids": [],
           "updated_ids": [
@@ -75182,10 +75167,7 @@
             "change-491655071",
             "change-491656119",
             "change-491655656",
-            "change-491655172",
-            "el-walker-recusal-open-letter",
-            "el-liang-case-update-petition",
-            "el-judge-walker-has-authority-to-try-the-kids-as-adults"
+            "change-491655172"
           ]
         },
         "media": {

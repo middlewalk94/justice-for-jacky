@@ -253,6 +253,10 @@
   });
 
   function render(data) {
+    const isChangeOrg = url => {
+      try {const u=new URL(url);return u.protocol==='https:'&&['change.org','www.change.org'].includes(u.hostname);} catch {return false;}
+    };
+    const approvedPetitions=data.petitions.items.filter(item=>isChangeOrg(item.url));
     if(page==='dignity') {
       data.dignity.cases.flatMap(c=>c.evidence_urls).forEach(url=>dignitySources.add(new URL(url).href));
     }
@@ -261,11 +265,12 @@
       if(data.thanks.activities.coordination_sheet?.url)activitySources.add(new URL(data.thanks.activities.coordination_sheet.url).href);
     }
     if(page==='petitions') {
-      [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url,...(p.additional_signing_urls||[]).map(s=>s.url)]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
+      [...approvedPetitions.flatMap(p=>[p.url,p.progress?.url,...(p.additional_signing_urls||[]).map(s=>s.url)]).filter(isChangeOrg),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
     }
     if(page==='literacy') {
       data.literacy.contacts.forEach(c=>{actionContacts.set(c.id,c);actionSources.add(new URL(c.url).href);});
       data.literacy.actions.forEach(a=>actionTemplates.set(a.id,a));
+      data.literacy.state_action_guide?.cards.flatMap(c=>c.links||[]).forEach(link=>actionSources.add(new URL(link.url).href));
     }
     data.posts.forEach(p=>sharePosts.set(p.id,p));
     const supporters=new Map(data.thanks.supporters.map(s=>[s.id,s]));
@@ -382,7 +387,7 @@
     function petitionsPage() {
       const p=data.petitions;
       const labels=new Map(p.categories.map(c=>[c.id,c.label]));
-      const petitions=[...p.items].sort((a,b)=>(Number.isFinite(b.signature_count)?b.signature_count:-1)-(Number.isFinite(a.signature_count)?a.signature_count:-1));
+      const petitions=[...approvedPetitions].sort((a,b)=>(Number.isFinite(b.signature_count)?b.signature_count:-1)-(Number.isFinite(a.signature_count)?a.signature_count:-1));
       const filters=[{id:'all',label:'全部联署'},...p.categories].map(c=>`<button type="button" class="post-filter" data-petition-filter="${esc(c.id)}" aria-pressed="${c.id==='all'}" aria-controls="petition-list">${et(c.label)}</button>`).join('');
       const dateLabel=value=>{
         const match=String(value||'').match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -413,7 +418,7 @@
       const l=data.literacy,m=data.milestones_context,d=l.district_guide;
       const contactLine=id=>{
         const c=actionContacts.get(id);if(!c)return '';
-        return `<li><div class="contact-entry">${sourceLink(c.url,c.label,c.id)}${c.value?`<button class="copy-contact" type="button" data-copy-contact="${esc(c.id)}" aria-label="${et('复制{label}',{label:tr(c.label)})}">${et(c.type==='email'?'复制邮箱':'复制电话')}</button>`:''}</div><p>${esc(c.scope)}</p></li>`;
+        return `<li><div class="contact-entry">${sourceLink(c.url,c.label,c.id)}${c.value?`<button class="copy-contact" type="button" data-copy-contact="${esc(c.id)}" aria-label="${et('复制{label}',{label:tr(c.label)})}">${et(c.type==='postal'?'复制邮寄地址':c.type==='email'?'复制邮箱':'复制电话')}</button>`:''}</div>${c.type==='postal'?`<address class="postal-address" lang="en">${esc(c.value)}</address>`:''}<p>${esc(c.scope)}</p></li>`;
       };
       let actionNumber=0;
       const actionBlock=id=>{
@@ -421,12 +426,17 @@
         const key=esc(a.id)+'-'+(++actionNumber);
         return `<section class="action-block" id="action-${key}" aria-labelledby="action-title-${key}"><h5 id="action-title-${key}">${et(a.title)}</h5><ul class="action-contacts">${a.contact_ids.map(contactLine).join('')}</ul>${a.format_note?`<p class="action-hint">${et(a.format_note)}</p>`:''}<div class="action-copy-buttons">${[['zh','复制中文正文'],['en','Copy English']].map(([lang,label])=>`<button type="button" class="copy-action" data-copy-action="${esc(a.id)}" data-language="${lang}" aria-label="${et(a.title)}：${et(label)}">${et(label)}</button>`).join('')}</div><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p><details class="template-preview"><summary>${et("查看中英文模板")}</summary>${[['zh','中文'],['en','English']].map(([lang,label])=>`<div class="template-language" lang="${lang==='zh'?'zh-Hans':'en'}"><h6>${et(label)}</h6><div class="template-subject"><p><span>${et("邮件主题")}</span>${esc(a.templates[lang].subject)}</p><button type="button" class="copy-subject" data-copy-action="${esc(a.id)}" data-language="${lang}" data-part="subject" aria-label="${et(a.title)}：${et(lang==='zh'?'复制中文主题':'复制英文主题')}">${et("复制主题")}</button></div><p class="template-body">${esc(a.templates[lang].body)}</p></div>`).join('')}</details></section>`;
       };
-      const itemCard=i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>${et(i.role_label||'负责什么')}</dt><dd>${esc(i.role)}</dd></div><div><dt>${et("可以要求")}</dt><dd>${esc(i.ask)}</dd></div></dl>${(i.action_ids||[]).map(actionBlock).join('')}${i.special_action_ids?.length?`<details class="context-details specialized-actions"><summary>${et(i.special_action_label||'具体服务问题与投诉')}</summary><div>${i.special_action_ids.map(actionBlock).join('')}</div></details>`:''}<details class="context-details"><summary>${et(i.limit_label||'职责边界')}</summary><div><p>${esc(i.limit)}</p>${i.policy_detail?`<p>${esc(i.policy_detail)}</p>`:''}${sources(i.sources)}</div></details></article>`;
+      const itemCard=i=>`<article class="literacy-card" id="${esc(i.id)}"><h4>${esc(i.name)}</h4><p class="people">${esc(i.people)}</p><dl><div><dt>${et(i.role_label||'负责什么')}</dt><dd>${esc(i.role)}</dd></div><div><dt>${et("可以要求")}</dt><dd>${esc(i.ask)}</dd></div></dl>${(i.action_ids||[]).map(actionBlock).join('')}${i.special_action_ids?.length?`<details class="context-details specialized-actions"${i.special_action_anchor?` id="${esc(i.special_action_anchor)}"`:""}><summary>${et(i.special_action_label||'具体服务问题与投诉')}</summary><div>${i.special_action_ids.map(actionBlock).join('')}</div></details>`:''}<details class="context-details"><summary>${et(i.limit_label||'职责边界')}</summary><div><p>${esc(i.limit)}</p>${i.policy_detail?`<p>${esc(i.policy_detail)}</p>`:''}${sources(i.sources)}</div></details></article>`;
       const groups=items=>items.map(g=>`<section class="literacy-group"><div class="group-title"><h3>${et(g.title)}</h3></div><div class="literacy-grid">${g.items.map(itemCard).join('')}</div></section>`).join('');
       const districts=d?.items?.length?`<details class="context-details district-details" id="station-representatives"><summary>${et(d.title)}：${et('联系对应代表')}</summary><div class="district-guide"><p class="district-note">${esc(d.intro)}</p><div class="district-grid">${d.items.map(i=>`<article class="district-card" id="${esc(i.id)}"><span class="district-level">${et(i.level)}</span><h4>${esc(Array.isArray(i.names)?i.names.join(' · '):i.names)}</h4><p class="district-relation">${esc(i.relation)}</p><p class="district-ask"><strong>${et("可以要求")}</strong>${esc(i.ask)}</p>${(i.action_ids||[]).map(actionBlock).join('')}</article>`).join('')}</div>${d.other_districts?`<p class="district-note"><strong>${et(d.other_districts.title)}</strong> ${esc(d.other_districts.detail)}</p>`:''}<p class="district-note">${esc(d.note)}</p><p class="district-as-of">${esc(d.as_of)}</p></div></details>`:'';
+      const stateGuide=l.state_action_guide;
+      const stateGuideMarkup=stateGuide?`<section class="state-action-guide" id="new-york-next-steps" aria-labelledby="state-action-title"><header><h3 id="state-action-title">${et(stateGuide.title)}</h3><p>${et(stateGuide.intro)}</p></header><div class="state-action-grid">${stateGuide.cards.map(card=>{
+        const postal=actionContacts.get(card.postal_contact_id);
+        return `<article class="state-guide-card${postal?' action-block':''}" id="${esc(card.id)}"><h4>${et(card.title)}</h4>${(card.paragraphs||[]).map(p=>`<p>${et(p)}</p>`).join('')}${card.bullets?.length?`<ul>${card.bullets.map(p=>`<li>${et(p)}</li>`).join('')}</ul>`:''}${postal?`<div class="guide-postal"><p class="guide-address-label">${et(postal.label)}</p><address class="postal-address" lang="en">${esc(postal.value)}</address><button type="button" class="copy-contact" data-copy-contact="${esc(postal.id)}">${et('复制邮寄地址')}</button><p class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p></div>`:''}${card.note?`<p class="guide-note">${et(card.note)}</p>`:''}${sources(card.links)}${card.internal_links?.length?`<div class="source-row">${card.internal_links.map(link=>`<a href="${esc(link.href)}" data-track="section_click" data-item-id="${esc(card.id)}">${et(link.label)}</a>`).join('')}</div>`:''}</article>`;
+      }).join('')}</div></section>`:'';
       const routes=[['政府回应与安全计划','市府 · NYPD · MTA','city-government'],['司法与家属保障','检方 · 法院 · 援助机构','brooklyn-da'],['立法与选区代表','州议会 · 国会议员','state-legislature'],['报道更正与持续追踪','媒体编辑部','media-responsibility']];
       const appendix=`<details class="context-details action-appendix" id="milestones"><summary>${et("附录：继续跟进的政府行动")}</summary><div><aside class="note-box official-note"><h3>${et("已公开提出的诉求")}</h3><p>${esc(m.public_demands)}</p><p class="boundary-note">${esc(m.boundary_note)}</p></aside><div class="milestone-list">${data.milestones.map(x=>`<article class="milestone"><header><h3>${esc(x.title)}</h3><p class="owner">${esc(x.owner)}</p></header><div><p class="label">${et("具体要求")}</p><p>${esc(x.ask)}</p></div><div><p class="label">${et("怎样知道有进展")}</p><p>${esc(x.proof)}</p><div class="source-row">${sourceLink(x.source_url,'依据',x.id)}${(x.additional_sources||[]).filter(s=>s.url!==x.source_url).map(s=>sourceLink(s.url,s.label)).join('')}</div></div></article>`).join('')}</div></div></details>`;
-      return intro(l.title,l.subtitle)+`<nav class="action-parts" aria-label="${et("两类责任方")}"><a href="#public-responsibility" data-track="section_click" data-item-id="public-responsibility"><span>01</span><strong>${et("公共机构与民选官员")}</strong><small>${et("理解职责 · 提出要求 · 跟进落实")}</small></a><a href="#media-responsibility" data-track="section_click" data-item-id="media-responsibility"><span>02</span><strong>${et("媒体与其他相关机构")}</strong><small>${et("要求更正 · 持续报道 · 寻求协助")}</small></a></nav><p class="action-instructions">${et(l.action_instructions)}</p><nav class="literacy-directory" aria-label="${et("按诉求寻找责任方")}">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${et(ask)}</strong><span>${et(who)}</span></a>`).join('')}</nav><section class="responsibility-part" id="public-responsibility"><header class="responsibility-heading"><span>01</span><div><h2>${et("公共机构与民选官员")}</h2><p>${et("了解他们应当做什么，通过对应渠道要求明确答复和落实进度。")}</p></div></header>${groups(l.groups)}${districts}</section><section class="responsibility-part" id="media-responsibility"><header class="responsibility-heading"><span>02</span><div><h2>${et("媒体与其他相关机构")}</h2><p>${et("向具体编辑部追问报道，向相关服务机构寻求协助。")}</p></div></header>${groups(l.other_groups)}</section>`+appendix;
+      return intro(l.title,l.subtitle)+`<nav class="action-parts" aria-label="${et("两类责任方")}"><a href="#public-responsibility" data-track="section_click" data-item-id="public-responsibility"><span>01</span><strong>${et("公共机构与民选官员")}</strong><small>${et("理解职责 · 提出要求 · 跟进落实")}</small></a><a href="#media-responsibility" data-track="section_click" data-item-id="media-responsibility"><span>02</span><strong>${et("媒体与其他相关机构")}</strong><small>${et("要求更正 · 持续报道 · 寻求协助")}</small></a></nav><p class="action-instructions">${et(l.action_instructions)}</p><nav class="literacy-directory" aria-label="${et("按诉求寻找责任方")}">${routes.map(([ask,who,id])=>`<a href="#${id}" data-track="section_click" data-item-id="${id}"><strong>${et(ask)}</strong><span>${et(who)}</span></a>`).join('')}</nav><section class="responsibility-part" id="public-responsibility"><header class="responsibility-heading"><span>01</span><div><h2>${et("公共机构与民选官员")}</h2><p>${et("了解他们应当做什么，通过对应渠道要求明确答复和落实进度。")}</p></div></header>${stateGuideMarkup}${groups(l.groups)}${districts}</section><section class="responsibility-part" id="media-responsibility"><header class="responsibility-heading"><span>02</span><div><h2>${et("媒体与其他相关机构")}</h2><p>${et("向具体编辑部追问报道，向相关服务机构寻求协助。")}</p></div></header>${groups(l.other_groups)}</section>`+appendix;
     }
 
     function dignityPage() {

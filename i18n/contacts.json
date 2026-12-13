@@ -359,16 +359,16 @@
   "查找自己的州众议员": {
     "en": "Find your state assemblymember",
     "zh-Hant": "查找自己的州眾議員",
-    "ko": "내 지역 주하원의원 찾기",
-    "ja": "自分の州下院議員を探す",
-    "vi": "Tìm nghị sĩ hạ viện tiểu bang của bạn"
+    "ko": "지역구 주 하원의원 찾기",
+    "ja": "自分の選挙区の州下院議員を探す",
+    "vi": "Tìm hạ nghị sĩ bang đại diện cho bạn"
   },
   "查找自己的州参议员": {
     "en": "Find your state senator",
     "zh-Hant": "查找自己的州參議員",
-    "ko": "내 지역 주상원의원 찾기",
-    "ja": "自分の州上院議員を探す",
-    "vi": "Tìm thượng nghị sĩ tiểu bang của bạn"
+    "ko": "지역구 주 상원의원 찾기",
+    "ja": "自分の選挙区の州上院議員を探す",
+    "vi": "Tìm thượng nghị sĩ bang đại diện cho bạn"
   },
   "查找自己的市议员": {
     "en": "Find your city council member",
@@ -530,5 +530,229 @@
     "ko": "이메일: probono@aabany.org",
     "ja": "メール：probono@aabany.org",
     "vi": "Email: probono@aabany.org"
+  },
+  "12·12之后：推动纽约州回应与改革": {
+    "en": "After December 12: Calling for New York State to respond and reform",
+    "zh-Hant": "12·12之後：推動紐約州回應與改革",
+    "ko": "12월 12일 이후: 뉴욕주의 대응과 개혁 촉구",
+    "ja": "12月12日以降：ニューヨーク州の対応と改革を求めて",
+    "vi": "Sau ngày 12/12: Thúc đẩy bang New York phản hồi và cải cách"
+  },
+  "纪念不是终点。推动纽约州未成年人刑事责任制度改革，应把具体诉求送到纽约州州长、州参议院与州众议院，并持续追踪答复与行动。": {
+    "en": "Remembrance is not the end. To advance reform of New York State’s juvenile criminal responsibility system, direct specific requests to the Governor, State Senate, and State Assembly, and continue tracking their responses and actions.",
+    "zh-Hant": "紀念不是終點。推動紐約州未成年人刑事責任制度改革，應把具體訴求送到紐約州州長、州參議院與州眾議院，並持續追蹤答覆與行動。",
+    "ko": "추모가 끝은 아닙니다. 뉴욕주의 미성년자 형사책임 제도 개혁을 추진하려면 구체적인 요구를 뉴욕주 주지사, 주 상원, 주 하원에 전달하고 답변과 조치를 계속 확인해야 합니다.",
+    "ja": "追悼は終着点ではありません。ニューヨーク州の未成年者の刑事責任制度の改革を進めるには、州知事、州上院、州下院に具体的な要望を届け、回答と行動を継続して確認することが大切です。",
+    "vi": "Tưởng niệm không phải là điểm kết thúc. Để thúc đẩy cải cách chế độ trách nhiệm hình sự đối với người chưa thành niên tại bang New York, hãy gửi các yêu cầu cụ thể tới Thống đốc, Thượng viện và Hạ viện bang, đồng thời tiếp tục theo dõi phản hồi và hành động của họ."
+  },
+  "州法改革，找有权行动的责任方": {
+    "en": "For state law reform, contact those with the authority to act",
+    "zh-Hant": "州法改革，找有權行動的責任方",
+    "ko": "주법 개혁은 조치할 권한이 있는 책임 기관에 요청하세요",
+    "ja": "州法の改革は、行動する権限を持つ担当者・機関へ",
+    "vi": "Cải cách luật bang: tìm đúng bên có thẩm quyền hành động"
+  },
+  "州长可以提出政策和预算，并依法签署或否决法案；州参众两院负责审议、通过州法修改。": {
+    "en": "The Governor can propose policies and budgets and sign or veto bills as provided by law; the State Senate and Assembly deliberate on and pass changes to state law.",
+    "zh-Hant": "州長可以提出政策和預算，並依法簽署或否決法案；州參眾兩院負責審議、通過州法修改。",
+    "ko": "주지사는 정책과 예산을 제안하고 법에 따라 법안에 서명하거나 거부권을 행사할 수 있습니다. 주 상원과 하원은 주법 개정안을 심의하고 의결합니다.",
+    "ja": "州知事は政策や予算を提案し、法律に基づいて法案に署名し、または拒否権を行使できます。州上院と州下院は州法の改正を審議・可決します。",
+    "vi": "Thống đốc có thể đề xuất chính sách và ngân sách, ký ban hành hoặc phủ quyết dự luật theo quy định pháp luật; Thượng viện và Hạ viện bang chịu trách nhiệm xem xét và thông qua các sửa đổi luật bang."
+  },
+  "总统不是州长的直属上司。白宫不能直接修改纽约州刑法，也不能指挥州法院对具体案件如何判决。": {
+    "en": "The President is not the Governor’s direct superior. The White House cannot directly amend New York State’s criminal law or tell state courts how to rule in individual cases.",
+    "zh-Hant": "總統不是州長的直屬上司。白宮不能直接修改紐約州刑法，也不能指揮州法院對具體案件如何判決。",
+    "ko": "대통령은 주지사의 직속 상관이 아닙니다. 백악관은 뉴욕주 형법을 직접 개정하거나 주 법원에 개별 사건의 판결 내용을 지시할 수 없습니다.",
+    "ja": "大統領は州知事の直属の上司ではありません。ホワイトハウスはニューヨーク州の刑法を直接改正したり、州裁判所に個別事件の判決を指示したりすることはできません。",
+    "vi": "Tổng thống không phải là cấp trên trực tiếp của thống đốc. Nhà Trắng không thể trực tiếp sửa đổi luật hình sự của bang New York hay chỉ đạo tòa án bang phải phán quyết thế nào trong từng vụ án."
+  },
+  "全国关注有助于推动讨论；联邦机构仍可在自身权限内提供协助。涉及纽约州法律的改革，要通过州级立法程序落实。": {
+    "en": "National attention can help advance discussion, and federal agencies can still assist within their authority. Reforms to New York State law must proceed through the state legislative process.",
+    "zh-Hant": "全國關注有助於推動討論；聯邦機構仍可在自身權限內提供協助。涉及紐約州法律的改革，要透過州級立法程序落實。",
+    "ko": "전국적인 관심은 논의를 촉진할 수 있으며, 연방 기관도 자체 권한 내에서 지원할 수 있습니다. 뉴욕주 법률 개혁은 주 차원의 입법 절차를 통해 이루어져야 합니다.",
+    "ja": "全国的な関心は議論を後押しし、連邦機関も自らの権限の範囲内で支援できます。ニューヨーク州の法律の改革は、州の立法手続きを通じて実現する必要があります。",
+    "vi": "Sự quan tâm trên toàn quốc có thể thúc đẩy thảo luận; các cơ quan liên bang vẫn có thể hỗ trợ trong phạm vi thẩm quyền của mình. Cải cách luật của bang New York phải được thực hiện thông qua quy trình lập pháp cấp bang."
+  },
+  "纽约州立法流程": {
+    "en": "New York State’s legislative process",
+    "zh-Hant": "紐約州立法流程",
+    "ko": "뉴욕주 입법 절차",
+    "ja": "ニューヨーク州の立法手続き",
+    "vi": "Quy trình lập pháp của bang New York"
+  },
+  "Change.org 联署与个人来信，相互补充": {
+    "en": "Change.org petitions and individual letters complement each other",
+    "zh-Hant": "Change.org 連署與個人來信，相互補充",
+    "ko": "Change.org 서명 운동과 개인 서신은 서로 보완합니다",
+    "ja": "Change.orgの署名活動と個人の手紙は互いを補うもの",
+    "vi": "Kiến nghị trên Change.org và thư cá nhân bổ trợ cho nhau"
+  },
+  "联署集中表达共同诉求；独立来信可以写出自己的经历、关切和具体建议。纽约州居民可向所属选区州议员说明居民身份，要求书面回应。": {
+    "en": "Petitions bring shared requests together; individual letters can describe personal experiences, concerns, and specific proposals. New York State residents can identify themselves as constituents when contacting their state legislators and request a written response.",
+    "zh-Hant": "連署集中表達共同訴求；獨立來信可以寫出自己的經歷、關切和具體建議。紐約州居民可向所屬選區州議員說明居民身分，要求書面回應。",
+    "ko": "서명 운동은 공동의 요구를 모아 전달하고, 개인 서신은 자신의 경험과 우려, 구체적인 제안을 담을 수 있습니다. 뉴욕주 주민은 지역구 주 의원에게 해당 선거구 주민임을 밝히고 서면 답변을 요청할 수 있습니다.",
+    "ja": "署名活動は共通の要望をまとめて伝え、個人の手紙では自分の経験、懸念、具体的な提案を記すことができます。ニューヨーク州の住民は、自分の選挙区の州議員に選挙区住民であることを伝え、書面での回答を求めることができます。",
+    "vi": "Kiến nghị tập hợp các yêu cầu chung; thư cá nhân có thể trình bày trải nghiệm, mối quan tâm và đề xuất cụ thể của mỗi người. Cư dân bang New York có thể nêu rõ mình là cư dân trong khu vực bầu cử khi liên hệ với nghị sĩ bang đại diện cho mình và yêu cầu phản hồi bằng văn bản."
+  },
+  "使用真实信息，写清希望采取的行动与回复方式；纸质信和官方表单都可使用。普通意见来信没有普遍适用的强制答复期限，也不保证政策改变。": {
+    "en": "Use truthful information and clearly state the action you want and how to reply; you can use mailed letters or official forms. Ordinary letters expressing views have no generally applicable mandatory response deadline and do not guarantee policy changes.",
+    "zh-Hant": "使用真實資訊，寫清希望採取的行動與回覆方式；紙本信件和官方表單都可使用。普通意見來信沒有普遍適用的強制答覆期限，也不保證政策改變。",
+    "ko": "사실에 근거한 정보를 사용하고 원하는 조치와 답변 방법을 명확히 적으세요. 우편 서신과 공식 양식 모두 사용할 수 있습니다. 일반적인 의견 서신에는 보편적으로 적용되는 의무 답변 기한이 없으며, 정책 변경이 보장되는 것도 아닙니다.",
+    "ja": "事実に基づく情報を使い、求める行動と返信方法を明確に記してください。郵送の手紙も公式フォームも利用できます。一般的な意見の手紙には一律の法定回答期限はなく、政策の変更が保証されるわけでもありません。",
+    "vi": "Sử dụng thông tin trung thực, nêu rõ hành động bạn mong muốn và cách nhận phản hồi; có thể dùng thư giấy hoặc biểu mẫu chính thức. Thư góp ý thông thường không có thời hạn trả lời bắt buộc áp dụng chung và không bảo đảm chính sách sẽ thay đổi."
+  },
+  "州长官方联系页面": {
+    "en": "Governor’s official contact page",
+    "zh-Hant": "州長官方聯絡頁面",
+    "ko": "주지사 공식 연락 페이지",
+    "ja": "州知事の公式お問い合わせページ",
+    "vi": "Trang liên hệ chính thức của Thống đốc"
+  },
+  "把关切变成可追踪的具体要求": {
+    "en": "Turn concerns into specific requests you can track",
+    "zh-Hant": "把關切變成可追蹤的具體要求",
+    "ko": "우려를 이행 여부를 확인할 수 있는 구체적인 요구로 바꾸세요",
+    "ja": "懸念を、進捗を確認できる具体的な要望に",
+    "vi": "Biến mối quan tâm thành yêu cầu cụ thể có thể theo dõi"
+  },
+  "尊重家属意愿与隐私，明确正式沟通、必要支持和后续联络安排。": {
+    "en": "Respect the family’s wishes and privacy, and clarify arrangements for formal communication, necessary support, and follow-up contact.",
+    "zh-Hant": "尊重家屬意願與隱私，明確正式溝通、必要支持和後續聯絡安排。",
+    "ko": "유가족의 의사와 사생활을 존중하고, 공식 소통과 필요한 지원, 후속 연락 계획을 명확히 하도록 요청하세요.",
+    "ja": "遺族の意向とプライバシーを尊重し、正式な対話、必要な支援、継続的な連絡の手配を明確にすること。",
+    "vi": "Tôn trọng nguyện vọng và quyền riêng tư của gia đình, làm rõ việc bố trí trao đổi chính thức, hỗ trợ cần thiết và liên lạc tiếp theo."
+  },
+  "就严重少年暴力、反复涉案干预与受害者保障，说明支持哪些具体改革及其依据。": {
+    "en": "Explain which specific reforms are supported, and on what basis, regarding serious youth violence, interventions for repeated involvement in criminal cases, and protections for victims.",
+    "zh-Hant": "就嚴重少年暴力、反覆涉案介入與受害者保障，說明支持哪些具體改革及其依據。",
+    "ko": "심각한 청소년 폭력, 반복적인 형사 사건 연루에 대한 개입, 피해자 보호와 관련해 어떤 구체적인 개혁을 지지하는지와 그 근거를 설명하도록 요청하세요.",
+    "ja": "重大な少年暴力、繰り返し事件に関与する場合の介入、被害者保護について、どのような具体的改革を支持し、その根拠は何かを説明すること。",
+    "vi": "Nêu rõ những cải cách cụ thể được ủng hộ và cơ sở của các cải cách đó đối với bạo lực nghiêm trọng ở thanh thiếu niên, biện pháp can thiệp khi nhiều lần liên quan đến vụ án hình sự và bảo vệ nạn nhân."
+  },
+  "公布政策审查、公开听证或修法讨论的负责部门、下一步及时间安排。": {
+    "en": "Publish the responsible agencies, next steps, and timelines for policy reviews, public hearings, or discussions of legislative changes.",
+    "zh-Hant": "公布政策審查、公開聽證或修法討論的負責部門、下一步及時間安排。",
+    "ko": "정책 검토, 공개 청문회 또는 법 개정 논의의 담당 부서와 다음 단계, 일정을 공개하도록 요청하세요.",
+    "ja": "政策の検証、公聴会、法改正の議論について、担当部署、次の措置、日程を公表すること。",
+    "vi": "Công bố cơ quan phụ trách, bước tiếp theo và lịch trình rà soát chính sách, điều trần công khai hoặc thảo luận sửa đổi luật."
+  },
+  "说明安全措施的执行进度、经费和效果，给出下一次公开更新日期。": {
+    "en": "Explain the implementation progress, funding, and effectiveness of safety measures, and provide a date for the next public update.",
+    "zh-Hant": "說明安全措施的執行進度、經費和效果，給出下一次公開更新日期。",
+    "ko": "안전 조치의 시행 진행 상황, 예산과 효과를 설명하고 다음 공개 업데이트 날짜를 제시하도록 요청하세요.",
+    "ja": "安全対策の実施状況、予算、効果を説明し、次回の公表日を示すこと。",
+    "vi": "Giải thích tiến độ thực hiện, kinh phí và hiệu quả của các biện pháp an toàn, đồng thời nêu ngày cập nhật công khai tiếp theo."
+  },
+  "记录寄出日期、收件办公室和回复，继续追问尚未答复的问题。制度改革诉求应尊重司法独立，不要求政府指挥个案裁判。": {
+    "en": "Record the date sent, recipient office, and replies, and follow up on unanswered questions. Requests for systemic reform should respect judicial independence and should not ask the government to direct rulings in individual cases.",
+    "zh-Hant": "記錄寄出日期、收件辦公室和回覆，繼續追問尚未答覆的問題。制度改革訴求應尊重司法獨立，不要求政府指揮個案裁判。",
+    "ko": "발송일과 수신 기관, 답변을 기록하고 답변받지 못한 질문은 계속 확인하세요. 제도 개혁 요구는 사법부의 독립을 존중해야 하며, 정부에 개별 사건의 판결을 지시하도록 요구해서는 안 됩니다.",
+    "ja": "送付日、宛先の事務所、返信を記録し、未回答の質問について引き続き確認してください。制度改革の要望では司法の独立を尊重し、政府に個別事件の判決を指示するよう求めないことが大切です。",
+    "vi": "Ghi lại ngày gửi, văn phòng nhận và phản hồi; tiếp tục hỏi về những vấn đề chưa được trả lời. Yêu cầu cải cách thể chế cần tôn trọng tính độc lập của tư pháp, không yêu cầu chính phủ chỉ đạo phán quyết trong từng vụ án."
+  },
+  "州长联系渠道与中英来信模板": {
+    "en": "Governor’s contact channels and Chinese/English letter templates",
+    "zh-Hant": "州長聯絡管道與中英來信範本",
+    "ko": "주지사 연락 창구 및 중국어·영어 서신 양식",
+    "ja": "州知事への連絡方法と中国語・英語の手紙のひな形",
+    "vi": "Kênh liên hệ Thống đốc và mẫu thư tiếng Trung/tiếng Anh"
+  },
+  "州议会联系渠道与中英来信模板": {
+    "en": "State Legislature contact channels and Chinese/English letter templates",
+    "zh-Hant": "州議會聯絡管道與中英來信範本",
+    "ko": "주의회 연락 창구 및 중국어·영어 서신 양식",
+    "ja": "州議会への連絡方法と中国語・英語の手紙のひな形",
+    "vi": "Kênh liên hệ cơ quan lập pháp bang và mẫu thư tiếng Trung/tiếng Anh"
+  },
+  "FOIL：用已有记录核实政府行动": {
+    "en": "FOIL: Use existing records to verify government actions",
+    "zh-Hant": "FOIL：用既有紀錄核實政府行動",
+    "ko": "FOIL: 기존 기록으로 정부 조치 확인하기",
+    "ja": "FOIL：既存の記録で政府の行動を確認する",
+    "vi": "FOIL: Dùng hồ sơ hiện có để xác minh hành động của chính quyền"
+  },
+  "向持有记录的机构提出信息公开申请，具体描述日期范围和文件类别，例如已形成的政策文件、会议安排或行政记录。FOIL 不要求机构回答政策质询或新建记录。": {
+    "en": "Submit a records request to the agency that holds the records, specifying the date range and document categories, such as existing policy documents, meeting arrangements, or administrative records. FOIL does not require agencies to answer policy questions or create new records.",
+    "zh-Hant": "向持有紀錄的機構提出資訊公開申請，具體描述日期範圍和文件類別，例如已形成的政策文件、會議安排或行政紀錄。FOIL 不要求機構回答政策質詢或新建紀錄。",
+    "ko": "기록을 보유한 기관에 정보공개를 청구하고, 기존 정책 문서, 회의 일정 또는 행정 기록 등 원하는 문서 유형과 날짜 범위를 구체적으로 적으세요. FOIL은 기관에 정책 질의에 답하거나 새로운 기록을 작성할 의무를 부과하지 않습니다.",
+    "ja": "記録を保有する機関に情報公開を請求し、既存の政策文書、会議の予定、行政記録など、対象期間と文書の種類を具体的に記してください。FOILは、政策に関する質問への回答や新たな記録の作成を機関に義務付けるものではありません。",
+    "vi": "Gửi yêu cầu cung cấp thông tin tới cơ quan đang lưu giữ hồ sơ, mô tả cụ thể khoảng thời gian và loại tài liệu, chẳng hạn như văn bản chính sách đã có, lịch họp hoặc hồ sơ hành chính. FOIL không yêu cầu cơ quan trả lời chất vấn về chính sách hay tạo hồ sơ mới."
+  },
+  "收到合理描述所需记录的书面申请后，机构须在五个工作日内提供记录、书面拒绝，或书面确认收到并告知预计答复时间。": {
+    "en": "After receiving a written request that reasonably describes the records sought, an agency must, within five business days, provide the records, deny the request in writing, or acknowledge receipt in writing and give an estimated response date.",
+    "zh-Hant": "收到合理描述所需紀錄的書面申請後，機構須在五個工作日內提供紀錄、書面拒絕，或書面確認收到並告知預計答覆時間。",
+    "ko": "요청하는 기록을 합리적으로 설명한 서면 청구를 받은 기관은 영업일 기준 5일 이내에 기록을 제공하거나, 서면으로 거부하거나, 접수를 서면으로 확인하고 예상 답변 시점을 알려야 합니다.",
+    "ja": "求める記録を合理的に特定した書面の請求を受け取った機関は、5営業日以内に記録を提供するか、書面で拒否するか、書面で受領を確認して回答予定時期を知らせる必要があります。",
+    "vi": "Sau khi nhận được yêu cầu bằng văn bản mô tả hợp lý các hồ sơ cần cung cấp, cơ quan phải trong vòng năm ngày làm việc cung cấp hồ sơ, từ chối bằng văn bản, hoặc xác nhận đã nhận bằng văn bản và thông báo thời điểm dự kiến trả lời."
+  },
+  "五个工作日是初步回应期限，不是交付全部资料、回应政策诉求或安排会面的期限。个人隐私、执法调查等法定例外可能导致删节或拒绝公开；法院记录另有适用程序。": {
+    "en": "Five business days is the deadline for an initial response, not for delivering all records, answering policy requests, or arranging a meeting. Statutory exemptions, including personal privacy and law enforcement investigations, may result in redactions or denial of disclosure; court records are subject to separate procedures.",
+    "zh-Hant": "五個工作日是初步回應期限，不是交付全部資料、回應政策訴求或安排會面的期限。個人隱私、執法調查等法定例外可能導致刪節或拒絕公開；法院紀錄另有適用程序。",
+    "ko": "영업일 기준 5일은 최초 응답 기한이며, 모든 자료를 제공하거나 정책 요구에 답하거나 면담을 마련해야 하는 기한이 아닙니다. 개인정보 보호, 법 집행 수사 등 법정 예외에 따라 일부 내용이 가려지거나 공개가 거부될 수 있습니다. 법원 기록에는 별도 절차가 적용됩니다.",
+    "ja": "5営業日は最初の応答の期限であり、全資料の提供、政策要望への回答、面会の設定の期限ではありません。個人のプライバシーや法執行機関の捜査など、法律上の適用除外により、一部が黒塗りになったり、非公開となったりする場合があります。裁判所の記録には別の手続きが適用されます。",
+    "vi": "Năm ngày làm việc là thời hạn phản hồi ban đầu, không phải thời hạn cung cấp toàn bộ tài liệu, trả lời yêu cầu chính sách hay sắp xếp cuộc gặp. Các ngoại lệ theo luật, như quyền riêng tư cá nhân và điều tra thực thi pháp luật, có thể dẫn đến việc che bớt nội dung hoặc từ chối công khai; hồ sơ tòa án áp dụng quy trình riêng."
+  },
+  "FOIL 官方说明": {
+    "en": "Official FOIL guidance",
+    "zh-Hant": "FOIL 官方說明",
+    "ko": "FOIL 공식 안내",
+    "ja": "FOILの公式案内",
+    "vi": "Hướng dẫn chính thức về FOIL"
+  },
+  "州长办公室 FOIL 申请": {
+    "en": "Submit a FOIL request to the Governor’s Office",
+    "zh-Hant": "州長辦公室 FOIL 申請",
+    "ko": "주지사실에 FOIL 정보공개 청구",
+    "ja": "州知事室へのFOIL請求",
+    "vi": "Gửi yêu cầu FOIL tới Văn phòng Thống đốc"
+  },
+  "法定公开例外": {
+    "en": "Statutory exemptions from disclosure",
+    "zh-Hant": "法定公開例外",
+    "ko": "법률상 정보공개 예외",
+    "ja": "法律上の非公開事由",
+    "vi": "Các ngoại lệ công khai theo luật"
+  },
+  "查看 FOIL 中英文申请模板": {
+    "en": "View Chinese/English FOIL request templates",
+    "zh-Hant": "查看 FOIL 中英文申請範本",
+    "ko": "중국어·영어 FOIL 청구 양식 보기",
+    "ja": "中国語・英語のFOIL請求のひな形を見る",
+    "vi": "Xem mẫu yêu cầu FOIL bằng tiếng Trung/tiếng Anh"
+  },
+  "州长办公室邮寄地址": {
+    "en": "Governor’s Office mailing address",
+    "zh-Hant": "州長辦公室郵寄地址",
+    "ko": "주지사실 우편 주소",
+    "ja": "州知事室の郵送先住所",
+    "vi": "Địa chỉ gửi thư tới Văn phòng Thống đốc"
+  },
+  "复制邮寄地址": {
+    "en": "Copy mailing address",
+    "zh-Hant": "複製郵寄地址",
+    "ko": "우편 주소 복사",
+    "ja": "郵送先住所をコピー",
+    "vi": "Sao chép địa chỉ gửi thư"
+  },
+  "申请州长办公室持有的相关记录": {
+    "en": "Request relevant records held by the Governor’s Office",
+    "zh-Hant": "申請州長辦公室持有的相關紀錄",
+    "ko": "주지사실이 보유한 관련 기록 청구",
+    "ja": "州知事室が保有する関連記録を請求する",
+    "vi": "Yêu cầu các hồ sơ liên quan do Văn phòng Thống đốc lưu giữ"
+  },
+  "这是一份记录申请模板。发送前缩小日期和文件范围，删除不需要的类别；不要把普通政策来信发到 FOIL 渠道。": {
+    "en": "This is a records request template. Before sending, narrow the date range and document scope, and remove categories you do not need. Do not send ordinary policy letters through the FOIL channel.",
+    "zh-Hant": "這是一份紀錄申請範本。發送前縮小日期和文件範圍，刪除不需要的類別；不要把普通政策來信發到 FOIL 管道。",
+    "ko": "이 문서는 기록 공개 청구 양식입니다. 보내기 전에 날짜와 문서 범위를 좁히고 필요하지 않은 항목을 삭제하세요. 일반적인 정책 의견 서신을 FOIL 창구로 보내지 마세요.",
+    "ja": "これは記録の公開請求のひな形です。送信前に対象期間と文書の範囲を絞り、不要な種類を削除してください。一般的な政策意見の手紙をFOILの窓口に送らないでください。",
+    "vi": "Đây là mẫu yêu cầu cung cấp hồ sơ. Trước khi gửi, hãy thu hẹp khoảng thời gian và phạm vi tài liệu, xóa các loại không cần thiết; không gửi thư góp ý chính sách thông thường qua kênh FOIL."
+  },
+  "FOIL：查询已有记录": {
+    "en": "FOIL: Request existing records",
+    "zh-Hant": "FOIL：查詢既有紀錄",
+    "ko": "FOIL: 기존 기록 조회",
+    "ja": "FOIL：既存の記録を調べる",
+    "vi": "FOIL: Tra cứu hồ sơ hiện có"
   }
 }

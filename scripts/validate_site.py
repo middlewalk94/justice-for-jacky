@@ -150,8 +150,8 @@ for petition in petitions:
         require(bool(petition.get(field)), pid + ': missing ' + field)
     link = urlparse(petition['url'])
     require(link.scheme == 'https' and bool(link.netloc) and bool(link.path) and not link.fragment, pid + ': invalid petition URL')
-    if link.netloc in ('change.org', 'www.change.org'):
-        require(link.netloc == 'www.change.org' and link.path.startswith('/p/') and not link.query, pid + ': noncanonical Change.org URL')
+    require(link.netloc == 'www.change.org' and link.path.startswith('/p/') and not link.query, pid + ': only canonical Change.org petitions are allowed')
+    require(petition['platform'] == 'Change.org', pid + ': petition platform must be Change.org')
     require(bool(petition['category_ids']) and set(petition['category_ids']) <= petition_categories, pid + ': invalid categories')
     count = petition.get('signature_count')
     require(count is None or (type(count) is int and count >= 0), pid + ': invalid signature count')
@@ -166,6 +166,12 @@ for petition in petitions:
     relevance = petition.get('relevance', {})
     require(bool(relevance.get('label')) and bool(relevance.get('detail')) and bool(relevance.get('evidence_urls')), pid + ': missing current demand relevance')
     timestamp(relevance.get('reviewed_at'), pid + ': relevance')
+
+for url in updates['watchlist'].get('petition_urls', []):
+    link = urlparse(url)
+    require(link.scheme == 'https' and link.netloc == 'www.change.org' and link.path.startswith('/p/') and not link.query and not link.fragment, 'Petition watchlist must contain only canonical Change.org URLs: ' + url)
+for query in updates['watchlist'].get('petition_queries', []):
+    require('site:change.org' in query and '-site:change.org' not in query, 'Petition discovery queries must be limited to Change.org: ' + query)
 
 guide = data['literacy']
 contacts = {c['id']: c for c in guide['contacts']}

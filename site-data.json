@@ -24,7 +24,7 @@
     "share_post_count": 122,
     "community_post_count": 109,
     "latest_content_check_at": "2026-12-13T03:11:28.669068Z",
-    "petition_count": 40
+    "petition_count": 36
   },
   "navigation": [
     {
@@ -73669,7 +73669,12 @@
                 "ask": "向MTA追问监控、求助设备与故障整改。州长12月8日宣布国民警卫队新增覆盖35站、总覆盖200余站，并另行培训300人作为准备。继续要求公布站点、班次、执行期限、资金及与NYPD的分工，区分已部署人员与培训计划。"
               }
             ],
-            "content_updated_at": "2026-12-09T11:25:57.794152+00:00"
+            "content_updated_at": "2026-12-09T11:25:57.794152+00:00",
+            "special_action_ids": [
+              "state-foil-request"
+            ],
+            "special_action_label": "FOIL：查询已有记录",
+            "special_action_anchor": "state-foil-request"
           },
           {
             "id": "state-legislature",
@@ -75281,6 +75286,30 @@
         "address": "msnowinfo@ms.now",
         "scope": "官方编辑反馈、意见及错误报告邮箱；注明节目、播出日期和时间。",
         "value": "msnowinfo@ms.now"
+      },
+      {
+        "id": "governor-mail",
+        "label": "州长办公室邮寄地址",
+        "url": "https://www.governor.ny.gov/content/governor-contact-form",
+        "type": "postal",
+        "value": "The Honorable Kathy Hochul\nGovernor of New York State\nNYS State Capitol Building\nAlbany, NY 12224",
+        "scope": "公众政策意见来信；FOIL 信息公开申请请使用单独的官方渠道。",
+        "verified_at": "2026-12-13T05:08:12.519494+00:00",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/content/governor-contact-form"
+        ]
+      },
+      {
+        "id": "governor-foil",
+        "label": "州长办公室｜FOIL 信息公开申请",
+        "url": "https://www.governor.ny.gov/freedom-information-law-foil-requests",
+        "type": "form",
+        "scope": "向州长办公室的记录公开负责人申请该办公室持有的现有记录。",
+        "verified_at": "2026-12-13T05:08:12.519494+00:00",
+        "evidence_urls": [
+          "https://www.governor.ny.gov/freedom-information-law-foil-requests",
+          "https://opengovernment.ny.gov/frequently-asked-questions-0"
+        ]
       }
     ],
     "actions": [
@@ -75483,22 +75512,23 @@
         "recipient": "纽约州长办公室",
         "contact_ids": [
           "governor-form",
-          "governor-phone"
+          "governor-phone",
+          "governor-mail"
         ],
-        "ask": "追问新增地铁安全部署的站点、期限、经费与执行状态，并要求公开严重少年暴力政策审查的具体方案。",
+        "ask": "要求说明家属沟通与支持、严重少年暴力政策审查、地铁安全执行进度及公开更新时间表。",
         "boundary": "州长可提出政策预算并签署或否决法案；不能代替法院裁判。",
         "templates": {
           "zh": {
             "subject": "梁杰才案后：请明确州政府行动、责任人与期限",
-            "body": "针对已公布的地铁安全增派安排，请州长办公室说明覆盖站点、部署时段、持续期限、资金与MTA及NYPD的分工，明确哪些措施已执行、哪些仍在培训或筹备。请与州议会公开审查严重少年暴力的问责、反复涉案干预及防止再犯机制，说明拟支持的改革、依据和时间表。亚裔、华人、移民和夜班劳动者应得到平等保护。请书面答复，并公布下一次进度更新日期。",
-            "character_count": 163,
+            "body": "我是[居住地／邮编]的居民。梁杰才案让我关切[用自己的话写明经历或关切]。请州长办公室在尊重家属意愿与隐私的前提下，说明正式沟通和持续支持的安排。请与州议会公开审查严重少年暴力、反复涉案干预及受害者保障，说明支持的改革、证据依据、负责部门与时间表。请公布地铁安全措施的覆盖、经费、执行进度和效果，并区分已落实措施与承诺。请书面答复，并告知下一次公开更新日期。此信关注政策与公共服务，尊重法院依法独立审理。\n[姓名／回复方式／日期]",
+            "character_count": 215,
             "word_count": null
           },
           "en": {
             "subject": "Jacky Liang: state action, accountability and deadlines",
-            "body": "For the announced subway safety expansion, please publish station coverage, deployment hours, duration, funding and coordination with MTA and NYPD. Distinguish measures already operating from training or preparation. Work with the Legislature to publicly review accountability for serious youth violence, intervention after repeated offenses and prevention of reoffending. State which reforms you support, their evidence and timetable. Asian, Chinese, immigrant and late-shift workers deserve equal protection. Please reply in writing and give the date of the next public progress update.",
-            "character_count": 588,
-            "word_count": 80
+            "body": "I live in [location / ZIP code]. Jacky Liang’s case concerns me because [describe your own experience or concern]. Please explain arrangements for formal communication and continuing support that respect the family’s wishes and privacy. Work with the Legislature to publicly review serious youth violence, repeat offending and victim protections. Identify the reforms you support, their evidence, responsible offices and timetable. Publish subway safety coverage, funding, implementation and outcomes, distinguishing completed action from commitments. Please reply in writing and give the date of the next public update. This request concerns policy and public services and respects independent adjudication.\n[Name / reply contact / date]",
+            "character_count": 738,
+            "word_count": 104
           }
         },
         "history": [
@@ -75516,6 +75546,23 @@
                 "body": "Please publish the state funding, responsible agencies and deadlines for late-night transit safety and victim services following Jacky Liang’s killing. Work with the Legislature to publicly review accountability for serious youth violence, intervention after repeated offenses and prevention of reoffending. Explain which reforms you support, the evidence behind them and the review timetable. Please report on MTA–NYPD coordination and protection for Asian, Chinese, immigrant and late-shift workers. I request a written response and a date for the next public progress update.",
                 "character_count": 578,
                 "word_count": 81
+              }
+            }
+          },
+          {
+            "ask": "追问新增地铁安全部署的站点、期限、经费与执行状态，并要求公开严重少年暴力政策审查的具体方案。",
+            "templates": {
+              "zh": {
+                "subject": "梁杰才案后：请明确州政府行动、责任人与期限",
+                "body": "针对已公布的地铁安全增派安排，请州长办公室说明覆盖站点、部署时段、持续期限、资金与MTA及NYPD的分工，明确哪些措施已执行、哪些仍在培训或筹备。请与州议会公开审查严重少年暴力的问责、反复涉案干预及防止再犯机制，说明拟支持的改革、依据和时间表。亚裔、华人、移民和夜班劳动者应得到平等保护。请书面答复，并公布下一次进度更新日期。",
+                "character_count": 163,
+                "word_count": null
+              },
+              "en": {
+                "subject": "Jacky Liang: state action, accountability and deadlines",
+                "body": "For the announced subway safety expansion, please publish station coverage, deployment hours, duration, funding and coordination with MTA and NYPD. Distinguish measures already operating from training or preparation. Work with the Legislature to publicly review accountability for serious youth violence, intervention after repeated offenses and prevention of reoffending. State which reforms you support, their evidence and timetable. Asian, Chinese, immigrant and late-shift workers deserve equal protection. Please reply in writing and give the date of the next public progress update.",
+                "character_count": 588,
+                "word_count": 80
               }
             }
           }
@@ -76180,6 +76227,36 @@
             "word_count": 67
           }
         }
+      },
+      {
+        "id": "state-foil-request",
+        "title": "申请州长办公室持有的相关记录",
+        "recipient": "Executive Chamber Records Access Officer",
+        "contact_ids": [
+          "governor-foil"
+        ],
+        "ask": "按明确日期范围与文件类别申请已有记录，核实政策评估及行政安排。",
+        "boundary": "不要求机构回答政策质询、创建记录或披露依法保密的信息。",
+        "format_note": "这是一份记录申请模板。发送前缩小日期和文件范围，删除不需要的类别；不要把普通政策来信发到 FOIL 渠道。",
+        "templates": {
+          "zh": {
+            "subject": "FOIL 申请：梁杰才案后政策及行政安排记录",
+            "body": "致州长办公室记录公开负责人：\n依据纽约州《信息自由法》，请提供贵办公室持有、日期在[开始日期]至[结束日期]之间，与 Jacky Liang／Jie Cai Liang／梁杰才案后政府回应有关的以下现有记录：[明确选择并描述文件类别，例如已形成的政策评估文件、最终决定或正式会议安排记录]。请优先以电子形式提供可公开的记录。\n如部分内容依法不予公开，请提供可分离的公开部分，并说明删节或拒绝的法律依据及申诉方式。如需澄清范围或可能产生费用，请先联系我。请按法定期限确认处理情况，并在需要更多时间时告知预计答复日期。\n[姓名／邮箱或邮寄地址／日期]",
+            "character_count": 273,
+            "word_count": null
+          },
+          "en": {
+            "subject": "FOIL request: records of policy and administrative action following the Jacky Liang case",
+            "body": "Dear Executive Chamber Records Access Officer:\nUnder the New York Freedom of Information Law, I request existing records held by the Executive Chamber, dated [start date] through [end date], concerning the government response following the Jacky Liang / Jie Cai Liang case: [select and precisely describe record categories, such as existing policy assessments, final decisions or formal meeting arrangements]. Please provide disclosable records electronically where available.\nIf portions are withheld, please provide reasonably segregable portions and state the legal basis and appeal procedure. Please contact me before incurring fees or if the scope needs clarification. Please respond within the applicable statutory period and give an estimated response date if more time is needed.\n[Name / email or mailing address / date]",
+            "character_count": 828,
+            "word_count": 121
+          }
+        },
+        "evidence_urls": [
+          "https://www.governor.ny.gov/freedom-information-law-foil-requests",
+          "https://opengovernment.ny.gov/frequently-asked-questions-0",
+          "https://www.nysenate.gov/legislation/laws/PBO/87"
+        ]
       }
     ],
     "other_groups": [
@@ -76280,7 +76357,102 @@
       }
     ],
     "actions_verified_at": "2026-12-07T22:08:20.556094+00:00",
-    "actions_evidence_note": "Contact channels and purpose checked against official pages; no forms submitted."
+    "actions_evidence_note": "Contact channels and purpose checked against official pages; no forms submitted.",
+    "state_action_guide": {
+      "title": "12·12之后：推动纽约州回应与改革",
+      "intro": "纪念不是终点。推动纽约州未成年人刑事责任制度改革，应把具体诉求送到纽约州州长、州参议院与州众议院，并持续追踪答复与行动。",
+      "verified_at": "2026-12-13T05:08:12.519494+00:00",
+      "cards": [
+        {
+          "id": "state-authority",
+          "title": "州法改革，找有权行动的责任方",
+          "bullets": [
+            "州长可以提出政策和预算，并依法签署或否决法案；州参众两院负责审议、通过州法修改。",
+            "总统不是州长的直属上司。白宫不能直接修改纽约州刑法，也不能指挥州法院对具体案件如何判决。",
+            "全国关注有助于推动讨论；联邦机构仍可在自身权限内提供协助。涉及纽约州法律的改革，要通过州级立法程序落实。"
+          ],
+          "links": [
+            {
+              "label": "纽约州立法流程",
+              "url": "https://www.nysenate.gov/how-bill-becomes-law"
+            },
+            {
+              "label": "查找自己的州参议员",
+              "url": "https://www.nysenate.gov/find-my-senator"
+            },
+            {
+              "label": "查找自己的州众议员",
+              "url": "https://assembly.state.ny.us/mem/search/"
+            }
+          ]
+        },
+        {
+          "id": "personal-letters",
+          "title": "Change.org 联署与个人来信，相互补充",
+          "paragraphs": [
+            "联署集中表达共同诉求；独立来信可以写出自己的经历、关切和具体建议。纽约州居民可向所属选区州议员说明居民身份，要求书面回应。",
+            "使用真实信息，写清希望采取的行动与回复方式；纸质信和官方表单都可使用。普通意见来信没有普遍适用的强制答复期限，也不保证政策改变。"
+          ],
+          "postal_contact_id": "governor-mail",
+          "links": [
+            {
+              "label": "州长官方联系页面",
+              "url": "https://www.governor.ny.gov/content/governor-contact-form"
+            }
+          ]
+        },
+        {
+          "id": "concrete-followup",
+          "title": "把关切变成可追踪的具体要求",
+          "bullets": [
+            "尊重家属意愿与隐私，明确正式沟通、必要支持和后续联络安排。",
+            "就严重少年暴力、反复涉案干预与受害者保障，说明支持哪些具体改革及其依据。",
+            "公布政策审查、公开听证或修法讨论的负责部门、下一步及时间安排。",
+            "说明安全措施的执行进度、经费和效果，给出下一次公开更新日期。"
+          ],
+          "note": "记录寄出日期、收件办公室和回复，继续追问尚未答复的问题。制度改革诉求应尊重司法独立，不要求政府指挥个案裁判。",
+          "internal_links": [
+            {
+              "label": "州长联系渠道与中英来信模板",
+              "href": "#mta-governor"
+            },
+            {
+              "label": "州议会联系渠道与中英来信模板",
+              "href": "#state-legislature"
+            }
+          ]
+        },
+        {
+          "id": "foil-records",
+          "title": "FOIL：用已有记录核实政府行动",
+          "paragraphs": [
+            "向持有记录的机构提出信息公开申请，具体描述日期范围和文件类别，例如已形成的政策文件、会议安排或行政记录。FOIL 不要求机构回答政策质询或新建记录。",
+            "收到合理描述所需记录的书面申请后，机构须在五个工作日内提供记录、书面拒绝，或书面确认收到并告知预计答复时间。"
+          ],
+          "note": "五个工作日是初步回应期限，不是交付全部资料、回应政策诉求或安排会面的期限。个人隐私、执法调查等法定例外可能导致删节或拒绝公开；法院记录另有适用程序。",
+          "links": [
+            {
+              "label": "FOIL 官方说明",
+              "url": "https://opengovernment.ny.gov/frequently-asked-questions-0"
+            },
+            {
+              "label": "州长办公室 FOIL 申请",
+              "url": "https://www.governor.ny.gov/freedom-information-law-foil-requests"
+            },
+            {
+              "label": "法定公开例外",
+              "url": "https://www.nysenate.gov/legislation/laws/PBO/87"
+            }
+          ],
+          "internal_links": [
+            {
+              "label": "查看 FOIL 中英文申请模板",
+              "href": "#state-foil-request"
+            }
+          ]
+        }
+      ]
+    }
   },
   "share_sections": [
     {
@@ -82688,425 +82860,6 @@
         "source_verified_at": "2026-12-13T03:04:36.983099Z"
       },
       {
-        "title": "要求Walker法官回避本案",
-        "organizer": "陈泰和及同仁（公开信署名）",
-        "recipient": "Craig S. Walker法官；公开信拟另送纽约州司法行为委员会。",
-        "summary": "公开信质疑Walker对17岁被告的庭上言论，要求其主动回避，并拟提交司法行为委员会。平台宣布12月13日12:00太平洋时间（纽约15:00）截止，13:00太平洋时间公布名单，并倡议12月14日在法院许可地点展示信件与签名。",
-        "category_ids": [
-          "judicial"
-        ],
-        "document_date": "2026-12-08",
-        "document_date_kind": "dated_open_letter",
-        "id": "el-walker-recusal-open-letter",
-        "platform": "Everyone Lawyer 人人律师",
-        "url": "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-        "original_title": "美籍华裔万人要求法官Walker回避的公开信---请联名签署",
-        "original_title_en": "Demand Judge Walker's Recusal: An Open Letter from 10,000 Chinese Americans— Sign Your Name",
-        "signature_count": 112160,
-        "signature_goal": 170000,
-        "signatures_checked_at": "2026-12-13T03:04:41.633192Z",
-        "signature_as_of": "2026年12月12日22:04（纽约时间）",
-        "published_date": null,
-        "published_at": null,
-        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
-        "status": "open",
-        "status_label": "开放联署",
-        "source_verified_at": "2026-12-13T03:04:41.633192Z",
-        "evidence_urls": [
-          "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-          "https://everyonelawyer.com/topic?slug=chinese-lives-matter",
-          "https://www.everyonelawyer.com/topic?slug=chinese-lives-matter"
-        ],
-        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
-        "signature_history": [
-          {
-            "count": 2964,
-            "observed_at": "2026-12-09T06:44:15.600674+00:00"
-          },
-          {
-            "count": 4258,
-            "observed_at": "2026-12-09T08:33:32.928294Z"
-          },
-          {
-            "count": 5728,
-            "observed_at": "2026-12-09T11:27:23.442811Z"
-          },
-          {
-            "count": 7544,
-            "observed_at": "2026-12-09T14:27:27.336807Z"
-          },
-          {
-            "count": 10268,
-            "observed_at": "2026-12-09T17:31:28.166028Z"
-          },
-          {
-            "count": 12242,
-            "observed_at": "2026-12-09T20:35:24.827510Z"
-          },
-          {
-            "count": 22689,
-            "observed_at": "2026-12-10T05:34:14.709537Z"
-          },
-          {
-            "count": 27843,
-            "observed_at": "2026-12-10T08:42:57.226605Z"
-          },
-          {
-            "count": 39625,
-            "observed_at": "2026-12-10T17:41:47.050985Z"
-          },
-          {
-            "count": 72300,
-            "observed_at": "2026-12-11T08:50:37.964852Z"
-          },
-          {
-            "count": 78424,
-            "observed_at": "2026-12-11T11:47:20.981178Z"
-          },
-          {
-            "count": 86272,
-            "observed_at": "2026-12-11T14:57:36.060061Z"
-          },
-          {
-            "count": 91659,
-            "observed_at": "2026-12-11T17:46:57.586443Z"
-          },
-          {
-            "count": 93977,
-            "observed_at": "2026-12-11T20:53:59.165621Z"
-          },
-          {
-            "count": 95567,
-            "observed_at": "2026-12-11T23:50:36.203902Z"
-          },
-          {
-            "count": 98253,
-            "observed_at": "2026-12-12T02:57:04.668489Z"
-          },
-          {
-            "count": 100265,
-            "observed_at": "2026-12-12T05:59:11.744044Z"
-          },
-          {
-            "count": 101164,
-            "observed_at": "2026-12-12T09:00:25.144251Z"
-          },
-          {
-            "count": 101929,
-            "observed_at": "2026-12-12T12:03:07.113326Z"
-          },
-          {
-            "count": 103071,
-            "observed_at": "2026-12-12T15:03:12.606512Z"
-          },
-          {
-            "count": 104404,
-            "observed_at": "2026-12-12T17:58:51.998254Z"
-          },
-          {
-            "count": 105540,
-            "observed_at": "2026-12-12T21:01:31.507912Z"
-          },
-          {
-            "count": 107540,
-            "observed_at": "2026-12-13T00:07:37.277762Z"
-          },
-          {
-            "count": 112160,
-            "observed_at": "2026-12-13T03:04:41.633192Z"
-          }
-        ],
-        "relevance": {
-          "label": "程序诉求｜回避尚待回应",
-          "detail": "回避诉求针对17岁被告的刑事程序。预计12月14日举行下一次听证，具体庭期以法院通知为准；目前未确认法院已作出回避决定。司法行为委员会可以审查失当行为，但不能直接改派案件或命令法官回避。",
-          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
-          "evidence_urls": [
-            "https://everyonelawyer.com/petition?slug=walker-recusal-open-letter",
-            "https://cjc.ny.gov/FAQ.html",
-            "https://www.nycourts.gov/rules/part-100-judicial-conduct"
-          ]
-        },
-        "signing_note": "可取消勾选公开姓名，仍需向平台填写姓名和邮箱；自动加入后续请愿是另一项可选授权。平台另公告将公布直接及授权签名者姓名，并称提出删除者不列出；签名前请核对名单公开范围。",
-        "content_updated_at": "2026-12-13T03:06:33.515170Z"
-      },
-      {
-        "title": "要求公开监控录像，说明指控与少年案件处理",
-        "organizer": "原文未署名（发布平台：Everyone Lawyer 人人律师）",
-        "recipient": "布鲁克林地区检察官 Eric Gonzalez、NYPD。",
-        "summary": "要求公开列车及站台的完整监控录像，并追问三名涉案者的指控差异、女孩减控原因及少年案件的处置规则，推动证据与程序透明。",
-        "category_ids": [
-          "judicial",
-          "youth"
-        ],
-        "id": "el-liang-case-update-petition",
-        "platform": "Everyone Lawyer 人人律师",
-        "url": "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
-        "original_title": "第二阶段：没有真相就没有正义",
-        "original_title_en": "No Truth, No Justice",
-        "signature_count": 42663,
-        "signature_goal": 10000,
-        "signatures_checked_at": "2026-12-13T03:04:48.237199Z",
-        "signature_as_of": "2026年12月12日22:04（纽约时间）",
-        "published_date": null,
-        "published_at": null,
-        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
-        "status": "open",
-        "status_label": "开放联署",
-        "source_verified_at": "2026-12-13T03:04:48.237199Z",
-        "evidence_urls": [
-          "https://everyonelawyer.com/petition?slug=liang-case-update-petition"
-        ],
-        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
-        "signature_history": [
-          {
-            "count": 2185,
-            "observed_at": "2026-12-09T06:44:15.605232+00:00"
-          },
-          {
-            "count": 2299,
-            "observed_at": "2026-12-09T08:33:32.941628Z"
-          },
-          {
-            "count": 2442,
-            "observed_at": "2026-12-09T11:27:23.566689Z"
-          },
-          {
-            "count": 2647,
-            "observed_at": "2026-12-09T14:27:27.335057Z"
-          },
-          {
-            "count": 3055,
-            "observed_at": "2026-12-09T17:31:28.073834Z"
-          },
-          {
-            "count": 3567,
-            "observed_at": "2026-12-09T20:35:24.818874Z"
-          },
-          {
-            "count": 8264,
-            "observed_at": "2026-12-10T05:34:14.716490Z"
-          },
-          {
-            "count": 11059,
-            "observed_at": "2026-12-10T08:42:57.199169Z"
-          },
-          {
-            "count": 15204,
-            "observed_at": "2026-12-10T17:41:47.115233Z"
-          },
-          {
-            "count": 27025,
-            "observed_at": "2026-12-11T08:50:37.970329Z"
-          },
-          {
-            "count": 28828,
-            "observed_at": "2026-12-11T11:47:20.999972Z"
-          },
-          {
-            "count": 30795,
-            "observed_at": "2026-12-11T14:57:46.566123Z"
-          },
-          {
-            "count": 32068,
-            "observed_at": "2026-12-11T17:46:57.403240Z"
-          },
-          {
-            "count": 32807,
-            "observed_at": "2026-12-11T20:53:58.978776Z"
-          },
-          {
-            "count": 33317,
-            "observed_at": "2026-12-11T23:50:36.019917Z"
-          },
-          {
-            "count": 34124,
-            "observed_at": "2026-12-12T02:57:05.266410Z"
-          },
-          {
-            "count": 35046,
-            "observed_at": "2026-12-12T05:59:13.285950Z"
-          },
-          {
-            "count": 35317,
-            "observed_at": "2026-12-12T09:00:25.824143Z"
-          },
-          {
-            "count": 35549,
-            "observed_at": "2026-12-12T12:03:07.763421Z"
-          },
-          {
-            "count": 35987,
-            "observed_at": "2026-12-12T15:03:13.164630Z"
-          },
-          {
-            "count": 36727,
-            "observed_at": "2026-12-12T17:58:52.463220Z"
-          },
-          {
-            "count": 37514,
-            "observed_at": "2026-12-12T21:01:32.129684Z"
-          },
-          {
-            "count": 39117,
-            "observed_at": "2026-12-13T00:07:37.837069Z"
-          },
-          {
-            "count": 42663,
-            "observed_at": "2026-12-13T03:04:48.237199Z"
-          }
-        ],
-        "relevance": {
-          "label": "持续推动｜依法公开与说明",
-          "detail": "录像公开须遵守侦查、审判公平与隐私规则。15岁女孩仍面临其他指控，两宗家庭法院案件尚未审结；请愿所称“最高18个月”不能视作最终刑期上限，初始安置存在依法延长的程序。",
-          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
-          "evidence_urls": [
-            "https://everyonelawyer.com/petition?slug=liang-case-update-petition",
-            "https://www.nysenate.gov/legislation/laws/PBO/87",
-            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
-            "https://www.nysenate.gov/legislation/laws/FCT/355.3"
-          ]
-        },
-        "signing_note": "可取消勾选「在公开签名名单上显示我的名字」；仍需向平台填写姓名和邮箱。自动加入后续请愿是另一项可选授权。"
-      },
-      {
-        "title": "要求17岁被告留在刑事法院审理",
-        "organizer": "原文未署名（发布平台：Everyone Lawyer 人人律师）",
-        "recipient": "Craig S. Walker法官、布鲁克林地区检察官。",
-        "summary": "请愿12月7日更新的重点是：将17岁被告的案件留在刑事法院，适用成年人刑事审判程序，并继续关注另外两宗家庭法院案件。签名已超过原定10,000人目标，仍可签署。",
-        "category_ids": [
-          "judicial",
-          "youth"
-        ],
-        "id": "el-judge-walker-has-authority-to-try-the-kids-as-adults",
-        "platform": "Everyone Lawyer 人人律师",
-        "url": "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
-        "original_title": "Walker 法官有權將這三個孩子按成年人審判",
-        "original_title_en": "Judge Walker Has Authority to Try the Kids as Adults",
-        "signature_count": 104696,
-        "signature_goal": 10000,
-        "signatures_checked_at": "2026-12-13T03:04:55.830693Z",
-        "signature_as_of": "2026年12月12日22:04（纽约时间）",
-        "published_date": null,
-        "published_at": null,
-        "publication_note": "最初发布日期未披露；正文所署日期或更新日期另行记录。",
-        "status": "open",
-        "status_label": "开放联署",
-        "source_verified_at": "2026-12-13T03:04:55.830693Z",
-        "evidence_urls": [
-          "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults"
-        ],
-        "verification_note": "用户指定原页。正文与计数来自页面使用的公开读取接口；计数仅请求总数，不取得签名者名单。网站发布身份不视为个人发起者。原文部分罪名与程序判断属请愿者主张；按现有司法进展注明限制。",
-        "signature_history": [
-          {
-            "count": 18803,
-            "observed_at": "2026-12-09T06:44:15.606895+00:00"
-          },
-          {
-            "count": 21296,
-            "observed_at": "2026-12-09T08:33:32.948393Z"
-          },
-          {
-            "count": 24676,
-            "observed_at": "2026-12-09T11:27:23.407305Z"
-          },
-          {
-            "count": 28630,
-            "observed_at": "2026-12-09T14:27:27.215740Z"
-          },
-          {
-            "count": 33023,
-            "observed_at": "2026-12-09T17:31:28.268704Z"
-          },
-          {
-            "count": 36051,
-            "observed_at": "2026-12-09T20:35:24.798854Z"
-          },
-          {
-            "count": 49563,
-            "observed_at": "2026-12-10T05:34:14.708697Z"
-          },
-          {
-            "count": 55287,
-            "observed_at": "2026-12-10T08:42:57.228670Z"
-          },
-          {
-            "count": 66494,
-            "observed_at": "2026-12-10T17:41:47.281457Z"
-          },
-          {
-            "count": 85009,
-            "observed_at": "2026-12-11T08:50:37.351837Z"
-          },
-          {
-            "count": 88719,
-            "observed_at": "2026-12-11T11:47:20.617314Z"
-          },
-          {
-            "count": 92788,
-            "observed_at": "2026-12-11T14:57:27.904247Z"
-          },
-          {
-            "count": 95496,
-            "observed_at": "2026-12-11T17:46:57.515793Z"
-          },
-          {
-            "count": 96754,
-            "observed_at": "2026-12-11T20:53:58.910973Z"
-          },
-          {
-            "count": 97572,
-            "observed_at": "2026-12-11T23:50:36.047416Z"
-          },
-          {
-            "count": 98987,
-            "observed_at": "2026-12-12T02:57:05.832656Z"
-          },
-          {
-            "count": 100467,
-            "observed_at": "2026-12-12T05:59:13.942706Z"
-          },
-          {
-            "count": 101316,
-            "observed_at": "2026-12-12T09:00:26.369694Z"
-          },
-          {
-            "count": 102130,
-            "observed_at": "2026-12-12T12:03:08.388088Z"
-          },
-          {
-            "count": 102916,
-            "observed_at": "2026-12-12T15:03:13.999806Z"
-          },
-          {
-            "count": 103497,
-            "observed_at": "2026-12-12T17:58:52.979189Z"
-          },
-          {
-            "count": 103829,
-            "observed_at": "2026-12-12T21:01:32.628390Z"
-          },
-          {
-            "count": 104169,
-            "observed_at": "2026-12-13T00:07:38.411415Z"
-          },
-          {
-            "count": 104696,
-            "observed_at": "2026-12-13T03:04:55.830693Z"
-          }
-        ],
-        "relevance": {
-          "label": "仍可推动｜17岁被告留案待决",
-          "detail": "17岁被告已获谋杀起诉，是否留在刑事法院仍须适用法定条件并由法院裁定。原题涉及“三个孩子”，不能据此认定Walker有权将另外两宗家庭法院案件一并转为成人审判。",
-          "reviewed_at": "2026-12-09T06:46:14.193608+00:00",
-          "evidence_urls": [
-            "https://everyonelawyer.com/petition?slug=judge-walker-has-authority-to-try-the-kids-as-adults",
-            "https://www.nysenate.gov/legislation/laws/CPL/722.23",
-            "https://www.nysenate.gov/legislation/laws/PEN/30.00"
-          ]
-        },
-        "signing_note": "可取消勾选「在公开签名名单上显示我的名字」；仍需向平台填写姓名和邮箱。自动加入后续请愿是另一项可选授权。"
-      },
-      {
         "id": "change-491655656",
         "platform": "Change.org",
         "url": "https://www.change.org/p/demand-justice-for-jackie-liang-and-the-asian-community",
@@ -84379,68 +84132,6 @@
             "observed_at": "2026-12-13T03:04:37.564342Z"
           }
         ]
-      },
-      {
-        "id": "acsc-public-safety-open-letter",
-        "platform": "ACSC公开信 · AACE联署",
-        "url": "https://asianamericanforeducation.org/ninja-forms/35kfet/",
-        "original_title": "Open Letter on the Tragic Death of Jacky Liang - Individual",
-        "title": "联署ACSC公开信：少年司法改革与公共安全",
-        "organizer": "美国安全社区联盟（American Coalition for Safe Communities）；AACE网站提供联署表单",
-        "recipient": "纽约州长、纽约市长、州议会、市议会及相关公共安全机关。",
-        "summary": "美国安全社区联盟主张调整严重少年暴力程序，加强早期干预与家长责任，扩大社区和地铁警务，并调查族裔偏见是否影响受害者选择。个人可联署公开信，机构另有专用表单。",
-        "category_ids": [
-          "general",
-          "youth",
-          "safety"
-        ],
-        "signature_count": null,
-        "signatures_checked_at": null,
-        "signature_as_of": "未公开签名人数",
-        "published_date": "2026-12-09",
-        "published_at": null,
-        "publication_note": "公开招募页及公开信日期均为12月9日；表单首次开放时刻未披露。",
-        "document_date": "2026-12-09",
-        "document_date_kind": "dated_open_letter",
-        "status": "open",
-        "status_label": "开放联署",
-        "source_verified_at": "2026-12-13T03:06:33.592628Z",
-        "evidence_urls": [
-          "https://asianamericanforeducation.org/ninja-forms/35kfet/",
-          "https://asianamericanforeducation.org/ninja-forms/34llaq/",
-          "https://asianamericanforeducation.org/en/call-for-co-signers-public-safety-accountability-and-reform-in-new-york/",
-          "https://asianamericanforeducation.org/wp-content/uploads/2026/12/Open-Letter-on-the-Death-of-Jacky-Liang.pdf",
-          "https://www.americancoalitionforsafecommunities.org/",
-          "https://www.americancoalitionforsafecommunities.org/Open-Letter-Jacky-Liang.pdf"
-        ],
-        "verification_note": "已直读AACE及ACSC官网的同一12月9日公开信与签署入口。联盟官网称接近150个组织参与，未公开精确个人签名总数；不把组织概数当作个人计数。未提交表单、访问签名名单或请求网页隐藏的在线计数。",
-        "signing_note": "AACE个人表单须用英文填写姓名、邮箱、电话及州。联盟官网另设个人与机构入口；官网个人表单必填姓名和邮箱，电话及城市可选，可取消公开姓名与所属机构。",
-        "additional_signing_urls": [
-          {
-            "label": "机构与公司联署",
-            "url": "https://asianamericanforeducation.org/ninja-forms/34llaq/"
-          },
-          {
-            "label": "ACSC官网个人联署",
-            "url": "https://www.americancoalitionforsafecommunities.org/#sign-individual"
-          },
-          {
-            "label": "ACSC官网机构联署",
-            "url": "https://www.americancoalitionforsafecommunities.org/#sign-organization"
-          }
-        ],
-        "relevance": {
-          "label": "公开信倡议｜改革尚待立法及执行",
-          "detail": "有关少年刑事程序、候审危险性、家长责任与扩大警务的内容是联盟倡议，不代表本案裁决或现行法律已经改变。",
-          "reviewed_at": "2026-12-11T11:50:30.533540Z",
-          "evidence_urls": [
-            "https://asianamericanforeducation.org/en/call-for-co-signers-public-safety-accountability-and-reform-in-new-york/",
-            "https://asianamericanforeducation.org/wp-content/uploads/2026/12/Open-Letter-on-the-Death-of-Jacky-Liang.pdf"
-          ]
-        },
-        "signature_history": [],
-        "signature_count_status": "not_publicly_displayed",
-        "content_updated_at": "2026-12-13T03:06:33.592628Z"
       },
       {
         "id": "change-491657201",
