@@ -2483,5 +2483,26 @@
     "ko": "주최 측 등록 / 최신 진행 안내 ↗",
     "ja": "主催者の参加登録／最新の進行案内 ↗",
     "vi": "Đăng ký với ban tổ chức / Chương trình mới nhất ↗"
+  },
+  "机构与公司联署": {
+    "en": "Sign as an organization or business",
+    "zh-Hant": "機構與公司聯署",
+    "ko": "단체·기업으로 서명",
+    "ja": "団体・企業として署名",
+    "vi": "Ký tên cho tổ chức hoặc doanh nghiệp"
+  },
+  "ACSC官网个人联署": {
+    "en": "Sign as an individual · ACSC website",
+    "zh-Hant": "ACSC官網個人聯署",
+    "ko": "개인 서명 · ACSC 공식 사이트",
+    "ja": "個人として署名 · ACSC公式サイト",
+    "vi": "Cá nhân ký tên · Trang chính thức ACSC"
+  },
+  "ACSC官网机构联署": {
+    "en": "Sign as an organization · ACSC website",
+    "zh-Hant": "ACSC官網機構聯署",
+    "ko": "단체 서명 · ACSC 공식 사이트",
+    "ja": "団体として署名 · ACSC公式サイト",
+    "vi": "Tổ chức ký tên · Trang chính thức ACSC"
   }
 }

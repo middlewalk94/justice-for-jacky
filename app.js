@@ -261,7 +261,7 @@
       if(data.thanks.activities.coordination_sheet?.url)activitySources.add(new URL(data.thanks.activities.coordination_sheet.url).href);
     }
     if(page==='petitions') {
-      [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
+      [...data.petitions.items.flatMap(p=>[p.url,p.progress?.url,...(p.additional_signing_urls||[]).map(s=>s.url)]),...data.petitions.contacts.map(c=>c.url)].filter(Boolean).forEach(url=>petitionSources.add(url));
     }
     if(page==='literacy') {
       data.literacy.contacts.forEach(c=>{actionContacts.set(c.id,c);actionSources.add(new URL(c.url).href);});
@@ -401,6 +401,7 @@
           ${item.progress?`<div class="petition-progress"><p>${esc(item.progress.text)}</p>${sourceLink(item.progress.url,'查看发起人更新 ↗',item.id)}</div>`:''}
           <div class="petition-support"><p>${hasCount?`<strong>${item.signature_count.toLocaleString(locale)}</strong> ${et('人签名')}`:et(item.signature_count_status==='not_publicly_displayed'?'未公开签名人数':'签名数见请愿页')}</p>${Number.isFinite(item.signature_goal)?`<p>${et('目标签名：{count}',{count:item.signature_goal.toLocaleString(locale)})}${hasCount&&item.signature_count>=item.signature_goal?` · ${et('已达签名目标')}`:''}</p>`:''}${time}</div>
           ${item.signing_note?`<p class="petition-signing-note">${esc(item.signing_note)}</p>`:''}
+          ${item.additional_signing_urls?.length?`<div class="source-row">${item.additional_signing_urls.map(s=>sourceLink(s.url,s.label,item.id)).join('')}</div>`:''}
           <div class="petition-footer"><p class="petition-status">${esc(item.platform)} · ${et(item.status_label)}${published?`<span>${et('发起于 {date}',{date:published})}</span>`:''}</p>${allowedSource(item.url)?`<a class="button button-green" href="${esc(item.url)}" target="_blank" rel="noopener" data-track="petition_click" data-item-id="${esc(item.id)}">${et(cta)}</a>`:''}</div>
         </article>`;
       };

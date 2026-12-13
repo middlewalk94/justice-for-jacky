@@ -1689,6 +1689,150 @@
         "los-angeles-planning-20261212",
         "irvine-rally-20261212"
       ]
+    },
+    {
+      "id": "abc7-chicago-two-events-20261212",
+      "city": "芝加哥",
+      "publisher": "ABC7 Chicago",
+      "title_zh": "芝加哥市中心纪念活动与中国城纪念游行",
+      "url": "https://abc7chicago.com/post/jacky-liang-protest-today-saturday-downtown-chicago-chinatown-rally-events-honor-new-york-city-subway-attack-victim/20152404/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:06:46.930966+00:00",
+      "source_records": [
+        "organizations-chicago-two-events-20261212",
+        "chicago-federal-plaza-vigil-20261212",
+        "chicago-planning-20261212"
+      ]
+    },
+    {
+      "id": "cnn-national-dc-brooklyn-20261212",
+      "city": "华盛顿 DC、纽约",
+      "publisher": "CNN / KVIA",
+      "title_zh": "华盛顿合唱与布鲁克林家属守夜",
+      "url": "https://kvia.com/cnn-national/2026/12/12/rallies-and-vigils-to-be-held-coast-to-coast-to-demand-justice-in-fatal-nyc-subway-beating-of-jacky-liang/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:06:47.079917+00:00",
+      "source_records": [
+        "organizations-dc-memorial-20261212",
+        "washington-dc-planning-20261212",
+        "organizations-brooklyn-family-vigil-20261212"
+      ]
+    },
+    {
+      "id": "wcax-burlington-memorial-20261212",
+      "city": "伯灵顿",
+      "publisher": "WCAX",
+      "title_zh": "伯灵顿市政厅集会与市中心游行",
+      "url": "https://www.wcax.com/2026/12/13/vermonters-rally-jacky-liang-burlington/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:08:10.769614+00:00",
+      "source_records": [
+        "organizations-burlington-memorial-20261212",
+        "burlington-vigil-20261212"
+      ]
+    },
+    {
+      "id": "sfstandard-cityhall-march-20261212",
+      "city": "旧金山",
+      "publisher": "The San Francisco Standard",
+      "title_zh": "旧金山市政厅至Embarcadero游行摄影与采访",
+      "url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:08:44.342157+00:00",
+      "source_records": [
+        "organizations-sf-cityhall-embarcadero-20261212",
+        "silicon-valley-vigil-20261212"
+      ]
+    },
+    {
+      "id": "missionlocal-sf-cityhall-20261212",
+      "city": "旧金山",
+      "publisher": "Mission Local",
+      "title_zh": "旧金山市政厅集会现场照片",
+      "url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:08:44.308317+00:00",
+      "source_records": [
+        "organizations-sf-cityhall-embarcadero-20261212",
+        "silicon-valley-vigil-20261212"
+      ]
+    },
+    {
+      "id": "bangor-memorial-20261212",
+      "city": "班戈",
+      "publisher": "WABI",
+      "title_zh": "班戈社区纪念集会与游行",
+      "url": "https://www.wabi.tv/2026/12/12/bangor-joins-nationwide-rallies-nyc-chef-jacky-liang/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:08:10.531175+00:00",
+      "source_records": [
+        "organizations-bangor-memorial-20261212",
+        "bangor-memorial-20261212"
+      ]
+    },
+    {
+      "id": "clovis-memorial-20261211",
+      "city": "克洛维斯",
+      "publisher": "ABC30 / KFSN",
+      "title_zh": "和平、团结与公正集会",
+      "url": "https://abc30.com/post/clovis-community-honors-jacky-liang-deadly-nyc-attack/20149747/",
+      "date": "2026-12-11",
+      "date_kind": "published",
+      "event_date": "2026-12-11",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:08:44.498119+00:00",
+      "source_records": [
+        "organizations-clovis-memorial-20261211",
+        "clovis-memorial-20261211"
+      ]
+    },
+    {
+      "id": "cbs-boston-dec12-vigil-field",
+      "city": "波士顿",
+      "publisher": "CBS Boston / WBZ",
+      "title_zh": "波士顿集会呼吁安全改革",
+      "url": "https://www.cbsnews.com/boston/news/jacky-liang-rally-boston-common-nyc-chef-subway/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:06:46.383190+00:00",
+      "source_records": [
+        "cbs-boston-dec12-vigil-field"
+      ]
+    },
+    {
+      "id": "nbcla-dec12-socal-rallies-held",
+      "city": "洛杉矶、尔湾",
+      "publisher": "NBC Los Angeles",
+      "title_zh": "南加州现场：在追责中坚持社群团结",
+      "url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T03:07:03.500859+00:00",
+      "source_records": [
+        "nbcla-dec12-socal-rallies-held"
+      ]
     }
   ]
 }
