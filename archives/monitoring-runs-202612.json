@@ -76549,6 +76549,57 @@
       },
       "source_checks_key": "scheduled_monitor_20261209_2032",
       "note": "新增3条分享原帖、1条社群进展、1份请愿、0场活动、3篇报道及2条时间线事件；更新已核实计数、本人后续与活动安排。访问受限来源保留旧资料。"
+    },
+    {
+      "run_type": "user_requested_dignity_scope_expansion",
+      "started_at": "2026-12-09T21:54:13Z",
+      "completed_at": "2026-12-09T22:01:57.747234Z",
+      "status": "partial",
+      "scope_tabs": [
+        "dignity"
+      ],
+      "tabs": {
+        "dignity": {
+          "status": "partial",
+          "checked_at": "2026-12-09T22:01:57.747234Z",
+          "note": "按用户扩大范围新增Coolee Bravo“功夫”刻板印象案例及本人解释，明确原帖未直接提到梁杰才；补入Banks对同一原帖的引用。尚未取得合适的可信反驳，不补写模板。Jasmin原视频、Sasha原帖及Ningning恶评原链仍待核；仅检查记录所列原帖、搜索结果及作者首屏。旧计数与其余六页核查时间保持不变。",
+          "checked_urls": [
+            "https://x.com/ItalianFiesta/status/2130632265730494525",
+            "https://x.com/ItalianFiesta/status/2130734943815028778",
+            "https://x.com/iiwasinthee212/status/2130677566440661220",
+            "https://x.com/DrewPavlou/status/2130503138717434151",
+            "https://api.fxtwitter.com/status/2130059960864432146",
+            "https://x.com/jokieliu/status/2130292423255560663",
+            "https://x.com/ZhangZhangZhang/status/2130388924463825246",
+            "https://imginn.com/unmaskedpoet/",
+            "https://www.instagram.com/unmaskedpoet/",
+            "https://www.tiktok.com/@unmaskedpoet",
+            "https://www.teapawt.net/unmaskedpoet",
+            "https://linktr.ee/cooleebravo",
+            "https://pbs.twimg.com/media/HZCpb3PXMAIrU2W.jpg?name=orig",
+            "https://pbs.twimg.com/amplify_video_thumb/2130502942549782528/img/AEJl9_gDwaV5GvCK.jpg",
+            "https://www.teapawt.net/Sasha_sofierce",
+            "https://www.teapawt.net/Sasha_sofierce/with_replies",
+            "https://www.instagram.com/unmaskedpoet/reels/",
+            "https://imginn.com/unmaskedpoet/?page=1",
+            "https://www.teapawt.net/ItalianFiesta/status/2130632265730494525",
+            "https://api.fxtwitter.com/status/2129326275101643117",
+            "https://api.fxtwitter.com/status/2129653361033019622",
+            "https://pbs.twimg.com/profile_images/2097085742946136064/l2sDuvM__400x400.jpg",
+            "https://x.com/HotepJesus/status/2130725896516694150"
+          ],
+          "added_ids": [
+            "coolee-bravo-20261209",
+            "2130734943815028778",
+            "2130677566440661220"
+          ],
+          "updated_ids": [
+            "azealia-banks-20261208"
+          ]
+        }
+      },
+      "source_checks_key": "user_dignity_scope_20261209_2154",
+      "note": "Expanded the existing three-hour heartbeat and MONITORING policy; no duplicate automation; frequency and stop time preserved. Only dignity researched in this user-requested run."
     }
   ]
 }
