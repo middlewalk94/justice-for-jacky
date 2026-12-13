@@ -2234,6 +2234,141 @@
       "source_records": [
         "site-data.json:media_coverage:chinadaily-dec13-cross-community-rallies"
       ]
+    },
+    {
+      "id": "kptv-dec12-portland-rally-report",
+      "city": "波特兰",
+      "publisher": "FOX 12 Oregon / KPTV",
+      "title_zh": "波特兰民众悼念梁杰才，呼吁安全返家",
+      "url": "https://www.kptv.com/2026/12/13/portland-rallies-jacky-liang-slain-new-york-city-chef/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:03:29.057107Z",
+      "source_records": [
+        "site-data.json:media_coverage:kptv-dec12-portland-rally"
+      ]
+    },
+    {
+      "id": "wsb-dec12-atlanta-liberty-plaza-rally-report",
+      "city": "亚特兰大",
+      "publisher": "WSB-TV Channel 2",
+      "title_zh": "亚特兰大自由广场集会，社群要求安心工作生活",
+      "url": "https://www.wsbtv.com/news/local/we-are-jacky-we-are-jacky-hundreds-gather-remember-chef-killed-nyc-subway/WCVU5ZM2XJC73DZBPZKOOF2R44/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:03:28.830092Z",
+      "source_records": [
+        "site-data.json:media_coverage:wsb-dec12-atlanta-liberty-plaza-rally"
+      ]
+    },
+    {
+      "id": "fox5-dec12-atlanta-community-march-report",
+      "city": "亚特兰大",
+      "publisher": "FOX 5 Atlanta",
+      "title_zh": "亚特兰大跨社群集会，要求公共安全与受害者支持",
+      "url": "https://www.fox5atlanta.com/news/atlanta-community-marches-honor-slain-chef-jacky-liang-demand-justice",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:04:02.439222Z",
+      "source_records": [
+        "site-data.json:media_coverage:fox5-dec12-atlanta-community-march"
+      ]
+    },
+    {
+      "id": "gsm-dec12-charlotte-government-center-vigil-report",
+      "city": "夏洛特",
+      "publisher": "GSM News",
+      "title_zh": "夏洛特政府中心前集会，呼吁公共安全",
+      "url": "https://gsmglobalnews.com/article/d20261212-liangcharlotte1.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:02:57.442867Z",
+      "source_records": [
+        "site-data.json:media_coverage:gsm-dec12-charlotte-government-center-vigil"
+      ]
+    },
+    {
+      "id": "gsm-dec12-plano-community-rally-report",
+      "city": "Dallas／Plano",
+      "publisher": "GSM News",
+      "title_zh": "达拉斯地区民众在普莱诺集会，要求司法公正",
+      "url": "https://gsmglobalnews.com/article/d20261212-liangdallas1.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:04:51.522721Z",
+      "source_records": [
+        "site-data.json:media_coverage:gsm-dec12-plano-community-rally"
+      ]
+    },
+    {
+      "id": "phoenix-dec13-washington-rally-report-report",
+      "city": "华盛顿",
+      "publisher": "凤凰卫视资讯台",
+      "title_zh": "华盛顿现场：不同社群为梁杰才发声",
+      "url": "https://original.ifeng.com/c/8yp8bMUlX3y",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:02:57.848282Z",
+      "source_records": [
+        "site-data.json:media_coverage:phoenix-dec13-washington-rally-report"
+      ]
+    },
+    {
+      "id": "fox9-dec12-minnesota-capitol-vigil-report",
+      "city": "St. Paul／双城",
+      "publisher": "FOX 9 Minneapolis-St. Paul",
+      "title_zh": "明尼苏达州议会前举行纪念集会",
+      "url": "https://www.youtube.com/watch?v=rr04EFbsDpM",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "电视新闻视频",
+      "checked_at": "2026-12-13T15:04:47.162275Z",
+      "source_records": [
+        "site-data.json:media_coverage:fox9-dec12-minnesota-capitol-vigil"
+      ]
+    },
+    {
+      "id": "newsren-dec12-sanjose-svca-rally-report",
+      "city": "圣何塞",
+      "publisher": "The NewsRen 天和新闻",
+      "title_zh": "圣何塞下午场：多族裔共同要求安全与问责",
+      "url": "https://thenewsren.com/assets/story-zh-san-jose-rally-multiethnic-crowd-we-will-not-let-his-death-be-in-vain",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:08:51.289464Z",
+      "source_records": [
+        "site-data.json:media_coverage:newsren-dec12-sanjose-svca-rally"
+      ]
+    },
+    {
+      "id": "wsoc-dec12-charlotte-community-vigil-report",
+      "city": "夏洛特",
+      "publisher": "WSOC-TV Channel 9",
+      "title_zh": "夏洛特追思会：不同社群共同纪念梁杰才",
+      "url": "https://www.wsoctv.com/news/local/justice-jacky-dozens-gather-remember-chef-brutally-killed-nyc-thanksgiving-eve/37HNIDEQWZCZ5JWE3WKVPFBZXU/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片／视频",
+      "checked_at": "2026-12-13T15:08:51.406812Z",
+      "source_records": [
+        "site-data.json:media_coverage:wsoc-dec12-charlotte-community-vigil"
+      ]
     }
   ]
 }

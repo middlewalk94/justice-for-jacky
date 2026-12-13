@@ -76600,6 +76600,238 @@
       },
       "source_checks_key": "user_dignity_scope_20261209_2154",
       "note": "Expanded the existing three-hour heartbeat and MONITORING policy; no duplicate automation; frequency and stop time preserved. Only dignity researched in this user-requested run."
+    },
+    {
+      "run_type": "scheduled_monitor_delayed_persistence",
+      "started_at": "2026-12-09T23:35:54Z",
+      "research_completed_at": "2026-12-09T23:45:11Z",
+      "completed_at": "2026-12-10T04:34:08.707024Z",
+      "status": "partial",
+      "scope_tabs": [
+        "share",
+        "thanks",
+        "petitions",
+        "timeline",
+        "literacy",
+        "dignity",
+        "media"
+      ],
+      "tabs": {
+        "share": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:39:10.869442+00:00",
+          "note": "新增0条；依据23:39取得的ABC7会后报道修订1条既有帖的市长会面说明。原帖批量计数和账号首屏扫描因ENOSPC未执行，所有既有计数及观察时间保留；搜索摘要不当作新原帖。",
+          "checked_urls": [
+            "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+            "https://x.com/NYCMayor",
+            "https://www.teapawt.net/NYCMayor",
+            "https://api.fxtwitter.com/status/2130756969279754279"
+          ],
+          "added_ids": [],
+          "updated_ids": [
+            "2130747313341501934"
+          ]
+        },
+        "thanks": {
+          "status": "partial",
+          "checked_at": "2026-12-10T04:31:01.960678+00:00",
+          "note": "23:35轮核查活动新增12场、更新5场；Sydney及回复页访问失败，既有社群帖批量计数未执行。恢复后仅于12/10 04:31 UTC直接核实孙宇晨协调12/12活动原帖，新增1条及其实际计数；不是全页或全站在04:31重新核查。其余帖子与计数保留原时间。",
+          "checked_urls": [
+            "https://api.fxtwitter.com/status/2130756969279754279",
+            "https://www.teapawt.net/sydneyaltfield",
+            "https://www.teapawt.net/sydneyaltfield/with_replies",
+            "https://x.com/sydneyaltfield",
+            "https://x.com/NYCMayor",
+            "https://www.teapawt.net/NYCMayor",
+            "https://www.nitter.gq/bradfordcohen",
+            "https://www.teapawt.net/bradfordcohen",
+            "https://www.teapawt.net/justinsuntron",
+            "https://www.teapawt.net/justinsuntron/status/2130559745094476225",
+            "https://www.teapawt.net/justinsuntron/status/2130568280587034661",
+            "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+            "https://ucausa.org/national-rally",
+            "https://jackyliang42.org/",
+            "https://luma.com/Liang1212SV",
+            "https://luma.com/vosfhzft",
+            "https://houniaohome.com/tracker/jacky-liang/",
+            "https://tinyurl.com/AAPINJvigil1215",
+            "https://docs.google.com/forms/d/e/1FAIpQLSeqA_CpMJcW5ZuoLbPxb1KeXmO_oimYCzv9JQfi5HbxXhIMhA/viewform?usp=preview",
+            "https://www.chirunners.org",
+            "https://api.fxtwitter.com/justinsuntron/status/2130559745094476225",
+            "https://x.com/justinsuntron/status/2130559745094476225"
+          ],
+          "added_ids": [
+            "2130559745094476225",
+            "tallahassee-vigil-20261212",
+            "warren-vigil-20261212",
+            "great-neck-vigil-20261212",
+            "mineola-vigil-20261212",
+            "burlington-vigil-20261212",
+            "phoenix-planning-20261212",
+            "tampa-planning-20261212",
+            "hawaii-planning-20261212",
+            "des-moines-planning-20261212",
+            "indianapolis-planning-20261212",
+            "wichita-planning-20261212",
+            "westchester-planning-20261212"
+          ],
+          "updated_ids": [
+            "grand-rapids-planning-20261212",
+            "sacramento-rally-20261212",
+            "denver-planning-20261212",
+            "manhattan-memorial-20261212",
+            "irvine-rally-20261212"
+          ]
+        },
+        "petitions": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:45:11Z",
+          "note": "22份请愿原页通过web尝试：15份只取得缓存提取，7份未取得人数（含JS外壳）。未获得任何新的直接人数快照；新增0份、更新0份，22份旧人数、原观察时间和历史均保留。新请愿线索只记待查。",
+          "checked_urls": [
+            "https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans",
+            "https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge",
+            "https://www.change.org/p/demand-justice-for-jacky-and-enforce-stricter-penalties-on-youth-crime",
+            "https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky",
+            "https://www.change.org/p/justice-for-liang",
+            "https://www.change.org/p/amend-new-york-penal-law-30-00-and-rta-legislation-for-serious-crimes",
+            "https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder",
+            "https://www.change.org/p/justice-for-jacky-liang-demand-adult-prosecution-for-all-three-suspects-and-a-hate-crime",
+            "https://www.change.org/p/change-the-law-to-charge-minors-as-adults-for-violent-crimes",
+            "https://www.change.org/p/demand-justice-for-jacky-liang-and-safer-subways",
+            "https://www.change.org/p/justice-for-jacky-liang-demand-accountability-for-all-and-juvenile-justice-reform-in-ny",
+            "https://www.change.org/p/demand-justice-for-jie-cai-liang-and-safety-for-asian-americans-in-nyc",
+            "https://www.change.org/p/replace-the-brooklyn-judge-for-the-jacky-case",
+            "https://www.change.org/p/demand-justice-for-jacky-liang-beaten-to-death-riding-home-from-work",
+            "https://www.change.org/p/demand-cbs-news-retract-its-insensitive-subway-attack-headline-and-respect-the-victim",
+            "https://www.change.org/p/demand-justice-for-jackie-liang-and-the-asian-community",
+            "https://www.change.org/p/stop-crime-make-new-york-city-safe-again",
+            "https://www.change.org/p/justice-for-jacky-liang-demand-accountability-and-reform-new-york-s-juvenile-homicide-law",
+            "https://www.change.org/p/remove-judge-craig-walker-from-jiecai-liang-s-case"
+          ],
+          "added_ids": [],
+          "updated_ids": []
+        },
+        "timeline": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:44:19Z",
+          "note": "新增2条已核事件：12/9市长与亚裔领袖已会面，以及家属募款超过1000万美元的23:39实际快照；季度会面仍是承诺。旧900万节点及观察时间保留。两较年轻涉案者12/10、17岁涉案者12/14与ABC所列12/17分歧均未据此擅改。",
+          "checked_urls": [
+            "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+            "https://documentedny.com/2026/12/08/upgraded-murder-charges-subway-attack/",
+            "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          ],
+          "added_ids": [
+            "official-mayor-asian-leaders-roundtable-20261209",
+            "support-fundraiser-10m-20261209"
+          ],
+          "updated_ids": []
+        },
+        "literacy": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:45:11Z",
+          "note": "33个官方URL实际尝试：32项仅取得官方网页缓存/索引，1项失败；未获得新法律状态、联系渠道或承诺落实的直接证据。6项法案索引仍为委员会阶段，A6553C索引约三个月旧。5组模板长度按既有表单限制复核通过；新增0、更新0，不刷新法律、联系来源与内容的旧核实时间。",
+          "checked_urls": [
+            "https://www.nysenate.gov/legislation/bills/2025/A8042",
+            "https://www.nysenate.gov/legislation/bills/2025/A10124",
+            "https://www.nysenate.gov/legislation/bills/2025/A6553/amendment/C",
+            "https://www.nysenate.gov/legislation/bills/2025/A4968",
+            "https://www.nysenate.gov/legislation/bills/2025/A11222",
+            "https://www.nysenate.gov/legislation/bills/2025/S9938",
+            "https://www.nyc.gov/mayors-office/contact-the-mayor",
+            "https://www.nyc.gov/site/nypd/about/about-nypd/email-the-commissioner.page",
+            "https://www.nyc.gov/site/familycourtdivision/contact/contact-law-department-family-court-division.page",
+            "https://www.justice.gov/doj/webform/your-message-department-justice",
+            "https://abcnews.go.com/Site/page?id=3271346&cat=ABCNews.com%20comments",
+            "https://www.nyscjcforms.com/",
+            "https://cjc.ny.gov/faq.html",
+            "https://www.governor.ny.gov/content/governor-contact-form",
+            "https://www.mta.info/contact-us",
+            "https://www.nyc.gov/site/nypd/about/about-nypd/language-access-plan.page",
+            "https://www.brooklynda.org/das-action-center/",
+            "https://www.brooklynda.org/victim-services-unit/",
+            "https://www.gillibrand.senate.gov/help/help-for-new-yorkers/",
+            "https://civilrights.justice.gov/report/",
+            "https://www.nysenate.gov/find-my-senator",
+            "https://www.nycourts.gov/about-us/contact-us",
+            "https://www.nycourts.gov/language-access-court-interpreters/contact-uscomuniquese-con-nosotros",
+            "https://webfiles.nycourts.gov/public/2025-12/complaintform-fillable.pdf",
+            "https://help.cnn.com/Feedback",
+            "https://www.nysenate.gov/senators/sam-sutton/contact",
+            "https://msnow.zendesk.com/hc/en-us/articles/43347980101659-How-do-I-contact-MS-NOW",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/355.3",
+            "https://www.nysenate.gov/legislation/laws/FCT/353.5",
+            "https://www.nycourts.gov/new-york-city-family-court/juvenile-delinquency",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement"
+          ],
+          "added_ids": [],
+          "updated_ids": []
+        },
+        "dignity": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:41:37Z",
+          "note": "扩大检索Banks、Coolee以外的新作者与反驳线索；15项逐来源访问结果已记。既有作者首屏和部分精确原帖不可访问，新线索尚缺完整原帖、精确时间或可靠身份。新增案例0、本人后续0、反驳0；不推断删除或未道歉，不声称完整/Top覆盖。未执行批量计数，所有旧值及原观察时间保留。",
+          "checked_urls": [
+            "https://www.teapawt.net/iiwasinthee212/with_replies",
+            "https://www.teapawt.net/ItalianFiesta/with_replies",
+            "https://www.teapawt.net/tariqnasheed/with_replies",
+            "https://www.nitter.cf/iiwasinthee212",
+            "https://www.nitter.cf/ItalianFiesta",
+            "https://www.nitter.cf/tariqnasheed/media",
+            "https://www.nitter.cf/tariqnasheed/status/2130032708680315212",
+            "https://www.instagram.com/p/DgqTH68uh7M/",
+            "https://imginn.com/p/DgqTH68uh7M/",
+            "https://x.com/Sasha_sofierce/status/2129653361033019622",
+            "https://api.fxtwitter.com/status/2129653361033019622",
+            "https://api.fxtwitter.com/status/2130059960864432146",
+            "https://www.xitter.gq/jaycansea/status/2130024597064196264",
+            "https://www.teapawt.net/bradfordcohen",
+            "https://webmail.asamnews.com/2026/12/09/azealia-banks-racist-posts-jacky-liang-boycott-calls/"
+          ],
+          "added_ids": [],
+          "updated_ids": []
+        },
+        "media": {
+          "status": "partial",
+          "checked_at": "2026-12-09T23:44:19Z",
+          "note": "新增3篇署名报道/观点，更新1篇ABC7会面后续；18项媒体、法院、活动与募款来源实际检查结果已存，其中Documented及AsAmNews原页403。未核全文的线索不新增；本文核查时间仍为12/9 23:39–23:43 UTC，恢复保存不作新抓取。",
+          "checked_urls": [
+            "https://ucausa.org/national-rally",
+            "https://jackyliang42.org/",
+            "https://luma.com/Liang1212SV",
+            "https://luma.com/vosfhzft",
+            "https://houniaohome.com/tracker/jacky-liang/",
+            "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+            "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+            "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+            "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+            "https://documentedny.com/2026/12/08/upgraded-murder-charges-subway-attack/",
+            "https://asamnews.com/2026/12/09/azealia-banks-racist-posts-jacky-liang-boycott-calls/",
+            "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+            "https://joysauce.com/remembering-jacky-jie-cai-liang-and-demanding-answers/",
+            "https://tinyurl.com/AAPINJvigil1215",
+            "https://docs.google.com/forms/d/e/1FAIpQLSeqA_CpMJcW5ZuoLbPxb1KeXmO_oimYCzv9JQfi5HbxXhIMhA/viewform?usp=preview",
+            "https://www.chirunners.org",
+            "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
+            "https://patch.com/new-jersey/millburn/millburn-community-honor-jacky-liang-memorial-rally"
+          ],
+          "added_ids": [
+            "joysauce-dec9-accountability-without-collective-blame",
+            "patch-dec8-millburn-vigil-preview",
+            "thegrio-dec9-race-accountability-discussion"
+          ],
+          "updated_ids": [
+            "abc7-dec9-teen-prior-arrests-intervention"
+          ]
+        }
+      },
+      "source_checks_key": "scheduled_monitor_20261209_2335",
+      "resumed_source_checked_at": "2026-12-10T04:31:01.960678+00:00",
+      "note": "Dec 9 23:35 research saved after ENOSPC recovery. Initial research ended Dec 9 23:45:11Z; only Justin Sun post newly verified Dec 10 04:31Z. No existing X or petition count snapshots refreshed; fresh GoFundMe snapshot is the original Dec 9 23:39 observation."
     }
   ]
 }
