@@ -2489,6 +2489,21 @@
       "source_records": [
         "site-data.json:media_coverage:ctnewsjunkie-dec12-hartford-rally-field"
       ]
+    },
+    {
+      "id": "rally-news12-dec13-regional-vigils",
+      "city": "纽约及周边",
+      "publisher": "News 12",
+      "title_zh": "纽约周边多地纪念活动回顾",
+      "url": "https://newyork.news12.com/nationwide-rallies-held-in-honor-of-jacky-jie-cai-liang",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "新闻报道",
+      "checked_at": "2026-12-13T21:08:43.140238Z",
+      "source_records": [
+        "site-data.json:media_coverage:news12-dec13-regional-vigils"
+      ]
     }
   ]
 }
