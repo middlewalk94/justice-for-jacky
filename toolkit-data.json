@@ -1977,6 +1977,117 @@
         "organizations-warren-rally-20261212",
         "warren-vigil-20261212"
       ]
+    },
+    {
+      "id": "wsvn-miami-rally-20261212",
+      "city": "迈阿密",
+      "publisher": "WSVN 7News",
+      "title_zh": "迈阿密友谊火炬纪念集会现场",
+      "url": "https://wsvn.com/news/local/miami-dade/miami-demonstrators-join-nationwide-protests-demanding-justice-for-jacky-liang/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与视频",
+      "checked_at": "2026-12-13T09:04:00.128357+00:00",
+      "source_records": [
+        "organizations-miami-rally-20261212",
+        "miami-planning-20261212"
+      ]
+    },
+    {
+      "id": "kiro7-seattle-bellevue-rallies-20261212",
+      "city": "西雅图／贝尔维尤",
+      "publisher": "KIRO 7 News",
+      "title_zh": "西雅图与贝尔维尤纪念活动、游行与采访",
+      "url": "https://www.kiro7.com/news/local/thousands-gather-seattle-bellevue-after-death-jacky-liang-demand-justice/A7YOTV3R7NA6HAC5R6ETLRIWWA/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.084853+00:00",
+      "source_records": [
+        "organizations-seattle-bellevue-rallies-20261212",
+        "bellevue-rally-20261212",
+        "seattle-hing-hay-memorial-20261212"
+      ]
+    },
+    {
+      "id": "abc13-houston-rally-20261212",
+      "city": "休斯顿",
+      "publisher": "ABC13 / KTRK",
+      "title_zh": "休斯顿Galleria集会参与者采访",
+      "url": "https://abc13.com/post/houston-participates-national-jacky-liang-day-rally-galleria-area/20155198/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.238380+00:00",
+      "source_records": [
+        "organizations-houston-rally-20261212",
+        "houston-vigil-20261212"
+      ]
+    },
+    {
+      "id": "cna-sf-black-solidarity-20261212",
+      "city": "旧金山",
+      "publisher": "中央社 CNA",
+      "title_zh": "旧金山非裔参与者声援亚裔社群",
+      "url": "https://www.cna.com.tw/news/aopl/202612130064.aspx",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.528046+00:00",
+      "source_records": [
+        "organizations-sf-cityhall-embarcadero-20261212",
+        "silicon-valley-vigil-20261212"
+      ]
+    },
+    {
+      "id": "cna-la-community-rally-20261212",
+      "city": "洛杉矶",
+      "publisher": "中央社 CNA",
+      "title_zh": "洛杉矶市政厅集会、参与者与手绘声援",
+      "url": "https://www.cna.com.tw/news/aopl/202612130034.aspx",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.909011+00:00",
+      "source_records": [
+        "los-angeles-planning-20261212"
+      ]
+    },
+    {
+      "id": "cna-dc-memorial-march-20261212",
+      "city": "华盛顿 DC",
+      "publisher": "中央社 CNA",
+      "title_zh": "华盛顿纪念碑集会与国会附近游行",
+      "url": "https://www.cna.com.tw/news/aopl/202612130014.aspx",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.946508+00:00",
+      "source_records": [
+        "organizations-dc-memorial-20261212",
+        "washington-dc-planning-20261212"
+      ]
+    },
+    {
+      "id": "cna-nyc-family-vigil-20261212",
+      "city": "纽约",
+      "publisher": "中央社 CNA",
+      "title_zh": "纽约市政厅游行与布鲁克林家属守夜",
+      "url": "https://www.cna.com.tw/news/aopl/202612130009.aspx",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-13T09:04:00.825904+00:00",
+      "source_records": [
+        "organizations-brooklyn-family-vigil-20261212"
+      ]
     }
   ]
 }
