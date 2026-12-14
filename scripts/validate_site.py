@@ -239,9 +239,23 @@ for case in cases:
     require(portrait.get('source_url', '').startswith('https://') and bool(portrait.get('credit')) and bool(portrait.get('caption')), 'Dignity portrait lacks source, credit or context: ' + cid)
     timestamp(portrait.get('checked_at'), cid + '/portrait')
     match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', case['url'])
-    require(bool(match) and match.group(1).lower() == case['author_handle'].lower(), 'Dignity case author/URL mismatch: ' + cid)
-    require(bool(match) and match.group(2) not in post_ids, 'Criticized post entered support feed: ' + cid)
-    timestamp(case.get('published_at'), cid + '/published')
+    instagram_original = (
+        cid == 'jasmin-wells-20261207'
+        and case.get('platform') == 'instagram'
+        and case.get('author_handle') == 'unmaskedpoet'
+        and case['url'] == 'https://www.instagram.com/unmaskedpoet/reel/Dgp5keGx26c/'
+    )
+    require(instagram_original or bool(match) and match.group(1).lower() == case['author_handle'].lower(), 'Dignity case author/URL mismatch: ' + cid)
+    require(instagram_original or bool(match) and match.group(2) not in post_ids, 'Criticized post entered support feed: ' + cid)
+    require(case['url'] not in {post['url'] for post in data['posts']}, 'Criticized post entered support feed: ' + cid)
+    if instagram_original:
+        require(case.get('published_precision') == 'date', 'Instagram original requires verified date-only publication: ' + cid)
+        require(not case.get('published_at'), 'Date-only publication must not invent a timestamp: ' + cid)
+        published_date = case.get('published_date', '')
+        require(published_date == '2026-12-07' and bool(case.get('published_label')), 'Instagram original lacks its verified publication date: ' + cid)
+    else:
+        require(case.get('published_precision') in (None, 'timestamp'), 'X case requires timestamp publication precision: ' + cid)
+        timestamp(case.get('published_at'), cid + '/published')
     timestamp(case.get('checked_at'), cid + '/checked')
     evidence = set(case.get('evidence_urls', []))
     require(case['url'] in evidence and len(case.get('identity_evidence_urls', [])) >= 1, 'Case lacks original or identity evidence: ' + cid)
@@ -255,7 +269,7 @@ for case in cases:
         rid = rebuttal['id']
         response_match = re.fullmatch(r'https://x\.com/([^/]+)/status/(\d+)', rebuttal['url'])
         require(bool(response_match) and response_match.group(1).lower() == rebuttal['author_handle'].lower(), 'Rebuttal author/URL mismatch: ' + rid)
-        direct_response = match.group(2) in (rebuttal.get('quoted_status'), rebuttal.get('replying_to_status'))
+        direct_response = bool(match) and match.group(2) in (rebuttal.get('quoted_status'), rebuttal.get('replying_to_status'))
         explicit_case_response = (
             rebuttal.get('relationship_type') == 'explicit_case_response'
             and rebuttal.get('related_case_id') == cid

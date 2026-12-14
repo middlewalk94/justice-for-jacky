@@ -2624,6 +2624,96 @@
       "source_records": [
         "site-data.json:media_coverage:ctv-dec13-ottawa-human-rights-monument"
       ]
+    },
+    {
+      "id": "rally-caixin-dec14-london-march",
+      "city": "伦敦",
+      "publisher": "财新",
+      "title_zh": "伦敦纪念游行：在美国使馆外集合，沿泰晤士河行进",
+      "url": "https://international.caixin.com/2026-12-14/102515010.html",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:12:55Z",
+      "source_records": [
+        "site-data.json:media_coverage:caixin-dec14-london-march"
+      ]
+    },
+    {
+      "id": "rally-wftv-dec13-orlando-held",
+      "city": "奥兰多",
+      "publisher": "WFTV",
+      "title_zh": "奥兰多市政厅集会：要求安全，也邀请更多社群参与",
+      "url": "https://www.wftv.com/news/local/orlando-rally-honors-jacky-liang-raises-concerns-about-anti-asian-hate/AQUMLF4EN5FF5GYCLZUFEWEIGU/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:12:55Z",
+      "source_records": [
+        "site-data.json:media_coverage:wftv-dec13-orlando-held"
+      ]
+    },
+    {
+      "id": "rally-hnn-dec12-honolulu-memorial",
+      "city": "檀香山",
+      "publisher": "Hawaii News Now",
+      "title_zh": "夏威夷州议会大厦集会：纪念梁杰才，关注青少年支持",
+      "url": "https://www.hawaiinewsnow.com/2026/12/13/oahu-community-honors-new-york-chef-jacky-liang-raises-concerns-about-youth-violence/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:12:55Z",
+      "source_records": [
+        "site-data.json:media_coverage:hnn-dec12-honolulu-memorial"
+      ]
+    },
+    {
+      "id": "rally-france3-dec12-caen-anti-asian-racism",
+      "city": "卡昂",
+      "publisher": "France 3 Normandie",
+      "title_zh": "法国卡昂烛光集会：悼念梁杰才，反对反亚裔歧视",
+      "url": "https://france3-regions.franceinfo.fr/normandie/calvados/caen/c-etait-quoi-ces-bougies-allumees-dans-le-centre-ville-de-caen-ce-samedi-soir-3465395.html",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:11:32.696067Z",
+      "source_records": [
+        "site-data.json:media_coverage:france3-dec12-caen-anti-asian-racism"
+      ]
+    },
+    {
+      "id": "rally-gat-dec13-atlanta-liberty-plaza",
+      "city": "亚特兰大",
+      "publisher": "Georgia Asian Times",
+      "title_zh": "亚特兰大自由广场集会：跨亚裔社群共同要求安全",
+      "url": "https://gasiantimes.com/metro-asian-news/2026/12/13/atlanta-mourns-jacky-liang-calls-for-justice-and-public-safety/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:12:55Z",
+      "source_records": [
+        "site-data.json:media_coverage:gat-dec13-atlanta-liberty-plaza"
+      ]
+    },
+    {
+      "id": "rally-ctv-dec13-winnipeg-community-solidarity",
+      "city": "温尼伯",
+      "publisher": "CTV News Winnipeg",
+      "title_zh": "温尼伯纪念集会：安全应属于所有社群",
+      "url": "https://www.ctvnews.ca/winnipeg/article/justice-for-jacky-winnipeg-chinese-community-mourns-new-york-subway-victim/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T09:11:32.162061Z",
+      "source_records": [
+        "site-data.json:media_coverage:ctv-dec13-winnipeg-community-solidarity"
+      ]
     }
   ]
 }
