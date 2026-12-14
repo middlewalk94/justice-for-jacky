@@ -2714,6 +2714,36 @@
       "source_records": [
         "site-data.json:media_coverage:ctv-dec13-winnipeg-community-solidarity"
       ]
+    },
+    {
+      "id": "rally-xinhua-dec13-europe-memorials",
+      "city": "阿姆斯特丹",
+      "publisher": "新华社（Global Times刊载）",
+      "title_zh": "欧洲民众悼念梁杰才，呼吁正视族裔歧视",
+      "url": "https://www.globaltimes.cn/page/202612/1376138.shtml",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T12:09:06.698786Z",
+      "source_records": [
+        "site-data.json:media_coverage:xinhua-dec13-europe-memorials"
+      ]
+    },
+    {
+      "id": "rally-ledevoir-dec13-montreal-march",
+      "city": "蒙特利尔",
+      "publisher": "Le Devoir",
+      "title_zh": "蒙特利尔市中心游行：悼念与安全诉求跨越社群",
+      "url": "https://www.ledevoir.com/actualites/societe/1032266/mort-cuisinier-origine-asiatique-new-york-resonne-jusqu-montreal",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T12:10:18.279306Z",
+      "source_records": [
+        "site-data.json:media_coverage:ledevoir-dec13-montreal-march"
+      ]
     }
   ]
 }
