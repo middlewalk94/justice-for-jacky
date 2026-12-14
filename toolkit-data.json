@@ -2594,6 +2594,36 @@
       "source_records": [
         "site-data.json:media_coverage:nbcny-dec12-family-brooklyn-vigil"
       ]
+    },
+    {
+      "id": "rally-taz-dec13-berlin",
+      "city": "柏林",
+      "publisher": "taz",
+      "title_zh": "柏林周末守夜与纪念集会",
+      "url": "https://taz.de/Antiasiatischer-Rassismus/!6237768/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T06:08:59.601609Z",
+      "source_records": [
+        "site-data.json:media_coverage:taz-dec13-berlin-weekend-vigils"
+      ]
+    },
+    {
+      "id": "rally-ctv-dec13-ottawa-monument",
+      "city": "渥太华",
+      "publisher": "CTV News Ottawa",
+      "title_zh": "渥太华人权纪念碑前的声援",
+      "url": "https://www.ctvnews.ca/ottawa/article/let-our-voice-be-heard-ottawa-vigil-mourns-chinese-chef-killed-in-nyc-subway-attack/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T06:13:20.955154Z",
+      "source_records": [
+        "site-data.json:media_coverage:ctv-dec13-ottawa-human-rights-monument"
+      ]
     }
   ]
 }
