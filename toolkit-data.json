@@ -2789,6 +2789,111 @@
       "source_records": [
         "site-data.json:media_coverage:eurochinese-dec14-uk-rally"
       ]
+    },
+    {
+      "id": "rally-cnn-dec14-london",
+      "city": "伦敦",
+      "publisher": "CNN（KTVZ授权刊载）",
+      "title_zh": "伦敦：特拉法加广场献花，游行经过议会大厦",
+      "url": "https://ktvz.com/news/national-world/cnn-national/2026/12/14/teen-charged-in-jacky-liangs-killing-faces-arraignment-monday-after-a-weekend-of-rallies/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T18:12:12.898971Z",
+      "source_records": [
+        "site-data.json:media_coverage:cnn-dec14-court-preview"
+      ]
+    },
+    {
+      "id": "rally-christiantimes-dec14-prayer",
+      "city": "纽约",
+      "publisher": "基督时报",
+      "title_zh": "法拉盛教会祈祷会：为家属与社区安全守望",
+      "url": "https://christiantimes.online/news/44622/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "活动报道",
+      "checked_at": "2026-12-14T18:12:59.601011Z",
+      "source_records": [
+        "site-data.json:media_coverage:christiantimes-dec14-prayer"
+      ]
+    },
+    {
+      "id": "rally-straitstimes-dec13-cityhall",
+      "city": "纽约",
+      "publisher": "海峡时报",
+      "title_zh": "纽约市政厅现场采访",
+      "url": "https://www.straitstimes.com/world/jacky-liangs-death-prompts-reckoning-as-many-search-for-who-to-hold-accountable-for-the-crime",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T18:17:45.952869Z",
+      "source_records": [
+        "site-data.json:media_coverage:straitstimes-dec13-cityhall-reckoning"
+      ]
+    },
+    {
+      "id": "rally-deman-dec12-toronto",
+      "city": "多伦多",
+      "publisher": "DEMAN MEDIA",
+      "title_zh": "多伦多Nathan Phillips Square集会",
+      "url": "https://demanmedia.com/news/jacky-liang-toronto-rally-nathan-phillips-square",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T18:13:55.644560Z",
+      "source_records": [
+        "site-data.json:media_coverage:deman-dec12-toronto-rally"
+      ]
+    },
+    {
+      "id": "rally-nmas-dec13-national",
+      "city": "美国多地",
+      "publisher": "N+ FORO",
+      "title_zh": "美国多地守夜：公共安全与社区保护",
+      "url": "https://www.nmas.com.mx/internacional/realizan-marchas-y-vigilias-para-exigir-justicia-por-el-chef-jacky-liang-en-estados-unidos-video/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "电视报道（官方文字稿）",
+      "checked_at": "2026-12-14T18:13:55.489337Z",
+      "source_records": [
+        "site-data.json:media_coverage:nmas-dec13-national-vigils"
+      ]
+    },
+    {
+      "id": "rally-initium-dec14-audio",
+      "city": "纽约",
+      "publisher": "端传媒",
+      "title_zh": "端闻回访12月5日纽约游行",
+      "url": "https://theinitium.com/20261214-initium-audio-international-jacky-liang-death-zh-hans/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-05",
+      "format": "播客（节目简介）",
+      "checked_at": "2026-12-14T18:14:52.293117Z",
+      "source_records": [
+        "site-data.json:media_coverage:initium-dec14-audio-justice"
+      ]
+    },
+    {
+      "id": "rally-paris-dec13-submission",
+      "city": "巴黎",
+      "publisher": "李老师不是你老师（网友投稿）",
+      "title_zh": "巴黎共和国广场悼念梁杰才与黄少玲",
+      "url": "https://x.com/whyyoutouzhele/status/2132364967051428094",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场投稿报道",
+      "checked_at": "2026-12-14T18:18:38.501534Z",
+      "source_records": [
+        "site-data.json:thanks.activities:paris-memorial-vigil-20261213"
+      ]
     }
   ]
 }
