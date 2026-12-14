@@ -2519,6 +2519,81 @@
       "source_records": [
         "site-data.json:timeline:organizations-london-march-held-20261213"
       ]
+    },
+    {
+      "id": "rally-icity-dec13-riverside",
+      "city": "河滨",
+      "publisher": "城市新闻网 icitynews",
+      "title_zh": "河滨中华亭纪念集会现场",
+      "url": "https://icitynews.com/?p=476905",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T03:05:12.433419Z",
+      "source_records": [
+        "site-data.json:media_coverage:icity-dec13-riverside-rally-held"
+      ]
+    },
+    {
+      "id": "rally-forest-hills-dec12-meng",
+      "city": "纽约 · Forest Hills",
+      "publisher": "Grace Meng",
+      "title_zh": "森林小丘纪念日集会回顾",
+      "url": "https://x.com/RepGraceMeng/status/2132247860712292558",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "本人活动回顾",
+      "checked_at": "2026-12-14T03:08:00.269979Z",
+      "source_records": [
+        "site-data.json:timeline:organizations-forest-hills-rally-held-20261212"
+      ]
+    },
+    {
+      "id": "rally-abc7-dec13-leonia",
+      "city": "Leonia",
+      "publisher": "ABC7 New York",
+      "title_zh": "Leonia集会与家属后续",
+      "url": "https://abc7ny.com/post/rallies-new-jersey-call-justice-jacky-liang/20159069/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T03:08:51.945337Z",
+      "source_records": [
+        "site-data.json:media_coverage:abc7-dec13-family-funeral-leonia-rallies"
+      ]
+    },
+    {
+      "id": "rally-amny-dec12-family-photos",
+      "city": "纽约 · 布鲁克林",
+      "publisher": "amNewYork",
+      "title_zh": "布鲁克林守夜现场图文",
+      "url": "https://www.amny.com/police-fire/family-of-slain-chef-jacky-liang-break-down-into-tears-as-they-visit-site-of-fatal-beating/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T03:08:51.780741Z",
+      "source_records": [
+        "site-data.json:media_coverage:amny-dec13-family-brooklyn-vigil-photos"
+      ]
+    },
+    {
+      "id": "rally-nbcny-dec12-family",
+      "city": "纽约 · 布鲁克林 / 曼哈顿",
+      "publisher": "NBC New York",
+      "title_zh": "守夜与游行：移民家庭的安全诉求",
+      "url": "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T03:08:52.271154Z",
+      "source_records": [
+        "site-data.json:media_coverage:nbcny-dec12-family-brooklyn-vigil"
+      ]
     }
   ]
 }
