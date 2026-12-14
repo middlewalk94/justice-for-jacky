@@ -2744,6 +2744,51 @@
       "source_records": [
         "site-data.json:media_coverage:ledevoir-dec13-montreal-march"
       ]
+    },
+    {
+      "id": "rally-wfsu-dec14-tallahassee-rally",
+      "city": "塔拉哈西",
+      "publisher": "WFSU News",
+      "title_zh": "塔拉哈西州议会前集会：共同反对暴力",
+      "url": "https://news.wfsu.org/wfsu-local-news/2026-12-14/a-capitol-rally-in-memory-of-jacky-liang",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T15:09:24.111339Z",
+      "source_records": [
+        "site-data.json:media_coverage:wfsu-dec14-tallahassee-rally"
+      ]
+    },
+    {
+      "id": "rally-wctv-dec12-tallahassee-rally",
+      "city": "塔拉哈西",
+      "publisher": "WCTV",
+      "title_zh": "塔拉哈西集会：参加者呼吁正义与安全",
+      "url": "https://www.wctv.tv/2026/12/12/tallahassee-rally-honors-chef-killed-new-york-city-subway-attack/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T15:11:25.631695Z",
+      "source_records": [
+        "site-data.json:media_coverage:wctv-dec12-tallahassee-rally"
+      ]
+    },
+    {
+      "id": "rally-eurochinese-dec14-uk-rally",
+      "city": "英国（城市未注明）",
+      "publisher": "欧洲侨报",
+      "title_zh": "英国华人12月13日游行声援梁杰才",
+      "url": "https://www.eurochinesedaily.com/jj/22858.html",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场报道",
+      "checked_at": "2026-12-14T15:09:24.724694Z",
+      "source_records": [
+        "site-data.json:media_coverage:eurochinese-dec14-uk-rally"
+      ]
     }
   ]
 }
