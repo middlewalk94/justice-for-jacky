@@ -2504,6 +2504,21 @@
       "source_records": [
         "site-data.json:media_coverage:news12-dec13-regional-vigils"
       ]
+    },
+    {
+      "id": "rally-london-dec13-community-recap",
+      "city": "伦敦",
+      "publisher": "LivinintheUK",
+      "title_zh": "伦敦纪念游行回顾",
+      "url": "https://livinintheuk.com/archives/19736/jacky-liang-london-march-volunteers-report-12000/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "社群活动回顾",
+      "checked_at": "2026-12-14T00:07:44.038354Z",
+      "source_records": [
+        "site-data.json:timeline:organizations-london-march-held-20261213"
+      ]
     }
   ]
 }
