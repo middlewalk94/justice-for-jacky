@@ -2998,6 +2998,66 @@
         "site-data.json:media_coverage:ctv-dec14-victoria-vigil"
       ],
       "event_date": "2026-12-14"
+    },
+    {
+      "id": "report-abc15-dec12-chandler",
+      "city": "Chandler",
+      "publisher": "ABC15 Arizona（美国）",
+      "title_zh": "Chandler社区追思与安全诉求",
+      "url": "https://www.abc15.com/dozens-gather-to-honor-jacky-liang-in-chandler-call-for-safety-for-asian-americans",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-15T06:27:05.368406Z",
+      "source_records": [
+        "site-data.json:media_coverage:abc15-dec12-chandler"
+      ]
+    },
+    {
+      "id": "report-orlandonews-dec14-rally",
+      "city": "Orlando",
+      "publisher": "Orlando-News.com（美国）",
+      "title_zh": "Orlando市政厅集会图文回顾",
+      "url": "https://www.orlando-news.com/2026/12/14/hundreds-rally-in-orlando-for-justice-in-nyc-subway-killing-of-jacky-liang/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-15T06:27:04.874457Z",
+      "source_records": [
+        "site-data.json:media_coverage:orlandonews-dec14-rally"
+      ]
+    },
+    {
+      "id": "report-abc11-dec14-nc-hate-crimes-proposal",
+      "city": "Raleigh／Cary",
+      "publisher": "ABC11 Raleigh-Durham（美国）",
+      "title_zh": "北卡集会回顾与立法诉求",
+      "url": "https://abc11.com/post/jacky-liang-brooklyn-chefs-death-sparks-rallies-nc-renewed-push-stronger-hate-crime-laws/20163001/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道",
+      "checked_at": "2026-12-15T06:27:57.459634Z",
+      "source_records": [
+        "site-data.json:media_coverage:abc11-dec14-nc-hate-crimes-proposal"
+      ]
+    },
+    {
+      "id": "report-kelownanow-dec14-community-vigil",
+      "city": "Kelowna",
+      "publisher": "KelownaNow（加拿大）",
+      "title_zh": "Kelowna多社群守夜回顾",
+      "url": "https://www.nowmediacities.com/news/kelowna-communities-unite-to-remember-jacky-liang-and-give-voice-to-unseen-victims-of-violence/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "社区新闻稿与图文",
+      "checked_at": "2026-12-15T06:28:39Z",
+      "source_records": [
+        "site-data.json:media_coverage:kelownanow-dec14-community-vigil"
+      ]
     }
   ]
 }
