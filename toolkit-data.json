@@ -3223,6 +3223,22 @@
         "site-data.json:media_coverage:amny-dec15-family-court-voices"
       ],
       "event_date": "2026-12-14"
+    },
+    {
+      "id": "report-billypenn-dec12-philadelphia-vigil",
+      "city": "费城",
+      "publisher": "Billy Penn／WHYY",
+      "title_zh": "费城华埠12月11日守夜：哀悼与跨社群团结",
+      "url": "https://billypenn.com/2026/12/12/philadelphia-vigil-jacky-liang-anti-asian-violence/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-15T21:25:56.734243Z",
+      "source_records": [
+        "site-data.json:media_coverage:billypenn-dec12-philadelphia-vigil-recap",
+        "site-data.json:thanks.activities:philadelphia-community-vigil-20261211"
+      ],
+      "event_date": "2026-12-11"
     }
   ]
 }
