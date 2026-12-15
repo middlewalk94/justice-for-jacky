@@ -3118,6 +3118,66 @@
       "source_records": [
         "site-data.json:media_coverage:worldjournal-dec15-community-prevention"
       ]
+    },
+    {
+      "id": "report-pacificcitizen-dec14-la-jacl",
+      "city": "洛杉矶",
+      "publisher": "Pacific Citizen（美国）",
+      "title_zh": "洛杉矶集会照片记录JACL分会参与",
+      "url": "https://www.pacificcitizen.org/2026/12/l-a-joins-nationwide-rallies-to-remember-slain-immigrant/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场照片与报道",
+      "checked_at": "2026-12-15T12:20:12.156290Z",
+      "source_records": [
+        "site-data.json:media_coverage:pacificcitizen-dec14-la-jacl"
+      ]
+    },
+    {
+      "id": "report-worldjournal-dec15-dublin-recap",
+      "city": "旧金山湾区 · Dublin",
+      "publisher": "世界日报（美国）",
+      "title_zh": "Dublin追思集会关注餐饮从业者平安返家",
+      "url": "https://www.worldjournal.com/wj/story/121368/9941064",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "event_date": "2026-12-13",
+      "format": "现场回顾与照片",
+      "checked_at": "2026-12-15T12:20:08.288663Z",
+      "source_records": [
+        "site-data.json:media_coverage:worldjournal-dec15-dublin-recap"
+      ]
+    },
+    {
+      "id": "report-globalnews-dec13-canada-solidarity",
+      "city": "加拿大多地",
+      "publisher": "Global News（加拿大）",
+      "title_zh": "加拿大多地集会呼吁人人平安回家",
+      "url": "https://globalnews.ca/news/12190474/jacky-liang-death-canada-vigils/",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道与视频",
+      "checked_at": "2026-12-15T12:22:59.259980Z",
+      "source_records": [
+        "site-data.json:media_coverage:globalnews-dec13-canada-solidarity"
+      ]
+    },
+    {
+      "id": "report-fm947-dec12-calgary-rally",
+      "city": "卡加利",
+      "publisher": "加拿大中文电台FM947（卡加利）",
+      "title_zh": "Calgary跨族裔集会呼吁公共安全",
+      "url": "https://www.fm947.com/news_detail.php?i=53239",
+      "date": "2026-12-12",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "中英现场报道与照片",
+      "checked_at": "2026-12-15T12:23:37.806715Z",
+      "source_records": [
+        "site-data.json:media_coverage:fm947-dec12-calgary-rally"
+      ]
     }
   ]
 }
