@@ -2894,6 +2894,110 @@
       "source_records": [
         "site-data.json:thanks.activities:paris-memorial-vigil-20261213"
       ]
+    },
+    {
+      "id": "report-sfpublicpress-dec14-streets",
+      "city": "旧金山",
+      "publisher": "San Francisco Public Press（美国）",
+      "title_zh": "旧金山参与者谈安全与团结",
+      "url": "https://www.sfpublicpress.org/why-san-franciscans-took-to-the-streets-for-jacky-liang/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:25:25.562197Z",
+      "source_records": [
+        "site-data.json:media_coverage:sfpublicpress-dec14-streets"
+      ],
+      "event_date": "2026-12-12"
+    },
+    {
+      "id": "report-epochtimes-dec14-sf-march",
+      "city": "旧金山",
+      "publisher": "大纪元·金山纪元",
+      "title_zh": "旧金山市府集会与游行图文",
+      "url": "https://sf.epochtimes.com/gb/2026/12/14/69214.html",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:25:25.407618Z",
+      "source_records": [
+        "site-data.json:media_coverage:epochtimes-dec14-sf-march"
+      ],
+      "event_date": "2026-12-12"
+    },
+    {
+      "id": "report-jta-dec14-chinatown-dinner",
+      "city": "纽约",
+      "publisher": "New York Jewish Week／JTA（美国）",
+      "title_zh": "华埠跨社群聚餐声援",
+      "url": "https://www.jta.org/2026/12/14/ny/a-brooklyn-menorah-is-toppled-and-smashed-to-pieces",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:25:26.338992Z",
+      "source_records": [
+        "site-data.json:media_coverage:jta-dec14-chinatown-dinner"
+      ],
+      "event_date": "2026-12-13"
+    },
+    {
+      "id": "report-bcn-dec13-dublin-solidarity",
+      "city": "都柏林",
+      "publisher": "Bay City News（SFGATE授权刊载）",
+      "title_zh": "翡翠谷公园集会与默哀",
+      "url": "https://www.sfgate.com/news/bayarea/article/dublin-thousands-gather-to-honor-demand-justice-22580326.php",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:25:26.543589Z",
+      "source_records": [
+        "site-data.json:media_coverage:bcn-dec13-dublin-solidarity"
+      ],
+      "event_date": "2026-12-13"
+    },
+    {
+      "id": "report-bayareatelegraph-dec13-lafayette",
+      "city": "拉法叶",
+      "publisher": "Bay Area Telegraph（美国）",
+      "title_zh": "市中心居民举牌声援",
+      "url": "https://bayareatelegraph.com/2026/12/13/locals-in-lafayette-rally-for-slain-immigrant-jacky-liang/",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:25:26.219736Z",
+      "source_records": [
+        "site-data.json:media_coverage:bayareatelegraph-dec13-lafayette"
+      ],
+      "event_date": "2026-12-13"
+    },
+    {
+      "id": "report-nwasianweekly-dec14-bellevue-seattle",
+      "city": "贝尔维尤／西雅图",
+      "publisher": "Northwest Asian Weekly（美国）",
+      "title_zh": "贝尔维尤与庆喜公园跨社群现场",
+      "url": "https://nwasianweekly.com/2026/12/bellevue-vigil-unites-asian-black-communities-in-call-for-justice-for-jacky-liang/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "现场图文",
+      "checked_at": "2026-12-15T03:28:05.021992Z",
+      "source_records": [
+        "site-data.json:media_coverage:nwasianweekly-dec14-bellevue-seattle"
+      ]
+    },
+    {
+      "id": "report-ctv-dec14-victoria-vigil",
+      "city": "维多利亚",
+      "publisher": "CTV News（加拿大）",
+      "title_zh": "市政厅外悼念梁杰才",
+      "url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/victoria-vigil-honours-father-killed-in-new-york-city-subway-attack/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "format": "官方视频简介",
+      "checked_at": "2026-12-15T03:28:05.328766Z",
+      "source_records": [
+        "site-data.json:media_coverage:ctv-dec14-victoria-vigil"
+      ],
+      "event_date": "2026-12-14"
     }
   ]
 }

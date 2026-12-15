@@ -453,6 +453,7 @@
         <h3 class="ask" id="case-title-${esc(c.id)}">${et('反歧视反污蔑：{title}',{title:tr(c.card_title)})}</h3>
         <div class="dignity-translation"><p class="dignity-quote-attribution">${et(c.quote_label||'原帖中文翻译（截图节选）')}</p><blockquote class="dignity-original-quote" lang="zh-Hans" cite="${esc(c.url)}">${esc(c.quote_zh)}</blockquote></div>
         ${c.context_note?`<p>${et(c.context_note)}</p>`:''}
+        ${c.context_sources?.length?sources(c.context_sources):''}
         <p class="dignity-published">${et('发布于')} ${publicationTime(c)}</p>
         <div class="post-meta"><span class="views">${c.metrics_snapshot.views!==null?et('约 {count} 浏览',{count:c.metrics_snapshot.views.toLocaleString()}):''}</span><div class="card-actions">${sourceLink(c.url,'争议原帖 ↗',c.id)}</div></div>
         ${c.metrics_snapshot.views!==null?`<p class="dignity-count-time">${et('浏览量截至')} <time datetime="${esc(c.metrics_snapshot.checked_at)}">${esc(observedTime(c.metrics_snapshot.checked_at,c.metrics_label))}</time></p>`:''}
