@@ -3178,6 +3178,51 @@
       "source_records": [
         "site-data.json:media_coverage:fm947-dec12-calgary-rally"
       ]
+    },
+    {
+      "id": "report-wj-dec15-nj-pa-rallies",
+      "city": "新泽西／费城",
+      "publisher": "世界日报",
+      "title_zh": "新泽西与费城12月11–12日追思活动",
+      "url": "https://www.worldjournal.com/wj/story/124996/9941381",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-15T18:20:43.991351Z",
+      "source_records": [
+        "site-data.json:media_coverage:wj-dec15-nj-pa-rallies"
+      ]
+    },
+    {
+      "id": "report-epoch-dec13-salt-lake-vigil",
+      "city": "盐湖城",
+      "publisher": "大纪元",
+      "title_zh": "盐湖城集会参与者谈安全与团结",
+      "url": "https://www.epochtimes.com/gb/26/12/13/n14906026.htm",
+      "date": "2026-12-13",
+      "date_kind": "published",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-15T18:20:43.780374Z",
+      "source_records": [
+        "site-data.json:media_coverage:epoch-dec13-salt-lake-vigil",
+        "site-data.json:thanks.activities:salt-lake-city-planning-20261212"
+      ],
+      "event_date": "2026-12-12"
+    },
+    {
+      "id": "report-amny-dec15-family-court-voices",
+      "city": "布鲁克林",
+      "publisher": "amNewYork",
+      "title_zh": "家庭法院外的公正诉求与不同声音",
+      "url": "https://www.amny.com/news/jacky-liang-murder-advocates-release-girl-brooklyn-beating/",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-15T18:20:44.872614Z",
+      "source_records": [
+        "site-data.json:media_coverage:amny-dec15-family-court-voices"
+      ],
+      "event_date": "2026-12-14"
     }
   ]
 }
