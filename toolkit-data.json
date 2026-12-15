@@ -3058,6 +3058,66 @@
       "source_records": [
         "site-data.json:media_coverage:kelownanow-dec14-community-vigil"
       ]
+    },
+    {
+      "id": "report-westfordcat-dec14-belonging",
+      "city": "Boston",
+      "publisher": "WestfordCAT（美国）",
+      "title_zh": "波士顿守夜参与者谈安全与归属",
+      "url": "https://westfordcat.org/2026/12/jack-lang-justice-belonging/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "参与者回顾与评论",
+      "checked_at": "2026-12-15T09:22:19.547057Z",
+      "source_records": [
+        "site-data.json:media_coverage:westfordcat-dec14-belonging"
+      ]
+    },
+    {
+      "id": "report-nyt-cn-dec14-sunset-vigil",
+      "city": "New York City",
+      "publisher": "纽约时报中文网（美国）",
+      "title_zh": "日落公园家属烛光守夜现场",
+      "url": "https://cn.nytimes.com/usa/20261214/liang-jiecai-vigil-nyc/",
+      "date": "2026-12-14",
+      "date_kind": "published",
+      "event_date": "2026-12-12",
+      "format": "现场报道·官方中文译稿",
+      "checked_at": "2026-12-15T09:27:35.161409Z",
+      "source_records": [
+        "site-data.json:media_coverage:nyt-cn-dec14-sunset-vigil"
+      ]
+    },
+    {
+      "id": "report-worldjournal-dec15-court-support",
+      "city": "New York City",
+      "publisher": "世界日报（美国）",
+      "title_zh": "庭外声援者的持续问责诉求",
+      "url": "https://www.worldjournal.com/wj/story/121382/9941267",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "event_date": "2026-12-14",
+      "format": "现场采访",
+      "checked_at": "2026-12-15T09:27:34.923940Z",
+      "source_records": [
+        "site-data.json:media_coverage:worldjournal-dec15-court-support"
+      ]
+    },
+    {
+      "id": "report-worldjournal-dec15-community-prevention",
+      "city": "New York City",
+      "publisher": "世界日报（美国）",
+      "title_zh": "跨社群悼念与暴力预防倡议",
+      "url": "https://www.worldjournal.com/wj/story/121390/9940649",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "event_date": "2026-12-14",
+      "format": "集会与政策主张",
+      "checked_at": "2026-12-15T09:27:34.976863Z",
+      "source_records": [
+        "site-data.json:media_coverage:worldjournal-dec15-community-prevention"
+      ]
     }
   ]
 }
