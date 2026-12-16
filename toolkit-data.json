@@ -3255,6 +3255,22 @@
         "site-data.json:thanks.activities:forest-hills-memorial-20261212"
       ],
       "event_date": "2026-12-12"
+    },
+    {
+      "id": "report-weirvine-dec15-orange-county",
+      "city": "尔湾／橙县 · California",
+      "publisher": "微尔湾 WeIrvine",
+      "title_zh": "橙县12月12日集会现场回顾与影像",
+      "url": "https://www.weirvine.org/post/%E7%8E%B0%E5%9C%BA%E5%AE%9E%E5%BD%951212%E5%85%A8%E7%BE%8E%E8%B6%85%E7%99%BE%E5%9F%8E%E6%82%BC%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2nationaljackyliangday/",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "format": "主办方现场回顾、照片与视频",
+      "checked_at": "2026-12-16T03:21:10.133431Z",
+      "source_records": [
+        "site-data.json:media_coverage:weirvine-dec15-orange-county-rally",
+        "site-data.json:thanks.activities:irvine-rally-20261212"
+      ],
+      "event_date": "2026-12-12"
     }
   ]
 }
