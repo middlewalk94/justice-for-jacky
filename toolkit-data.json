@@ -3239,6 +3239,22 @@
         "site-data.json:thanks.activities:philadelphia-community-vigil-20261211"
       ],
       "event_date": "2026-12-11"
+    },
+    {
+      "id": "report-qns-dec15-forest-hills-vigil",
+      "city": "纽约 · Forest Hills",
+      "publisher": "QNS",
+      "title_zh": "森林小丘12月12日守夜：哀悼与社区安全诉求",
+      "url": "https://qns.com/2026/12/forest-hills-vigil-jacky-liang/",
+      "date": "2026-12-15",
+      "date_kind": "published",
+      "format": "现场报道与照片",
+      "checked_at": "2026-12-16T00:20:13.339113Z",
+      "source_records": [
+        "site-data.json:media_coverage:qns-dec15-forest-hills-vigil",
+        "site-data.json:thanks.activities:forest-hills-memorial-20261212"
+      ],
+      "event_date": "2026-12-12"
     }
   ]
 }
